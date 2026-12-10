@@ -1,0 +1,99 @@
+const { test } = require('node:test');
+const assert = require('node:assert/strict');
+const { spawn, spawnSync } = require('node:child_process');
+const { once } = require('node:events');
+const fs = require('node:fs');
+const os = require('node:os');
+const path = require('node:path');
+const net = require('node:net');
+const { DatabaseSync } = require('node:sqlite');
+
+test('Importação, consulta de pares, notas e retomada do ledger', { timeout: 60000 }, async (t) => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'cell-ledger-test-'));
+  const dbFile = path.join(dir, 'ledger.sqlite');
+  const probe = net.createServer().listen(0, '127.0.0.1');
+  await once(probe, 'listening');
+  const { port } = probe.address();
+  await new Promise((resolve) => probe.close(resolve));
+  const url = 'http://127.0.0.1:' + port;
+  const server = path.join(__dirname, 'server.cjs');
+  const env = { ...process.env, CELL_LEDGER_DB: dbFile, CELL_LEDGER_PORT: String(port) };
+  let worker;
+  async function start() {
+    worker = spawn(process.execPath, [server, '--offline'], { env, windowsHide: true });
+    await Promise.race([
+      once(worker.stdout, 'data'),
+      once(worker, 'exit').then(([code]) => {
+        throw Error('Servidor encerrou: ' + code);
+      }),
+    ]);
+  }
+  async function stop() {
+    if (worker && worker.exitCode === null && !worker.signalCode) {
+      const ended = once(worker, 'exit');
+      worker.kill();
+      await ended;
+    }
+  }
+  t.after(async () => {
+    await stop();
+    for (const name of fs.readdirSync(dir)) fs.unlinkSync(path.join(dir, name));
+    fs.rmdirSync(dir);
+  });
+  const state = async () => (await fetch(url + '/api/state')).json();
+  await start();
+  const imported = await state();
+  assert.equal(imported.checkpoints.length, 5);
+  assert.equal(imported.studies.length, 3);
+  assert.equal(
+    imported.events.filter((e) => e.type === 'training').flatMap((e) => e.data.points).length,
+    130,
+  );
+  for (const s of imported.studies) {
+    for (const { file } of s.files) {
+      assert.equal((await fetch(url + '/artifact?path=' + encodeURIComponent(file))).status, 200, file);
+    }
+  }
+  const pairs = await (await fetch(url + '/api/cases?run=xhigh')).json();
+  assert.equal(pairs.off.length, 45);
+  const byKey = new Map(pairs.off.map((row) => [row.k, row]));
+  assert.equal(pairs.xhigh.filter((row) => row.correct && !byKey.get(row.k).correct).length, 20);
+  assert.equal(pairs.xhigh.filter((row) => !row.correct && byKey.get(row.k).correct).length, 0);
+  assert.equal((await fetch(url + '/artifact?path=ledger/ledger.sqlite')).status, 404);
+  const note = { run: 'program', type: 'observation', title: 'Persistência após reinício' };
+  const write = (origin) =>
+    fetch(url + '/api/notes', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', Origin: origin },
+      body: JSON.stringify(note),
+    });
+  assert.equal((await write('http://example.org')).status, 403);
+  assert.equal((await write(url)).status, 201);
+  const event = {
+    key: 'test/checkpoint',
+    type: 'checkpoint',
+    run: 'test',
+    data: { id: 'child', parent: 'parent', title: 'Teste' },
+  };
+  for (let i = 0; i < 2; i++) {
+    const added = spawnSync(process.execPath, [server, 'append'], {
+      env,
+      input: JSON.stringify(event),
+      encoding: 'utf8',
+    });
+    assert.equal(added.status, 0, added.stderr);
+  }
+  await stop();
+  await start();
+  const after = await state();
+  assert.equal(after.events.length, imported.events.length + 2);
+  assert(after.events.some((e) => e.data.title === note.title));
+  assert.equal(after.events.filter((e) => e.id === event.key).length, 1);
+  const db = new DatabaseSync(dbFile);
+  try {
+    assert.throws(() => db.exec("UPDATE events SET type='x'"), /append only/);
+    assert.throws(() => db.exec('DELETE FROM events'), /append only/);
+  } finally {
+    db.close();
+  }
+});

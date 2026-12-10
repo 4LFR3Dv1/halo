@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#171824" />
+    <title>Cell · Research Ledger</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <div id="layout">
+      <aside id="sidebar">
+        <a class="brand" href="#overview"
+          ><span class="mark"><i></i><i></i><i></i></span
+          ><span>Cell<span class="brand-sub">Research Ledger</span></span></a
+        >
+        <div class="navsection">LABORATÓRIO</div>
+        <nav id="nav"></nav>
+        <div class="sidebottom">
+          <span class="smallmark">C</span>
+          <div>Cell Lab<small>Workspace privado</small></div>
+          <span class="lock" id="lock"></span>
+        </div>
+      </aside>
+      <main>
+        <header>
+          <div id="crumb"></div>
+          <span class="local"><i></i> Ambiente local</span>
+        </header>
+        <section id="content" aria-live="polite">Carregando o ledger…</section>
+      </main>
+    </div>
+    <dialog id="detail"><div id="dialogBody"></div></dialog>
+    <script src="/app.js"></script>
+  </body>
+</html>

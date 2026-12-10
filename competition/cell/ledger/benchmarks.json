@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-10",
+  "rankSource": "https://benchlm.ai/",
+  "columns": [
+    "Terminal-Bench 4.1",
+    "FrontierCode-AA 2.0"
+  ],
+  "rows": [
+    [
+      "Qwen4 35B A3B (Xhigh)",
+      87,
+      21.2121,
+      16.0554,
+      "https://artificialanalysis.ai/models/qwen4-35b-a3b"
+    ],
+    [
+      "DeepSeek V4.1 Flash 1017 (Max)",
+      22,
+      32.3232,
+      28.2448,
+      "https://artificialanalysis.ai/models/deepseek-v4-1-flash-1017"
+    ],
+    [
+      "Kimi K3.1 Pro",
+      25,
+      68.1818,
+      25.4519,
+      "https://artificialanalysis.ai/models/kimi-k3-1-pro"
+    ]
+  ]
+}
