@@ -1,0 +1,118 @@
+{
+  "files": {
+    "pivots.json": "57b1535881f7e213a1903c01225cb52b513dd42803c8caf31ff05302d5f1d533",
+    "METHOD.md": "34d4e6944279e7ab2de49df1a6c4f84580c474e895aa815ca705a47a3794c10f",
+    "experiment.py": "714d06200955a1f9f74da9d7eacb45853fc57bc7130e6559edb652990e88efc7",
+    "../review/seal.json": "a0f80e19b041d99773376921911beb82ff16547a5d359f83568bfd0d3df13801"
+  },
+  "starts": {
+    "attrs-1/initial": {
+      "history": "00a2bf8abef91f960f82418ffb8716727a599efa53aeda37b25d48642bc03362",
+      "patch": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "remaining": {
+        "turns": 23,
+        "seconds": 1795.25,
+        "tokens": 48990
+      }
+    },
+    "attrs-1/control": {
+      "history": "87da160ccfc60dd886880c500dc88c3bee121c9e053d6d2b08c87f3290e9d890",
+      "patch": "c6e1b0e3e91600d0c49fd05610e488bd7df19331b36b4dfc08de57a7cc59c32d",
+      "remaining": {
+        "turns": 14,
+        "seconds": 1200,
+        "tokens": 24576
+      }
+    },
+    "attrs-1/intervention": {
+      "history": "0842e938deb1588e57ffb6d5c19950414783c542017b509a29e05d24a674c9b2",
+      "patch": "c6e1b0e3e91600d0c49fd05610e488bd7df19331b36b4dfc08de57a7cc59c32d",
+      "remaining": {
+        "turns": 14,
+        "seconds": 1200,
+        "tokens": 24576
+      }
+    },
+    "prettytable-3/initial": {
+      "history": "0fbb9a0e09017c1e07e937ff5377ae4e00f73abb6be9541ba9471aeca6055de4",
+      "patch": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "remaining": {
+        "turns": 24,
+        "seconds": 1794.9530000000086,
+        "tokens": 49017
+      }
+    },
+    "python-semver-1/initial": {
+      "history": "37a6a6f0a06d5b37ef4f3eab84f17ea2cad11473c28034acc37a4024589dbb93",
+      "patch": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "remaining": {
+        "turns": 23,
+        "seconds": 1794.5929999999935,
+        "tokens": 48939
+      }
+    },
+    "python-semver-2/initial": {
+      "history": "c9384efc4d6f5d9e0ef09243a8b6290e888a2a87317a9847dc87f7f755283b00",
+      "patch": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "remaining": {
+        "turns": 24,
+        "seconds": 1795.1399999999994,
+        "tokens": 48977
+      }
+    },
+    "python-semver-3/initial": {
+      "history": "b2d212a0f47148aee459b8b5e1df1b9ceab4d711ebf7fdf973b60dadb9513cb9",
+      "patch": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "remaining": {
+        "turns": 22,
+        "seconds": 1793.4070000000065,
+        "tokens": 48893
+      }
+    },
+    "python-semver-4/initial": {
+      "history": "13d435eaa5a488e0986e09c252722b8dfbcacf97ce8045d1a42c4c263e9cbf2f",
+      "patch": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "remaining": {
+        "turns": 21,
+        "seconds": 1790.2810000000027,
+        "tokens": 48883
+      }
+    },
+    "python-semver-2/intervention": {
+      "history": "34032b32f00b1a7dd815fa17d2f1355c5f8b16072ed9f769f67ca77bb6827f6e",
+      "patch": "95a2e25e9650152bfa91785c3cb567620dc47d8d0a7863f19f4f32b91c1534e5",
+      "remaining": {
+        "turns": 14,
+        "seconds": 1200,
+        "tokens": 24576
+      }
+    },
+    "tablib-1/initial": {
+      "history": "b1490a69c9cdd7307305c98608820845d96d94ccca66d64476748175f1292e7c",
+      "patch": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "remaining": {
+        "turns": 24,
+        "seconds": 1795.406999999992,
+        "tokens": 49035
+      }
+    },
+    "tablib-1/intervention": {
+      "history": "3abb89fdec5135ea6fb7103ab15a039231210fc7e78cbcdca52c91ac05834329",
+      "patch": "1cc193383d22ca0b9e6f418e42682aed148b7de0e93ae270774da4a8f8436215",
+      "remaining": {
+        "turns": 14,
+        "seconds": 1200,
+        "tokens": 24576
+      }
+    },
+    "tablib-2/control": {
+      "history": "b56c6ac01345be06238d3cfb6e1365c1c2649ff97dc1280255190248f5a3e42e",
+      "patch": "77281ad2eee9abb4aac66f83567399c8cae248d1d9e041c4cbda99d7a2d2c2f6",
+      "remaining": {
+        "turns": 14,
+        "seconds": 1200,
+        "tokens": 24576
+      }
+    }
+  }
+}

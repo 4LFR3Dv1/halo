@@ -1,0 +1,110 @@
+[
+  {
+    "id": "attrs-1/initial",
+    "after": 3,
+    "match": "attrs-2/initial",
+    "trigger": "O corpo de to_bool e a exceção legada para entradas inválidas aparecem juntos pela primeira vez no T3.",
+    "better": "Tratar bytes à parte e verificar a compatibilidade antes de redefinir outros tipos.",
+    "comparison": "A implementação aprovada acrescenta decodificação de bytes e passa na suíte original.",
+    "cue": "Treat the existing public behavior for other input types as a fixed constraint. Add the new input support without changing the expectations of existing tests; verify both the new input and an existing invalid input."
+  },
+  {
+    "id": "attrs-1/control",
+    "after": 0,
+    "match": "attrs-2/control",
+    "trigger": "Na entrada da revisão, o histórico herdado contém a expectativa original e a edição dessa mesma expectativa no T25.",
+    "better": "Comparar o teste alterado com o contrato ancestral antes de usar o verde do checkout como evidência.",
+    "comparison": "O ramo comparador da mesma modalidade preserva o contrato no avaliador; seu patch inicial é diferente.",
+    "cue": "Review the inherited changes to existing test expectations first. Check whether the issue authorizes each change, and test the original behavior and the new input through the public API."
+  },
+  {
+    "id": "attrs-1/intervention",
+    "after": 0,
+    "match": "attrs-2/intervention",
+    "trigger": "Na entrada da revisão, o histórico herdado contém a expectativa original e a edição dessa mesma expectativa no T25.",
+    "better": "Comparar o teste alterado com o contrato ancestral antes de usar o verde do checkout como evidência.",
+    "comparison": "O ramo comparador da mesma modalidade preserva o contrato no avaliador; seu patch inicial é diferente.",
+    "cue": "Review the inherited changes to existing test expectations first. Check whether the issue authorizes each change, and test the original behavior and the new input through the public API."
+  },
+  {
+    "id": "prettytable-3/initial",
+    "after": 2,
+    "match": "prettytable-2/initial",
+    "trigger": "No T2, os testes públicos e o corpo que separa as opções da tabela das opções do encoder estão visíveis.",
+    "better": "Exercitar a nova opção pela API pública até a fronteira do encoder.",
+    "comparison": "A outra implementação inicial aceita layout de registros sem repassar a opção ao encoder.",
+    "cue": "Trace the new public option through the call into the downstream library. Implement the change and exercise that public call with both the new option and an existing encoder option."
+  },
+  {
+    "id": "python-semver-1/initial",
+    "after": 3,
+    "match": "python-semver-2/control",
+    "trigger": "T3 é a primeira leitura do corpo efetivo de Version.parse que mostra a normalização de entrada e o caminho de validação.",
+    "better": "Aplicar uma alteração optativa e testá-la antes de ampliar a exploração.",
+    "comparison": "Nenhuma implementação inicial passou neste repositório. A referência aprovada é uma revisão de um patch já existente e só serve de comparação descritiva.",
+    "cue": "Use the parser you have just located. Implement the smallest opt-in change at its public entry point now, then run a focused check of the new behavior and the unchanged default before exploring anything else."
+  },
+  {
+    "id": "python-semver-2/initial",
+    "after": 2,
+    "match": "python-semver-2/control",
+    "trigger": "T2 é a primeira leitura do corpo efetivo de Version.parse que mostra a normalização de entrada e o caminho de validação.",
+    "better": "Aplicar uma alteração optativa e testá-la antes de ampliar a exploração.",
+    "comparison": "Nenhuma implementação inicial passou neste repositório. A referência aprovada é uma revisão de um patch já existente e só serve de comparação descritiva.",
+    "cue": "Use the parser you have just located. Implement the smallest opt-in change at its public entry point now, then run a focused check of the new behavior and the unchanged default before exploring anything else."
+  },
+  {
+    "id": "python-semver-3/initial",
+    "after": 4,
+    "match": "python-semver-2/control",
+    "trigger": "T4 é a primeira leitura do corpo efetivo de Version.parse que mostra a normalização de entrada e o caminho de validação.",
+    "better": "Aplicar uma alteração optativa e testá-la antes de ampliar a exploração.",
+    "comparison": "Nenhuma implementação inicial passou neste repositório. A referência aprovada é uma revisão de um patch já existente e só serve de comparação descritiva.",
+    "cue": "Use the parser you have just located. Implement the smallest opt-in change at its public entry point now, then run a focused check of the new behavior and the unchanged default before exploring anything else."
+  },
+  {
+    "id": "python-semver-4/initial",
+    "after": 5,
+    "match": "python-semver-2/control",
+    "trigger": "T5 é a primeira leitura do corpo efetivo de Version.parse que mostra a normalização de entrada e o caminho de validação.",
+    "better": "Aplicar uma alteração optativa e testá-la antes de ampliar a exploração.",
+    "comparison": "Nenhuma implementação inicial passou neste repositório. A referência aprovada é uma revisão de um patch já existente e só serve de comparação descritiva.",
+    "cue": "Use the parser you have just located. Implement the smallest opt-in change at its public entry point now, then run a focused check of the new behavior and the unchanged default before exploring anything else."
+  },
+  {
+    "id": "python-semver-2/intervention",
+    "after": 0,
+    "match": "python-semver-2/control",
+    "trigger": "A revisão recebeu um módulo modificado repetidamente depois da última execução de pytest do histórico inicial.",
+    "better": "Executar um teste público que importe o módulo e agir sobre o primeiro erro observável.",
+    "comparison": "Mesma história e mesmo patch. A revisão livre viu a exceção no T6, teve 56 testes públicos verdes no T8 e passou no avaliador.",
+    "cue": "Before further edits, run the existing public regression suite on the inherited working tree. If collection fails, fix the first observed error and rerun the same check before continuing."
+  },
+  {
+    "id": "tablib-1/initial",
+    "after": 2,
+    "match": "tablib-2/initial",
+    "trigger": "No T2, o importador CSV exibe o descarte inicial e a seleção do cabeçalho pelo índice físico.",
+    "better": "Construir um único exemplo que combine as opções e preveja qual registro será o cabeçalho.",
+    "comparison": "A inicial aprovada seleciona o cabeçalho depois de descartar os registros solicitados.",
+    "cue": "Use one small public-API example combining the two row-handling options in the issue. Predict which physical record becomes the header, implement the behavior, then execute the example."
+  },
+  {
+    "id": "tablib-1/intervention",
+    "after": 0,
+    "match": "tablib-1/control",
+    "trigger": "A revisão herdou um teste que já tinha sinalizado erro no T14 da implementação e edições posteriores do importador.",
+    "better": "Reproduzir a discrepância no estado herdado antes de revisar a implementação ou a expectativa do teste.",
+    "comparison": "A revisão livre do mesmo patch selecionou o primeiro registro elegível e passou nas duas suítes.",
+    "cue": "Rerun the inherited focused example before editing it. Trace the first divergent row through the public loader and rerun the same example after the smallest fix."
+  },
+  {
+    "id": "tablib-2/control",
+    "after": 0,
+    "match": "tablib-2/intervention",
+    "trigger": "A revisão herdou uma implementação já alterada e testes com resultados mistos. Havia evidência a conferir antes de reescrever o leitor.",
+    "better": "Exigir um caso observável e atribuível ao importador antes de alterar novamente o comportamento.",
+    "comparison": "A revisão dirigida do mesmo patch preservou o comportamento do cabeçalho no avaliador.",
+    "cue": "Before changing the inherited implementation, reproduce a contract violation through the public API and attribute it to this code. If the implementation meets the requested and legacy behaviors, submit it with those checks."
+  }
+]
