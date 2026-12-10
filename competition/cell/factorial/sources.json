@@ -1,0 +1,37 @@
+[
+  {
+    "name": "median",
+    "version": "0.0.2",
+    "repo": "http://github.com/lafikl/median",
+    "tarball": "https://registry.npmjs.org/median/-/median-0.0.2.tgz",
+    "sha256": "b7b0ba455f2464a49b59f572fe27364993f1240d7083cfaacdf2754accb42e2f"
+  },
+  {
+    "name": "array-uniq",
+    "version": "2.1.0",
+    "repo": "git+https://github.com/sindresorhus/array-uniq.git",
+    "tarball": "https://registry.npmjs.org/array-uniq/-/array-uniq-2.1.0.tgz",
+    "sha256": "8596893adfda8300ea73f09c3b6b620956472ced3871d1d94f14472de224f13e"
+  },
+  {
+    "name": "strip-bom",
+    "version": "3.0.0",
+    "repo": "git+https://github.com/sindresorhus/strip-bom.git",
+    "tarball": "https://registry.npmjs.org/strip-bom/-/strip-bom-3.0.0.tgz",
+    "sha256": "48094c11a1f7faa867eb6919c09380232ce9b6d61fb3c43618ca6235b6013ee2"
+  },
+  {
+    "name": "arr-rotate",
+    "version": "1.0.0",
+    "repo": "git+https://github.com/kevva/arr-rotate.git",
+    "tarball": "https://registry.npmjs.org/arr-rotate/-/arr-rotate-1.0.0.tgz",
+    "sha256": "95345cd11b175d76123d2936eb4755a94d00f205c87d3b271489ee1931b85459"
+  },
+  {
+    "name": "arr-diff",
+    "version": "4.0.0",
+    "repo": "git+https://github.com/jonschlinkert/arr-diff.git",
+    "tarball": "https://registry.npmjs.org/arr-diff/-/arr-diff-4.0.0.tgz",
+    "sha256": "ddb3765f2b759692dff2f3db49ba693bc14a120180149bf6c43bd76db05f659c"
+  }
+]

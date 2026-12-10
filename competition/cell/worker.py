@@ -14,7 +14,7 @@ from transformers import AutoTokenizer, set_seed
 from halo.model_loading.model_preparation import auto_load_model, resolve_build_config, apply_family_patches
 from halo.model_loading.finalization import finalize_loaded_model
 
-ROOT=Path('/cell/frozen')
+ROOT=Path(os.environ.get('CELL_FROZEN','/cell/frozen'))
 OUT=Path(os.environ['CELL_OUTPUT'])
 MODEL=os.environ['CELL_MODEL']
 P=json.loads((ROOT/'protocol.json').read_text())

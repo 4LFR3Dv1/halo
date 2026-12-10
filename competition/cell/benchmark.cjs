@@ -78,4 +78,7 @@ function score(file,out,phaseOnly) {
   if(results.length!==evals.length*(phaseOnly?3:9))throw Error('Incomplete paired results: '+results.length);
   fs.writeFileSync(out,JSON.stringify(results,null,2));
 }
-if(process.argv[2]==='build')build();else if(process.argv[2]==='score')score(process.argv[3],process.argv[4],process.argv[5]);
+module.exports={cases,run,verdict,system};
+if(require.main===module){
+  if(process.argv[2]==='build')build();else if(process.argv[2]==='score')score(process.argv[3],process.argv[4],process.argv[5]);
+}

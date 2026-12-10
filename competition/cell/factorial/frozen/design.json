@@ -1,0 +1,37 @@
+{
+  "design": "Paired 2x2: class balance by row count and frequency of packed-argument witnesses. Identical underlying candidates and dual-interface prompts; natural positional and packed forms return the same result. Each task has equal exposure across arms. The control retains the original target mixture; all arms get the new calling convention. One training seed, three paired evaluation seeds.",
+  "arms": [
+    "skew_native",
+    "skew_mixed",
+    "even_native",
+    "even_mixed"
+  ],
+  "training_seed": 37,
+  "seeds": [
+    11,
+    29,
+    47
+  ],
+  "evaluation": "15 frozen candidates (5 correct, 10 faulty), shared model inputs; no target labels or source oracles are shown. 45 responses per condition. Intention-to-evaluate: invalid outputs retained.",
+  "criteria": "Primary: maximize reference-confirmed witnesses on faulty candidates. Require strictly more than base, at least as many valid clean declarations on correct candidates, no greater invalid count, and in-domain fraction among submitted test objects at least as high as base. Passing is a replication candidate only. Also report unconditional in-domain counts, alarms, per-repo/seed metrics, and all four pair contrasts. Rates conditional on submitting a test must always show denominators.",
+  "replication": "Conditional on the fixed corpus, training shuffle, seed and sample size. No statistical independence across the three seeds of one program.",
+  "hashes": {
+    "factorial/frozen/eval.jsonl": "b7ef0fb7fd3009d6363a141730ccf218d6000f37b0b25b13ad4f857690d1f3b6",
+    "factorial/frozen/even_mixed.jsonl": "3356381e26f78107e31d86537cca0e17ac42d8873cfb166813ab2242c6b892a5",
+    "factorial/frozen/even_native.jsonl": "0f0cc5be2e5c5b9205e878ff8561c685ffe7cf6c11d9e5aec4292d8675057766",
+    "factorial/frozen/skew_mixed.jsonl": "a45bae789d4e3396dcc4b87603cee37b5f3f05bef406f80d66aa408021470f10",
+    "factorial/frozen/skew_native.jsonl": "aed931d8dfdca14705c9f9363ce6cc7f203d0a98474729daec8594675eb72909",
+    "factorial/holdout.cjs": "7699e34b6f03e58ac5f63c40687cb9efb4cef91485864b56e092b257a34d4689",
+    "factorial/matrix.cjs": "f7302eac527e5326438d31fc23d1fd154919d9be703736ba93e8c8778a3a751e",
+    "factorial/sources.json": "072397d1f1418bf597c11cca8c086eea759eb4c3f080d4b83b0d4688740cacfe",
+    "worker.py": "1612823912b1fa3fe75d08fc70a0e8ffa8c8eb0c2e93a7f7617ac0a52779fa6e",
+    "tasks.cjs": "5eb149b815073f8c0164e2a4e153b4affd52befbfaa4bf67aadfd6e5405cfe05",
+    "benchmark.cjs": "88e90b6066ef78a2dc512bd498efa4bfc89301956ba77db26188066d3edeed1f",
+    "frozen/protocol.json": "21caf2880548da79eb33aac49ec1b10d0b194dfe7241ec8e75f7a5e2a1cf4aca",
+    "factorial/fixtures/arr-diff/source.cjs": "900ab06e56ab827cd64e5978539b1c6985b914c919e873962c97dc7006c19ea8",
+    "factorial/fixtures/arr-rotate/source.cjs": "fc88197fad44bbfee00f1be18a81f6bcc37c9e8082c5e9fe5cc873c3bac7d669",
+    "factorial/fixtures/array-uniq/source.cjs": "06146dfff9b12465da0856df357cbce17b04e8ccd3728c1bbf64a7d5f9f3c17f",
+    "factorial/fixtures/median/source.cjs": "b08f04c37b5592d1d508e6593e2723dcac711169a68bac722c1f6fae98a01746",
+    "factorial/fixtures/strip-bom/source.cjs": "0fde7fd5ccd93e8ab043ea2f9dca6ec52c6e15fa5d4c66ac135e32c82a64517f"
+  }
+}
