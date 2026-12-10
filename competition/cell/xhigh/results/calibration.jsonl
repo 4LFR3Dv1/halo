@@ -1,0 +1,2 @@
+{"id": "clamp", "truncated": false, "generated_tokens": 241, "closed": true, "reasoning_tokens": 234, "answer": "{\"clean\":true}", "final_tokens": 5, "seed": 73, "seconds": 56.0881, "cap": 4096}
+{"id": "suffix", "truncated": false, "generated_tokens": 157, "closed": true, "reasoning_tokens": 141, "answer": "{\"args\": [\"hi!!\"], \"expected\": \"hi!\"}", "final_tokens": 14, "seed": 73, "seconds": 14.5723, "cap": 4096}

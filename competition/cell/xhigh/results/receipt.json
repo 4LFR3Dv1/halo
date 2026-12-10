@@ -1,0 +1,13 @@
+{
+  "job": "6b1ac8e086bd7fc23542c7cb",
+  "repo": "4lFREDv3/cell-xhigh-dev03",
+  "inputs": "62aaff910d7c2190acee462c5d6cfb8667f991cb",
+  "outputs": "5686c66fbb646db8143c8e0e35a62ef0fbe1aeae",
+  "gpu": "h200",
+  "image": "public.ecr.aws/whitecircle/halo:hopper-1.3.1",
+  "started": "2026-12-10T15:44:38.061000+00:00",
+  "finished": "2026-12-10T16:43:18.352000+00:00",
+  "seconds": 3520.291,
+  "usd_per_hour": 5,
+  "estimated_usd": 4.8893
+}
