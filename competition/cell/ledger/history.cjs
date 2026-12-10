@@ -138,7 +138,8 @@ function importHistory() {
         .filter((r) => r.condition === c)
         .map((r) => {
           const k = r.id + '-' + r.seed,
-            answer = raw.get(k).answer,
+            record = raw.get(k),
+            answer = record.answer,
             repo = r.repo || r.task;
           const [contract, code] = prompts.get(r.id).split('\n\nCandidate:\n');
           const validCall = r.inDomain ?? (r.valid && !r.declaredClean);
@@ -166,7 +167,12 @@ function importHistory() {
             alarm: r.alarm,
             invalid: r.invalid ?? !r.valid,
             source: file,
-            tokens: raw.get(k).generated_tokens ?? raw.get(k).token_ids?.length,
+            tokens: record.generated_tokens ?? record.token_ids?.length,
+            reasoning_tokens: record.reasoning_tokens ?? null,
+            final_tokens: record.final_tokens ?? null,
+            truncated: record.truncated ?? null,
+            closed: record.closed ?? null,
+            cap: record.cap ?? null,
           };
         });
       const a = results[c],

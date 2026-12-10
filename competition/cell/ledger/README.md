@@ -16,6 +16,7 @@ Abra [o painel](http://127.0.0.1:8741/). O servidor escuta em loopback. A leitur
 
 - Em **Linhagem**, abra um adaptador para consultar o hash dos pesos, a revisão ancestral, a receita e a decisão experimental.
 - Em **Comparações**, escolha o experimento e o braço. Clique num par para consultar o contrato, o código, as respostas brutas e, para chamadas dentro do domínio, as saídas reproduzidas do candidato e da referência. Um par equivale a um candidato e uma semente. O ensaio de esforço tem 15 candidatos e três sementes.
+- Na comparação em `xhigh`, os filtros por projeto e mudança de decisão atualizam a soma e a mediana dos tokens de raciocínio. Cada tentativa preserva a contagem até o delimitador de fechamento, os tokens da resposta final, o limite e o truncamento. O total gerado inclui os tokens especiais. Em `off`, os arquivos históricos registram apenas o total.
 - Em **Execuções**, consulte o manifesto de artefatos, o início, o término e as métricas por atualização. Os hashes dos arquivos de texto do manifesto usam UTF-8 com finais de linha LF. Os pesos têm o hash binário informado no recibo de treino.
 - Em **Caderno**, registre hipóteses, observações, referências e decisões por experimento ou para o Programa Cell. A página guarda um recorte datado das referências públicas, com links para o ranking e para os resultados por modelo.
 - As estimativas de GPU usam o intervalo entre início e término do job na H200 a US$ 5/h. O registro histórico de uma série de treino usa a hora de término do job. Cada ponto preserva a época e a loss. Os cinco logs de origem pertencem às revisões de saída documentadas nos relatórios do piloto e do fatorial. O arquivo [training-series.json](training-series.json) conserva os pontos e hashes dos logs.
@@ -30,6 +31,12 @@ Para que um novo worker registre um checkpoint, emita uma linha no stdout com o 
 
 ```text
 CELL_EVENT {"type":"checkpoint","title":"Candidato A","id":"<sha256 dos pesos>","parent":"<revisão ancestral>","source":"https://huggingface.co/<conta>/<modelo>/tree/<revisão>"}
+```
+
+O worker xhigh emite `generation` por tentativa de avaliação. Outros workers podem emitir esse evento com `id`, `seed`, `arm` e as contagens fornecidas pelo runtime ou provedor. Os campos ausentes ficam sem medição. Exemplo ilustrativo:
+
+```text
+CELL_EVENT {"type":"generation","id":"caso-01","seed":11,"arm":"xhigh","reasoning_tokens":100,"final_tokens":18,"generated_tokens":120,"cap":4096,"closed":true,"truncated":false}
 ```
 
 O mesmo formato admite `progress`, `training`, `artifact`, `phase` e `failure`. Para instrumentar uma execução local ou de outro provedor, encaminhe um evento em JSON pela entrada padrão:

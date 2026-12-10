@@ -103,7 +103,12 @@ def remote():
     records = []
     for row in rows:
         for seed in SEEDS:
-            records.append(dict(id=row["id"], **generate(row["messages"], seed, cap)))
+            record = dict(id=row["id"], **generate(row["messages"], seed, cap))
+            records.append(record)
+            fields = ("id", "seed", "reasoning_tokens", "final_tokens", "generated_tokens",
+                      "closed", "truncated", "cap")
+            event = {key: record[key] for key in fields}
+            print("CELL_EVENT " + json.dumps(dict(type="generation", arm="xhigh", **event)), flush=True)
         save("xhigh.jsonl", records)
         print("SAVED", len(records), flush=True)
 

@@ -30,6 +30,18 @@ def parse(line):
     if line.startswith("CELL_EVENT "):
         raw = json.loads(line[11:])
         kind = raw.get("type")
+        if kind == "generation":
+            data = {"title": "Geração"}
+            for key in ("id", "arm"):
+                if isinstance(raw.get(key), str):
+                    data[key] = raw[key]
+            for key in ("seed", "reasoning_tokens", "final_tokens", "generated_tokens", "cap"):
+                if type(raw.get(key)) is int and raw[key] >= 0:
+                    data[key] = raw[key]
+            for key in ("closed", "truncated"):
+                if isinstance(raw.get(key), bool):
+                    data[key] = raw[key]
+            return kind, data
         if kind in {"checkpoint", "progress", "training", "artifact", "phase", "failure"}:
             keys = ("title", "progress", "total", "step", "loss", "epoch", "parent", "id", "source", "arm")
             return kind, {k:raw[k] for k in keys if isinstance(raw.get(k), (str,int,float))}

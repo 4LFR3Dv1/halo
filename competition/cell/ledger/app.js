@@ -81,6 +81,7 @@
     phase: 'Etapa',
     failure: 'Falha',
     artifact: 'Artefato',
+    generation: 'Inferência',
   };
   function study(id) {
     return state.studies.find((s) => s.id === id);
@@ -181,7 +182,7 @@
         .toReversed()
         .map(
           (e) =>
-            `<div class="note"><span class="meta">${esc(date(e.time))} · ${esc(e.origin)}</span> ${badge(labels[e.type] || e.type)}<p>${esc(e.data.title || e.type)}</p>${e.data.source ? link(e.type === 'training' && e.origin === 'importado' && e.data.source.endsWith('/train.log') ? 'ledger/training-series.json' : e.data.source, 'Fonte') : ''}${e.data.loss != null ? `<span class="meta"> loss ${esc(e.data.loss)} · época ${esc(e.data.epoch)}</span>` : ''}${e.data.progress != null ? `<div>${esc(e.data.progress)}${e.data.total ? ' / ' + esc(e.data.total) : ''}</div>` : ''}${
+            `<div class="note"><span class="meta">${esc(date(e.time))} · ${esc(e.origin)}</span> ${badge(labels[e.type] || e.type)}<p>${esc(e.data.title || e.type)}</p>${e.data.source ? link(e.type === 'training' && e.origin === 'importado' && e.data.source.endsWith('/train.log') ? 'ledger/training-series.json' : e.data.source, 'Fonte') : ''}${e.type === 'generation' ? `<div class="meta">${esc(e.data.arm)} · ${esc(e.data.id)} · semente ${esc(e.data.seed ?? '—')}</div><p>${usageText(e.data)}</p>` : ''}${e.data.loss != null ? `<span class="meta"> loss ${esc(e.data.loss)} · época ${esc(e.data.epoch)}</span>` : ''}${e.data.progress != null ? `<div>${esc(e.data.progress)}${e.data.total ? ' / ' + esc(e.data.total) : ''}</div>` : ''}${
               Array.isArray(e.data.points)
                 ? `<details><summary>${e.data.points.length} atualizações · ${esc(state.labels[e.data.arm] || e.data.arm || 'treino')}</summary>${table(
                     ['Época', 'Loss'],
@@ -334,12 +335,20 @@
         (filter === 'all' || p.status === filter) &&
         (p.r.repo + ' ' + p.r.id).toLowerCase().includes(search.toLowerCase()),
     );
+    const measured = filtered.map(({r}) => r.reasoning_tokens).filter(Number.isInteger).sort((a,b) => a-b);
+    let usage = '';
+    if (measured.length) {
+      const mid = Math.floor(measured.length / 2);
+      const median = measured.length % 2 ? measured[mid] : (measured[mid-1] + measured[mid]) / 2;
+      const sum = measured.reduce((a,b) => a+b, 0);
+      usage = `<p class="footnote">Tokens de raciocínio · ${esc(state.labels[cArm])} · ${fmt(sum)} no total · mediana de ${fmt(median, Number.isInteger(median) ? 0 : 1)} por tentativa · ${measured.length}/${filtered.length} com contagem</p>`;
+    }
     q('#pairRows').innerHTML = filtered.length
-      ? table(
-          ['Projeto / candidato', 'Semente', 'Implementação', 'Decisão', ''],
+      ? usage + table(
+          ['Projeto / candidato', 'Semente', 'Implementação', 'Decisão', ...(measured.length ? ['Tokens de raciocínio'] : []), ''],
           filtered.map(
             ({ r, status }) =>
-              `<tr><td>${button('pair', r.k, esc(r.repo), 'tbutton')}<div class="meta">${esc(r.id)}</div></td><td>${r.seed}</td><td>${r.clean ? 'Correta' : 'Defeituosa'}</td><td>${badge(switchName[status], status === 'gain' ? 'green' : status === 'loss' ? 'red' : '')}</td><td>${button('pair', r.k, 'Inspecionar ' + icon('chev'))}</td></tr>`,
+              `<tr><td>${button('pair', r.k, esc(r.repo), 'tbutton')}<div class="meta">${esc(r.id)}</div></td><td>${r.seed}</td><td>${r.clean ? 'Correta' : 'Defeituosa'}</td><td>${badge(switchName[status], status === 'gain' ? 'green' : status === 'loss' ? 'red' : '')}</td>${measured.length ? '<td>' + (r.reasoning_tokens == null ? '—' : fmt(r.reasoning_tokens)) + '</td>' : ''}<td>${button('pair', r.k, 'Inspecionar ' + icon('chev'))}</td></tr>`,
           ),
         )
       : '<p class="empty">Nenhum par corresponde ao filtro.</p>';
@@ -350,8 +359,19 @@
       body;
     dialog.showModal();
   }
+  function usageText(r) {
+    const parts = [];
+    const total = r.tokens ?? r.generated_tokens;
+    if (total != null) parts.push(fmt(total) + ' tokens gerados');
+    parts.push(r.reasoning_tokens == null ? 'Contagem de raciocínio indisponível' : fmt(r.reasoning_tokens) + ' de raciocínio');
+    if (r.final_tokens != null) parts.push(fmt(r.final_tokens) + ' na resposta final');
+    if (r.cap != null) parts.push('limite de ' + fmt(r.cap));
+    if (r.truncated != null) parts.push(r.truncated ? 'truncada' : 'sem truncamento');
+    if (r.closed === false) parts.push('bloco de raciocínio sem fechamento');
+    return esc(parts.join(' · '));
+  }
   function caseColumn(r, n) {
-    return `<div><h3>${esc(n)} ${badge(r.correct ? 'Acerto' : 'Erro', r.correct ? 'green' : 'red')}</h3><p class="footnote">Resposta final</p>${code(r.answer)}${r.referenceResult !== null ? `<p class="thin">Saída da referência</p>${code(JSON.stringify(r.referenceResult))}<p class="thin">Saída do candidato</p>${code(JSON.stringify(r.candidateResult))}` : `<p class="thin">${r.invalid ? 'Resposta inválida ou fora do domínio.' : 'Declaração de preservação.'}</p>`}<p class="footnote">${r.tokens ?? '—'} tokens gerados · ${link(r.source, 'Resposta de origem')}</p></div>`;
+    return `<div><h3>${esc(n)} ${badge(r.correct ? 'Acerto' : 'Erro', r.correct ? 'green' : 'red')}</h3><p class="footnote">Resposta final</p>${code(r.answer)}${r.referenceResult !== null ? `<p class="thin">Saída da referência</p>${code(JSON.stringify(r.referenceResult))}<p class="thin">Saída do candidato</p>${code(JSON.stringify(r.candidateResult))}` : `<p class="thin">${r.invalid ? 'Resposta inválida ou fora do domínio.' : 'Declaração de preservação.'}</p>`}<p class="footnote">${usageText(r)} · ${link(r.source, 'Resposta de origem')}</p></div>`;
   }
   function openPair(k) {
     const p = comparison.find((v) => v.r.k === k),

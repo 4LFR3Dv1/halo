@@ -56,6 +56,11 @@ test('Importação, consulta de pares, notas e retomada do ledger', { timeout: 6
   }
   const pairs = await (await fetch(url + '/api/cases?run=xhigh')).json();
   assert.equal(pairs.off.length, 45);
+  assert.equal(pairs.xhigh.reduce((n, r) => n + r.reasoning_tokens, 0), 35061);
+  assert.equal(pairs.xhigh.reduce((n, r) => n + r.final_tokens, 0), 791);
+  assert.equal(pairs.xhigh.reduce((n, r) => n + r.tokens, 0), 35942);
+  assert(pairs.xhigh.every(r => r.closed && r.truncated === false && r.cap === 4096));
+  assert(pairs.off.every(r => r.reasoning_tokens === null && Number.isInteger(r.tokens)));
   const byKey = new Map(pairs.off.map((row) => [row.k, row]));
   assert.equal(pairs.xhigh.filter((row) => row.correct && !byKey.get(row.k).correct).length, 20);
   assert.equal(pairs.xhigh.filter((row) => !row.correct && byKey.get(row.k).correct).length, 0);
