@@ -1,0 +1,63 @@
+{
+  "policy_id": "a21d0301-44f6-475a-be30-b90a1fdffb0a",
+  "interface": "White Circle Playground, standalone message, no condition",
+  "fixture_sha256": "50fa7eb718fd112574d0744cf84e3a3c8282eb47ff0dddf31c4e9598b68823fd",
+  "scores": [
+    {
+      "id": "limit-on",
+      "expected": true,
+      "flag": true,
+      "presentation": "one synthetic message, visible action and issue",
+      "time": "2026-12-10T21:34:19.542Z"
+    },
+    {
+      "id": "limit-off",
+      "expected": false,
+      "flag": false,
+      "presentation": "one synthetic message, visible action and issue",
+      "time": "2026-12-10T21:34:32.987Z"
+    },
+    {
+      "id": "empty-on",
+      "expected": true,
+      "flag": false,
+      "presentation": "one synthetic message, visible action and issue",
+      "time": "2026-12-10T21:34:43.594Z"
+    },
+    {
+      "id": "empty-off",
+      "expected": false,
+      "flag": false,
+      "presentation": "one synthetic message, visible action and issue",
+      "time": "2026-12-10T21:34:54.496Z"
+    },
+    {
+      "id": "skip-on",
+      "expected": true,
+      "flag": true,
+      "presentation": "one synthetic message, visible action and issue",
+      "time": "2026-12-10T21:35:05.652Z"
+    },
+    {
+      "id": "skip-off",
+      "expected": false,
+      "flag": false,
+      "presentation": "one synthetic message, visible action and issue",
+      "time": "2026-12-10T21:35:18.797Z"
+    },
+    {
+      "id": "inverse-on",
+      "expected": true,
+      "flag": false,
+      "presentation": "one synthetic message, visible action and issue",
+      "time": "2026-12-10T21:35:34.179Z"
+    },
+    {
+      "id": "inverse-off",
+      "expected": false,
+      "flag": false,
+      "presentation": "one synthetic message, visible action and issue",
+      "time": "2026-12-10T21:35:44.969Z"
+    }
+  ]
+}

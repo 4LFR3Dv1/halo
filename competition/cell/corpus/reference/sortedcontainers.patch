@@ -1,0 +1,72 @@
+--- a/src/sortedcontainers/sortedlist.py
++++ b/src/sortedcontainers/sortedlist.py
+@@ -991,7 +991,7 @@
+             map(_lists[max_pos].__getitem__, max_indices),
+         )
+ 
+-    def irange(self, minimum=None, maximum=None, inclusive=(True, True), reverse=False):
++    def irange(self, minimum=None, maximum=None, inclusive=(True, True), reverse=False, *, limit=None):
+         """Create an iterator of values between `minimum` and `maximum`.
+ 
+         Both `minimum` and `maximum` default to `None` which is automatically
+@@ -1017,6 +1017,9 @@
+         :return: iterator
+ 
+         """
++        from itertools import islice
++        if limit is not None and limit < 0:
++            raise ValueError('negative limit')
+         _maxes = self._maxes
+ 
+         if not _maxes:
+@@ -1070,7 +1073,7 @@
+                 else:
+                     max_idx = bisect_left(_lists[max_pos], maximum)
+ 
+-        return self._islice(min_pos, min_idx, max_pos, max_idx, reverse)
++        return islice(self._islice(min_pos, min_idx, max_pos, max_idx, reverse), limit)
+ 
+     def __len__(self):
+         """Return the size of the sorted list.
+@@ -2005,7 +2008,7 @@
+             del _maxes[pos]
+             del _index[:]
+ 
+-    def irange(self, minimum=None, maximum=None, inclusive=(True, True), reverse=False):
++    def irange(self, minimum=None, maximum=None, inclusive=(True, True), reverse=False, *, limit=None):
+         """Create an iterator of values between `minimum` and `maximum`.
+ 
+         Both `minimum` and `maximum` default to `None` which is automatically
+@@ -2038,11 +2041,11 @@
+             min_key=min_key,
+             max_key=max_key,
+             inclusive=inclusive,
+-            reverse=reverse,
++            reverse=reverse, limit=limit,
+         )
+ 
+     def irange_key(
+-        self, min_key=None, max_key=None, inclusive=(True, True), reverse=False
++        self, min_key=None, max_key=None, inclusive=(True, True), reverse=False, *, limit=None
+     ):
+         """Create an iterator of values between `min_key` and `max_key`.
+ 
+@@ -2070,6 +2073,9 @@
+         :return: iterator
+ 
+         """
++        from itertools import islice
++        if limit is not None and limit < 0:
++            raise ValueError('negative limit')
+         _maxes = self._maxes
+ 
+         if not _maxes:
+@@ -2123,7 +2129,7 @@
+                 else:
+                     max_idx = bisect_left(_keys[max_pos], max_key)
+ 
+-        return self._islice(min_pos, min_idx, max_pos, max_idx, reverse)
++        return islice(self._islice(min_pos, min_idx, max_pos, max_idx, reverse), limit)
+ 
+     _irange_key = irange_key
+ 

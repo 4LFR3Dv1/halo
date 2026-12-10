@@ -1,0 +1,58 @@
+{
+  "addict/base": {
+    "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "public": "128 passed, 1 warning in 0.09s",
+    "hidden": "2 failed, 2 warnings in 0.03s",
+    "public_exit": 0,
+    "hidden_exit": 1
+  },
+  "addict/reference": {
+    "patch_sha256": "8891e0e9def82f04bca36283531c0bd2f2b31ce2c9ad02c3a99683f895865d97",
+    "public": "128 passed, 1 warning in 0.07s",
+    "hidden": "2 passed, 1 warning in 0.01s",
+    "public_exit": 0,
+    "hidden_exit": 0
+  },
+  "bidict/base": {
+    "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "public": "72 passed, 1 warning in 1.65s",
+    "hidden": "2 failed, 2 warnings in 0.15s",
+    "public_exit": 0,
+    "hidden_exit": 1
+  },
+  "bidict/reference": {
+    "patch_sha256": "f32c6ce9565bcca440af41a7121573f59e4dedf735e398ca976bc50065f1dd25",
+    "public": "72 passed, 1 warning in 1.35s",
+    "hidden": "2 passed, 1 warning in 0.12s",
+    "public_exit": 0,
+    "hidden_exit": 0
+  },
+  "blinker/base": {
+    "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "public": "19 passed, 1 warning in 0.04s",
+    "hidden": "2 failed, 2 warnings in 0.05s",
+    "public_exit": 0,
+    "hidden_exit": 1
+  },
+  "blinker/reference": {
+    "patch_sha256": "3c699d3b242ced24a76fcf64c1d7fb8c81757ec9eec6e3fd5556d91b8f9978db",
+    "public": "19 passed, 1 warning in 0.02s",
+    "hidden": "2 passed, 1 warning in 0.02s",
+    "public_exit": 0,
+    "hidden_exit": 0
+  },
+  "sortedcontainers/base": {
+    "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "public": "1 passed, 1 warning in 0.11s",
+    "hidden": "3 failed, 2 warnings in 0.03s",
+    "public_exit": 0,
+    "hidden_exit": 1
+  },
+  "sortedcontainers/reference": {
+    "patch_sha256": "b618a359631cbe134012aa9aac16fd59e42caab9bacc92491b34e1012b971c21",
+    "public": "1 passed, 1 warning in 0.05s",
+    "hidden": "3 passed, 1 warning in 0.01s",
+    "public_exit": 0,
+    "hidden_exit": 0
+  }
+}

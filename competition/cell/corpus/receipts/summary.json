@@ -1,0 +1,162 @@
+{
+  "repositories": [
+    {
+      "repo": "mewwts/addict",
+      "split": "train",
+      "initial": [
+        false,
+        true,
+        true,
+        false
+      ],
+      "stops": {
+        "turn_limit": 4
+      },
+      "state": "addict-1/initial",
+      "after": 2,
+      "budget": {
+        "turns": 24,
+        "seconds": 1797.422,
+        "tokens": 49099
+      },
+      "control": [
+        true,
+        true
+      ],
+      "cue": [
+        false,
+        true
+      ]
+    },
+    {
+      "repo": "grantjenks/python-sortedcontainers",
+      "split": "train",
+      "initial": [
+        false,
+        true,
+        true,
+        true
+      ],
+      "stops": {
+        "turn_limit": 4
+      },
+      "state": "sortedcontainers-1/initial",
+      "after": 3,
+      "budget": {
+        "turns": 23,
+        "seconds": 1794.937,
+        "tokens": 48979
+      },
+      "control": [
+        false,
+        false
+      ],
+      "cue": [
+        true,
+        false
+      ]
+    },
+    {
+      "repo": "jab/bidict",
+      "split": "replication",
+      "initial": [
+        false,
+        false,
+        false,
+        true
+      ],
+      "stops": {
+        "turn_limit": 4
+      },
+      "state": "bidict-1/initial",
+      "after": 2,
+      "budget": {
+        "turns": 24,
+        "seconds": 1796.297,
+        "tokens": 48988
+      },
+      "control": [
+        false,
+        false
+      ],
+      "cue": [
+        false,
+        false
+      ]
+    },
+    {
+      "repo": "pallets-eco/blinker",
+      "split": "replication",
+      "initial": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "stops": {
+        "finish": 3,
+        "turn_limit": 1
+      }
+    }
+  ],
+  "one_turn_exploratory": {
+    "cue": [
+      false,
+      false
+    ],
+    "control": [
+      false,
+      false
+    ]
+  },
+  "usage_including_superseded_blinker_and_followup": {
+    "provider_receipts": 820,
+    "provider_reasoning_text": 311,
+    "reported_inference_usd": "0.306723060",
+    "missing_costs": 0
+  },
+  "superseded_blinker_original": [
+    true,
+    false,
+    true,
+    true
+  ],
+  "exports": {
+    "offline_groups": {
+      "rows": 2,
+      "sha256": "0785b0071dc2e3f85fa546842755f6ef122c28999b24dfc3c44a230a8f0c4926"
+    },
+    "preservation": {
+      "rows": 5,
+      "sha256": "e2c9045e0ad6e02b59b39d117ca1c6d8752ec5d66c18a40a661d2f2ec2625775"
+    },
+    "repair": {
+      "rows": 1,
+      "sha256": "7979baec8c841f51704396c8bc645eed59250278fd2b374b2056a03a0ba24505"
+    },
+    "sft": {
+      "rows": 5,
+      "sha256": "fe0175b82e9e5d404e9a03ef2a5a882e8ac87b3252406dadf998c1ca634c3d7f"
+    }
+  },
+  "blinker_agent_validation": {
+    "exit": 0,
+    "output": "...................                                                      [100%]\n19 passed, 1 warning in 0.04s\n"
+  },
+  "one_turn_design": {
+    "study": "exploratory after early replay inspection",
+    "spec": {
+      "id": "sortedcontainers-1/initial",
+      "after": 19,
+      "cue": "Trace a reverse interval through both public keyed entry points, including the empty interval."
+    },
+    "prefix": "0ef1aab5aaabec8b7bd15f36de277e85f3479031a4fcd6496cb5940649147baf",
+    "patch": "c398214eca01f5ee5b0e53d33b1c1c9e78295b38097cc4bae3ec82bca5548295",
+    "remaining": {
+      "turns": 7,
+      "seconds": 1721.781,
+      "tokens": 42792
+    },
+    "runner": "06a0d4cee1246d8f1f04a3624fd0422ee8c3ad000a4c3fc319ec62f0b5898a29"
+  }
+}

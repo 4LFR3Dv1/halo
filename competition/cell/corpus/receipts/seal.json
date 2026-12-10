@@ -1,0 +1,18 @@
+{
+  "tasks.json": "f2a82d21154593177aa24acb49ad1b5b4b0a5d85a7dd1efae6b4e5a207f744fe",
+  "pilot.py": "2b6089619df818a76842651a66ea0a8b172523365ed872f963281b84753cf8d1",
+  "METHOD.md": "111996b6ff9a6d1bb9c8ed9221c44eaa32cbcb3ee36d02251d1e31cab5620a1c",
+  "../pivots/experiment.py": "714d06200955a1f9f74da9d7eacb45853fc57bc7130e6559edb652990e88efc7",
+  "../review/study.py": "7924e33b04d4e5eb9e9f4293352ff2aa616efea05ed304f9b70f22dbb1a38c4d",
+  "../review/environment.py": "69187bdb1332d05707d942e70080f17e0fe77cf0a2d381246feb14d3873b20cb",
+  "../review/protocol.json": "dee683fc224a2fe71f5a057eda6e71e55fdccc79ccc96320f909a0c3084e15cd",
+  "../maintenance/toolbox.py": "80dea3a59d4c96a8c2b28abc45739877cd7025ed67bce4d0abc4e222670771e9",
+  "hidden/addict.py": "69dfb6f1a4df0b7d40b8ad5c1e5836f3ed043105900e77d6aa2e2734f5dd83e3",
+  "hidden/bidict.py": "1eec3eef3b1e466949398d2f1578c6780b74a202f58890457efd2037d37252fd",
+  "hidden/blinker.py": "edfe54e625f02abe6a621516c3675233d0f3f8108ca82b706142a267c2ca115c",
+  "hidden/sortedcontainers.py": "42e5a2a0cce143f344b34be0b56cc1800ae6c1f1cf8b84d008b0fa3d89fbcc12",
+  "reference/addict.patch": "8891e0e9def82f04bca36283531c0bd2f2b31ce2c9ad02c3a99683f895865d97",
+  "reference/bidict.patch": "f32c6ce9565bcca440af41a7121573f59e4dedf735e398ca976bc50065f1dd25",
+  "reference/blinker.patch": "3c699d3b242ced24a76fcf64c1d7fb8c81757ec9eec6e3fd5556d91b8f9978db",
+  "reference/sortedcontainers.patch": "b618a359631cbe134012aa9aac16fd59e42caab9bacc92491b34e1012b971c21"
+}

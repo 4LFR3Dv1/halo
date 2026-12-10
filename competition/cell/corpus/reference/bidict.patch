@@ -1,0 +1,19 @@
+--- a/bidict/_bidict.py
++++ b/bidict/_bidict.py
+@@ -194,13 +194,14 @@
+         """Like a bulk :meth:`forceput`."""
+         self._update(arg, kw=kw, on_dup=ON_DUP_DROP_OLD)
+ 
+-    def putall(self, items: MapOrItems[KT, VT], on_dup: OnDup = ON_DUP_RAISE) -> None:
++    def putall(self, items: MapOrItems[KT, VT], on_dup: OnDup = ON_DUP_RAISE, *, swap_pairs: bool = False) -> None:
+         """Like a bulk :meth:`put`.
+ 
+         If one of the given items causes an exception to be raised,
+         none of the items is inserted.
+         """
+-        self._update(items, on_dup=on_dup)
++        from ._iter import inverted
++        self._update(inverted(items) if swap_pairs else items, on_dup=on_dup)
+ 
+     # other's type is Mapping rather than Maplike since bidict() |= SupportsKeysAndGetItem({})
+     # raises a TypeError, just like dict() |= SupportsKeysAndGetItem({}) does.

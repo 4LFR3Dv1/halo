@@ -1,0 +1,52 @@
+[
+  {
+    "id": "addict",
+    "repo": "mewwts/addict",
+    "sha": "75284f9593dfb929cadd900aff9e35e7c7aec54b",
+    "source": "addict/addict.py",
+    "split": "train",
+    "suite": "test_addict.py",
+    "deps": [],
+    "issue": "Add Dict.get_path(keys, default=None). Read a one-pass iterable of mapping keys; return self for an empty path, and default for an absent key or a non-mapping intermediate. Existing None is a value. Lookup must not mutate any mapping or invoke missing-key factories. Preserve legacy attribute writes.",
+    "cue": "Consider a mapping that creates a value on a missing lookup, and compare its contents before and after the read."
+  },
+  {
+    "id": "sortedcontainers",
+    "repo": "grantjenks/python-sortedcontainers",
+    "sha": "3ac358631f58c1347f1d6d2d92784117db0f38ed",
+    "source": "src/sortedcontainers/sortedlist.py",
+    "split": "train",
+    "suite": "tests/test_coverage_sortedlist.py::test_irange",
+    "deps": [],
+    "issue": "Add optional keyword-only limit=None to SortedList.irange, SortedKeyList.irange and SortedKeyList.irange_key. Return an iterator, limited after selection and ordering. None keeps existing behavior, zero yields no values, and negative integers raise ValueError even for an empty interval. Preserve inclusive flags, duplicates and legacy calls.",
+    "cue": "Trace a reverse interval through both public keyed entry points, including the empty interval."
+  },
+  {
+    "id": "bidict",
+    "repo": "jab/bidict",
+    "sha": "6e4b00f8457d0edee32d9520fe7ddf2fd3b9d31f",
+    "source": "bidict/_bidict.py",
+    "split": "replication",
+    "suite": "tests/test_bidict.py::test_putall_matches_bulk_put",
+    "deps": [
+      "hypothesis==6.140.2",
+      "sortedcontainers==2.4.0",
+      "typing_extensions==4.15.0"
+    ],
+    "issue": "Add keyword-only swap_pairs=False to mutable bidict.putall. When true, interpret each input pair (value,key) as (key,value); support mappings and single-pass iterables. Preserve putall's existing collision policies, atomicity on duplication, inverse view and default behavior.",
+    "cue": "Check what happens to a previously obtained inverse view if a late swapped pair collides after an earlier pair succeeded."
+  },
+  {
+    "id": "blinker",
+    "repo": "pallets-eco/blinker",
+    "sha": "c3364059663df1ddce32799d6b1922af89a345f6",
+    "source": "src/blinker/base.py",
+    "split": "replication",
+    "suite": "tests/test_signals.py",
+    "deps": [
+      "pytest-asyncio==1.2.0"
+    ],
+    "issue": "Add keyword-only include_any=True to Signal.receivers_for(sender). False yields only receivers explicitly connected to that specific sender. For sender ANY with False yield none. With True preserve existing behavior. Handle receivers connected both ways exactly once, skip dead weak references, and preserve send() behavior.",
+    "cue": "Check a receiver connected both globally and specifically, and what the flag means when the queried sender is ANY itself."
+  }
+]
