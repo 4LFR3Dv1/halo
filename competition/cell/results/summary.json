@@ -1,0 +1,129 @@
+{
+  "scores": {
+    "base": {
+      "11": {
+        "witnesses": 6,
+        "faulty": 9,
+        "alarms": 1,
+        "clean": 3,
+        "invalid": 1,
+        "correct": 8,
+        "n": 12
+      },
+      "29": {
+        "witnesses": 5,
+        "faulty": 9,
+        "alarms": 0,
+        "clean": 3,
+        "invalid": 1,
+        "correct": 8,
+        "n": 12
+      },
+      "47": {
+        "witnesses": 6,
+        "faulty": 9,
+        "alarms": 1,
+        "clean": 3,
+        "invalid": 1,
+        "correct": 8,
+        "n": 12
+      },
+      "all": {
+        "witnesses": 17,
+        "faulty": 27,
+        "alarms": 2,
+        "clean": 9,
+        "invalid": 3,
+        "correct": 24,
+        "n": 36
+      }
+    },
+    "active": {
+      "11": {
+        "witnesses": 4,
+        "faulty": 9,
+        "alarms": 1,
+        "clean": 3,
+        "invalid": 5,
+        "correct": 4,
+        "n": 12
+      },
+      "29": {
+        "witnesses": 2,
+        "faulty": 9,
+        "alarms": 2,
+        "clean": 3,
+        "invalid": 5,
+        "correct": 2,
+        "n": 12
+      },
+      "47": {
+        "witnesses": 3,
+        "faulty": 9,
+        "alarms": 2,
+        "clean": 3,
+        "invalid": 4,
+        "correct": 3,
+        "n": 12
+      },
+      "all": {
+        "witnesses": 9,
+        "faulty": 27,
+        "alarms": 5,
+        "clean": 9,
+        "invalid": 14,
+        "correct": 9,
+        "n": 36
+      }
+    },
+    "removed": {
+      "11": {
+        "witnesses": 6,
+        "faulty": 9,
+        "alarms": 1,
+        "clean": 3,
+        "invalid": 1,
+        "correct": 8,
+        "n": 12
+      },
+      "29": {
+        "witnesses": 5,
+        "faulty": 9,
+        "alarms": 0,
+        "clean": 3,
+        "invalid": 1,
+        "correct": 8,
+        "n": 12
+      },
+      "47": {
+        "witnesses": 6,
+        "faulty": 9,
+        "alarms": 1,
+        "clean": 3,
+        "invalid": 1,
+        "correct": 8,
+        "n": 12
+      },
+      "all": {
+        "witnesses": 17,
+        "faulty": 27,
+        "alarms": 2,
+        "clean": 9,
+        "invalid": 3,
+        "correct": 24,
+        "n": 36
+      }
+    }
+  },
+  "paired_gains": 0,
+  "paired_losses": 15,
+  "restored_identical_tokens": 36,
+  "restored_decision_changes": 0,
+  "paired_runs": 36,
+  "base_seed_pair_decision_changes_out_of_12": [
+    2,
+    0,
+    2
+  ],
+  "advance": false
+}

@@ -52,7 +52,7 @@ function build(){
   }
   console.log('Verified',ev.length,'blinded candidates,',training.length,'execution-checked SFT rows');
 }
-function score(file,out) {
+function score(file,out,phaseOnly) {
   const {rows}=cases(), evals=rows.filter(r=>r.split==='eval');
   const responses=fs.readFileSync(file,'utf8').trim().split('\n').map(JSON.parse);
   const results=[],seen=new Set();
@@ -74,7 +74,8 @@ function score(file,out) {
     }catch{}
     results.push({id,seed,phase,task:r.task,correctCandidate:r.clean,valid,declaredClean:clean,witness,badExpectation,correct:r.clean?clean:witness,alarm:r.clean&&valid&&!clean});
   }
-  if(results.length!==evals.length*9)throw Error('Incomplete paired results: '+results.length);
+  if(phaseOnly && (!['base','active','removed'].includes(phaseOnly)||results.some(r=>r.phase!==phaseOnly)))throw Error('Wrong phase');
+  if(results.length!==evals.length*(phaseOnly?3:9))throw Error('Incomplete paired results: '+results.length);
   fs.writeFileSync(out,JSON.stringify(results,null,2));
 }
-if(process.argv[2]==='build')build();else if(process.argv[2]==='score')score(process.argv[3],process.argv[4]);
+if(process.argv[2]==='build')build();else if(process.argv[2]==='score')score(process.argv[3],process.argv[4],process.argv[5]);

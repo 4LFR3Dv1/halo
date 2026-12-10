@@ -19,13 +19,12 @@ Cell evaluates whether a code reviewer can produce an executable counterexample 
 
 ## Result
 
-<!-- The headline number without and with your change, the unit, and the conditions that fix it: GPU type and
-count, model, sequence length, batch size, seed, repeats. Then one line per measured point, slowdowns included. -->
+On the H200, the base model detected 17/27 faulty evaluations, the LoRA detected 9/27, and unloading it restored 17/27. All 36 post-unload generations matched the base tokens. The pilot fails its advancement criteria. [Conditions, seed results and limitations](cell/RESULTS.md).
 
 ## How to reproduce
 
 ```bash
-# the one command from run.command in submission.yaml
+python competition/cell/hf_job.py reproduce
 ```
 
 <!-- GPUs it needs, the GPU type you measured on, and how many minutes it takes. -->
