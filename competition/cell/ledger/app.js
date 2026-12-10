@@ -220,6 +220,7 @@
  <div class="actions">${badge(start?.data.gpu || 'GPU não informada')}${done?.data.cost != null ? badge(money(done.data.cost) + ' estimados') : activeCost != null ? badge(money(activeCost) + ' estimados agora') : ''}${s ? link('https://huggingface.co/jobs/4lFREDv3/' + s.job, 'Job no Hugging Face') : ''}</div><p class="footnote">Último evento de execução · ${esc(last ? date(last.time) + ' · ' + (last.data.title || last.type) : 'aguardando')}</p>
  ${s ? `<p class="footnote">Revisão de entrada · <code>${esc(s.dataRev)}</code></p>` : ''}</div>
  ${s ? `<div class="panel"><h2>Artefatos</h2><details><summary>${s.files.length} arquivos com SHA-256</summary>${s.files.map((f) => `<div class="gap">${link(f.file)}<div class="meta dataword">${f.sha}</div></div>`).join('')}</details></div>` : ''}
+${arg==='cell-maint-dev01' ? '<div class="panel"><h2>Patch e trajetória por tentativa</h2><a href="/maintenance">Inspecionar as 48 tentativas →</a></div>' : ''}
  <div class="panel"><div class="cardhead"><h2>Eventos do job</h2>${badge(es.length + ' registros')}</div>${eventList(es)}</div>`
     );
   }

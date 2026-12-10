@@ -13,3 +13,11 @@ python competition/cell/maintenance/run.py --output /caminho/privado/rodada --wo
 ```
 
 Cada tentativa usa ferramentas para navegar, editar e testar o checkout. O agente não recebe o gabarito, os testes ocultos, as anotações do pesquisador nem a trajetória de outra sessão. O tempo do provisionamento fica fora do orçamento de inferência. O registro distingue falha de patch de falha de infraestrutura. Os hashes de congelamento usam UTF-8 com fins de linha LF.
+
+## Inspecionar e reproduzir a pontuação
+
+Defina `CELL_MAINT_EVIDENCE` no processo do servidor do ledger com o caminho absoluto da pasta das tentativas e abra [/maintenance](http://127.0.0.1:8741/maintenance). O servidor só aceita os 48 identificadores do protocolo. O texto emitido pelo provedor, os patches e as saídas dos testes ficam no diretório privado. Para recalcular o resumo, use `python competition/cell/maintenance/readout.py DIRETORIO --output resumo.json`.
+
+Uma interrupção de infraestrutura pode ser retomada com `python competition/cell/maintenance/recover.py DIRETORIO ID_DA_TENTATIVA`. A recuperação reproduz as ações em um checkout novo, conserva as respostas anteriores e pede ao provedor apenas os turnos ainda sem resposta. O orçamento de turnos e tokens continua contando desde o início. O diretório de recuperação registra a troca de sandbox.
+
+Os patches de controle em `controls/` verificam a exequibilidade de duas tarefas. Foram elaborados pelo pesquisador depois do congelamento, no sandbox de preparação, e ficam fora das 48 tentativas. As imagens de avaliação recebem apenas o checkout público, o enunciado e as ferramentas.

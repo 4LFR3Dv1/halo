@@ -1,0 +1,24 @@
+[
+  {
+    "task": "split-ownership",
+    "contract": {
+      "exit": 0,
+      "summary": "7 passed, 1 warning in 0.10s"
+    },
+    "regression": {
+      "exit": 0,
+      "summary": "4 passed, 626 deselected, 1 warning in 0.36s"
+    }
+  },
+  {
+    "task": "locate-resources",
+    "contract": {
+      "exit": 0,
+      "summary": "10 passed, 1 warning in 0.02s"
+    },
+    "regression": {
+      "exit": 0,
+      "summary": "76 passed, 2 skipped, 351 deselected, 1 warning in 0.32s"
+    }
+  }
+]

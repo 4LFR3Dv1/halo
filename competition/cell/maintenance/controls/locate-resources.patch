@@ -1,0 +1,32 @@
+--- a/src/platformdirs/api.py
++++ b/src/platformdirs/api.py
+@@ -671,6 +671,29 @@
+         """
+         return self._place_file(lambda dirs: dirs.user_runtime_path, name)
+ 
++    def _find_alternative(self, names, iter_paths):
++        if isinstance(names, (str, os.PathLike)):
++            raise TypeError("expected an iterable of filenames")
++        candidates = [os.fspath(name) for name in names]
++        for name in candidates:
++            if not Path(name).parts:
++                raise ValueError("expected a nonempty relative filename")
++            _ensure_inside_base("name", name)
++        lookup = copy(self)
++        lookup.ensure_exists = False
++        for directory in iter_paths(lookup):
++            for name in candidates:
++                path = directory / name
++                if path.is_file():
++                    return path
++        return None
++
++    def find_config_alternative(self, names):
++        return self._find_alternative(names, lambda dirs: dirs.iter_config_paths())
++
++    def find_data_alternative(self, names):
++        return self._find_alternative(names, lambda dirs: dirs.iter_data_paths())
++
+     def find_config_file(self, name: str | os.PathLike[str]) -> Path | None:
+         """Find the first ``name`` file in :meth:`iter_config_paths` order, without creating any directory.
+ 

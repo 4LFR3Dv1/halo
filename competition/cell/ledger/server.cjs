@@ -104,6 +104,7 @@ const server = http.createServer(async (req, res) => {
     if (!hostOK.has(req.headers.host)) return send(403, { error: 'Host inválido' });
     const url = new URL(req.url, 'http://localhost');
     if (req.method === 'GET') {
+      if (url.pathname === '/maintenance') return require('../maintenance/viewer.cjs')(url,send);
       if (url.pathname === '/api/state') return send(200, data());
       if (url.pathname === '/api/cases') {
         const s = history.studies.find((s) => s.id === url.searchParams.get('run'));

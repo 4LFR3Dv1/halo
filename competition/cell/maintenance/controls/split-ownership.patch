@@ -1,0 +1,33 @@
+--- a/more_itertools/more.py
++++ b/more_itertools/more.py
+@@ -1607,13 +1607,16 @@
+     it = iter(iterable)
+     for item in it:
+         if pred(item):
++            if keep_separator == "left":
++                buf.append(item)
+             yield buf
+-            if keep_separator:
++            if keep_separator is True:
+                 yield [item]
++            buf = [item] if keep_separator == "right" else []
+             if maxsplit == 1:
+-                yield list(it)
++                buf.extend(it)
++                yield buf
+                 return
+-            buf = []
+             maxsplit -= 1
+         else:
+             buf.append(item)
+--- a/more_itertools/more.pyi
++++ b/more_itertools/more.pyi
+@@ -303,7 +303,7 @@
+     iterable: Iterable[_T],
+     pred: Callable[[_T], object],
+     maxsplit: int = ...,
+-    keep_separator: bool = ...,
++    keep_separator: bool | Literal['left', 'right'] = ...,
+ ) -> Iterator[list[_T]]: ...
+ def split_before(
+     iterable: Iterable[_T], pred: Callable[[_T], object], maxsplit: int = ...
