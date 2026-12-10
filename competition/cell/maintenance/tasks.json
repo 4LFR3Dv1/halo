@@ -1,0 +1,44 @@
+[
+  {
+    "id": "jsonl-errors",
+    "repo": "mahmoud/boltons",
+    "sha": "d31d821d56c8f7756af9c30a864077f2e5855321",
+    "suite": "tests/test_jsonutils.py",
+    "issue": "Operators reading archived JSON Lines with JSONLIterator(ignore_errors=True) need to audit skipped malformed records. Add keyword-only on_error=None. For each nonblank malformed line invoke on_error(exception, line), before skipping or propagating the original decoding error. The line must be the original text or bytes with only trailing CR/LF removed; retain other whitespace. Support forward and reverse input, normal ignore_errors semantics, callback exceptions and lazy consumption. Keep positional constructor compatibility."
+  },
+  {
+    "id": "split-ownership",
+    "repo": "more-itertools/more-itertools",
+    "sha": "f661ed5adececb4dae2a94da964060aedcbf62c0",
+    "suite": "tests/test_more.py -k SplitAt",
+    "issue": "Consumers of split_at need the delimiter attached to adjacent chunks. Extend keep_separator with 'left' (append the delimiter to the group on its left) and 'right' (prepend it to the group on its right). As with False, each consumed delimiter creates one boundary, including at either end and next to another delimiter. True continues to emit separate delimiter groups. Honor maxsplit including zero without evaluating the predicate on the unsplit suffix. Preserve streaming as groups become available and update the shipped type signature."
+  },
+  {
+    "id": "page-prefetch",
+    "repo": "pytoolz/toolz",
+    "sha": "451af60dec590a6010e2babdbf391ea8f815122f",
+    "suite": "toolz/tests/test_itertoolz.py",
+    "issue": "partition_all waits for an entire second page before releasing the first complete page. This blocks consumers of live streams, and can lose a completed page if the next source read raises. Yield a page of size n immediately after n reads, never read ahead between yields, preserve the final short tuple and existing behavior of sized inputs with inconsistent __len__ on partial tails. Support the normal and curried entry points. Keep element equality out of the pagination logic."
+  },
+  {
+    "id": "batch-slugs",
+    "repo": "un33k/python-slugify",
+    "sha": "1993bc32d58d5ef1d4dcd3aaf740369c9671cdb2",
+    "suite": "tests/test_legacy.py",
+    "issue": "Add a --stdin-lines CLI mode for importers. Slugify each physical input line independently with all the chosen CLI options, emit one newline-terminated slug per input line including blank lines, and handle an unterminated final line. An empty stream produces no output. Stream incrementally without reading all stdin. Reject mixing --stdin-lines with --stdin or positional input with argparse exit 2. Existing positional and whole-stdin behavior and the legacy API must remain compatible."
+  },
+  {
+    "id": "bounded-list",
+    "repo": "python-humanize/humanize",
+    "sha": "4816b4628454a575df508c6b4e2eecd6fe47803b",
+    "suite": "tests/test_lists.py",
+    "issue": "Activity summaries need humanize.natural_list(items, *, limit=None) to display bounded previews. Keep existing English joining and str conversion for visible values. When a nonnegative integer limit hides values, append the single phrase '<N> more' as the last item and join normally. Zero displays just that phrase for nonempty input. Consume a one-pass iterable once, retain only visible values plus a counter, and never stringify hidden values. Reject a negative limit with ValueError and non-integers (including bool) with TypeError before touching input. The existing public import and unlimited calls must work."
+  },
+  {
+    "id": "locate-resources",
+    "repo": "tox-dev/platformdirs",
+    "sha": "6c2b874e7e98fe7006f0fe0d4f5f48bc3b7f8962",
+    "suite": "tests/test_api.py -k find_",
+    "issue": "Support migrations between old and new filenames in public PlatformDirs. Add find_config_alternative(names) and find_data_alternative(names) accepting a finite iterable of relative str/Path filenames. Return the first regular file or None. Directory precedence (user before site) dominates filename preference: within each directory try names in given order. Validate every name before lookup, even when an earlier name exists. Reject a bare str/Path in place of the iterable with TypeError, and absolute, empty, dot-only or parent-containing names with ValueError. Accept nested paths and one-shot iterators. Avoid creating directories even with ensure_exists=True. Preserve existing single-name APIs."
+  }
+]

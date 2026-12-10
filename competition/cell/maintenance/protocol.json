@@ -1,0 +1,28 @@
+{
+  "id": "cell-maint-dev01",
+  "attempts_per_model_task": 4,
+  "models": {
+    "qwen": {
+      "id": "qwen/qwen4-35b-a3b",
+      "provider": "primeintellect/fast",
+      "effort": "xhigh"
+    },
+    "deepseek": {
+      "id": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": "fireworks",
+      "effort": "max"
+    }
+  },
+  "provider": "OpenRouter, allow_fallbacks=false, require_parameters=true; requested effort, provider internal mapping unobserved",
+  "snapshot": "daytonaio/sandbox:0.11.0",
+  "max_turns": 14,
+  "max_completion_tokens_per_turn": 8192,
+  "max_total_completion_tokens": 32768,
+  "max_seconds": 1500,
+  "max_tools_per_turn": 6,
+  "task_tests": "Private issue contracts and a frozen, relevant upstream suite. An independent new model conversation and a fresh Daytona sandbox per task, arm and repetition. Provider sampling defaults; no seed sent; repetition ID is not a sampling seed. No grading feedback or cross-attempt context. Score the last patch at finish or exhaustion. Treat invalid actions as a consumed turn. Retain real infrastructure failures separately; never resample valid model output to improve scores.",
+  "primary": "A nonempty, applicable patch passes all hidden contract tests and the original upstream regression suite. Report all 48 scheduled attempts, infrastructure failure and incomplete counts. Show per-task counts and paired descriptive outcomes; independent repetitions do not create new tasks.",
+  "train": "All six repositories reserved for this comparison. Keep these transcripts separate from training. Learn procedures and validate them in different training and holdout repositories.",
+  "sampling": "Pair schedule blocks by task and independent repetition; alternate which arm is submitted first.",
+  "trajectory": "Save full successful provider payload (including provider-exposed reasoning), final action, observed tool results, returned model/provider, usage, duration, patch, both suite summaries and stop reason. Account-level secrets never enter the sandbox or evidence."
+}
