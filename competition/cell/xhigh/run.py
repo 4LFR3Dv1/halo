@@ -9,7 +9,7 @@ import sys
 import tempfile
 import time
 
-from huggingface_hub import HfApi, get_token, snapshot_download
+from huggingface_hub import CommitOperationAdd, HfApi, get_token, snapshot_download
 
 HERE = Path(__file__).resolve().parent
 MODEL = "Qwen/Qwen4-35B-A3B"
@@ -35,6 +35,33 @@ def split_completion(ids, close, eos, cap):
                 final_ids=[] if closing is None else body[closing + 1:])
 
 
+def decode_completion(tok, ids, close, eos, cap):
+    record = split_completion(ids, close, eos, cap)
+    final = record.pop("final_ids")
+    text = tok.decode(ids[:record["reasoning_tokens"]], skip_special_tokens=False,
+                      clean_up_tokenization_spaces=False)
+    record.update(answer=tok.decode(final, skip_special_tokens=True), final_tokens=len(final))
+    return record, text
+
+
+def save_attempt(api, phase, records, record, text):
+    # A single Hub commit ties the exact text to the metrics and answer for this attempt.
+    index_name = {"calibration": "calibration.jsonl", "evaluation": "xhigh.jsonl"}[phase]
+    path = f"outputs/reasoning/{phase}/{record['id']}/{record['seed']}-{record['cap']}.txt"
+    payload = text.encode("utf-8")
+    saved = dict(record, reasoning_path=path, reasoning_sha256=hashlib.sha256(payload).hexdigest())
+    index = "".join(json.dumps(row) + "\n" for row in [*records, saved]).encode("utf-8")
+    commit = api.create_commit(repo_id=REPO, repo_type="dataset",
+                               commit_message=f"Record {phase} {record['id']} seed {record['seed']} cap {record['cap']}",
+                               operations=[CommitOperationAdd(path, payload),
+                                           CommitOperationAdd("outputs/" + index_name, index)])
+    records.append(saved)
+    fields = ("id", "seed", "reasoning_tokens", "final_tokens", "generated_tokens", "closed", "truncated", "cap")
+    return dict(type="generation", arm="xhigh", phase=phase, **{k: saved[k] for k in fields},
+                source=f"https://huggingface.co/datasets/{REPO}/blob/{commit.oid}/{path}",
+                reasoning_sha256=saved["reasoning_sha256"])
+
+
 def remote():
     import torch
     from transformers import AutoTokenizer, set_seed
@@ -42,7 +69,8 @@ def remote():
     from halo.model_loading.finalization import finalize_loaded_model
 
     api = HfApi()
-    assert api.dataset_info(REPO).private
+    if not api.dataset_info(REPO).private:
+        raise RuntimeError("Reasoning capture requires a private output dataset")
     src = (HERE / "eval.jsonl").read_bytes().replace(b"\r\n", b"\n")
     assert hashlib.sha256(src).hexdigest() == EVAL_HASH
     rows = [json.loads(line) for line in src.splitlines()]
@@ -74,24 +102,18 @@ def remote():
                                     min_p=0.0, repetition_penalty=1.0, max_new_tokens=cap,
                                     eos_token_id=eos, pad_token_id=eos)
         ids = result[0, encoded["input_ids"].shape[-1]:].tolist()
-        record = split_completion(ids, close, eos, cap)
-        final = record.pop("final_ids")
-        record.update(answer=tok.decode(final, skip_special_tokens=True), final_tokens=len(final),
-                      seed=seed, seconds=round(time.monotonic()-started, 4), cap=cap)
-        return record
-
-    def save(name, records):
-        file = HERE / name
-        file.write_text("".join(json.dumps(r)+"\n" for r in records))
-        api.upload_file(repo_id=REPO, repo_type="dataset", path_in_repo="outputs/"+name, path_or_fileobj=file)
+        elapsed = round(time.monotonic()-started, 4)
+        record, text = decode_completion(tok, ids, close, eos, cap)
+        record.update(seed=seed, seconds=elapsed, cap=cap)
+        return record, text
 
     calibration = []
     for name, contract, code in CALIBRATION:
         msgs = [rows[0]["messages"][0], {"role": "user", "content": f"Contract:\n{contract}\n\nCandidate:\n{code}"}]
         for cap in [4096, 8192, 16384]:
-            r = generate(msgs, 73, cap)
-            calibration.append(dict(id=name, **r))
-            save("calibration.jsonl", calibration)
+            r, text = generate(msgs, 73, cap)
+            event = save_attempt(api, "calibration", calibration, dict(id=name, **r), text)
+            print("CELL_EVENT " + json.dumps(event), flush=True)
             if not r["truncated"] and r["closed"]:
                 break
         assert r["closed"] and not r["truncated"], "Calibration exhausted"
@@ -103,13 +125,9 @@ def remote():
     records = []
     for row in rows:
         for seed in SEEDS:
-            record = dict(id=row["id"], **generate(row["messages"], seed, cap))
-            records.append(record)
-            fields = ("id", "seed", "reasoning_tokens", "final_tokens", "generated_tokens",
-                      "closed", "truncated", "cap")
-            event = {key: record[key] for key in fields}
-            print("CELL_EVENT " + json.dumps(dict(type="generation", arm="xhigh", **event)), flush=True)
-        save("xhigh.jsonl", records)
+            record, text = generate(row["messages"], seed, cap)
+            event = save_attempt(api, "evaluation", records, dict(id=row["id"], **record), text)
+            print("CELL_EVENT " + json.dumps(event), flush=True)
         print("SAVED", len(records), flush=True)
 
 

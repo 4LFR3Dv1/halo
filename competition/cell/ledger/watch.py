@@ -32,6 +32,14 @@ def parse(line):
         kind = raw.get("type")
         if kind == "generation":
             data = {"title": "Geração"}
+            if raw.get("phase") in ("calibration", "evaluation"):
+                data["phase"] = raw["phase"]
+            source = raw.get("source")
+            checksum = raw.get("reasoning_sha256")
+            if (isinstance(source, str) and isinstance(checksum, str)
+                    and re.fullmatch(r"https://huggingface\.co/datasets/[\w.-]+/[\w.-]+/blob/[a-f0-9]{40}/outputs/reasoning/(?:evaluation|calibration)/[\w-]+/\d+-\d+\.txt", source)
+                    and re.fullmatch(r"[a-f0-9]{64}", checksum)):
+                data.update(source=source, reasoning_sha256=checksum)
             for key in ("id", "arm"):
                 if isinstance(raw.get(key), str):
                     data[key] = raw[key]

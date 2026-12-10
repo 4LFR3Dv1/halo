@@ -182,7 +182,7 @@
         .toReversed()
         .map(
           (e) =>
-            `<div class="note"><span class="meta">${esc(date(e.time))} · ${esc(e.origin)}</span> ${badge(labels[e.type] || e.type)}<p>${esc(e.data.title || e.type)}</p>${e.data.source ? link(e.type === 'training' && e.origin === 'importado' && e.data.source.endsWith('/train.log') ? 'ledger/training-series.json' : e.data.source, 'Fonte') : ''}${e.type === 'generation' ? `<div class="meta">${esc(e.data.arm)} · ${esc(e.data.id)} · semente ${esc(e.data.seed ?? '—')}</div><p>${usageText(e.data)}</p>` : ''}${e.data.loss != null ? `<span class="meta"> loss ${esc(e.data.loss)} · época ${esc(e.data.epoch)}</span>` : ''}${e.data.progress != null ? `<div>${esc(e.data.progress)}${e.data.total ? ' / ' + esc(e.data.total) : ''}</div>` : ''}${
+            `<div class="note"><span class="meta">${esc(date(e.time))} · ${esc(e.origin)}</span> ${badge(labels[e.type] || e.type)}<p>${esc(e.data.title || e.type)}</p>${e.data.source ? link(e.type === 'training' && e.origin === 'importado' && e.data.source.endsWith('/train.log') ? 'ledger/training-series.json' : e.data.source, e.type === 'generation' && e.data.reasoning_sha256 ? 'Ler raciocínio emitido' : 'Fonte') : ''}${e.type === 'generation' ? `<div class="meta">${e.data.phase === 'calibration' ? 'Calibração · ' : ''}${esc(e.data.arm)} · ${esc(e.data.id)} · semente ${esc(e.data.seed ?? '—')}</div><p>${usageText(e.data)}</p>` : ''}${e.data.loss != null ? `<span class="meta"> loss ${esc(e.data.loss)} · época ${esc(e.data.epoch)}</span>` : ''}${e.data.progress != null ? `<div>${esc(e.data.progress)}${e.data.total ? ' / ' + esc(e.data.total) : ''}</div>` : ''}${
               Array.isArray(e.data.points)
                 ? `<details><summary>${e.data.points.length} atualizações · ${esc(state.labels[e.data.arm] || e.data.arm || 'treino')}</summary>${table(
                     ['Época', 'Loss'],
@@ -371,7 +371,7 @@
     return esc(parts.join(' · '));
   }
   function caseColumn(r, n) {
-    return `<div><h3>${esc(n)} ${badge(r.correct ? 'Acerto' : 'Erro', r.correct ? 'green' : 'red')}</h3><p class="footnote">Resposta final</p>${code(r.answer)}${r.referenceResult !== null ? `<p class="thin">Saída da referência</p>${code(JSON.stringify(r.referenceResult))}<p class="thin">Saída do candidato</p>${code(JSON.stringify(r.candidateResult))}` : `<p class="thin">${r.invalid ? 'Resposta inválida ou fora do domínio.' : 'Declaração de preservação.'}</p>`}<p class="footnote">${usageText(r)} · ${link(r.source, 'Resposta de origem')}</p></div>`;
+    return `<div><h3>${esc(n)} ${badge(r.correct ? 'Acerto' : 'Erro', r.correct ? 'green' : 'red')}</h3><p class="footnote">Resposta final</p>${code(r.answer)}${r.referenceResult !== null ? `<p class="thin">Saída da referência</p>${code(JSON.stringify(r.referenceResult))}<p class="thin">Saída do candidato</p>${code(JSON.stringify(r.candidateResult))}` : `<p class="thin">${r.invalid ? 'Resposta inválida ou fora do domínio.' : 'Declaração de preservação.'}</p>`}<p class="footnote">${usageText(r)} · ${link(r.source, 'Resposta de origem')}</p>${r.reasoning_url ? link(r.reasoning_url, 'Ler raciocínio emitido') : r.reasoning_tokens != null ? '<small>Texto de raciocínio não arquivado nesta tentativa.</small>' : ''}</div>`;
   }
   function openPair(k) {
     const p = comparison.find((v) => v.r.k === k),

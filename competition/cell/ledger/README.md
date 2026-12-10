@@ -33,7 +33,9 @@ Para que um novo worker registre um checkpoint, emita uma linha no stdout com o 
 CELL_EVENT {"type":"checkpoint","title":"Candidato A","id":"<sha256 dos pesos>","parent":"<revisão ancestral>","source":"https://huggingface.co/<conta>/<modelo>/tree/<revisão>"}
 ```
 
-O worker xhigh emite `generation` por tentativa de avaliação. Outros workers podem emitir esse evento com `id`, `seed`, `arm` e as contagens fornecidas pelo runtime ou provedor. Os campos ausentes ficam sem medição. Exemplo ilustrativo:
+O worker xhigh grava cada tentativa de calibração e avaliação no dataset privado do job. Um único commit guarda o texto UTF-8 em `outputs/reasoning/<fase>/<candidato>/<semente>-<limite>.txt` e atualiza o JSONL com a resposta, as contagens, o caminho do texto e seu SHA-256. O arquivo conserva espaços e quebras de linha e inclui o trecho disponível quando a geração termina antes do fechamento. As 45 tentativas do primeiro ensaio guardaram apenas as contagens e a resposta final.
+
+Depois de confirmar a gravação, o worker emite o evento `generation`. Abra **Execuções → job → Ler raciocínio emitido** usando uma conta com acesso ao dataset. O link aponta para o arquivo na revisão exata. O ledger e os logs recebem os metadados. Outros workers podem emitir esse evento com `id`, `seed`, `arm` e as contagens fornecidas pelo runtime ou provedor. Os campos ausentes ficam sem medição. Exemplo ilustrativo:
 
 ```text
 CELL_EVENT {"type":"generation","id":"caso-01","seed":11,"arm":"xhigh","reasoning_tokens":100,"final_tokens":18,"generated_tokens":120,"cap":4096,"closed":true,"truncated":false}

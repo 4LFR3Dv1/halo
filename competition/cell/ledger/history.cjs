@@ -168,6 +168,9 @@ function importHistory() {
             invalid: r.invalid ?? !r.valid,
             source: file,
             tokens: record.generated_tokens ?? record.token_ids?.length,
+            reasoning_url: c === 'xhigh' && record.reasoning_path
+              ? `https://huggingface.co/datasets/${xh.repo}/blob/${xh.outputs}/${record.reasoning_path}`
+              : null,
             reasoning_tokens: record.reasoning_tokens ?? null,
             final_tokens: record.final_tokens ?? null,
             truncated: record.truncated ?? null,
