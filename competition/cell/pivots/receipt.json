@@ -1,0 +1,8 @@
+{
+  "archive": "cell-pivot-dev01-private.tar.gz",
+  "sha256": "8d532dca2a7dcfc8090e2577c4aca6a3b21bddf47d3dbf1875487b6b2b064163",
+  "bytes": 1733303,
+  "files": 3062,
+  "unique_inference_receipts": 924,
+  "frozen_commit": "5c8a098a"
+}

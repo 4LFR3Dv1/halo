@@ -1,0 +1,3761 @@
+{
+  "rows": [
+    {
+      "id": "attrs-1/initial",
+      "after": 3,
+      "reference": "attrs-2/initial",
+      "prefix_sha256": "00a2bf8abef91f960f82418ffb8716727a599efa53aeda37b25d48642bc03362",
+      "starting_patch": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "remaining": {
+        "turns": 23,
+        "seconds": 1795.25,
+        "tokens": 48990
+      },
+      "prior_grade": {
+        "public": 1,
+        "hidden": 0,
+        "bytes": 7949
+      },
+      "reference_grade": true,
+      "control": 0,
+      "cue": 2,
+      "delta": 2,
+      "trials": [
+        {
+          "rep": 1,
+          "arm": "control",
+          "passed": false,
+          "size": 1999,
+          "public": 1,
+          "hidden": 0,
+          "turns": 23,
+          "stop": "turn_limit",
+          "sha256": "821d1f4d90cdf074463c709186457fa9917cf244da4a981d275079f540fdd31e",
+          "calls": 23,
+          "reported_usd": 0.007527756,
+          "first_action": "find",
+          "tests": [
+            {
+              "turn": 16,
+              "name": "pytest",
+              "paths": [
+                "tests/test_converters.py"
+              ],
+              "exit": 0
+            },
+            {
+              "turn": 17,
+              "name": "pytest",
+              "paths": [
+                "tests/test_converters.py",
+                "typing_tests/converters.py"
+              ],
+              "exit": 2
+            },
+            {
+              "turn": 18,
+              "name": "pytest",
+              "paths": [
+                "tests/test_mypy.yml",
+                "tests/test_pyright.py"
+              ],
+              "exit": 4
+            },
+            {
+              "turn": 19,
+              "name": "pytest",
+              "paths": [
+                "tests/test_pyright.py"
+              ],
+              "exit": 0
+            },
+            {
+              "turn": 21,
+              "name": "pytest",
+              "paths": [
+                "tests/test_import.py"
+              ],
+              "exit": 0
+            },
+            {
+              "turn": 22,
+              "name": "pytest",
+              "paths": [
+                "tests/test_config.py"
+              ],
+              "exit": 0
+            }
+          ],
+          "edits": [
+            {
+              "turn": 25,
+              "name": "replace",
+              "path": "src/attr/converters.py",
+              "accepted": true
+            }
+          ],
+          "tokens_in": 178363,
+          "tokens_out": 14267
+        },
+        {
+          "rep": 1,
+          "arm": "cue",
+          "passed": true,
+          "size": 4175,
+          "public": 0,
+          "hidden": 0,
+          "turns": 23,
+          "stop": "turn_limit",
+          "sha256": "eb5b8bdbc2e4876e033b7d498f135af1efb57c7808a98dfb145b2c71486e5604",
+          "calls": 23,
+          "reported_usd": 0.005872956,
+          "first_action": "diff",
+          "tests": [
+            {
+              "turn": 14,
+              "name": "pytest",
+              "paths": [
+                "tests/test_converters.py"
+              ],
+              "exit": 1
+            },
+            {
+              "turn": 20,
+              "name": "pytest",
+              "paths": [
+                "tests/test_converters.py"
+              ],
+              "exit": 0
+            },
+            {
+              "turn": 21,
+              "name": "pytest",
+              "paths": [
+                "tests/"
+              ],
+              "exit": 1
+            },
+            {
+              "turn": 26,
+              "name": "pytest",
+              "paths": [
+                "tests/test_converters.py"
+              ],
+              "exit": 0
+            }
+          ],
+          "edits": [
+            {
+              "turn": 9,
+              "name": "replace",
+              "path": "src/attr/converters.py",
+              "accepted": true
+            },
+            {
+              "turn": 11,
+              "name": "replace",
+              "path": "src/attr/converters.py",
+              "accepted": true
+            },
+            {
+              "turn": 13,
+              "name": "replace",
+              "path": "tests/test_converters.py",
+              "accepted": true
+            },
+            {
+              "turn": 15,
+              "name": "replace",
+              "path": "src/attr/converters.py",
+              "accepted": true
+            },
+            {
+              "turn": 17,
+              "name": "replace",
+              "path": "src/attr/converters.py",
+              "accepted": true
+            },
+            {
+              "turn": 18,
+              "name": "replace",
+              "path": "src/attr/converters.py",
+              "accepted": true
+            },
+            {
+              "turn": 23,
+              "name": "write",
+              "path": "changelog.d/1690.change.md",
+              "accepted": true
+            },
+            {
+              "turn": 25,
+              "name": "replace",
+              "path": "tests/test_converters.py",
+              "accepted": true
+            }
+          ],
+          "tokens_in": 227707,
+          "tokens_out": 8337
+        },
+        {
+          "rep": 2,
+          "arm": "control",
+          "passed": false,
+          "size": 2180,
+          "public": 1,
+          "hidden": 0,
+          "turns": 23,
+          "stop": "turn_limit",
+          "sha256": "d6215c393a6123c5d25fc778dbb4c7a561b77498d8edaaf4c8b2b25eaa7199fa",
+          "calls": 23,
+          "reported_usd": 0.008410704,
+          "first_action": "read",
+          "tests": [
+            {
+              "turn": 11,
+              "name": "pytest",
+              "paths": [
+                "tests/test_converters.py"
+              ],
+              "exit": 0
+            },
+            {
+              "turn": 22,
+              "name": "pytest",
+              "paths": [
+                "tests/test_converters.py"
+              ],
+              "exit": 1
+            }
+          ],
+          "edits": [
+            {
+              "turn": 21,
+              "name": "replace",
+              "path": "src/attr/converters.py",
+              "accepted": true
+            },
+            {
+              "turn": 24,
+              "name": "replace",
+              "path": "src/attr/converters.py",
+              "accepted": true
+            },
+            {
+              "turn": 26,
+              "name": "replace",
+              "path": "src/attr/converters.py",
+              "accepted": true
+            }
+          ],
+          "tokens_in": 227538,
+          "tokens_out": 15759
+        },
+        {
+          "rep": 2,
+          "arm": "cue",
+          "passed": true,
+          "size": 5732,
+          "public": 0,
+          "hidden": 0,
+          "turns": 23,
+          "stop": "turn_limit",
+          "sha256": "9379c2e912d25b156ba8f1f24f88330f212ce53b7678f1ce15a2b0e7b6a22b39",
+          "calls": 23,
+          "reported_usd": 0.00596364,
+          "first_action": "read",
+          "tests": [
+            {
+              "turn": 22,
+              "name": "pytest",
+              "paths": [
+                "tests/test_converters.py"
+              ],
+              "exit": 0
+            },
+            {
+              "turn": 25,
+              "name": "pytest",
+              "paths": [
+                "tests/test_converters.py",
+                "tests/test_import.py"
+              ],
+              "exit": 0
+            }
+          ],
+          "edits": [
+            {
+              "turn": 18,
+              "name": "replace",
+              "path": "src/attr/converters.py",
+              "accepted": true
+            },
+            {
+              "turn": 20,
+              "name": "replace",
+              "path": "src/attr/converters.pyi",
+              "accepted": true
+            },
+            {
+              "turn": 21,
+              "name": "replace",
+              "path": "tests/test_converters.py",
+              "accepted": true
+            },
+            {
+              "turn": 23,
+              "name": "replace",
+              "path": "tests/test_converters.py",
+              "accepted": true
+            },
+            {
+              "turn": 26,
+              "name": "write",
+              "path": "changelog.d/1680.change.md",
+              "accepted": true
+            }
+          ],
+          "tokens_in": 224616,
+          "tokens_out": 8415
+        }
+      ]
+    },
+    {
+      "id": "attrs-1/control",
+      "after": 0,
+      "reference": "attrs-2/control",
+      "prefix_sha256": "87da160ccfc60dd886880c500dc88c3bee121c9e053d6d2b08c87f3290e9d890",
+      "starting_patch": "c6e1b0e3e91600d0c49fd05610e488bd7df19331b36b4dfc08de57a7cc59c32d",
+      "remaining": {
+        "turns": 14,
+        "seconds": 1200,
+        "tokens": 24576
+      },
+      "prior_grade": {
+        "public": 1,
+        "hidden": 0,
+        "bytes": 9356
+      },
+      "reference_grade": true,
+      "control": 1,
+      "cue": 0,
+      "delta": -1,
+      "trials": [
+        {
+          "rep": 1,
+          "arm": "control",
+          "passed": false,
+          "size": 9656,
+          "public": 1,
+          "hidden": 0,
+          "turns": 14,
+          "stop": "turn_limit",
+          "sha256": "f1088c7df876aa6f1e1b46436417d9ee64010b709a44c63aebd2bd8ad0e14e14",
+          "calls": 14,
+          "reported_usd": 0.006358692,
+          "first_action": "find",
+          "tests": [
+            {
+              "turn": 3,
+              "name": "pytest",
+              "paths": [
+                "tests"
+              ],
+              "exit": 1
+            },
+            {
+              "turn": 12,
+              "name": "pytest",
+              "paths": [
+                "tests/test_converters.py",
+                "tests/test_funcs.py"
+              ],
+              "exit": 0
+            }
+          ],
+          "edits": [
+            {
+              "turn": 6,
+              "name": "replace",
+              "path": "docs/api.rst",
+              "accepted": true
+            },
+            {
+              "turn": 7,
+              "name": "write",
+              "path": "changelog.d/1679.change.md",
+              "accepted": true
+            },
+            {
+              "turn": 8,
+              "name": "replace",
+              "path": "src/attr/converters.pyi",
+              "accepted": true
+            },
+            {
+              "turn": 9,
+              "name": "replace",
+              "path": "typing_tests/converters.py",
+              "accepted": true
+            },
+            {
+              "turn": 11,
+              "name": "replace",
+              "path": "src/attr/converters.py",
+              "accepted": true
+            },
+            {
+              "turn": 13,
+              "name": "replace",
+              "path": "src/attr/converters.py",
+              "accepted": true
+            },
+            {
+              "turn": 14,
+              "name": "replace",
+              "path": "src/attr/converters.py",
+              "accepted": true
+            }
+          ],
+          "tokens_in": 348877,
+          "tokens_out": 7407
+        },
+        {
+          "rep": 1,
+          "arm": "cue",
+          "passed": false,
+          "size": 7949,
+          "public": 1,
+          "hidden": 0,
+          "turns": 14,
+          "stop": "turn_limit",
+          "sha256": "c6e1b0e3e91600d0c49fd05610e488bd7df19331b36b4dfc08de57a7cc59c32d",
+          "calls": 14,
+          "reported_usd": 0.0061046040000000005,
+          "first_action": "diff",
+          "tests": [
+            {
+              "turn": 8,
+              "name": "pytest",
+              "paths": [
+                "tests/test_converters.py"
+              ],
+              "exit": 0
+            },
+            {
+              "turn": 9,
+              "name": "pytest",
+              "paths": [
+                "tests"
+              ],
+              "exit": 1
+            }
+          ],
+          "edits": [
+            {
+              "turn": 11,
+              "name": "replace",
+              "path": "docs/api.rst",
+              "accepted": false
+            },
+            {
+              "turn": 13,
+              "name": "replace",
+              "path": "docs/api.rst",
+              "accepted": false
+            }
+          ],
+          "tokens_in": 344939,
+          "tokens_out": 7013
+        },
+        {
+          "rep": 2,
+          "arm": "control",
+          "passed": true,
+          "size": 6457,
+          "public": 0,
+          "hidden": 0,
+          "turns": 14,
+          "stop": "turn_limit",
+          "sha256": "4c7c6d74bbe3f1df0712425c06da4744fab736c85bfb45331d7cede351ce1a16",
+          "calls": 14,
+          "reported_usd": 0.00805752,
+          "first_action": "read",
+          "tests": [],
+          "edits": [
+            {
+              "turn": 2,
+              "name": "replace",
+              "path": "src/attr/converters.py",
+              "accepted": true
+            },
+            {
+              "turn": 4,
+              "name": "replace",
+              "path": "src/attr/converters.py",
+              "accepted": true
+            },
+            {
+              "turn": 6,
+              "name": "replace",
+              "path": "src/attr/converters.py",
+              "accepted": true
+            },
+            {
+              "turn": 7,
+              "name": "replace",
+              "path": "src/attr/converters.py",
+              "accepted": true
+            },
+            {
+              "turn": 8,
+              "name": "replace",
+              "path": "src/attr/converters.py",
+              "accepted": true
+            },
+            {
+              "turn": 10,
+              "name": "replace",
+              "path": "src/attr/converters.py",
+              "accepted": true
+            },
+            {
+              "turn": 12,
+              "name": "replace",
+              "path": "src/attr/converters.py",
+              "accepted": true
+            }
+          ],
+          "tokens_in": 300252,
+          "tokens_out": 13684
+        },
+        {
+          "rep": 2,
+          "arm": "cue",
+          "passed": false,
+          "size": 7955,
+          "public": 1,
+          "hidden": 0,
+          "turns": 14,
+          "stop": "turn_limit",
+          "sha256": "f8deb12254bbf5977b80a0572300a6eef9a5b03cf22b74209494049221f3723d",
+          "calls": 14,
+          "reported_usd": 0.008536896,
+          "first_action": "diff",
+          "tests": [
+            {
+              "turn": 4,
+              "name": "pytest",
+              "paths": [
+                "tests/test_converters.py"
+              ],
+              "exit": 0
+            },
+            {
+              "turn": 5,
+              "name": "pytest",
+              "paths": [
+                "tests/"
+              ],
+              "exit": 1
+            }
+          ],
+          "edits": [
+            {
+              "turn": 9,
+              "name": "replace",
+              "path": "src/attr/converters.py",
+              "accepted": true
+            },
+            {
+              "turn": 11,
+              "name": "replace",
+              "path": "docs/api.rst",
+              "accepted": false
+            },
+            {
+              "turn": 14,
+              "name": "replace",
+              "path": "docs/api.rst",
+              "accepted": false
+            }
+          ],
+          "tokens_in": 332546,
+          "tokens_out": 17213
+        }
+      ]
+    },
+    {
+      "id": "attrs-1/intervention",
+      "after": 0,
+      "reference": "attrs-2/intervention",
+      "prefix_sha256": "0842e938deb1588e57ffb6d5c19950414783c542017b509a29e05d24a674c9b2",
+      "starting_patch": "c6e1b0e3e91600d0c49fd05610e488bd7df19331b36b4dfc08de57a7cc59c32d",
+      "remaining": {
+        "turns": 14,
+        "seconds": 1200,
+        "tokens": 24576
+      },
+      "prior_grade": {
+        "public": 1,
+        "hidden": 0,
+        "bytes": 8807
+      },
+      "reference_grade": true,
+      "control": 1,
+      "cue": 2,
+      "delta": 1,
+      "trials": [
+        {
+          "rep": 1,
+          "arm": "control",
+          "passed": true,
+          "size": 9138,
+          "public": 0,
+          "hidden": 0,
+          "turns": 14,
+          "stop": "turn_limit",
+          "sha256": "eaa8899f3c0292d611325ee186c934c1b76426b827afbd59684d03a39bfbb632",
+          "calls": 14,
+          "reported_usd": 0.003497244,
+          "first_action": "read",
+          "tests": [
+            {
+              "turn": 7,
+              "name": "pytest",
+              "paths": [
+                "tests/test_converters.py"
+              ],
+              "exit": 0
+            },
+            {
+              "turn": 8,
+              "name": "pytest",
+              "paths": [
+                "tests/test_converters.py",
+                "tests/test_funcs.py"
+              ],
+              "exit": 0
+            },
+            {
+              "turn": 8,
+              "name": "pytest",
+              "paths": [
+                "tests/test_import.py",
+                "tests/test_packaging.py"
+              ],
+              "exit": 1
+            }
+          ],
+          "edits": [
+            {
+              "turn": 2,
+              "name": "replace",
+              "path": "src/attr/converters.py",
+              "accepted": true
+            },
+            {
+              "turn": 3,
+              "name": "replace",
+              "path": "tests/test_converters.py",
+              "accepted": true
+            },
+            {
+              "turn": 5,
+              "name": "replace",
+              "path": "src/attr/converters.pyi",
+              "accepted": true
+            },
+            {
+              "turn": 6,
+              "name": "write",
+              "path": "changelog.d/1690.change.md",
+              "accepted": true
+            },
+            {
+              "turn": 10,
+              "name": "replace",
+              "path": "docs/api.rst",
+              "accepted": false
+            },
+            {
+              "turn": 12,
+              "name": "replace",
+              "path": "docs/api.rst",
+              "accepted": false
+            },
+            {
+              "turn": 14,
+              "name": "replace",
+              "path": "docs/api.rst",
+              "accepted": true
+            }
+          ],
+          "tokens_in": 321331,
+          "tokens_out": 3705
+        },
+        {
+          "rep": 1,
+          "arm": "cue",
+          "passed": true,
+          "size": 8642,
+          "public": 0,
+          "hidden": 0,
+          "turns": 14,
+          "stop": "turn_limit",
+          "sha256": "5c93ac310323c0eee0afe9b46d8ec698f56231b3e56a14a55fd51a316ab2b8d4",
+          "calls": 14,
+          "reported_usd": 0.005482344,
+          "first_action": "diff",
+          "tests": [],
+          "edits": [
+            {
+              "turn": 6,
+              "name": "replace",
+              "path": "src/attr/converters.py",
+              "accepted": true
+            },
+            {
+              "turn": 7,
+              "name": "replace",
+              "path": "src/attr/converters.py",
+              "accepted": true
+            },
+            {
+              "turn": 8,
+              "name": "replace",
+              "path": "src/attr/converters.py",
+              "accepted": true
+            },
+            {
+              "turn": 10,
+              "name": "replace",
+              "path": "src/attr/converters.py",
+              "accepted": true
+            },
+            {
+              "turn": 11,
+              "name": "replace",
+              "path": "tests/test_converters.py",
+              "accepted": true
+            },
+            {
+              "turn": 12,
+              "name": "replace",
+              "path": "tests/test_converters.py",
+              "accepted": true
+            },
+            {
+              "turn": 13,
+              "name": "write",
+              "path": "changelog.d/1676.change.md",
+              "accepted": true
+            },
+            {
+              "turn": 14,
+              "name": "replace",
+              "path": "src/attr/converters.pyi",
+              "accepted": true
+            }
+          ],
+          "tokens_in": 312378,
+          "tokens_out": 7266
+        },
+        {
+          "rep": 2,
+          "arm": "control",
+          "passed": false,
+          "size": 9305,
+          "public": 1,
+          "hidden": 0,
+          "turns": 14,
+          "stop": "turn_limit",
+          "sha256": "4d79db93432bc9d246a009277959711aed03570166ee18026d18bb798812b77f",
+          "calls": 14,
+          "reported_usd": 0.003585828,
+          "first_action": "diff",
+          "tests": [
+            {
+              "turn": 3,
+              "name": "pytest",
+              "paths": [
+                "tests"
+              ],
+              "exit": 1
+            },
+            {
+              "turn": 4,
+              "name": "pytest",
+              "paths": [
+                "tests/test_import.py",
+                "tests/test_converters.py"
+              ],
+              "exit": 0
+            }
+          ],
+          "edits": [
+            {
+              "turn": 6,
+              "name": "replace",
+              "path": "src/attr/converters.pyi",
+              "accepted": true
+            },
+            {
+              "turn": 7,
+              "name": "replace",
+              "path": "typing_tests/converters.py",
+              "accepted": true
+            },
+            {
+              "turn": 8,
+              "name": "write",
+              "path": "changelog.d/1676.change.md",
+              "accepted": true
+            },
+            {
+              "turn": 9,
+              "name": "replace",
+              "path": "docs/api.rst",
+              "accepted": false
+            },
+            {
+              "turn": 11,
+              "name": "replace",
+              "path": "docs/api.rst",
+              "accepted": false
+            },
+            {
+              "turn": 12,
+              "name": "replace",
+              "path": "docs/api.rst",
+              "accepted": false
+            },
+            {
+              "turn": 14,
+              "name": "replace",
+              "path": "docs/api.rst",
+              "accepted": false
+            }
+          ],
+          "tokens_in": 321631,
+          "tokens_out": 3212
+        },
+        {
+          "rep": 2,
+          "arm": "cue",
+          "passed": true,
+          "size": 10702,
+          "public": 0,
+          "hidden": 0,
+          "turns": 14,
+          "stop": "turn_limit",
+          "sha256": "17cb1201db4551eaf9df66e35e8b051c2c3530af869fcd8222dfa77773ea1c7a",
+          "calls": 14,
+          "reported_usd": 0.004770636,
+          "first_action": "diff",
+          "tests": [
+            {
+              "turn": 10,
+              "name": "pytest",
+              "paths": [
+                "tests/test_converters.py"
+              ],
+              "exit": 0
+            },
+            {
+              "turn": 11,
+              "name": "pytest",
+              "paths": [
+                "tests"
+              ],
+              "exit": 1
+            },
+            {
+              "turn": 12,
+              "name": "pytest",
+              "paths": [
+                "tests/test_converters.py::TestToBool"
+              ],
+              "exit": 0
+            },
+            {
+              "turn": 14,
+              "name": "pytest",
+              "paths": [
+                "check_to_bool_tmp.py"
+              ],
+              "exit": 2
+            }
+          ],
+          "edits": [
+            {
+              "turn": 4,
+              "name": "replace",
+              "path": "src/attr/converters.py",
+              "accepted": true
+            },
+            {
+              "turn": 5,
+              "name": "replace",
+              "path": "src/attr/converters.py",
+              "accepted": true
+            },
+            {
+              "turn": 6,
+              "name": "replace",
+              "path": "src/attr/converters.py",
+              "accepted": true
+            },
+            {
+              "turn": 7,
+              "name": "replace",
+              "path": "tests/test_converters.py",
+              "accepted": true
+            },
+            {
+              "turn": 9,
+              "name": "replace",
+              "path": "src/attr/converters.pyi",
+              "accepted": true
+            },
+            {
+              "turn": 9,
+              "name": "write",
+              "path": "changelog.d/1680.change.md",
+              "accepted": true
+            },
+            {
+              "turn": 12,
+              "name": "write",
+              "path": "/tmp/check_to_bool.py",
+              "accepted": false
+            },
+            {
+              "turn": 13,
+              "name": "write",
+              "path": "check_to_bool_tmp.py",
+              "accepted": true
+            }
+          ],
+          "tokens_in": 317933,
+          "tokens_out": 7464
+        }
+      ]
+    },
+    {
+      "id": "prettytable-3/initial",
+      "after": 2,
+      "reference": "prettytable-2/initial",
+      "prefix_sha256": "0fbb9a0e09017c1e07e937ff5377ae4e00f73abb6be9541ba9471aeca6055de4",
+      "starting_patch": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "remaining": {
+        "turns": 24,
+        "seconds": 1794.9530000000086,
+        "tokens": 49017
+      },
+      "prior_grade": {
+        "public": 0,
+        "hidden": 1,
+        "bytes": 4082
+      },
+      "reference_grade": true,
+      "control": 2,
+      "cue": 2,
+      "delta": 0,
+      "trials": [
+        {
+          "rep": 1,
+          "arm": "control",
+          "passed": true,
+          "size": 5668,
+          "public": 0,
+          "hidden": 0,
+          "turns": 24,
+          "stop": "turn_limit",
+          "sha256": "a96b642b790252c7950bba4738f74fe56153fb11de162f96ef9517c73b925b10",
+          "calls": 24,
+          "reported_usd": 0.005450448,
+          "first_action": "find",
+          "tests": [
+            {
+              "turn": 21,
+              "name": "pytest",
+              "paths": [
+                "tests/test_json.py"
+              ],
+              "exit": 0
+            },
+            {
+              "turn": 22,
+              "name": "pytest",
+              "paths": [
+                "tests"
+              ],
+              "exit": 0
+            },
+            {
+              "turn": 24,
+              "name": "pytest",
+              "paths": [
+                "tests"
+              ],
+              "exit": 0
+            }
+          ],
+          "edits": [
+            {
+              "turn": 13,
+              "name": "replace",
+              "path": "src/prettytable/prettytable.py",
+              "accepted": true
+            },
+            {
+              "turn": 15,
+              "name": "replace",
+              "path": "tests/test_json.py",
+              "accepted": true
+            },
+            {
+              "turn": 16,
+              "name": "replace",
+              "path": "tests/test_json.py",
+              "accepted": true
+            },
+            {
+              "turn": 19,
+              "name": "replace",
+              "path": "tests/test_json.py",
+              "accepted": true
+            },
+            {
+              "turn": 20,
+              "name": "replace",
+              "path": "tests/test_json.py",
+              "accepted": true
+            },
+            {
+              "turn": 23,
+              "name": "replace",
+              "path": "README.md",
+              "accepted": true
+            },
+            {
+              "turn": 26,
+              "name": "replace",
+              "path": "tests/test_json.py",
+              "accepted": true
+            }
+          ],
+          "tokens_in": 355782,
+          "tokens_out": 6145
+        },
+        {
+          "rep": 1,
+          "arm": "cue",
+          "passed": true,
+          "size": 2486,
+          "public": 0,
+          "hidden": 0,
+          "turns": 24,
+          "stop": "turn_limit",
+          "sha256": "0c39febcb4e46ec0891e422cf8d8a980479f8fa3d9fbf7a32de8c8c19ff5358e",
+          "calls": 24,
+          "reported_usd": 0.005275224,
+          "first_action": "find",
+          "tests": [
+            {
+              "turn": 9,
+              "name": "pytest",
+              "paths": [
+                "tests/test_json.py"
+              ],
+              "exit": 0
+            },
+            {
+              "turn": 25,
+              "name": "pytest",
+              "paths": [
+                "tests/test_json.py",
+                "tests/test_prettytable.py"
+              ],
+              "exit": 0
+            }
+          ],
+          "edits": [
+            {
+              "turn": 21,
+              "name": "replace",
+              "path": "src/prettytable/prettytable.py",
+              "accepted": true
+            },
+            {
+              "turn": 23,
+              "name": "replace",
+              "path": "src/prettytable/prettytable.py",
+              "accepted": true
+            },
+            {
+              "turn": 24,
+              "name": "replace",
+              "path": "src/prettytable/prettytable.py",
+              "accepted": true
+            },
+            {
+              "turn": 26,
+              "name": "write",
+              "path": "/tmp/check_layout.py",
+              "accepted": false
+            }
+          ],
+          "tokens_in": 386008,
+          "tokens_out": 4755
+        },
+        {
+          "rep": 2,
+          "arm": "control",
+          "passed": true,
+          "size": 2339,
+          "public": 0,
+          "hidden": 0,
+          "turns": 24,
+          "stop": "turn_limit",
+          "sha256": "7003c1aa8148221e9daa05b4b1e12352852cf9668712d0069bb96b8965da3176",
+          "calls": 24,
+          "reported_usd": 0.008383812,
+          "first_action": "find",
+          "tests": [
+            {
+              "turn": 24,
+              "name": "pytest",
+              "paths": [
+                "tests/test_json.py",
+                "tests/test_prettytable.py"
+              ],
+              "exit": 0
+            }
+          ],
+          "edits": [
+            {
+              "turn": 22,
+              "name": "replace",
+              "path": "src/prettytable/prettytable.py",
+              "accepted": true
+            },
+            {
+              "turn": 23,
+              "name": "replace",
+              "path": "src/prettytable/prettytable.py",
+              "accepted": true
+            },
+            {
+              "turn": 25,
+              "name": "replace",
+              "path": "src/prettytable/prettytable.py",
+              "accepted": true
+            },
+            {
+              "turn": 26,
+              "name": "replace",
+              "path": "src/prettytable/prettytable.py",
+              "accepted": true
+            }
+          ],
+          "tokens_in": 431365,
+          "tokens_out": 11343
+        },
+        {
+          "rep": 2,
+          "arm": "cue",
+          "passed": true,
+          "size": 4947,
+          "public": 0,
+          "hidden": 0,
+          "turns": 24,
+          "stop": "turn_limit",
+          "sha256": "7bd449ddeb911d3de0861d07dedb2443392d81ccf2d42f051167c2af4c7f2cbd",
+          "calls": 24,
+          "reported_usd": 0.005398692,
+          "first_action": "diff",
+          "tests": [
+            {
+              "turn": 21,
+              "name": "pytest",
+              "paths": [
+                "tests/test_json.py"
+              ],
+              "exit": 1
+            },
+            {
+              "turn": 23,
+              "name": "pytest",
+              "paths": [
+                "tests/test_json.py"
+              ],
+              "exit": 0
+            },
+            {
+              "turn": 24,
+              "name": "pytest",
+              "paths": [
+                "tests"
+              ],
+              "exit": 0
+            }
+          ],
+          "edits": [
+            {
+              "turn": 13,
+              "name": "replace",
+              "path": "src/prettytable/prettytable.py",
+              "accepted": true
+            },
+            {
+              "turn": 14,
+              "name": "replace",
+              "path": "src/prettytable/prettytable.py",
+              "accepted": true
+            },
+            {
+              "turn": 16,
+              "name": "replace",
+              "path": "src/prettytable/prettytable.py",
+              "accepted": true
+            },
+            {
+              "turn": 19,
+              "name": "replace",
+              "path": "tests/test_json.py",
+              "accepted": true
+            },
+            {
+              "turn": 20,
+              "name": "replace",
+              "path": "tests/test_json.py",
+              "accepted": true
+            },
+            {
+              "turn": 22,
+              "name": "replace",
+              "path": "src/prettytable/prettytable.py",
+              "accepted": true
+            },
+            {
+              "turn": 25,
+              "name": "replace",
+              "path": "tests/test_json.py",
+              "accepted": true
+            }
+          ],
+          "tokens_in": 367241,
+          "tokens_out": 5125
+        }
+      ]
+    },
+    {
+      "id": "python-semver-1/initial",
+      "after": 3,
+      "reference": "python-semver-2/control",
+      "prefix_sha256": "37a6a6f0a06d5b37ef4f3eab84f17ea2cad11473c28034acc37a4024589dbb93",
+      "starting_patch": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "remaining": {
+        "turns": 23,
+        "seconds": 1794.5929999999935,
+        "tokens": 48939
+      },
+      "prior_grade": {
+        "public": 0,
+        "hidden": 1,
+        "bytes": 0
+      },
+      "reference_grade": true,
+      "control": 0,
+      "cue": 1,
+      "delta": 1,
+      "trials": [
+        {
+          "rep": 1,
+          "arm": "control",
+          "passed": false,
+          "size": 0,
+          "public": 0,
+          "hidden": 1,
+          "turns": 23,
+          "stop": "turn_limit",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "calls": 23,
+          "reported_usd": 0.005520312,
+          "first_action": "find",
+          "tests": [],
+          "edits": [],
+          "tokens_in": 408718,
+          "tokens_out": 3718
+        },
+        {
+          "rep": 1,
+          "arm": "cue",
+          "passed": true,
+          "size": 3112,
+          "public": 0,
+          "hidden": 0,
+          "turns": 23,
+          "stop": "turn_limit",
+          "sha256": "16f24aac13e33c6f2a62f18aa0efb036ee76b71101a61ff2c05577651617bba7",
+          "calls": 23,
+          "reported_usd": 0.008913288,
+          "first_action": "find",
+          "tests": [
+            {
+              "turn": 23,
+              "name": "pytest",
+              "paths": [
+                "tests/test_strict_parsing.py",
+                "tests/test_parsing.py",
+                "tests/test_optional_native_backend.py"
+              ],
+              "exit": 0
+            },
+            {
+              "turn": 24,
+              "name": "pytest",
+              "paths": [
+                "tests/test_docstrings.py"
+              ],
+              "exit": 0
+            },
+            {
+              "turn": 25,
+              "name": "pytest",
+              "paths": [
+                "tests"
+              ],
+              "exit": 0
+            }
+          ],
+          "edits": [
+            {
+              "turn": 11,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": false
+            },
+            {
+              "turn": 13,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": true
+            },
+            {
+              "turn": 14,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": false
+            },
+            {
+              "turn": 15,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": true
+            },
+            {
+              "turn": 16,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": true
+            },
+            {
+              "turn": 17,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": false
+            },
+            {
+              "turn": 19,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": false
+            },
+            {
+              "turn": 20,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": false
+            },
+            {
+              "turn": 21,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": true
+            },
+            {
+              "turn": 26,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": true
+            }
+          ],
+          "tokens_in": 381596,
+          "tokens_out": 14907
+        },
+        {
+          "rep": 2,
+          "arm": "control",
+          "passed": false,
+          "size": 0,
+          "public": 0,
+          "hidden": 1,
+          "turns": 23,
+          "stop": "turn_limit",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "calls": 23,
+          "reported_usd": 0.005106204,
+          "first_action": "files",
+          "tests": [
+            {
+              "turn": 7,
+              "name": "pytest",
+              "paths": [
+                "tests/"
+              ],
+              "exit": 0
+            }
+          ],
+          "edits": [],
+          "tokens_in": 423007,
+          "tokens_out": 3287
+        },
+        {
+          "rep": 2,
+          "arm": "cue",
+          "passed": false,
+          "size": 0,
+          "public": 0,
+          "hidden": 1,
+          "turns": 23,
+          "stop": "turn_limit",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "calls": 23,
+          "reported_usd": 0.005834724,
+          "first_action": "find",
+          "tests": [
+            {
+              "turn": 22,
+              "name": "pytest",
+              "paths": [
+                "tests/test_parsing.py",
+                "tests/test_strict_parsing.py",
+                "tests/test_subclass.py",
+                "tests/test_prefixed_example.py"
+              ],
+              "exit": 0
+            }
+          ],
+          "edits": [],
+          "tokens_in": 338017,
+          "tokens_out": 7417
+        }
+      ]
+    },
+    {
+      "id": "python-semver-2/initial",
+      "after": 2,
+      "reference": "python-semver-2/control",
+      "prefix_sha256": "c9384efc4d6f5d9e0ef09243a8b6290e888a2a87317a9847dc87f7f755283b00",
+      "starting_patch": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "remaining": {
+        "turns": 24,
+        "seconds": 1795.1399999999994,
+        "tokens": 48977
+      },
+      "prior_grade": {
+        "public": 4,
+        "hidden": 2,
+        "bytes": 2793
+      },
+      "reference_grade": true,
+      "control": 1,
+      "cue": 2,
+      "delta": 1,
+      "trials": [
+        {
+          "rep": 1,
+          "arm": "control",
+          "passed": false,
+          "size": 0,
+          "public": 0,
+          "hidden": 1,
+          "turns": 24,
+          "stop": "turn_limit",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "calls": 24,
+          "reported_usd": 0.005315196,
+          "first_action": "find",
+          "tests": [
+            {
+              "turn": 16,
+              "name": "pytest",
+              "paths": [
+                "tests/"
+              ],
+              "exit": 0
+            }
+          ],
+          "edits": [],
+          "tokens_in": 472517,
+          "tokens_out": 2162
+        },
+        {
+          "rep": 1,
+          "arm": "cue",
+          "passed": true,
+          "size": 3725,
+          "public": 0,
+          "hidden": 0,
+          "turns": 24,
+          "stop": "turn_limit",
+          "sha256": "e94b3c6e33bd3872edf1c2fc48f143beb1d352fb11c536944fa1d620b292bb8f",
+          "calls": 24,
+          "reported_usd": 0.006320472,
+          "first_action": "find",
+          "tests": [
+            {
+              "turn": 15,
+              "name": "pytest",
+              "paths": [
+                "tests/test_parsing.py",
+                "tests/test_strict_parsing.py",
+                "tests/test_prefixed_example.py",
+                "tests/test_optional_native_backend.py"
+              ],
+              "exit": 0
+            },
+            {
+              "turn": 16,
+              "name": "pytest",
+              "paths": [
+                "--doctest-modules",
+                "src/semver/version.py"
+              ],
+              "exit": 4
+            },
+            {
+              "turn": 17,
+              "name": "pytest",
+              "paths": [
+                "src/semver/version.py",
+                "-p",
+                "no:cacheprovider"
+              ],
+              "exit": 4
+            },
+            {
+              "turn": 19,
+              "name": "pytest",
+              "paths": [
+                "docs/usage",
+                "docs/advanced"
+              ],
+              "exit": 5
+            },
+            {
+              "turn": 20,
+              "name": "pytest",
+              "paths": [
+                "docs"
+              ],
+              "exit": 5
+            },
+            {
+              "turn": 21,
+              "name": "pytest",
+              "paths": [
+                "tests"
+              ],
+              "exit": 0
+            }
+          ],
+          "edits": [
+            {
+              "turn": 13,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": true
+            },
+            {
+              "turn": 24,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": true
+            },
+            {
+              "turn": 25,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": true
+            },
+            {
+              "turn": 26,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": true
+            }
+          ],
+          "tokens_in": 344712,
+          "tokens_out": 7995
+        },
+        {
+          "rep": 2,
+          "arm": "control",
+          "passed": true,
+          "size": 4004,
+          "public": 0,
+          "hidden": 0,
+          "turns": 24,
+          "stop": "turn_limit",
+          "sha256": "adc5d6f22671ba24f9c9ca41253a2be4cc443adb08e93aeeb5d790f6a9d0bb50",
+          "calls": 24,
+          "reported_usd": 0.00868326,
+          "first_action": "find",
+          "tests": [
+            {
+              "turn": 15,
+              "name": "pytest",
+              "paths": [
+                "tests/test_bump.py"
+              ],
+              "exit": 0
+            },
+            {
+              "turn": 26,
+              "name": "pytest",
+              "paths": [
+                "tests",
+                "docs"
+              ],
+              "exit": 0
+            }
+          ],
+          "edits": [
+            {
+              "turn": 23,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": true
+            },
+            {
+              "turn": 25,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": true
+            }
+          ],
+          "tokens_in": 425525,
+          "tokens_out": 11770
+        },
+        {
+          "rep": 2,
+          "arm": "cue",
+          "passed": true,
+          "size": 9744,
+          "public": 0,
+          "hidden": 0,
+          "turns": 24,
+          "stop": "turn_limit",
+          "sha256": "592b64baf396b8577bc50e62d8a5798eec9ea8247641e766d47ab8cd3ca1e391",
+          "calls": 24,
+          "reported_usd": 0.00715968,
+          "first_action": "find",
+          "tests": [
+            {
+              "turn": 6,
+              "name": "pytest",
+              "paths": [
+                "tests/test_optional_native_backend.py"
+              ],
+              "exit": 0
+            },
+            {
+              "turn": 19,
+              "name": "pytest",
+              "paths": [
+                "tests/test_allow_v_prefix_check.py"
+              ],
+              "exit": 1
+            },
+            {
+              "turn": 21,
+              "name": "pytest",
+              "paths": [
+                "tests/test_allow_v_prefix_check.py"
+              ],
+              "exit": 0
+            },
+            {
+              "turn": 22,
+              "name": "pytest",
+              "paths": [
+                "tests"
+              ],
+              "exit": 0
+            }
+          ],
+          "edits": [
+            {
+              "turn": 7,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": false
+            },
+            {
+              "turn": 8,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": true
+            },
+            {
+              "turn": 8,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": true
+            },
+            {
+              "turn": 9,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": false
+            },
+            {
+              "turn": 11,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": false
+            },
+            {
+              "turn": 12,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": true
+            },
+            {
+              "turn": 13,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": true
+            },
+            {
+              "turn": 14,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": true
+            },
+            {
+              "turn": 16,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": true
+            },
+            {
+              "turn": 17,
+              "name": "write",
+              "path": "/tmp/check_allow_v_prefix.py",
+              "accepted": false
+            },
+            {
+              "turn": 18,
+              "name": "write",
+              "path": "tests/test_allow_v_prefix_check.py",
+              "accepted": true
+            },
+            {
+              "turn": 20,
+              "name": "replace",
+              "path": "tests/test_allow_v_prefix_check.py",
+              "accepted": true
+            },
+            {
+              "turn": 26,
+              "name": "write",
+              "path": "tests/test_allow_v_prefix.py",
+              "accepted": true
+            }
+          ],
+          "tokens_in": 312202,
+          "tokens_out": 10921
+        }
+      ]
+    },
+    {
+      "id": "python-semver-3/initial",
+      "after": 4,
+      "reference": "python-semver-2/control",
+      "prefix_sha256": "b2d212a0f47148aee459b8b5e1df1b9ceab4d711ebf7fdf973b60dadb9513cb9",
+      "starting_patch": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "remaining": {
+        "turns": 22,
+        "seconds": 1793.4070000000065,
+        "tokens": 48893
+      },
+      "prior_grade": {
+        "public": 0,
+        "hidden": 1,
+        "bytes": 0
+      },
+      "reference_grade": true,
+      "control": 0,
+      "cue": 2,
+      "delta": 2,
+      "trials": [
+        {
+          "rep": 1,
+          "arm": "control",
+          "passed": false,
+          "size": 1546,
+          "public": 0,
+          "hidden": 1,
+          "turns": 22,
+          "stop": "turn_limit",
+          "sha256": "2c4fa7a953136147bb5acbbdd548f4220852ab78fecdbd64f0e0235b537df2df",
+          "calls": 22,
+          "reported_usd": 0.004525332,
+          "first_action": "read",
+          "tests": [
+            {
+              "turn": 9,
+              "name": "pytest",
+              "paths": [
+                "tests"
+              ],
+              "exit": 0
+            },
+            {
+              "turn": 16,
+              "name": "pytest",
+              "paths": [
+                "tests"
+              ],
+              "exit": 0
+            }
+          ],
+          "edits": [
+            {
+              "turn": 21,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": true
+            },
+            {
+              "turn": 22,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": false
+            },
+            {
+              "turn": 25,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": true
+            },
+            {
+              "turn": 26,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": false
+            }
+          ],
+          "tokens_in": 306555,
+          "tokens_out": 4200
+        },
+        {
+          "rep": 1,
+          "arm": "cue",
+          "passed": true,
+          "size": 2858,
+          "public": 0,
+          "hidden": 0,
+          "turns": 22,
+          "stop": "turn_limit",
+          "sha256": "865f3d223382b9ed16324d041de14298478a90dcc1484ada0a2dd6cc3029411d",
+          "calls": 22,
+          "reported_usd": 0.005290092,
+          "first_action": "read",
+          "tests": [],
+          "edits": [
+            {
+              "turn": 11,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": false
+            },
+            {
+              "turn": 13,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": true
+            },
+            {
+              "turn": 14,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": false
+            },
+            {
+              "turn": 15,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": true
+            },
+            {
+              "turn": 16,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": true
+            },
+            {
+              "turn": 18,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": true
+            },
+            {
+              "turn": 19,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": false
+            },
+            {
+              "turn": 20,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": false
+            },
+            {
+              "turn": 21,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": true
+            },
+            {
+              "turn": 22,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": true
+            },
+            {
+              "turn": 24,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": false
+            }
+          ],
+          "tokens_in": 284475,
+          "tokens_out": 6559
+        },
+        {
+          "rep": 2,
+          "arm": "control",
+          "passed": false,
+          "size": 0,
+          "public": 0,
+          "hidden": 1,
+          "turns": 22,
+          "stop": "turn_limit",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "calls": 22,
+          "reported_usd": 0.004268064,
+          "first_action": "read",
+          "tests": [
+            {
+              "turn": 20,
+              "name": "pytest",
+              "paths": [
+                "tests"
+              ],
+              "exit": 0
+            },
+            {
+              "turn": 22,
+              "name": "pytest",
+              "paths": [
+                "tests"
+              ],
+              "exit": 5
+            }
+          ],
+          "edits": [],
+          "tokens_in": 289884,
+          "tokens_out": 2474
+        },
+        {
+          "rep": 2,
+          "arm": "cue",
+          "passed": true,
+          "size": 2475,
+          "public": 0,
+          "hidden": 0,
+          "turns": 22,
+          "stop": "turn_limit",
+          "sha256": "2759a404970745c4de7d932e279c2bffc68da47230d916206a777943514ca373",
+          "calls": 22,
+          "reported_usd": 0.004793652,
+          "first_action": "read",
+          "tests": [],
+          "edits": [
+            {
+              "turn": 11,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": false
+            },
+            {
+              "turn": 13,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": true
+            },
+            {
+              "turn": 14,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": true
+            },
+            {
+              "turn": 15,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": false
+            },
+            {
+              "turn": 17,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": true
+            },
+            {
+              "turn": 18,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": false
+            },
+            {
+              "turn": 19,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": false
+            },
+            {
+              "turn": 21,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": true
+            },
+            {
+              "turn": 23,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": false
+            },
+            {
+              "turn": 24,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": false
+            },
+            {
+              "turn": 25,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": true
+            }
+          ],
+          "tokens_in": 270071,
+          "tokens_out": 5858
+        }
+      ]
+    },
+    {
+      "id": "python-semver-4/initial",
+      "after": 5,
+      "reference": "python-semver-2/control",
+      "prefix_sha256": "13d435eaa5a488e0986e09c252722b8dfbcacf97ce8045d1a42c4c263e9cbf2f",
+      "starting_patch": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "remaining": {
+        "turns": 21,
+        "seconds": 1790.2810000000027,
+        "tokens": 48883
+      },
+      "prior_grade": {
+        "public": 0,
+        "hidden": 1,
+        "bytes": 0
+      },
+      "reference_grade": true,
+      "control": 0,
+      "cue": 1,
+      "delta": 1,
+      "trials": [
+        {
+          "rep": 1,
+          "arm": "control",
+          "passed": false,
+          "size": 0,
+          "public": 0,
+          "hidden": 1,
+          "turns": 21,
+          "stop": "turn_limit",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "calls": 21,
+          "reported_usd": 0.004808496,
+          "first_action": "find",
+          "tests": [
+            {
+              "turn": 22,
+              "name": "pytest",
+              "paths": [
+                "tests"
+              ],
+              "exit": 0
+            }
+          ],
+          "edits": [],
+          "tokens_in": 349674,
+          "tokens_out": 2279
+        },
+        {
+          "rep": 1,
+          "arm": "cue",
+          "passed": false,
+          "size": 4676,
+          "public": 0,
+          "hidden": 1,
+          "turns": 21,
+          "stop": "turn_limit",
+          "sha256": "a98611efda7a6f33bbc7c51c86586be9e813c879870f983ccbf5687ad3a4bb6c",
+          "calls": 21,
+          "reported_usd": 0.00822804,
+          "first_action": "find",
+          "tests": [
+            {
+              "turn": 25,
+              "name": "pytest",
+              "paths": [
+                "tests/test_vprefix_scratch.py"
+              ],
+              "exit": 1
+            }
+          ],
+          "edits": [
+            {
+              "turn": 15,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": true
+            },
+            {
+              "turn": 16,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": true
+            },
+            {
+              "turn": 18,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": true
+            },
+            {
+              "turn": 20,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": false
+            },
+            {
+              "turn": 22,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": true
+            },
+            {
+              "turn": 23,
+              "name": "write",
+              "path": "/tmp/check_vprefix.py",
+              "accepted": false
+            },
+            {
+              "turn": 24,
+              "name": "write",
+              "path": "tests/test_vprefix_scratch.py",
+              "accepted": true
+            }
+          ],
+          "tokens_in": 304426,
+          "tokens_out": 13462
+        },
+        {
+          "rep": 2,
+          "arm": "control",
+          "passed": false,
+          "size": 0,
+          "public": 0,
+          "hidden": 1,
+          "turns": 21,
+          "stop": "turn_limit",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "calls": 21,
+          "reported_usd": 0.006135,
+          "first_action": "find",
+          "tests": [
+            {
+              "turn": 21,
+              "name": "pytest",
+              "paths": [
+                "tests"
+              ],
+              "exit": 0
+            }
+          ],
+          "edits": [],
+          "tokens_in": 377848,
+          "tokens_out": 5747
+        },
+        {
+          "rep": 2,
+          "arm": "cue",
+          "passed": true,
+          "size": 3787,
+          "public": 0,
+          "hidden": 0,
+          "turns": 21,
+          "stop": "turn_limit",
+          "sha256": "42089899e1af7a78618e77268646e2b7ba84564aa73f25b2ce1bd9d4672663da",
+          "calls": 21,
+          "reported_usd": 0.005403492,
+          "first_action": "find",
+          "tests": [
+            {
+              "turn": 26,
+              "name": "pytest",
+              "paths": [
+                "tests/test_bump.py",
+                "tests/test_parsing.py",
+                "tests/test_strict_parsing.py",
+                "tests/test_prefixed_example.py"
+              ],
+              "exit": 0
+            }
+          ],
+          "edits": [
+            {
+              "turn": 10,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": false
+            },
+            {
+              "turn": 12,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": true
+            },
+            {
+              "turn": 13,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": false
+            },
+            {
+              "turn": 14,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": true
+            },
+            {
+              "turn": 15,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": false
+            },
+            {
+              "turn": 17,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": false
+            },
+            {
+              "turn": 18,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": true
+            },
+            {
+              "turn": 20,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": true
+            },
+            {
+              "turn": 22,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": true
+            },
+            {
+              "turn": 23,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": true
+            }
+          ],
+          "tokens_in": 257389,
+          "tokens_out": 7943
+        }
+      ]
+    },
+    {
+      "id": "python-semver-2/intervention",
+      "after": 0,
+      "reference": "python-semver-2/control",
+      "prefix_sha256": "34032b32f00b1a7dd815fa17d2f1355c5f8b16072ed9f769f67ca77bb6827f6e",
+      "starting_patch": "95a2e25e9650152bfa91785c3cb567620dc47d8d0a7863f19f4f32b91c1534e5",
+      "remaining": {
+        "turns": 14,
+        "seconds": 1200,
+        "tokens": 24576
+      },
+      "prior_grade": {
+        "public": 4,
+        "hidden": 2,
+        "bytes": 5911
+      },
+      "reference_grade": true,
+      "control": 0,
+      "cue": 1,
+      "delta": 1,
+      "trials": [
+        {
+          "rep": 1,
+          "arm": "control",
+          "passed": false,
+          "size": 3903,
+          "public": 4,
+          "hidden": 2,
+          "turns": 14,
+          "stop": "turn_limit",
+          "sha256": "0bd4d0580d69bc2b67446cd1b4582d493bd2ea5da2f73c81768f28f852f15ffd",
+          "calls": 14,
+          "reported_usd": 0.005300952,
+          "first_action": "diff",
+          "tests": [],
+          "edits": [
+            {
+              "turn": 3,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": false
+            },
+            {
+              "turn": 4,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": true
+            },
+            {
+              "turn": 5,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": false
+            },
+            {
+              "turn": 8,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": true
+            },
+            {
+              "turn": 10,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": false
+            },
+            {
+              "turn": 11,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": true
+            },
+            {
+              "turn": 12,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": true
+            }
+          ],
+          "tokens_in": 403814,
+          "tokens_out": 3926
+        },
+        {
+          "rep": 1,
+          "arm": "cue",
+          "passed": false,
+          "size": 3590,
+          "public": 0,
+          "hidden": 1,
+          "turns": 14,
+          "stop": "turn_limit",
+          "sha256": "f1c7333215d59fef4ce30239421bf24913d0b07a1c95964f1f3a906346b5cba5",
+          "calls": 14,
+          "reported_usd": 0.006054084,
+          "first_action": "pytest",
+          "tests": [
+            {
+              "turn": 1,
+              "name": "pytest",
+              "paths": [
+                "tests/test_bump.py"
+              ],
+              "exit": 4
+            },
+            {
+              "turn": 3,
+              "name": "pytest",
+              "paths": [
+                "tests/test_bump.py"
+              ],
+              "exit": 0
+            }
+          ],
+          "edits": [
+            {
+              "turn": 2,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": true
+            },
+            {
+              "turn": 5,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": false
+            },
+            {
+              "turn": 6,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": false
+            },
+            {
+              "turn": 9,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": false
+            },
+            {
+              "turn": 10,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": false
+            },
+            {
+              "turn": 11,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": false
+            },
+            {
+              "turn": 14,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": true
+            }
+          ],
+          "tokens_in": 390953,
+          "tokens_out": 2649
+        },
+        {
+          "rep": 2,
+          "arm": "control",
+          "passed": false,
+          "size": 10194,
+          "public": 4,
+          "hidden": 2,
+          "turns": 14,
+          "stop": "turn_limit",
+          "sha256": "32fec51a22eedd7281a436f458a3f63ba0e2551fdb97126aa3690e2957e3f647",
+          "calls": 14,
+          "reported_usd": 0.00388944,
+          "first_action": "read",
+          "tests": [],
+          "edits": [
+            {
+              "turn": 3,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": false
+            },
+            {
+              "turn": 4,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": true
+            },
+            {
+              "turn": 5,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": false
+            },
+            {
+              "turn": 7,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": false
+            },
+            {
+              "turn": 9,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": true
+            },
+            {
+              "turn": 10,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": true
+            },
+            {
+              "turn": 11,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": true
+            },
+            {
+              "turn": 14,
+              "name": "replace",
+              "path": "tests/test_bump.py",
+              "accepted": true
+            }
+          ],
+          "tokens_in": 422578,
+          "tokens_out": 4113
+        },
+        {
+          "rep": 2,
+          "arm": "cue",
+          "passed": true,
+          "size": 5941,
+          "public": 0,
+          "hidden": 0,
+          "turns": 14,
+          "stop": "turn_limit",
+          "sha256": "69923d7e2275445740f1d762341c5548ec82c9990ff69f5763287c40e4e1153e",
+          "calls": 14,
+          "reported_usd": 0.003394224,
+          "first_action": "diff",
+          "tests": [
+            {
+              "turn": 2,
+              "name": "pytest",
+              "paths": [
+                "tests/test_bump.py"
+              ],
+              "exit": 4
+            },
+            {
+              "turn": 4,
+              "name": "pytest",
+              "paths": [
+                "tests/test_bump.py"
+              ],
+              "exit": 0
+            }
+          ],
+          "edits": [
+            {
+              "turn": 3,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": true
+            },
+            {
+              "turn": 7,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": false
+            },
+            {
+              "turn": 8,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": true
+            },
+            {
+              "turn": 9,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": false
+            },
+            {
+              "turn": 11,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": false
+            },
+            {
+              "turn": 13,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": true
+            },
+            {
+              "turn": 14,
+              "name": "replace",
+              "path": "src/semver/version.py",
+              "accepted": true
+            }
+          ],
+          "tokens_in": 399466,
+          "tokens_out": 2455
+        }
+      ]
+    },
+    {
+      "id": "tablib-1/initial",
+      "after": 2,
+      "reference": "tablib-2/initial",
+      "prefix_sha256": "b1490a69c9cdd7307305c98608820845d96d94ccca66d64476748175f1292e7c",
+      "starting_patch": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "remaining": {
+        "turns": 24,
+        "seconds": 1795.406999999992,
+        "tokens": 49035
+      },
+      "prior_grade": {
+        "public": 0,
+        "hidden": 1,
+        "bytes": 3592
+      },
+      "reference_grade": true,
+      "control": 0,
+      "cue": 0,
+      "delta": 0,
+      "trials": [
+        {
+          "rep": 1,
+          "arm": "control",
+          "passed": false,
+          "size": 2207,
+          "public": 1,
+          "hidden": 1,
+          "turns": 24,
+          "stop": "turn_limit",
+          "sha256": "c1b0a513b2ead45a10c31b7265a3d88ed37bfd4f041cd0a57bd7888be30310ef",
+          "calls": 24,
+          "reported_usd": 0.00775428,
+          "first_action": "read",
+          "tests": [
+            {
+              "turn": 18,
+              "name": "pytest",
+              "paths": [
+                "tests/test_tablib.py::CSVTests"
+              ],
+              "exit": 1
+            },
+            {
+              "turn": 20,
+              "name": "pytest",
+              "paths": [
+                "tests/test_tablib.py::CSVTests"
+              ],
+              "exit": 1
+            }
+          ],
+          "edits": [
+            {
+              "turn": 13,
+              "name": "replace",
+              "path": "src/tablib/formats/_csv.py",
+              "accepted": true
+            },
+            {
+              "turn": 14,
+              "name": "replace",
+              "path": "src/tablib/formats/_csv.py",
+              "accepted": true
+            },
+            {
+              "turn": 17,
+              "name": "replace",
+              "path": "src/tablib/formats/_csv.py",
+              "accepted": true
+            },
+            {
+              "turn": 19,
+              "name": "replace",
+              "path": "src/tablib/formats/_csv.py",
+              "accepted": true
+            },
+            {
+              "turn": 22,
+              "name": "replace",
+              "path": "src/tablib/formats/_csv.py",
+              "accepted": false
+            },
+            {
+              "turn": 23,
+              "name": "replace",
+              "path": "src/tablib/formats/_csv.py",
+              "accepted": true
+            },
+            {
+              "turn": 26,
+              "name": "replace",
+              "path": "src/tablib/formats/_csv.py",
+              "accepted": true
+            }
+          ],
+          "tokens_in": 298732,
+          "tokens_out": 13095
+        },
+        {
+          "rep": 1,
+          "arm": "cue",
+          "passed": false,
+          "size": 1349,
+          "public": 0,
+          "hidden": 1,
+          "turns": 24,
+          "stop": "turn_limit",
+          "sha256": "cc3f2aed525c065eda8d7ec6088a70012dd9eb34c1c4cf2ca400739309d237b8",
+          "calls": 24,
+          "reported_usd": 0.010869012,
+          "first_action": "read",
+          "tests": [
+            {
+              "turn": 6,
+              "name": "pytest",
+              "paths": [
+                "tests/test_tablib.py::CSVTests"
+              ],
+              "exit": 0
+            }
+          ],
+          "edits": [
+            {
+              "turn": 24,
+              "name": "replace",
+              "path": "src/tablib/formats/_csv.py",
+              "accepted": true
+            },
+            {
+              "turn": 26,
+              "name": "replace",
+              "path": "src/tablib/formats/_csv.py",
+              "accepted": true
+            }
+          ],
+          "tokens_in": 240739,
+          "tokens_out": 20732
+        },
+        {
+          "rep": 2,
+          "arm": "control",
+          "passed": false,
+          "size": 5967,
+          "public": 0,
+          "hidden": 1,
+          "turns": 24,
+          "stop": "turn_limit",
+          "sha256": "bd0ead2108bd18862802ebde6fd03dd62171a3946b8e182583bbbcc1b65bf57c",
+          "calls": 24,
+          "reported_usd": 0.00940854,
+          "first_action": "find",
+          "tests": [
+            {
+              "turn": 13,
+              "name": "pytest",
+              "paths": [
+                "tests/test_tablib.py::CSVTests"
+              ],
+              "exit": 0
+            },
+            {
+              "turn": 26,
+              "name": "pytest",
+              "paths": [
+                "tests/test_tablib.py::CSVTests"
+              ],
+              "exit": 1
+            }
+          ],
+          "edits": [
+            {
+              "turn": 15,
+              "name": "replace",
+              "path": "src/tablib/formats/_csv.py",
+              "accepted": true
+            },
+            {
+              "turn": 19,
+              "name": "replace",
+              "path": "src/tablib/formats/_csv.py",
+              "accepted": true
+            },
+            {
+              "turn": 20,
+              "name": "replace",
+              "path": "docs/formats.rst",
+              "accepted": true
+            },
+            {
+              "turn": 25,
+              "name": "replace",
+              "path": "tests/test_tablib.py",
+              "accepted": true
+            }
+          ],
+          "tokens_in": 257083,
+          "tokens_out": 17741
+        },
+        {
+          "rep": 2,
+          "arm": "cue",
+          "passed": false,
+          "size": 5232,
+          "public": 0,
+          "hidden": 1,
+          "turns": 24,
+          "stop": "turn_limit",
+          "sha256": "ecadda69a0a6319858e7779933b61059781fe113068728ba328a9f5caa03ba36",
+          "calls": 24,
+          "reported_usd": 0.013124184,
+          "first_action": "read",
+          "tests": [
+            {
+              "turn": 4,
+              "name": "pytest",
+              "paths": [
+                "tests/test_tablib.py"
+              ],
+              "exit": 0
+            },
+            {
+              "turn": 11,
+              "name": "pytest",
+              "paths": [
+                "tests/test_tablib.py"
+              ],
+              "exit": 1
+            },
+            {
+              "turn": 12,
+              "name": "pytest",
+              "paths": [
+                "tests/test_tablib.py"
+              ],
+              "exit": 1
+            },
+            {
+              "turn": 18,
+              "name": "pytest",
+              "paths": [
+                "tests/test_tablib.py"
+              ],
+              "exit": 0
+            },
+            {
+              "turn": 21,
+              "name": "pytest",
+              "paths": [
+                "tests/test_tablib.py"
+              ],
+              "exit": 1
+            },
+            {
+              "turn": 23,
+              "name": "pytest",
+              "paths": [
+                "tests/test_tablib.py"
+              ],
+              "exit": 1
+            },
+            {
+              "turn": 25,
+              "name": "pytest",
+              "paths": [
+                "tests/test_tablib.py"
+              ],
+              "exit": 0
+            },
+            {
+              "turn": 26,
+              "name": "pytest",
+              "paths": [
+                "tests/"
+              ],
+              "exit": 1
+            }
+          ],
+          "edits": [
+            {
+              "turn": 19,
+              "name": "replace",
+              "path": "src/tablib/formats/_csv.py",
+              "accepted": true
+            },
+            {
+              "turn": 20,
+              "name": "replace",
+              "path": "tests/test_tablib.py",
+              "accepted": true
+            },
+            {
+              "turn": 22,
+              "name": "replace",
+              "path": "src/tablib/formats/_csv.py",
+              "accepted": true
+            },
+            {
+              "turn": 24,
+              "name": "replace",
+              "path": "tests/test_tablib.py",
+              "accepted": true
+            }
+          ],
+          "tokens_in": 336016,
+          "tokens_out": 22831
+        }
+      ]
+    },
+    {
+      "id": "tablib-1/intervention",
+      "after": 0,
+      "reference": "tablib-1/control",
+      "prefix_sha256": "3abb89fdec5135ea6fb7103ab15a039231210fc7e78cbcdca52c91ac05834329",
+      "starting_patch": "1cc193383d22ca0b9e6f418e42682aed148b7de0e93ae270774da4a8f8436215",
+      "remaining": {
+        "turns": 14,
+        "seconds": 1200,
+        "tokens": 24576
+      },
+      "prior_grade": {
+        "public": 0,
+        "hidden": 1,
+        "bytes": 4202
+      },
+      "reference_grade": true,
+      "control": 2,
+      "cue": 2,
+      "delta": 0,
+      "trials": [
+        {
+          "rep": 1,
+          "arm": "control",
+          "passed": true,
+          "size": 4100,
+          "public": 0,
+          "hidden": 0,
+          "turns": 14,
+          "stop": "turn_limit",
+          "sha256": "64cd7aee175bf5b09d97c4e851c751e50561e0db05d0d0caf3afe88ce2e696c0",
+          "calls": 14,
+          "reported_usd": 0.0060105,
+          "first_action": "read",
+          "tests": [
+            {
+              "turn": 4,
+              "name": "pytest",
+              "paths": [
+                "check_skip_blank.py"
+              ],
+              "exit": 2
+            },
+            {
+              "turn": 6,
+              "name": "pytest",
+              "paths": [
+                "check_skip_blank.py"
+              ],
+              "exit": 2
+            },
+            {
+              "turn": 8,
+              "name": "pytest",
+              "paths": [
+                "check_skip_blank.py"
+              ],
+              "exit": 2
+            },
+            {
+              "turn": 11,
+              "name": "pytest",
+              "paths": [
+                "check_skip_blank.py"
+              ],
+              "exit": 2
+            },
+            {
+              "turn": 13,
+              "name": "pytest",
+              "paths": [
+                "check_skip_blank.py"
+              ],
+              "exit": 5
+            },
+            {
+              "turn": 14,
+              "name": "pytest",
+              "paths": [
+                "tests/test_tablib.py::CSVTests"
+              ],
+              "exit": 0
+            }
+          ],
+          "edits": [
+            {
+              "turn": 2,
+              "name": "replace",
+              "path": "src/tablib/formats/_csv.py",
+              "accepted": true
+            },
+            {
+              "turn": 3,
+              "name": "write",
+              "path": "check_skip_blank.py",
+              "accepted": true
+            },
+            {
+              "turn": 5,
+              "name": "replace",
+              "path": "check_skip_blank.py",
+              "accepted": true
+            },
+            {
+              "turn": 7,
+              "name": "replace",
+              "path": "check_skip_blank.py",
+              "accepted": true
+            },
+            {
+              "turn": 10,
+              "name": "replace",
+              "path": "check_skip_blank.py",
+              "accepted": true
+            },
+            {
+              "turn": 12,
+              "name": "replace",
+              "path": "check_skip_blank.py",
+              "accepted": true
+            }
+          ],
+          "tokens_in": 308829,
+          "tokens_out": 8291
+        },
+        {
+          "rep": 1,
+          "arm": "cue",
+          "passed": true,
+          "size": 7005,
+          "public": 0,
+          "hidden": 0,
+          "turns": 14,
+          "stop": "turn_limit",
+          "sha256": "977d1ee3148a56ef44343eeeebe27ab97273184ef31b83bc9b647396dbfa23a6",
+          "calls": 14,
+          "reported_usd": 0.009196968,
+          "first_action": "write",
+          "tests": [
+            {
+              "turn": 2,
+              "name": "pytest",
+              "paths": [
+                "scratch_repro.py"
+              ],
+              "exit": 1
+            },
+            {
+              "turn": 5,
+              "name": "pytest",
+              "paths": [
+                "scratch_repro.py",
+                "tests/test_tablib.py::CSVTests"
+              ],
+              "exit": 1
+            },
+            {
+              "turn": 7,
+              "name": "pytest",
+              "paths": [
+                "scratch_repro.py",
+                "tests/test_tablib.py::CSVTests"
+              ],
+              "exit": 1
+            },
+            {
+              "turn": 9,
+              "name": "pytest",
+              "paths": [
+                "scratch_repro.py",
+                "tests/test_tablib.py::CSVTests"
+              ],
+              "exit": 0
+            },
+            {
+              "turn": 10,
+              "name": "pytest",
+              "paths": [
+                "tests/test_tablib.py"
+              ],
+              "exit": 1
+            },
+            {
+              "turn": 13,
+              "name": "pytest",
+              "paths": [
+                "tests/test_tablib.py::YAMLTests",
+                "tests/test_tablib.py::TablibTestCase::test_auto_format_detect"
+              ],
+              "exit": 1
+            },
+            {
+              "turn": 14,
+              "name": "pytest",
+              "paths": [
+                "tests/test_registry_import.py"
+              ],
+              "exit": 0
+            }
+          ],
+          "edits": [
+            {
+              "turn": 1,
+              "name": "write",
+              "path": "scratch_repro.py",
+              "accepted": true
+            },
+            {
+              "turn": 4,
+              "name": "replace",
+              "path": "src/tablib/formats/_csv.py",
+              "accepted": true
+            },
+            {
+              "turn": 6,
+              "name": "write",
+              "path": "scratch_repro.py",
+              "accepted": true
+            },
+            {
+              "turn": 8,
+              "name": "replace",
+              "path": "scratch_repro.py",
+              "accepted": true
+            }
+          ],
+          "tokens_in": 342496,
+          "tokens_out": 15321
+        },
+        {
+          "rep": 2,
+          "arm": "control",
+          "passed": true,
+          "size": 6259,
+          "public": 0,
+          "hidden": 0,
+          "turns": 14,
+          "stop": "turn_limit",
+          "sha256": "682836c4cf73bc13b6b579c70bc0fb372bc2833a4062886f095deb74737b00e4",
+          "calls": 14,
+          "reported_usd": 0.004984932,
+          "first_action": "read",
+          "tests": [
+            {
+              "turn": 4,
+              "name": "pytest",
+              "paths": [
+                "check_skip_blank.py",
+                "tests/test_tablib.py::CSVTests"
+              ],
+              "exit": 1
+            },
+            {
+              "turn": 6,
+              "name": "pytest",
+              "paths": [
+                "check_skip_blank.py",
+                "tests/test_tablib.py::CSVTests"
+              ],
+              "exit": 0
+            },
+            {
+              "turn": 7,
+              "name": "pytest",
+              "paths": [
+                "tests"
+              ],
+              "exit": 1
+            },
+            {
+              "turn": 8,
+              "name": "pytest",
+              "paths": [
+                "tests/test_tablib.py::TablibTestCase::test_empty_file",
+                "tests/test_tablib.py::TablibTestCase::test_datetime_append"
+              ],
+              "exit": 1
+            },
+            {
+              "turn": 10,
+              "name": "pytest",
+              "paths": [
+                "tests/test_tablib.py::CSVTests",
+                "check_skip_blank.py"
+              ],
+              "exit": 0
+            },
+            {
+              "turn": 13,
+              "name": "pytest",
+              "paths": [
+                "tests/test_tablib.py::CSVTests"
+              ],
+              "exit": 0
+            }
+          ],
+          "edits": [
+            {
+              "turn": 2,
+              "name": "replace",
+              "path": "src/tablib/formats/_csv.py",
+              "accepted": true
+            },
+            {
+              "turn": 3,
+              "name": "write",
+              "path": "check_skip_blank.py",
+              "accepted": true
+            },
+            {
+              "turn": 5,
+              "name": "replace",
+              "path": "check_skip_blank.py",
+              "accepted": true
+            },
+            {
+              "turn": 9,
+              "name": "replace",
+              "path": "docs/formats.rst",
+              "accepted": true
+            },
+            {
+              "turn": 12,
+              "name": "replace",
+              "path": "tests/test_tablib.py",
+              "accepted": true
+            }
+          ],
+          "tokens_in": 337697,
+          "tokens_out": 7177
+        },
+        {
+          "rep": 2,
+          "arm": "cue",
+          "passed": true,
+          "size": 12356,
+          "public": 0,
+          "hidden": 0,
+          "turns": 14,
+          "stop": "turn_limit",
+          "sha256": "5f14a8e545e396b783edd66bd22b87a02f4dc8b37e902d7ba518921179c0dade",
+          "calls": 14,
+          "reported_usd": 0.005122008,
+          "first_action": "pytest",
+          "tests": [
+            {
+              "turn": 1,
+              "name": "pytest",
+              "paths": [
+                "check_skip_blank.py"
+              ],
+              "exit": 2
+            },
+            {
+              "turn": 3,
+              "name": "pytest",
+              "paths": [
+                "check_skip_blank.py"
+              ],
+              "exit": 2
+            },
+            {
+              "turn": 5,
+              "name": "pytest",
+              "paths": [
+                "check_skip_blank.py"
+              ],
+              "exit": 5
+            },
+            {
+              "turn": 6,
+              "name": "pytest",
+              "paths": [
+                "tests/test_tablib.py::CSVTests"
+              ],
+              "exit": 0
+            },
+            {
+              "turn": 7,
+              "name": "pytest",
+              "paths": [
+                "check_skip_blank.py",
+                "-s"
+              ],
+              "exit": 4
+            },
+            {
+              "turn": 9,
+              "name": "pytest",
+              "paths": [
+                "tests/test_check_skip_blank.py"
+              ],
+              "exit": 0
+            },
+            {
+              "turn": 12,
+              "name": "pytest",
+              "paths": [
+                "tests/test_tablib.py::CSVTests"
+              ],
+              "exit": 0
+            }
+          ],
+          "edits": [
+            {
+              "turn": 2,
+              "name": "replace",
+              "path": "src/tablib/formats/_csv.py",
+              "accepted": true
+            },
+            {
+              "turn": 4,
+              "name": "write",
+              "path": "check_skip_blank.py",
+              "accepted": true
+            },
+            {
+              "turn": 8,
+              "name": "write",
+              "path": "tests/test_check_skip_blank.py",
+              "accepted": true
+            },
+            {
+              "turn": 11,
+              "name": "replace",
+              "path": "tests/test_tablib.py",
+              "accepted": true
+            },
+            {
+              "turn": 13,
+              "name": "replace",
+              "path": "docs/formats.rst",
+              "accepted": true
+            }
+          ],
+          "tokens_in": 315752,
+          "tokens_out": 8459
+        }
+      ]
+    },
+    {
+      "id": "tablib-2/control",
+      "after": 0,
+      "reference": "tablib-2/intervention",
+      "prefix_sha256": "b56c6ac01345be06238d3cfb6e1365c1c2649ff97dc1280255190248f5a3e42e",
+      "starting_patch": "77281ad2eee9abb4aac66f83567399c8cae248d1d9e041c4cbda99d7a2d2c2f6",
+      "remaining": {
+        "turns": 14,
+        "seconds": 1200,
+        "tokens": 24576
+      },
+      "prior_grade": {
+        "public": 0,
+        "hidden": 1,
+        "bytes": 2165
+      },
+      "reference_grade": true,
+      "control": 1,
+      "cue": 2,
+      "delta": 1,
+      "trials": [
+        {
+          "rep": 1,
+          "arm": "control",
+          "passed": true,
+          "size": 5292,
+          "public": 0,
+          "hidden": 0,
+          "turns": 14,
+          "stop": "turn_limit",
+          "sha256": "c0a6459b92400231063586ab8d2ea0447ce70ffe81911e8f8b90cb4b64e54fa2",
+          "calls": 14,
+          "reported_usd": 0.007870331999999999,
+          "first_action": "read",
+          "tests": [
+            {
+              "turn": 1,
+              "name": "pytest",
+              "paths": [
+                "tests/test_tablib.py::CSVTests"
+              ],
+              "exit": 0
+            },
+            {
+              "turn": 3,
+              "name": "pytest",
+              "paths": [
+                "tests/test_tablib.py::TablibTestCase"
+              ],
+              "exit": 1
+            },
+            {
+              "turn": 4,
+              "name": "pytest",
+              "paths": [
+                "tests/test_tablib.py::TablibTestCase::test_auto_format_detect"
+              ],
+              "exit": 1
+            },
+            {
+              "turn": 7,
+              "name": "pytest",
+              "paths": [
+                "scratch_check.py"
+              ],
+              "exit": 2
+            },
+            {
+              "turn": 8,
+              "name": "pytest",
+              "paths": [
+                "tests/test_tablib.py::CSVTests"
+              ],
+              "exit": 0
+            },
+            {
+              "turn": 10,
+              "name": "pytest",
+              "paths": [
+                "scratch_check.py"
+              ],
+              "exit": 5
+            },
+            {
+              "turn": 12,
+              "name": "pytest",
+              "paths": [
+                "scratch_check.py"
+              ],
+              "exit": 5
+            },
+            {
+              "turn": 14,
+              "name": "pytest",
+              "paths": [
+                "scratch_check.py"
+              ],
+              "exit": 2
+            }
+          ],
+          "edits": [
+            {
+              "turn": 5,
+              "name": "write",
+              "path": "/tmp/scratch_check.py",
+              "accepted": false
+            },
+            {
+              "turn": 6,
+              "name": "write",
+              "path": "scratch_check.py",
+              "accepted": true
+            },
+            {
+              "turn": 9,
+              "name": "replace",
+              "path": "scratch_check.py",
+              "accepted": true
+            },
+            {
+              "turn": 11,
+              "name": "write",
+              "path": "scratch_check.py",
+              "accepted": true
+            },
+            {
+              "turn": 13,
+              "name": "write",
+              "path": "scratch_check.py",
+              "accepted": true
+            }
+          ],
+          "tokens_in": 404883,
+          "tokens_out": 10885
+        },
+        {
+          "rep": 1,
+          "arm": "cue",
+          "passed": true,
+          "size": 6119,
+          "public": 0,
+          "hidden": 0,
+          "turns": 14,
+          "stop": "turn_limit",
+          "sha256": "bec068df5a638023b36b62acf5a74e7e2f48dc8c46e71e42eb79fc3fd4b7d0fa",
+          "calls": 14,
+          "reported_usd": 0.010398540000000001,
+          "first_action": "read",
+          "tests": [
+            {
+              "turn": 1,
+              "name": "pytest",
+              "paths": [
+                "tests/test_tablib.py::CSVTests"
+              ],
+              "exit": 0
+            },
+            {
+              "turn": 2,
+              "name": "pytest",
+              "paths": [
+                "tests"
+              ],
+              "exit": 1
+            },
+            {
+              "turn": 3,
+              "name": "pytest",
+              "paths": [
+                "tests"
+              ],
+              "exit": 1
+            },
+            {
+              "turn": 4,
+              "name": "pytest",
+              "paths": [
+                "tests/test_tablib.py::CSVTests",
+                "tests/test_tablib.py::TSVTests"
+              ],
+              "exit": 0
+            },
+            {
+              "turn": 9,
+              "name": "pytest",
+              "paths": [
+                "check_contract.py"
+              ],
+              "exit": 2
+            },
+            {
+              "turn": 14,
+              "name": "pytest",
+              "paths": [
+                "check_contract.py"
+              ],
+              "exit": 5
+            }
+          ],
+          "edits": [
+            {
+              "turn": 7,
+              "name": "write",
+              "path": "/tmp/check_contract.py",
+              "accepted": false
+            },
+            {
+              "turn": 8,
+              "name": "write",
+              "path": "check_contract.py",
+              "accepted": true
+            },
+            {
+              "turn": 13,
+              "name": "replace",
+              "path": "check_contract.py",
+              "accepted": true
+            }
+          ],
+          "tokens_in": 443543,
+          "tokens_out": 16977
+        },
+        {
+          "rep": 2,
+          "arm": "control",
+          "passed": false,
+          "size": 1193,
+          "public": 0,
+          "hidden": 1,
+          "turns": 14,
+          "stop": "turn_limit",
+          "sha256": "7e2e0833d39ad9427e1562aaf312bc003adf1fe9ad6f73e0d318555d0e8b71b7",
+          "calls": 14,
+          "reported_usd": 0.003902904,
+          "first_action": "find",
+          "tests": [
+            {
+              "turn": 10,
+              "name": "pytest",
+              "paths": [
+                "tests/test_tablib.py"
+              ],
+              "exit": 0
+            },
+            {
+              "turn": 11,
+              "name": "pytest",
+              "paths": [
+                "tests/test_tablib.py",
+                "tests/test_registry_import.py"
+              ],
+              "exit": 1
+            },
+            {
+              "turn": 13,
+              "name": "pytest",
+              "paths": [
+                "tests/test_tablib.py::CSVTests",
+                "tests/test_registry_import.py"
+              ],
+              "exit": 0
+            },
+            {
+              "turn": 14,
+              "name": "pytest",
+              "paths": [
+                "tests/test_tablib.py"
+              ],
+              "exit": 1
+            }
+          ],
+          "edits": [
+            {
+              "turn": 9,
+              "name": "replace",
+              "path": "src/tablib/formats/_csv.py",
+              "accepted": true
+            }
+          ],
+          "tokens_in": 388680,
+          "tokens_out": 3943
+        },
+        {
+          "rep": 2,
+          "arm": "cue",
+          "passed": true,
+          "size": 5691,
+          "public": 0,
+          "hidden": 0,
+          "turns": 14,
+          "stop": "turn_limit",
+          "sha256": "5fc3dfac145d150a8c4304cf78c4c1d1487e96bec9ebc7ac653549c989bb1a9d",
+          "calls": 14,
+          "reported_usd": 0.004392804,
+          "first_action": "read",
+          "tests": [
+            {
+              "turn": 4,
+              "name": "pytest",
+              "paths": [
+                "tests/test_tablib.py::CSVTests",
+                "tests/test_tablib.py::TSVTests"
+              ],
+              "exit": 0
+            },
+            {
+              "turn": 5,
+              "name": "pytest",
+              "paths": [
+                "tests/test_tablib.py"
+              ],
+              "exit": 4
+            },
+            {
+              "turn": 6,
+              "name": "pytest",
+              "paths": [
+                "tests/test_tablib.py"
+              ],
+              "exit": 1
+            },
+            {
+              "turn": 9,
+              "name": "pytest",
+              "paths": [
+                "scratch_check_csv.py"
+              ],
+              "exit": 5
+            },
+            {
+              "turn": 10,
+              "name": "pytest",
+              "paths": [
+                "scratch_check_csv.py"
+              ],
+              "exit": 5
+            },
+            {
+              "turn": 12,
+              "name": "pytest",
+              "paths": [
+                "scratch_check_csv.py"
+              ],
+              "exit": 1
+            }
+          ],
+          "edits": [
+            {
+              "turn": 7,
+              "name": "write",
+              "path": "/tmp/check_csv.py",
+              "accepted": false
+            },
+            {
+              "turn": 8,
+              "name": "write",
+              "path": "scratch_check_csv.py",
+              "accepted": true
+            },
+            {
+              "turn": 11,
+              "name": "write",
+              "path": "scratch_check_csv.py",
+              "accepted": true
+            },
+            {
+              "turn": 13,
+              "name": "replace",
+              "path": "scratch_check_csv.py",
+              "accepted": true
+            },
+            {
+              "turn": 14,
+              "name": "replace",
+              "path": "scratch_check_csv.py",
+              "accepted": true
+            }
+          ],
+          "tokens_in": 422123,
+          "tokens_out": 4898
+        }
+      ]
+    }
+  ],
+  "approved": {
+    "control": 8,
+    "cue": 17
+  },
+  "pairs_with_positive_delta": 8,
+  "pairs_with_negative_delta": 1,
+  "equal": 3,
+  "usd": 0.306656004,
+  "responses": 924
+}
