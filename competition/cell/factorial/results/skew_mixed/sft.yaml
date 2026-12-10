@@ -1,0 +1,51 @@
+assistant_message_template: '<|im_start|>assistant
+
+  '
+attn_implementation: sdpa
+conversation_field: messages
+data_seed: 37
+dataloader_num_workers: 0
+dataset:
+- /cell/outputs/skew_mixed/sft-input.jsonl
+eval_steps: 300
+eval_strategy: 'no'
+gradient_accumulation_steps: 2
+learning_rate: 0.0001
+liger_kernel_config:
+  fused_linear_cross_entropy: true
+logging_first_step: true
+logging_steps: 1
+lora_alpha: 64
+lora_r: 32
+lora_target_modules:
+- q_proj
+- k_proj
+- v_proj
+- o_proj
+- in_proj_qkv
+- in_proj_z
+- in_proj_a
+- in_proj_b
+- out_proj
+lr_scheduler_type: cosine
+max_length: 1536
+model_name_or_path: /tmp/cell-model
+moe_balancing: none
+num_train_epochs: 1.0
+output_dir: /cell/outputs/skew_mixed/sft
+packing: false
+per_device_eval_batch_size: 1
+per_device_train_batch_size: 1
+reasoning_effort_field: effort
+remove_unused_columns: false
+report_to: none
+save_only_model: true
+save_steps: 1000
+save_strategy: epoch
+save_total_limit: 1
+seed: 37
+test_size: null
+text_only_model: true
+tokenizer_subfolder: tokenizer-compat
+use_peft: true
+warmup_steps: 2

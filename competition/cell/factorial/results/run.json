@@ -1,0 +1,37 @@
+{
+  "job_id": "6b1abe6386bd7fc235429154",
+  "stage": "COMPLETED",
+  "flavor": "h200",
+  "image": "public.ecr.aws/whitecircle/halo:hopper-1.3.1",
+  "started_utc": "2026-12-10T14:59:59.292000+00:00",
+  "finished_utc": "2026-12-10T15:20:09.127000+00:00",
+  "runtime_seconds": 1209.835,
+  "rate_usd_per_gpu_hour": 5,
+  "estimated_gpu_cost_usd": 1.6803,
+  "cost_basis": "Job start to finish at stated GPU rate, excluding storage. No billing statement.",
+  "halo_commit": "f46dfdbb0bd1217101ed308fd449485d0602d01e",
+  "qwen_revision": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+  "inputs_repo": "4lFREDv3/cell-factorial-dev02-data",
+  "inputs_revision": "9944bcc9bc855714de9dc8f5f85c38a2c020df68",
+  "outputs_revision": "a0344a171f34387ca9cb31343c3c5ebe52a05c39",
+  "adapters_repo": "4lFREDv3/cell-factorial-dev02-adapters",
+  "adapters_revision": "67e45a5c3b6b9dca37d3103a5f5c1598c179b0a3",
+  "adapters": {
+    "skew_native": {
+      "bytes": 65056432,
+      "sha256": "516e486ab943f60563ca8db506063791a55969c1f27679e990656fc7f7127dae"
+    },
+    "skew_mixed": {
+      "bytes": 65056432,
+      "sha256": "884fba90aeee30bacb1396dcedba9dad5b5a966b44c20c7aee2f72aa06740c1a"
+    },
+    "even_native": {
+      "bytes": 65056432,
+      "sha256": "4f043c18f49d6aefb6284e71860a33a6fb166554939358f53e680a6fb2f1d1f7"
+    },
+    "even_mixed": {
+      "bytes": 65056432,
+      "sha256": "b8b743e11f953e9fae9cbe1541754680f449e138d2180e59eee18beb5926275c"
+    }
+  }
+}

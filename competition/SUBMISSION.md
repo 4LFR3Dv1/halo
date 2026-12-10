@@ -21,6 +21,8 @@ Cell evaluates whether a code reviewer can produce an executable counterexample 
 
 On the H200, the base model detected 17/27 faulty evaluations, the LoRA detected 9/27, and unloading it restored 17/27. All 36 post-unload generations matched the base tokens. The pilot fails its advancement criteria. [Conditions, seed results and limitations](cell/RESULTS.md).
 
+A follow-up varied the share of clean training targets and the calling conventions shown in training. Every adapter missed at least one advancement criterion on the newly held-out packages. [Paired results and reproduction](cell/factorial/RESULTS.md).
+
 ## How to reproduce
 
 ```bash
@@ -31,7 +33,7 @@ python competition/cell/hf_job.py reproduce
 
 ## What it builds on
 
-The pilot uses the Halo Qwen4 single-GPU LoRA recipe and eight MIT-licensed npm packages. The pinned repository revisions and licenses are in [the source manifest](cell/sources.json) and the corresponding fixture directories.
+The pilot uses the Halo Qwen4 single-GPU LoRA recipe and eight MIT-licensed npm packages. The first pilot and the follow-up 2x2 study retain the package sources and MIT licenses in their fixture directories. See the [initial sources](cell/sources.json) and [five additional evaluation packages](cell/factorial/sources.json).
 
 ## Limits
 

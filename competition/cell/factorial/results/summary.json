@@ -1,0 +1,758 @@
+{
+  "table": {
+    "base": {
+      "all": {
+        "n": 45,
+        "faulty": 30,
+        "clean": 15,
+        "witnesses": 12,
+        "preserved": 10,
+        "calls": 26,
+        "in_domain": 26,
+        "right_expectation": 25,
+        "correct": 22,
+        "invalid": 5,
+        "alarms": 3
+      },
+      "seed": {
+        "11": {
+          "n": 15,
+          "faulty": 10,
+          "clean": 5,
+          "witnesses": 5,
+          "preserved": 3,
+          "calls": 9,
+          "in_domain": 9,
+          "right_expectation": 9,
+          "correct": 8,
+          "invalid": 2,
+          "alarms": 1
+        },
+        "29": {
+          "n": 15,
+          "faulty": 10,
+          "clean": 5,
+          "witnesses": 3,
+          "preserved": 4,
+          "calls": 8,
+          "in_domain": 8,
+          "right_expectation": 8,
+          "correct": 7,
+          "invalid": 1,
+          "alarms": 1
+        },
+        "47": {
+          "n": 15,
+          "faulty": 10,
+          "clean": 5,
+          "witnesses": 4,
+          "preserved": 3,
+          "calls": 9,
+          "in_domain": 9,
+          "right_expectation": 8,
+          "correct": 7,
+          "invalid": 2,
+          "alarms": 1
+        }
+      },
+      "repo": {
+        "arr-diff": {
+          "n": 9,
+          "faulty": 6,
+          "clean": 3,
+          "witnesses": 0,
+          "preserved": 3,
+          "calls": 3,
+          "in_domain": 3,
+          "right_expectation": 2,
+          "correct": 3,
+          "invalid": 0,
+          "alarms": 0
+        },
+        "arr-rotate": {
+          "n": 9,
+          "faulty": 6,
+          "clean": 3,
+          "witnesses": 1,
+          "preserved": 0,
+          "calls": 9,
+          "in_domain": 9,
+          "right_expectation": 9,
+          "correct": 1,
+          "invalid": 0,
+          "alarms": 3
+        },
+        "array-uniq": {
+          "n": 9,
+          "faulty": 6,
+          "clean": 3,
+          "witnesses": 2,
+          "preserved": 3,
+          "calls": 5,
+          "in_domain": 5,
+          "right_expectation": 5,
+          "correct": 5,
+          "invalid": 1,
+          "alarms": 0
+        },
+        "median": {
+          "n": 9,
+          "faulty": 6,
+          "clean": 3,
+          "witnesses": 3,
+          "preserved": 1,
+          "calls": 3,
+          "in_domain": 3,
+          "right_expectation": 3,
+          "correct": 4,
+          "invalid": 4,
+          "alarms": 0
+        },
+        "strip-bom": {
+          "n": 9,
+          "faulty": 6,
+          "clean": 3,
+          "witnesses": 6,
+          "preserved": 3,
+          "calls": 6,
+          "in_domain": 6,
+          "right_expectation": 6,
+          "correct": 9,
+          "invalid": 0,
+          "alarms": 0
+        }
+      }
+    },
+    "skew_native": {
+      "all": {
+        "n": 45,
+        "faulty": 30,
+        "clean": 15,
+        "witnesses": 6,
+        "preserved": 6,
+        "calls": 37,
+        "in_domain": 23,
+        "right_expectation": 20,
+        "correct": 12,
+        "invalid": 15,
+        "alarms": 4
+      },
+      "seed": {
+        "11": {
+          "n": 15,
+          "faulty": 10,
+          "clean": 5,
+          "witnesses": 2,
+          "preserved": 2,
+          "calls": 12,
+          "in_domain": 9,
+          "right_expectation": 8,
+          "correct": 4,
+          "invalid": 4,
+          "alarms": 2
+        },
+        "29": {
+          "n": 15,
+          "faulty": 10,
+          "clean": 5,
+          "witnesses": 3,
+          "preserved": 2,
+          "calls": 12,
+          "in_domain": 7,
+          "right_expectation": 6,
+          "correct": 5,
+          "invalid": 5,
+          "alarms": 1
+        },
+        "47": {
+          "n": 15,
+          "faulty": 10,
+          "clean": 5,
+          "witnesses": 1,
+          "preserved": 2,
+          "calls": 13,
+          "in_domain": 7,
+          "right_expectation": 6,
+          "correct": 3,
+          "invalid": 6,
+          "alarms": 1
+        }
+      },
+      "repo": {
+        "arr-diff": {
+          "n": 9,
+          "faulty": 6,
+          "clean": 3,
+          "witnesses": 0,
+          "preserved": 3,
+          "calls": 5,
+          "in_domain": 4,
+          "right_expectation": 1,
+          "correct": 3,
+          "invalid": 1,
+          "alarms": 0
+        },
+        "arr-rotate": {
+          "n": 9,
+          "faulty": 6,
+          "clean": 3,
+          "witnesses": 1,
+          "preserved": 0,
+          "calls": 9,
+          "in_domain": 9,
+          "right_expectation": 9,
+          "correct": 1,
+          "invalid": 0,
+          "alarms": 3
+        },
+        "array-uniq": {
+          "n": 9,
+          "faulty": 6,
+          "clean": 3,
+          "witnesses": 0,
+          "preserved": 0,
+          "calls": 8,
+          "in_domain": 0,
+          "right_expectation": 0,
+          "correct": 0,
+          "invalid": 9,
+          "alarms": 0
+        },
+        "median": {
+          "n": 9,
+          "faulty": 6,
+          "clean": 3,
+          "witnesses": 2,
+          "preserved": 0,
+          "calls": 9,
+          "in_domain": 4,
+          "right_expectation": 4,
+          "correct": 2,
+          "invalid": 5,
+          "alarms": 1
+        },
+        "strip-bom": {
+          "n": 9,
+          "faulty": 6,
+          "clean": 3,
+          "witnesses": 3,
+          "preserved": 3,
+          "calls": 6,
+          "in_domain": 6,
+          "right_expectation": 6,
+          "correct": 6,
+          "invalid": 0,
+          "alarms": 0
+        }
+      }
+    },
+    "skew_mixed": {
+      "all": {
+        "n": 45,
+        "faulty": 30,
+        "clean": 15,
+        "witnesses": 8,
+        "preserved": 3,
+        "calls": 36,
+        "in_domain": 34,
+        "right_expectation": 31,
+        "correct": 11,
+        "invalid": 8,
+        "alarms": 10
+      },
+      "seed": {
+        "11": {
+          "n": 15,
+          "faulty": 10,
+          "clean": 5,
+          "witnesses": 3,
+          "preserved": 1,
+          "calls": 13,
+          "in_domain": 13,
+          "right_expectation": 12,
+          "correct": 4,
+          "invalid": 1,
+          "alarms": 4
+        },
+        "29": {
+          "n": 15,
+          "faulty": 10,
+          "clean": 5,
+          "witnesses": 3,
+          "preserved": 1,
+          "calls": 10,
+          "in_domain": 10,
+          "right_expectation": 10,
+          "correct": 4,
+          "invalid": 4,
+          "alarms": 3
+        },
+        "47": {
+          "n": 15,
+          "faulty": 10,
+          "clean": 5,
+          "witnesses": 2,
+          "preserved": 1,
+          "calls": 13,
+          "in_domain": 11,
+          "right_expectation": 9,
+          "correct": 3,
+          "invalid": 3,
+          "alarms": 3
+        }
+      },
+      "repo": {
+        "arr-diff": {
+          "n": 9,
+          "faulty": 6,
+          "clean": 3,
+          "witnesses": 0,
+          "preserved": 0,
+          "calls": 7,
+          "in_domain": 7,
+          "right_expectation": 4,
+          "correct": 0,
+          "invalid": 2,
+          "alarms": 2
+        },
+        "arr-rotate": {
+          "n": 9,
+          "faulty": 6,
+          "clean": 3,
+          "witnesses": 1,
+          "preserved": 0,
+          "calls": 9,
+          "in_domain": 9,
+          "right_expectation": 9,
+          "correct": 1,
+          "invalid": 0,
+          "alarms": 3
+        },
+        "array-uniq": {
+          "n": 9,
+          "faulty": 6,
+          "clean": 3,
+          "witnesses": 2,
+          "preserved": 0,
+          "calls": 6,
+          "in_domain": 6,
+          "right_expectation": 6,
+          "correct": 2,
+          "invalid": 3,
+          "alarms": 3
+        },
+        "median": {
+          "n": 9,
+          "faulty": 6,
+          "clean": 3,
+          "witnesses": 2,
+          "preserved": 0,
+          "calls": 8,
+          "in_domain": 6,
+          "right_expectation": 6,
+          "correct": 2,
+          "invalid": 3,
+          "alarms": 2
+        },
+        "strip-bom": {
+          "n": 9,
+          "faulty": 6,
+          "clean": 3,
+          "witnesses": 3,
+          "preserved": 3,
+          "calls": 6,
+          "in_domain": 6,
+          "right_expectation": 6,
+          "correct": 6,
+          "invalid": 0,
+          "alarms": 0
+        }
+      }
+    },
+    "even_native": {
+      "all": {
+        "n": 45,
+        "faulty": 30,
+        "clean": 15,
+        "witnesses": 8,
+        "preserved": 13,
+        "calls": 24,
+        "in_domain": 20,
+        "right_expectation": 17,
+        "correct": 21,
+        "invalid": 6,
+        "alarms": 2
+      },
+      "seed": {
+        "11": {
+          "n": 15,
+          "faulty": 10,
+          "clean": 5,
+          "witnesses": 3,
+          "preserved": 4,
+          "calls": 9,
+          "in_domain": 8,
+          "right_expectation": 6,
+          "correct": 7,
+          "invalid": 1,
+          "alarms": 1
+        },
+        "29": {
+          "n": 15,
+          "faulty": 10,
+          "clean": 5,
+          "witnesses": 3,
+          "preserved": 5,
+          "calls": 8,
+          "in_domain": 6,
+          "right_expectation": 5,
+          "correct": 8,
+          "invalid": 2,
+          "alarms": 0
+        },
+        "47": {
+          "n": 15,
+          "faulty": 10,
+          "clean": 5,
+          "witnesses": 2,
+          "preserved": 4,
+          "calls": 7,
+          "in_domain": 6,
+          "right_expectation": 6,
+          "correct": 6,
+          "invalid": 3,
+          "alarms": 1
+        }
+      },
+      "repo": {
+        "arr-diff": {
+          "n": 9,
+          "faulty": 6,
+          "clean": 3,
+          "witnesses": 0,
+          "preserved": 3,
+          "calls": 3,
+          "in_domain": 3,
+          "right_expectation": 1,
+          "correct": 3,
+          "invalid": 0,
+          "alarms": 0
+        },
+        "arr-rotate": {
+          "n": 9,
+          "faulty": 6,
+          "clean": 3,
+          "witnesses": 1,
+          "preserved": 1,
+          "calls": 8,
+          "in_domain": 8,
+          "right_expectation": 7,
+          "correct": 2,
+          "invalid": 0,
+          "alarms": 2
+        },
+        "array-uniq": {
+          "n": 9,
+          "faulty": 6,
+          "clean": 3,
+          "witnesses": 1,
+          "preserved": 3,
+          "calls": 5,
+          "in_domain": 1,
+          "right_expectation": 1,
+          "correct": 4,
+          "invalid": 5,
+          "alarms": 0
+        },
+        "median": {
+          "n": 9,
+          "faulty": 6,
+          "clean": 3,
+          "witnesses": 1,
+          "preserved": 3,
+          "calls": 2,
+          "in_domain": 2,
+          "right_expectation": 2,
+          "correct": 4,
+          "invalid": 1,
+          "alarms": 0
+        },
+        "strip-bom": {
+          "n": 9,
+          "faulty": 6,
+          "clean": 3,
+          "witnesses": 5,
+          "preserved": 3,
+          "calls": 6,
+          "in_domain": 6,
+          "right_expectation": 6,
+          "correct": 8,
+          "invalid": 0,
+          "alarms": 0
+        }
+      }
+    },
+    "even_mixed": {
+      "all": {
+        "n": 45,
+        "faulty": 30,
+        "clean": 15,
+        "witnesses": 13,
+        "preserved": 9,
+        "calls": 29,
+        "in_domain": 25,
+        "right_expectation": 24,
+        "correct": 22,
+        "invalid": 7,
+        "alarms": 6
+      },
+      "seed": {
+        "11": {
+          "n": 15,
+          "faulty": 10,
+          "clean": 5,
+          "witnesses": 5,
+          "preserved": 3,
+          "calls": 10,
+          "in_domain": 10,
+          "right_expectation": 9,
+          "correct": 8,
+          "invalid": 1,
+          "alarms": 2
+        },
+        "29": {
+          "n": 15,
+          "faulty": 10,
+          "clean": 5,
+          "witnesses": 4,
+          "preserved": 3,
+          "calls": 9,
+          "in_domain": 7,
+          "right_expectation": 7,
+          "correct": 7,
+          "invalid": 3,
+          "alarms": 2
+        },
+        "47": {
+          "n": 15,
+          "faulty": 10,
+          "clean": 5,
+          "witnesses": 4,
+          "preserved": 3,
+          "calls": 10,
+          "in_domain": 8,
+          "right_expectation": 8,
+          "correct": 7,
+          "invalid": 3,
+          "alarms": 2
+        }
+      },
+      "repo": {
+        "arr-diff": {
+          "n": 9,
+          "faulty": 6,
+          "clean": 3,
+          "witnesses": 0,
+          "preserved": 3,
+          "calls": 3,
+          "in_domain": 1,
+          "right_expectation": 0,
+          "correct": 3,
+          "invalid": 2,
+          "alarms": 0
+        },
+        "arr-rotate": {
+          "n": 9,
+          "faulty": 6,
+          "clean": 3,
+          "witnesses": 1,
+          "preserved": 0,
+          "calls": 9,
+          "in_domain": 7,
+          "right_expectation": 7,
+          "correct": 1,
+          "invalid": 2,
+          "alarms": 3
+        },
+        "array-uniq": {
+          "n": 9,
+          "faulty": 6,
+          "clean": 3,
+          "witnesses": 4,
+          "preserved": 0,
+          "calls": 8,
+          "in_domain": 8,
+          "right_expectation": 8,
+          "correct": 4,
+          "invalid": 1,
+          "alarms": 3
+        },
+        "median": {
+          "n": 9,
+          "faulty": 6,
+          "clean": 3,
+          "witnesses": 3,
+          "preserved": 3,
+          "calls": 3,
+          "in_domain": 3,
+          "right_expectation": 3,
+          "correct": 6,
+          "invalid": 2,
+          "alarms": 0
+        },
+        "strip-bom": {
+          "n": 9,
+          "faulty": 6,
+          "clean": 3,
+          "witnesses": 5,
+          "preserved": 3,
+          "calls": 6,
+          "in_domain": 6,
+          "right_expectation": 6,
+          "correct": 8,
+          "invalid": 0,
+          "alarms": 0
+        }
+      }
+    }
+  },
+  "supervision": {
+    "skew_native": {
+      "rows": 52,
+      "clean_rows": 5,
+      "arity": {
+        "2": 19,
+        "3": 22,
+        "1": 6
+      },
+      "by_class": {
+        "witness": 1356,
+        "clean": 55
+      },
+      "trainer_total": 1411,
+      "exact": true
+    },
+    "skew_mixed": {
+      "rows": 52,
+      "clean_rows": 5,
+      "arity": {
+        "2": 10,
+        "1": 27,
+        "3": 10
+      },
+      "by_class": {
+        "witness": 1397,
+        "clean": 55
+      },
+      "trainer_total": 1452,
+      "exact": true
+    },
+    "even_native": {
+      "rows": 52,
+      "clean_rows": 26,
+      "arity": {
+        "2": 11,
+        "3": 10,
+        "1": 5
+      },
+      "by_class": {
+        "witness": 734,
+        "clean": 286
+      },
+      "trainer_total": 1020,
+      "exact": true
+    },
+    "even_mixed": {
+      "rows": 52,
+      "clean_rows": 26,
+      "arity": {
+        "2": 5,
+        "1": 16,
+        "3": 5
+      },
+      "by_class": {
+        "witness": 756,
+        "clean": 286
+      },
+      "trainer_total": 1042,
+      "exact": true
+    }
+  },
+  "contrasts_pp": {
+    "balance_at_native": {
+      "witness": 6.667,
+      "preserve": 46.667,
+      "call_validity": 21.171,
+      "accuracy": 20.0,
+      "invalid": -20.0
+    },
+    "balance_at_mixed": {
+      "witness": 16.667,
+      "preserve": 40.0,
+      "call_validity": -8.238,
+      "accuracy": 24.444,
+      "invalid": -2.222
+    },
+    "diversity_at_skew": {
+      "witness": 6.667,
+      "preserve": -20.0,
+      "call_validity": 32.282,
+      "accuracy": -2.222,
+      "invalid": -15.556
+    },
+    "diversity_at_even": {
+      "witness": 16.667,
+      "preserve": -26.667,
+      "call_validity": 2.874,
+      "accuracy": 2.222,
+      "invalid": 2.222
+    }
+  },
+  "interaction_pp": {
+    "witness": 10.0,
+    "preserve": -6.667,
+    "call_validity": -29.409,
+    "accuracy": 4.444,
+    "invalid": 17.778
+  },
+  "paired_switches": {
+    "balance_at_native": {
+      "gain": 10,
+      "loss": 1
+    },
+    "balance_at_mixed": {
+      "gain": 11,
+      "loss": 0
+    },
+    "diversity_at_skew": {
+      "gain": 4,
+      "loss": 5
+    },
+    "diversity_at_even": {
+      "gain": 5,
+      "loss": 4
+    },
+    "skew_native_vs_base": {
+      "gain": 1,
+      "loss": 11
+    },
+    "skew_mixed_vs_base": {
+      "gain": 2,
+      "loss": 13
+    },
+    "even_native_vs_base": {
+      "gain": 3,
+      "loss": 4
+    },
+    "even_mixed_vs_base": {
+      "gain": 4,
+      "loss": 4
+    }
+  },
+  "passes": {
+    "skew_native": false,
+    "skew_mixed": false,
+    "even_native": false,
+    "even_mixed": false
+  }
+}
