@@ -1,0 +1,39 @@
+{
+  "ancestor": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+  "layer": 27,
+  "source_expert": 0,
+  "new_expert": 256,
+  "top_k": 8,
+  "parameters": 3147776,
+  "bytes": 6295936,
+  "sha256": "8af3f87e93be4e698493f21b718c703fccd3f1ea1b966e39fd525ea06210004d",
+  "tensors": {
+    "experts.gate_up_proj": {
+      "ancestor_tensor": "model.language_model.layers.27.mlp.experts.gate_up_proj",
+      "source_sha256": "bd210347a5e398aa08ee73b9b66cf888fce0119acbdb6ec876d23a125a2c1c86",
+      "shape": [
+        1,
+        1024,
+        2048
+      ]
+    },
+    "experts.down_proj": {
+      "ancestor_tensor": "model.language_model.layers.27.mlp.experts.down_proj",
+      "source_sha256": "49b1f883f25c37323d33535e303c477ba04de9523e693171541546d7d4bd88cd",
+      "shape": [
+        1,
+        2048,
+        512
+      ]
+    },
+    "gate.weight": {
+      "ancestor_tensor": "model.language_model.layers.27.mlp.gate.weight",
+      "source_sha256": "4e79a42233aab6e50406b2ab88e332d97de971df62fd99e1f3c2d552381407fe",
+      "shape": [
+        1,
+        2048
+      ]
+    }
+  },
+  "scope": "single-block incremental artifact; requires ancestor and heterogeneous expert-count loader"
+}

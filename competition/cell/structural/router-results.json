@@ -1,0 +1,96 @@
+{
+  "revision": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+  "input": "seeded iid normal; stable ties favor original rows",
+  "rows": [
+    {
+      "layer": 3,
+      "seed": 19046,
+      "contexts": 1024,
+      "experts": 257,
+      "omitted_any": 1,
+      "mean_parents_lost": 0.0009765625,
+      "top_k": 8,
+      "tensor_sha256": "9ef58013e2b90bbed4c6e0df2ca94dc3f6d1cda504c348151dec28ffb03f4ef0"
+    },
+    {
+      "layer": 3,
+      "seed": 19046,
+      "contexts": 1024,
+      "experts": 272,
+      "omitted_any": 367,
+      "mean_parents_lost": 0.3935546875,
+      "top_k": 8,
+      "tensor_sha256": "9ef58013e2b90bbed4c6e0df2ca94dc3f6d1cda504c348151dec28ffb03f4ef0"
+    },
+    {
+      "layer": 3,
+      "seed": 19046,
+      "contexts": 1024,
+      "experts": 384,
+      "omitted_any": 1017,
+      "mean_parents_lost": 2.3935546875,
+      "top_k": 8,
+      "tensor_sha256": "9ef58013e2b90bbed4c6e0df2ca94dc3f6d1cda504c348151dec28ffb03f4ef0"
+    },
+    {
+      "layer": 27,
+      "seed": 19070,
+      "contexts": 1024,
+      "experts": 257,
+      "omitted_any": 15,
+      "mean_parents_lost": 0.0146484375,
+      "top_k": 8,
+      "tensor_sha256": "a2f7b375d3c94d47fff91a73f3bc9d542fc582655c1019d250beeb933614706e"
+    },
+    {
+      "layer": 27,
+      "seed": 19070,
+      "contexts": 1024,
+      "experts": 272,
+      "omitted_any": 338,
+      "mean_parents_lost": 0.3681640625,
+      "top_k": 8,
+      "tensor_sha256": "a2f7b375d3c94d47fff91a73f3bc9d542fc582655c1019d250beeb933614706e"
+    },
+    {
+      "layer": 27,
+      "seed": 19070,
+      "contexts": 1024,
+      "experts": 384,
+      "omitted_any": 1018,
+      "mean_parents_lost": 2.39453125,
+      "top_k": 8,
+      "tensor_sha256": "a2f7b375d3c94d47fff91a73f3bc9d542fc582655c1019d250beeb933614706e"
+    },
+    {
+      "layer": 35,
+      "seed": 19078,
+      "contexts": 1024,
+      "experts": 257,
+      "omitted_any": 11,
+      "mean_parents_lost": 0.0107421875,
+      "top_k": 8,
+      "tensor_sha256": "6c7b891ea96230e3e08a2a313ce771548eab4dc96212aab5c75b3847eb872c47"
+    },
+    {
+      "layer": 35,
+      "seed": 19078,
+      "contexts": 1024,
+      "experts": 272,
+      "omitted_any": 315,
+      "mean_parents_lost": 0.3447265625,
+      "top_k": 8,
+      "tensor_sha256": "6c7b891ea96230e3e08a2a313ce771548eab4dc96212aab5c75b3847eb872c47"
+    },
+    {
+      "layer": 35,
+      "seed": 19078,
+      "contexts": 1024,
+      "experts": 384,
+      "omitted_any": 994,
+      "mean_parents_lost": 2.0927734375,
+      "top_k": 8,
+      "tensor_sha256": "6c7b891ea96230e3e08a2a313ce771548eab4dc96212aab5c75b3847eb872c47"
+    }
+  ]
+}

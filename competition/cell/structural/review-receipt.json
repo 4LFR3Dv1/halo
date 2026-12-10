@@ -1,0 +1,43 @@
+{
+  "job": "6b1b26ed1d2c2e31c0b2e769",
+  "input": "21dacfc7606d429d6d8f470edf1c2254cc9a1df9",
+  "result_revision": "18932678c4b63f5ceafa5435b4845ce103943c71",
+  "seconds": 146.449,
+  "scores": {
+    "ancestor": {
+      "approve_valid": 4,
+      "reject_faulty": 6,
+      "choice": 10,
+      "unrestricted": 1,
+      "n": 16
+    },
+    "structural_correct": {
+      "approve_valid": 4,
+      "reject_faulty": 6,
+      "choice": 10,
+      "unrestricted": 1,
+      "n": 16
+    },
+    "structural_zero": {
+      "approve_valid": 4,
+      "reject_faulty": 6,
+      "choice": 10,
+      "unrestricted": 0,
+      "n": 16
+    },
+    "structural_shuffle": {
+      "approve_valid": 4,
+      "reject_faulty": 6,
+      "choice": 10,
+      "unrestricted": 1,
+      "n": 16
+    },
+    "lora_correct": {
+      "approve_valid": 4,
+      "reject_faulty": 6,
+      "choice": 10,
+      "unrestricted": 1,
+      "n": 16
+    }
+  }
+}

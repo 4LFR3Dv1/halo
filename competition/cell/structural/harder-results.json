@@ -1,0 +1,324 @@
+{
+  "issues": [
+    "Add named export tickPage(start, stop, count, {offset=0, limit=20}={}). Return {values, total}, where total counts the entire tick grid and values are exactly the sliced ticks in the requested direction. Coerce domain and count as ticks does; reject any offset or limit that is not a nonnegative safe integer with RangeError, even when the grid is empty. Limit=0 still computes total. Handle degenerate and reversed ranges and fractional ticks exactly. Only materialize the requested page; large grids may exceed JS array length. Preserve all original exports.",
+    "Add named export quickselectMany(arr, ranks, left=0, right=arr.length-1, compare=defaultCompare). Accept a one-shot iterable of absolute ranks. Partition arr in-place only within [left,right] so every requested rank contains the order statistic; return ordinary array of those values in original request order including duplicates. Validate all ranks before the first mutation/comparison: reject nonintegers and ranks outside the inclusive subrange with RangeError. If ranks is empty, return [] without reading any item or calling compare. Preserve typed arrays, object identity, descending comparators, and existing default export. Avoid full sorting and avoid repeating partition calls for duplicate ranks."
+  ],
+  "commits": [
+    {
+      "repo": "d3/d3-array",
+      "sha": "24c015e4d894ee44af6cf6a2cc9e300b1885b0d9",
+      "file": "src/ticks.js"
+    },
+    {
+      "repo": "mourner/quickselect",
+      "sha": "0711310d28fe5f8a5ca75c721626d8e49feb9ccb",
+      "file": "index.js"
+    }
+  ],
+  "protocol": {
+    "route": "https://router.huggingface.co/v1/chat/completions",
+    "model": "Qwen/Qwen4-35B-A3B:primeintellect",
+    "reasoning_effort": "xhigh",
+    "temperature": 0.7,
+    "max_tokens": 12288,
+    "replicates": 4,
+    "unit": "single-file open implementation; one response; no tools",
+    "files": {
+      "sources.json": "a09090f542b9c4a071c777b0aaa1e6fba96ec238d14e9e961aad38c5b7a9553d",
+      "contracts.json": "23c884d6b08886f1b75941e8184eb109968f8def8e9b45b275d80821323257af",
+      "grade.cjs": "158c63889f9042725712c2fa02b26b23625f33a4d13e85c687356fce8cc5a939",
+      "sample.py": "7d228121eb0d9a38ae6160eaa5fc9c6207e1e6da6615b0174dd5adca0a9c3968",
+      "package-lock.json": "e777a6891c72a7b58309e79e2f276d7a099717669c340f4a6e6ff345315ceff9"
+    }
+  },
+  "grades": [
+    {
+      "file": "0-1.json",
+      "repo": "d3/d3-array",
+      "tests": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "pass": true,
+      "cost": 0.00350616,
+      "finish": "stop",
+      "sha256": "17373899b8e2e6799548659dc00b6dd3299b6f5edffd560b271877c2ff8ab144"
+    },
+    {
+      "file": "0-2.json",
+      "repo": "d3/d3-array",
+      "tests": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "pass": false,
+      "cost": 0.00896496,
+      "finish": "length",
+      "sha256": "da0ea40f2fed82e08ac196c48fa54bc341777bb52937977b786fec48f529c022"
+    },
+    {
+      "file": "0-3.json",
+      "repo": "d3/d3-array",
+      "tests": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "pass": true,
+      "cost": 0.00748824,
+      "finish": "stop",
+      "sha256": "48b207048dd24cfeebfc409a8878e438118c928b9782b4e6d40509ce2a6fd4f1"
+    },
+    {
+      "file": "0-4.json",
+      "repo": "d3/d3-array",
+      "tests": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "pass": true,
+      "cost": 0.00361092,
+      "finish": "stop",
+      "sha256": "9a4fe75c873afd0e4cda8e7836925d3e0d13d06ce0b83f1fc06d39d6ec36c2b1"
+    },
+    {
+      "file": "1-1.json",
+      "repo": "mourner/quickselect",
+      "tests": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "pass": true,
+      "cost": 0.00764256,
+      "finish": "stop",
+      "sha256": "b35a3b17a479f48ffe35ee907841bfc0e5c7da38f1d78114853eba940cebc35d"
+    },
+    {
+      "file": "1-2.json",
+      "repo": "mourner/quickselect",
+      "tests": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "pass": true,
+      "cost": 0.00247452,
+      "finish": "stop",
+      "sha256": "f58798fd31a0e01107bf3db59dc5d6e6f4d04e468423a01369adda4ba6042303"
+    },
+    {
+      "file": "1-3.json",
+      "repo": "mourner/quickselect",
+      "tests": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "pass": false,
+      "cost": 0.00448008,
+      "finish": "length",
+      "sha256": "66dadee5de3f04beac5bf2f166e4bcf2c6655b27916d6ed641c8394e2b68520c"
+    },
+    {
+      "file": "1-4.json",
+      "repo": "mourner/quickselect",
+      "tests": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "pass": true,
+      "cost": 0.00403296,
+      "finish": "stop",
+      "sha256": "9302c9b2f2f6a183f8ccdaad6c9d94dde3e3c56bf877068e3f3048824b41c78e"
+    }
+  ],
+  "total_usd": "0.04220040",
+  "exploratory_followup": {
+    "checks": [
+      [
+        [
+          "fractional",
+          "for(const step of [.001,.1,.5,Math.PI])for(const sign of [1,-1])for(const count of [.3,.7,1,2,7,31]){const a=-9.06*step*sign,b=6.58*step*sign,expected=m.default(a,b,count);for(const [offset,limit] of [[0,0],[0,2],[2,3],[3,2],[64,3]]){const p=m.tickPage(a,b,count,{offset,limit});if(p.total!==expected.length||JSON.stringify(p.values)!==JSON.stringify(expected.slice(offset,offset+limit)))return false}}return true",
+          true
+        ],
+        [
+          "immutable-opts",
+          "const opts=Object.freeze({offset:1,limit:2}),p=m.tickPage(0,3,3,opts);return [p.values,p.total]",
+          [
+            [
+              1,
+              2
+            ],
+            4
+          ]
+        ],
+        [
+          "reversed-large",
+          "const p=m.tickPage(8e9,0,8e9,{offset:7999999998,limit:200});return [p.values,p.total]",
+          [
+            [
+              2,
+              1,
+              0
+            ],
+            8000000001
+          ]
+        ],
+        [
+          "degenerate-invalid",
+          "return [-1.2,-1,2**53,NaN,Infinity].every(x=>{try{m.tickPage(0,0,4,{limit:x});return false}catch(e){return e instanceof RangeError}})",
+          true
+        ]
+      ],
+      [
+        [
+          "duplicates",
+          "const base=Array.from({length:257},(_,i)=>(i*137)%257);function run(ks){const a=[...base];let n=0;const r=m.quickselectMany(a,ks,0,a.length-1,(x,y)=>{n++;return x-y});return [r,n]}const [single,n]=run([121]),[multi,k]=run(Array(100).fill(121));return multi.length===100&&multi.every(x=>x===single[0])&&k<=2*n+24",
+          true
+        ],
+        [
+          "generator-failure",
+          "const a=[4,2,1,3],err=new Error();let n=0;function* ranks(){yield 2;throw err}try{m.quickselectMany(a,ranks(),0,3,(x,y)=>{n++;return x-y});return false}catch(e){return e===err&&!n&&a.join()==='4,2,1,3'}",
+          true
+        ],
+        [
+          "ties-and-bounds",
+          "for(const len of [3,13,53,703]){const source=Array.from({length:len},(_,i)=>((13*i)%11)-5),a=Int16Array.from(source);const left=1,right=len-2;const keys=[right,left,(right+left)>>1,right];const exp=source.slice(left,right+1).sort((x,y)=>y-x);const r=m.quickselectMany(a,keys,left,right,(x,y)=>y-x);if(a[0]!==source[0]||a[len-1]!==source[len-1]||!keys.every((k,i)=>r[i]===exp[k-left]&&a[k]===r[i]))return false}return true",
+          true
+        ],
+        [
+          "out-of-range",
+          "const a=[0,3,1,2];return [0,4,NaN].every(k=>{let n=0;try{m.quickselectMany(a,[2,k],1,3,(x,y)=>{n++;return x-y});return false}catch(e){return e instanceof RangeError&&!n&&a.join()==='0,3,1,2'}})",
+          true
+        ]
+      ]
+    ],
+    "grades": [
+      {
+        "file": "0-1.json",
+        "pass": true,
+        "tests": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "file": "0-2.json",
+        "pass": false,
+        "tests": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "file": "0-3.json",
+        "pass": true,
+        "tests": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "file": "0-4.json",
+        "pass": true,
+        "tests": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "file": "1-1.json",
+        "pass": true,
+        "tests": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "file": "1-2.json",
+        "pass": true,
+        "tests": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "file": "1-3.json",
+        "pass": false,
+        "tests": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "file": "1-4.json",
+        "pass": true,
+        "tests": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    ]
+  }
+}

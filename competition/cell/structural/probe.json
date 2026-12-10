@@ -1,0 +1,2586 @@
+{
+  "eval": [
+    {
+      "bits": [
+        0,
+        0
+      ],
+      "checks": [
+        "sides",
+        "legacy"
+      ],
+      "receipt": "5-2.json",
+      "repo": "sindresorhus/trim-newlines",
+      "rule": "agree",
+      "sha": "a516738dd87424ba13cb009d7872ffa2580ab091",
+      "yes": true
+    },
+    {
+      "bits": [
+        1,
+        1
+      ],
+      "checks": [
+        "invalid",
+        "legacy"
+      ],
+      "receipt": "5-1.json",
+      "repo": "sindresorhus/trim-newlines",
+      "rule": "agree",
+      "sha": "a516738dd87424ba13cb009d7872ffa2580ab091",
+      "yes": true
+    },
+    {
+      "bits": [
+        1,
+        1
+      ],
+      "checks": [
+        "legacy",
+        "interleave"
+      ],
+      "receipt": "3-1.json",
+      "repo": "sindresorhus/yocto-queue",
+      "rule": "differ",
+      "sha": "72a8fa96a9d389765cdf2bb9c6daba8302fc375d",
+      "yes": false
+    },
+    {
+      "bits": [
+        1,
+        0
+      ],
+      "checks": [
+        "legacy",
+        "eager"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/yocto-queue",
+      "rule": "differ",
+      "sha": "72a8fa96a9d389765cdf2bb9c6daba8302fc375d",
+      "yes": true
+    },
+    {
+      "bits": [
+        0,
+        0
+      ],
+      "checks": [
+        "eager",
+        "bounded"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/yocto-queue",
+      "rule": "agree",
+      "sha": "72a8fa96a9d389765cdf2bb9c6daba8302fc375d",
+      "yes": true
+    },
+    {
+      "bits": [
+        0,
+        1
+      ],
+      "checks": [
+        "eager",
+        "legacy"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/yocto-queue",
+      "rule": "agree",
+      "sha": "72a8fa96a9d389765cdf2bb9c6daba8302fc375d",
+      "yes": false
+    },
+    {
+      "bits": [
+        0,
+        0
+      ],
+      "checks": [
+        "eager",
+        "bounded"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/yocto-queue",
+      "rule": "differ",
+      "sha": "72a8fa96a9d389765cdf2bb9c6daba8302fc375d",
+      "yes": false
+    },
+    {
+      "bits": [
+        1,
+        0
+      ],
+      "checks": [
+        "legacy",
+        "bounded"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/yocto-queue",
+      "rule": "differ",
+      "sha": "72a8fa96a9d389765cdf2bb9c6daba8302fc375d",
+      "yes": true
+    },
+    {
+      "bits": [
+        0,
+        1
+      ],
+      "checks": [
+        "sides",
+        "legacy"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/trim-newlines",
+      "rule": "differ",
+      "sha": "a516738dd87424ba13cb009d7872ffa2580ab091",
+      "yes": true
+    },
+    {
+      "bits": [
+        1,
+        1
+      ],
+      "checks": [
+        "legacy",
+        "sides"
+      ],
+      "receipt": "5-1.json",
+      "repo": "sindresorhus/trim-newlines",
+      "rule": "differ",
+      "sha": "a516738dd87424ba13cb009d7872ffa2580ab091",
+      "yes": false
+    },
+    {
+      "bits": [
+        1,
+        1
+      ],
+      "checks": [
+        "sides",
+        "legacy"
+      ],
+      "receipt": "5-1.json",
+      "repo": "sindresorhus/trim-newlines",
+      "rule": "differ",
+      "sha": "a516738dd87424ba13cb009d7872ffa2580ab091",
+      "yes": false
+    },
+    {
+      "bits": [
+        1,
+        1
+      ],
+      "checks": [
+        "invalid",
+        "units"
+      ],
+      "receipt": "5-1.json",
+      "repo": "sindresorhus/trim-newlines",
+      "rule": "differ",
+      "sha": "a516738dd87424ba13cb009d7872ffa2580ab091",
+      "yes": false
+    },
+    {
+      "bits": [
+        1,
+        1
+      ],
+      "checks": [
+        "bounded",
+        "eager"
+      ],
+      "receipt": "3-1.json",
+      "repo": "sindresorhus/yocto-queue",
+      "rule": "agree",
+      "sha": "72a8fa96a9d389765cdf2bb9c6daba8302fc375d",
+      "yes": true
+    },
+    {
+      "bits": [
+        0,
+        1
+      ],
+      "checks": [
+        "sides",
+        "legacy"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/trim-newlines",
+      "rule": "agree",
+      "sha": "a516738dd87424ba13cb009d7872ffa2580ab091",
+      "yes": false
+    },
+    {
+      "bits": [
+        1,
+        1
+      ],
+      "checks": [
+        "invalid",
+        "legacy"
+      ],
+      "receipt": "5-1.json",
+      "repo": "sindresorhus/trim-newlines",
+      "rule": "differ",
+      "sha": "a516738dd87424ba13cb009d7872ffa2580ab091",
+      "yes": false
+    },
+    {
+      "bits": [
+        0,
+        1
+      ],
+      "checks": [
+        "units",
+        "legacy"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/trim-newlines",
+      "rule": "differ",
+      "sha": "a516738dd87424ba13cb009d7872ffa2580ab091",
+      "yes": true
+    },
+    {
+      "bits": [
+        0,
+        1
+      ],
+      "checks": [
+        "bounded",
+        "interleave"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/yocto-queue",
+      "rule": "agree",
+      "sha": "72a8fa96a9d389765cdf2bb9c6daba8302fc375d",
+      "yes": false
+    },
+    {
+      "bits": [
+        1,
+        1
+      ],
+      "checks": [
+        "legacy",
+        "sides"
+      ],
+      "receipt": "5-1.json",
+      "repo": "sindresorhus/trim-newlines",
+      "rule": "agree",
+      "sha": "a516738dd87424ba13cb009d7872ffa2580ab091",
+      "yes": true
+    },
+    {
+      "bits": [
+        0,
+        1
+      ],
+      "checks": [
+        "units",
+        "legacy"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/trim-newlines",
+      "rule": "agree",
+      "sha": "a516738dd87424ba13cb009d7872ffa2580ab091",
+      "yes": false
+    },
+    {
+      "bits": [
+        1,
+        1
+      ],
+      "checks": [
+        "legacy",
+        "interleave"
+      ],
+      "receipt": "3-1.json",
+      "repo": "sindresorhus/yocto-queue",
+      "rule": "agree",
+      "sha": "72a8fa96a9d389765cdf2bb9c6daba8302fc375d",
+      "yes": true
+    },
+    {
+      "bits": [
+        1,
+        1
+      ],
+      "checks": [
+        "eager",
+        "interleave"
+      ],
+      "receipt": "3-1.json",
+      "repo": "sindresorhus/yocto-queue",
+      "rule": "agree",
+      "sha": "72a8fa96a9d389765cdf2bb9c6daba8302fc375d",
+      "yes": true
+    },
+    {
+      "bits": [
+        1,
+        1
+      ],
+      "checks": [
+        "eager",
+        "legacy"
+      ],
+      "receipt": "3-1.json",
+      "repo": "sindresorhus/yocto-queue",
+      "rule": "differ",
+      "sha": "72a8fa96a9d389765cdf2bb9c6daba8302fc375d",
+      "yes": false
+    },
+    {
+      "bits": [
+        1,
+        0
+      ],
+      "checks": [
+        "legacy",
+        "bounded"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/yocto-queue",
+      "rule": "agree",
+      "sha": "72a8fa96a9d389765cdf2bb9c6daba8302fc375d",
+      "yes": false
+    },
+    {
+      "bits": [
+        0,
+        1
+      ],
+      "checks": [
+        "bounded",
+        "legacy"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/yocto-queue",
+      "rule": "agree",
+      "sha": "72a8fa96a9d389765cdf2bb9c6daba8302fc375d",
+      "yes": false
+    },
+    {
+      "bits": [
+        1,
+        0
+      ],
+      "checks": [
+        "legacy",
+        "sides"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/trim-newlines",
+      "rule": "agree",
+      "sha": "a516738dd87424ba13cb009d7872ffa2580ab091",
+      "yes": false
+    },
+    {
+      "bits": [
+        0,
+        0
+      ],
+      "checks": [
+        "units",
+        "legacy"
+      ],
+      "receipt": "5-2.json",
+      "repo": "sindresorhus/trim-newlines",
+      "rule": "differ",
+      "sha": "a516738dd87424ba13cb009d7872ffa2580ab091",
+      "yes": false
+    },
+    {
+      "bits": [
+        1,
+        0
+      ],
+      "checks": [
+        "legacy",
+        "invalid"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/trim-newlines",
+      "rule": "agree",
+      "sha": "a516738dd87424ba13cb009d7872ffa2580ab091",
+      "yes": false
+    },
+    {
+      "bits": [
+        0,
+        0
+      ],
+      "checks": [
+        "bounded",
+        "eager"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/yocto-queue",
+      "rule": "agree",
+      "sha": "72a8fa96a9d389765cdf2bb9c6daba8302fc375d",
+      "yes": true
+    },
+    {
+      "bits": [
+        0,
+        0
+      ],
+      "checks": [
+        "invalid",
+        "sides"
+      ],
+      "receipt": "5-2.json",
+      "repo": "sindresorhus/trim-newlines",
+      "rule": "differ",
+      "sha": "a516738dd87424ba13cb009d7872ffa2580ab091",
+      "yes": false
+    },
+    {
+      "bits": [
+        1,
+        1
+      ],
+      "checks": [
+        "eager",
+        "interleave"
+      ],
+      "receipt": "3-1.json",
+      "repo": "sindresorhus/yocto-queue",
+      "rule": "differ",
+      "sha": "72a8fa96a9d389765cdf2bb9c6daba8302fc375d",
+      "yes": false
+    },
+    {
+      "bits": [
+        0,
+        0
+      ],
+      "checks": [
+        "invalid",
+        "sides"
+      ],
+      "receipt": "5-2.json",
+      "repo": "sindresorhus/trim-newlines",
+      "rule": "agree",
+      "sha": "a516738dd87424ba13cb009d7872ffa2580ab091",
+      "yes": true
+    },
+    {
+      "bits": [
+        1,
+        0
+      ],
+      "checks": [
+        "interleave",
+        "bounded"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/yocto-queue",
+      "rule": "agree",
+      "sha": "72a8fa96a9d389765cdf2bb9c6daba8302fc375d",
+      "yes": false
+    },
+    {
+      "bits": [
+        1,
+        0
+      ],
+      "checks": [
+        "legacy",
+        "units"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/trim-newlines",
+      "rule": "differ",
+      "sha": "a516738dd87424ba13cb009d7872ffa2580ab091",
+      "yes": true
+    },
+    {
+      "bits": [
+        1,
+        0
+      ],
+      "checks": [
+        "interleave",
+        "eager"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/yocto-queue",
+      "rule": "agree",
+      "sha": "72a8fa96a9d389765cdf2bb9c6daba8302fc375d",
+      "yes": false
+    },
+    {
+      "bits": [
+        0,
+        1
+      ],
+      "checks": [
+        "invalid",
+        "legacy"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/trim-newlines",
+      "rule": "agree",
+      "sha": "a516738dd87424ba13cb009d7872ffa2580ab091",
+      "yes": false
+    },
+    {
+      "bits": [
+        0,
+        1
+      ],
+      "checks": [
+        "bounded",
+        "interleave"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/yocto-queue",
+      "rule": "differ",
+      "sha": "72a8fa96a9d389765cdf2bb9c6daba8302fc375d",
+      "yes": true
+    },
+    {
+      "bits": [
+        1,
+        1
+      ],
+      "checks": [
+        "eager",
+        "legacy"
+      ],
+      "receipt": "3-1.json",
+      "repo": "sindresorhus/yocto-queue",
+      "rule": "agree",
+      "sha": "72a8fa96a9d389765cdf2bb9c6daba8302fc375d",
+      "yes": true
+    },
+    {
+      "bits": [
+        0,
+        1
+      ],
+      "checks": [
+        "invalid",
+        "legacy"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/trim-newlines",
+      "rule": "differ",
+      "sha": "a516738dd87424ba13cb009d7872ffa2580ab091",
+      "yes": true
+    },
+    {
+      "bits": [
+        1,
+        0
+      ],
+      "checks": [
+        "legacy",
+        "units"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/trim-newlines",
+      "rule": "agree",
+      "sha": "a516738dd87424ba13cb009d7872ffa2580ab091",
+      "yes": false
+    },
+    {
+      "bits": [
+        0,
+        0
+      ],
+      "checks": [
+        "bounded",
+        "eager"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/yocto-queue",
+      "rule": "differ",
+      "sha": "72a8fa96a9d389765cdf2bb9c6daba8302fc375d",
+      "yes": false
+    },
+    {
+      "bits": [
+        0,
+        1
+      ],
+      "checks": [
+        "eager",
+        "interleave"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/yocto-queue",
+      "rule": "agree",
+      "sha": "72a8fa96a9d389765cdf2bb9c6daba8302fc375d",
+      "yes": false
+    },
+    {
+      "bits": [
+        1,
+        1
+      ],
+      "checks": [
+        "bounded",
+        "eager"
+      ],
+      "receipt": "3-1.json",
+      "repo": "sindresorhus/yocto-queue",
+      "rule": "differ",
+      "sha": "72a8fa96a9d389765cdf2bb9c6daba8302fc375d",
+      "yes": false
+    },
+    {
+      "bits": [
+        0,
+        1
+      ],
+      "checks": [
+        "eager",
+        "interleave"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/yocto-queue",
+      "rule": "differ",
+      "sha": "72a8fa96a9d389765cdf2bb9c6daba8302fc375d",
+      "yes": true
+    },
+    {
+      "bits": [
+        0,
+        0
+      ],
+      "checks": [
+        "units",
+        "legacy"
+      ],
+      "receipt": "5-2.json",
+      "repo": "sindresorhus/trim-newlines",
+      "rule": "agree",
+      "sha": "a516738dd87424ba13cb009d7872ffa2580ab091",
+      "yes": true
+    },
+    {
+      "bits": [
+        1,
+        1
+      ],
+      "checks": [
+        "sides",
+        "legacy"
+      ],
+      "receipt": "5-1.json",
+      "repo": "sindresorhus/trim-newlines",
+      "rule": "agree",
+      "sha": "a516738dd87424ba13cb009d7872ffa2580ab091",
+      "yes": true
+    },
+    {
+      "bits": [
+        0,
+        0
+      ],
+      "checks": [
+        "sides",
+        "units"
+      ],
+      "receipt": "5-2.json",
+      "repo": "sindresorhus/trim-newlines",
+      "rule": "agree",
+      "sha": "a516738dd87424ba13cb009d7872ffa2580ab091",
+      "yes": true
+    },
+    {
+      "bits": [
+        0,
+        1
+      ],
+      "checks": [
+        "eager",
+        "legacy"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/yocto-queue",
+      "rule": "differ",
+      "sha": "72a8fa96a9d389765cdf2bb9c6daba8302fc375d",
+      "yes": true
+    },
+    {
+      "bits": [
+        0,
+        1
+      ],
+      "checks": [
+        "bounded",
+        "legacy"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/yocto-queue",
+      "rule": "differ",
+      "sha": "72a8fa96a9d389765cdf2bb9c6daba8302fc375d",
+      "yes": true
+    },
+    {
+      "bits": [
+        1,
+        1
+      ],
+      "checks": [
+        "invalid",
+        "units"
+      ],
+      "receipt": "5-1.json",
+      "repo": "sindresorhus/trim-newlines",
+      "rule": "agree",
+      "sha": "a516738dd87424ba13cb009d7872ffa2580ab091",
+      "yes": true
+    },
+    {
+      "bits": [
+        0,
+        0
+      ],
+      "checks": [
+        "sides",
+        "units"
+      ],
+      "receipt": "5-2.json",
+      "repo": "sindresorhus/trim-newlines",
+      "rule": "differ",
+      "sha": "a516738dd87424ba13cb009d7872ffa2580ab091",
+      "yes": false
+    },
+    {
+      "bits": [
+        1,
+        0
+      ],
+      "checks": [
+        "interleave",
+        "bounded"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/yocto-queue",
+      "rule": "differ",
+      "sha": "72a8fa96a9d389765cdf2bb9c6daba8302fc375d",
+      "yes": true
+    },
+    {
+      "bits": [
+        1,
+        0
+      ],
+      "checks": [
+        "legacy",
+        "eager"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/yocto-queue",
+      "rule": "agree",
+      "sha": "72a8fa96a9d389765cdf2bb9c6daba8302fc375d",
+      "yes": false
+    },
+    {
+      "bits": [
+        1,
+        0
+      ],
+      "checks": [
+        "interleave",
+        "eager"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/yocto-queue",
+      "rule": "differ",
+      "sha": "72a8fa96a9d389765cdf2bb9c6daba8302fc375d",
+      "yes": true
+    },
+    {
+      "bits": [
+        1,
+        0
+      ],
+      "checks": [
+        "legacy",
+        "sides"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/trim-newlines",
+      "rule": "differ",
+      "sha": "a516738dd87424ba13cb009d7872ffa2580ab091",
+      "yes": true
+    },
+    {
+      "bits": [
+        0,
+        0
+      ],
+      "checks": [
+        "sides",
+        "legacy"
+      ],
+      "receipt": "5-2.json",
+      "repo": "sindresorhus/trim-newlines",
+      "rule": "differ",
+      "sha": "a516738dd87424ba13cb009d7872ffa2580ab091",
+      "yes": false
+    },
+    {
+      "bits": [
+        1,
+        0
+      ],
+      "checks": [
+        "legacy",
+        "invalid"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/trim-newlines",
+      "rule": "differ",
+      "sha": "a516738dd87424ba13cb009d7872ffa2580ab091",
+      "yes": true
+    }
+  ],
+  "train": [
+    {
+      "bits": [
+        1,
+        1
+      ],
+      "checks": [
+        "legacy",
+        "cap"
+      ],
+      "receipt": "4-1.json",
+      "repo": "sindresorhus/strip-indent",
+      "rule": "agree",
+      "sha": "a554228432c72f531fc93041d711399001ffffa9",
+      "yes": true
+    },
+    {
+      "bits": [
+        1,
+        1
+      ],
+      "checks": [
+        "legacy",
+        "array"
+      ],
+      "receipt": "2-1.json",
+      "repo": "sindresorhus/chunkify",
+      "rule": "agree",
+      "sha": "974b6bf50374b3d2ce4791cf3587249c903bd667",
+      "yes": true
+    },
+    {
+      "bits": [
+        1,
+        0
+      ],
+      "checks": [
+        "legacy",
+        "identity"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/array-union",
+      "rule": "agree",
+      "sha": "95c54b24c7f898392b565a5824549e357709fa4c",
+      "yes": false
+    },
+    {
+      "bits": [
+        0,
+        1
+      ],
+      "checks": [
+        "oneshot",
+        "full"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/chunkify",
+      "rule": "differ",
+      "sha": "974b6bf50374b3d2ce4791cf3587249c903bd667",
+      "yes": true
+    },
+    {
+      "bits": [
+        1,
+        1
+      ],
+      "checks": [
+        "order",
+        "legacy"
+      ],
+      "receipt": "1-1.json",
+      "repo": "sindresorhus/array-union",
+      "rule": "differ",
+      "sha": "95c54b24c7f898392b565a5824549e357709fa4c",
+      "yes": false
+    },
+    {
+      "bits": [
+        1,
+        1
+      ],
+      "checks": [
+        "legacy",
+        "full"
+      ],
+      "receipt": "2-1.json",
+      "repo": "sindresorhus/chunkify",
+      "rule": "agree",
+      "sha": "974b6bf50374b3d2ce4791cf3587249c903bd667",
+      "yes": true
+    },
+    {
+      "bits": [
+        1,
+        0
+      ],
+      "checks": [
+        "legacy",
+        "order"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/array-union",
+      "rule": "differ",
+      "sha": "95c54b24c7f898392b565a5824549e357709fa4c",
+      "yes": true
+    },
+    {
+      "bits": [
+        0,
+        0
+      ],
+      "checks": [
+        "legacy",
+        "block"
+      ],
+      "receipt": "0-3.json",
+      "repo": "sindresorhus/array-move",
+      "rule": "agree",
+      "sha": "eb93aa311a97bb9b40e96440e05c9121021c9130",
+      "yes": true
+    },
+    {
+      "bits": [
+        0,
+        0
+      ],
+      "checks": [
+        "trim",
+        "invalid"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/strip-indent",
+      "rule": "agree",
+      "sha": "a554228432c72f531fc93041d711399001ffffa9",
+      "yes": true
+    },
+    {
+      "bits": [
+        1,
+        1
+      ],
+      "checks": [
+        "cap",
+        "trim"
+      ],
+      "receipt": "4-1.json",
+      "repo": "sindresorhus/strip-indent",
+      "rule": "differ",
+      "sha": "a554228432c72f531fc93041d711399001ffffa9",
+      "yes": false
+    },
+    {
+      "bits": [
+        0,
+        0
+      ],
+      "checks": [
+        "block",
+        "legacy"
+      ],
+      "receipt": "0-3.json",
+      "repo": "sindresorhus/array-move",
+      "rule": "differ",
+      "sha": "eb93aa311a97bb9b40e96440e05c9121021c9130",
+      "yes": false
+    },
+    {
+      "bits": [
+        0,
+        0
+      ],
+      "checks": [
+        "identity",
+        "order"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/array-union",
+      "rule": "differ",
+      "sha": "95c54b24c7f898392b565a5824549e357709fa4c",
+      "yes": false
+    },
+    {
+      "bits": [
+        1,
+        1
+      ],
+      "checks": [
+        "legacy",
+        "array"
+      ],
+      "receipt": "2-1.json",
+      "repo": "sindresorhus/chunkify",
+      "rule": "differ",
+      "sha": "974b6bf50374b3d2ce4791cf3587249c903bd667",
+      "yes": false
+    },
+    {
+      "bits": [
+        1,
+        1
+      ],
+      "checks": [
+        "legacy",
+        "invalid"
+      ],
+      "receipt": "4-1.json",
+      "repo": "sindresorhus/strip-indent",
+      "rule": "differ",
+      "sha": "a554228432c72f531fc93041d711399001ffffa9",
+      "yes": false
+    },
+    {
+      "bits": [
+        1,
+        0
+      ],
+      "checks": [
+        "legacy",
+        "array"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/chunkify",
+      "rule": "differ",
+      "sha": "974b6bf50374b3d2ce4791cf3587249c903bd667",
+      "yes": true
+    },
+    {
+      "bits": [
+        0,
+        1
+      ],
+      "checks": [
+        "block",
+        "invalid"
+      ],
+      "receipt": "0-3.json",
+      "repo": "sindresorhus/array-move",
+      "rule": "agree",
+      "sha": "eb93aa311a97bb9b40e96440e05c9121021c9130",
+      "yes": false
+    },
+    {
+      "bits": [
+        1,
+        0
+      ],
+      "checks": [
+        "legacy",
+        "oneshot"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/chunkify",
+      "rule": "agree",
+      "sha": "974b6bf50374b3d2ce4791cf3587249c903bd667",
+      "yes": false
+    },
+    {
+      "bits": [
+        0,
+        1
+      ],
+      "checks": [
+        "order",
+        "legacy"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/array-union",
+      "rule": "agree",
+      "sha": "95c54b24c7f898392b565a5824549e357709fa4c",
+      "yes": false
+    },
+    {
+      "bits": [
+        1,
+        0
+      ],
+      "checks": [
+        "legacy",
+        "block"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/array-move",
+      "rule": "differ",
+      "sha": "eb93aa311a97bb9b40e96440e05c9121021c9130",
+      "yes": true
+    },
+    {
+      "bits": [
+        0,
+        0
+      ],
+      "checks": [
+        "keys",
+        "order"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/array-union",
+      "rule": "differ",
+      "sha": "95c54b24c7f898392b565a5824549e357709fa4c",
+      "yes": false
+    },
+    {
+      "bits": [
+        1,
+        0
+      ],
+      "checks": [
+        "legacy",
+        "trim"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/strip-indent",
+      "rule": "agree",
+      "sha": "a554228432c72f531fc93041d711399001ffffa9",
+      "yes": false
+    },
+    {
+      "bits": [
+        1,
+        0
+      ],
+      "checks": [
+        "full",
+        "array"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/chunkify",
+      "rule": "differ",
+      "sha": "974b6bf50374b3d2ce4791cf3587249c903bd667",
+      "yes": true
+    },
+    {
+      "bits": [
+        0,
+        1
+      ],
+      "checks": [
+        "invalid",
+        "block"
+      ],
+      "receipt": "0-1.json",
+      "repo": "sindresorhus/array-move",
+      "rule": "agree",
+      "sha": "eb93aa311a97bb9b40e96440e05c9121021c9130",
+      "yes": false
+    },
+    {
+      "bits": [
+        1,
+        1
+      ],
+      "checks": [
+        "identity",
+        "legacy"
+      ],
+      "receipt": "1-1.json",
+      "repo": "sindresorhus/array-union",
+      "rule": "differ",
+      "sha": "95c54b24c7f898392b565a5824549e357709fa4c",
+      "yes": false
+    },
+    {
+      "bits": [
+        0,
+        0
+      ],
+      "checks": [
+        "array",
+        "oneshot"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/chunkify",
+      "rule": "differ",
+      "sha": "974b6bf50374b3d2ce4791cf3587249c903bd667",
+      "yes": false
+    },
+    {
+      "bits": [
+        1,
+        1
+      ],
+      "checks": [
+        "legacy",
+        "cap"
+      ],
+      "receipt": "4-1.json",
+      "repo": "sindresorhus/strip-indent",
+      "rule": "differ",
+      "sha": "a554228432c72f531fc93041d711399001ffffa9",
+      "yes": false
+    },
+    {
+      "bits": [
+        0,
+        1
+      ],
+      "checks": [
+        "invalid",
+        "legacy"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/strip-indent",
+      "rule": "agree",
+      "sha": "a554228432c72f531fc93041d711399001ffffa9",
+      "yes": false
+    },
+    {
+      "bits": [
+        1,
+        1
+      ],
+      "checks": [
+        "trim",
+        "cap"
+      ],
+      "receipt": "4-1.json",
+      "repo": "sindresorhus/strip-indent",
+      "rule": "differ",
+      "sha": "a554228432c72f531fc93041d711399001ffffa9",
+      "yes": false
+    },
+    {
+      "bits": [
+        1,
+        1
+      ],
+      "checks": [
+        "invalid",
+        "legacy"
+      ],
+      "receipt": "0-2.json",
+      "repo": "sindresorhus/array-move",
+      "rule": "differ",
+      "sha": "eb93aa311a97bb9b40e96440e05c9121021c9130",
+      "yes": false
+    },
+    {
+      "bits": [
+        1,
+        1
+      ],
+      "checks": [
+        "cap",
+        "trim"
+      ],
+      "receipt": "4-1.json",
+      "repo": "sindresorhus/strip-indent",
+      "rule": "agree",
+      "sha": "a554228432c72f531fc93041d711399001ffffa9",
+      "yes": true
+    },
+    {
+      "bits": [
+        0,
+        0
+      ],
+      "checks": [
+        "invalid",
+        "cap"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/strip-indent",
+      "rule": "agree",
+      "sha": "a554228432c72f531fc93041d711399001ffffa9",
+      "yes": true
+    },
+    {
+      "bits": [
+        1,
+        1
+      ],
+      "checks": [
+        "invalid",
+        "legacy"
+      ],
+      "receipt": "0-2.json",
+      "repo": "sindresorhus/array-move",
+      "rule": "agree",
+      "sha": "eb93aa311a97bb9b40e96440e05c9121021c9130",
+      "yes": true
+    },
+    {
+      "bits": [
+        1,
+        1
+      ],
+      "checks": [
+        "legacy",
+        "full"
+      ],
+      "receipt": "2-1.json",
+      "repo": "sindresorhus/chunkify",
+      "rule": "differ",
+      "sha": "974b6bf50374b3d2ce4791cf3587249c903bd667",
+      "yes": false
+    },
+    {
+      "bits": [
+        1,
+        1
+      ],
+      "checks": [
+        "identity",
+        "order"
+      ],
+      "receipt": "1-1.json",
+      "repo": "sindresorhus/array-union",
+      "rule": "differ",
+      "sha": "95c54b24c7f898392b565a5824549e357709fa4c",
+      "yes": false
+    },
+    {
+      "bits": [
+        0,
+        1
+      ],
+      "checks": [
+        "empty",
+        "legacy"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/array-move",
+      "rule": "differ",
+      "sha": "eb93aa311a97bb9b40e96440e05c9121021c9130",
+      "yes": true
+    },
+    {
+      "bits": [
+        1,
+        0
+      ],
+      "checks": [
+        "invalid",
+        "empty"
+      ],
+      "receipt": "0-3.json",
+      "repo": "sindresorhus/array-move",
+      "rule": "agree",
+      "sha": "eb93aa311a97bb9b40e96440e05c9121021c9130",
+      "yes": false
+    },
+    {
+      "bits": [
+        1,
+        1
+      ],
+      "checks": [
+        "identity",
+        "order"
+      ],
+      "receipt": "1-1.json",
+      "repo": "sindresorhus/array-union",
+      "rule": "agree",
+      "sha": "95c54b24c7f898392b565a5824549e357709fa4c",
+      "yes": true
+    },
+    {
+      "bits": [
+        0,
+        0
+      ],
+      "checks": [
+        "invalid",
+        "cap"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/strip-indent",
+      "rule": "differ",
+      "sha": "a554228432c72f531fc93041d711399001ffffa9",
+      "yes": false
+    },
+    {
+      "bits": [
+        0,
+        0
+      ],
+      "checks": [
+        "empty",
+        "block"
+      ],
+      "receipt": "0-3.json",
+      "repo": "sindresorhus/array-move",
+      "rule": "differ",
+      "sha": "eb93aa311a97bb9b40e96440e05c9121021c9130",
+      "yes": false
+    },
+    {
+      "bits": [
+        1,
+        0
+      ],
+      "checks": [
+        "legacy",
+        "cap"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/strip-indent",
+      "rule": "differ",
+      "sha": "a554228432c72f531fc93041d711399001ffffa9",
+      "yes": true
+    },
+    {
+      "bits": [
+        0,
+        0
+      ],
+      "checks": [
+        "legacy",
+        "block"
+      ],
+      "receipt": "0-3.json",
+      "repo": "sindresorhus/array-move",
+      "rule": "differ",
+      "sha": "eb93aa311a97bb9b40e96440e05c9121021c9130",
+      "yes": false
+    },
+    {
+      "bits": [
+        0,
+        0
+      ],
+      "checks": [
+        "order",
+        "keys"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/array-union",
+      "rule": "agree",
+      "sha": "95c54b24c7f898392b565a5824549e357709fa4c",
+      "yes": true
+    },
+    {
+      "bits": [
+        1,
+        1
+      ],
+      "checks": [
+        "identity",
+        "legacy"
+      ],
+      "receipt": "1-1.json",
+      "repo": "sindresorhus/array-union",
+      "rule": "agree",
+      "sha": "95c54b24c7f898392b565a5824549e357709fa4c",
+      "yes": true
+    },
+    {
+      "bits": [
+        0,
+        1
+      ],
+      "checks": [
+        "oneshot",
+        "legacy"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/chunkify",
+      "rule": "agree",
+      "sha": "974b6bf50374b3d2ce4791cf3587249c903bd667",
+      "yes": false
+    },
+    {
+      "bits": [
+        1,
+        0
+      ],
+      "checks": [
+        "full",
+        "oneshot"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/chunkify",
+      "rule": "agree",
+      "sha": "974b6bf50374b3d2ce4791cf3587249c903bd667",
+      "yes": false
+    },
+    {
+      "bits": [
+        0,
+        1
+      ],
+      "checks": [
+        "array",
+        "legacy"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/chunkify",
+      "rule": "agree",
+      "sha": "974b6bf50374b3d2ce4791cf3587249c903bd667",
+      "yes": false
+    },
+    {
+      "bits": [
+        0,
+        1
+      ],
+      "checks": [
+        "order",
+        "legacy"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/array-union",
+      "rule": "differ",
+      "sha": "95c54b24c7f898392b565a5824549e357709fa4c",
+      "yes": true
+    },
+    {
+      "bits": [
+        0,
+        0
+      ],
+      "checks": [
+        "order",
+        "identity"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/array-union",
+      "rule": "differ",
+      "sha": "95c54b24c7f898392b565a5824549e357709fa4c",
+      "yes": false
+    },
+    {
+      "bits": [
+        0,
+        0
+      ],
+      "checks": [
+        "block",
+        "invalid"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/array-move",
+      "rule": "differ",
+      "sha": "eb93aa311a97bb9b40e96440e05c9121021c9130",
+      "yes": false
+    },
+    {
+      "bits": [
+        0,
+        1
+      ],
+      "checks": [
+        "array",
+        "full"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/chunkify",
+      "rule": "differ",
+      "sha": "974b6bf50374b3d2ce4791cf3587249c903bd667",
+      "yes": true
+    },
+    {
+      "bits": [
+        1,
+        1
+      ],
+      "checks": [
+        "keys",
+        "identity"
+      ],
+      "receipt": "1-1.json",
+      "repo": "sindresorhus/array-union",
+      "rule": "differ",
+      "sha": "95c54b24c7f898392b565a5824549e357709fa4c",
+      "yes": false
+    },
+    {
+      "bits": [
+        1,
+        1
+      ],
+      "checks": [
+        "empty",
+        "block"
+      ],
+      "receipt": "0-1.json",
+      "repo": "sindresorhus/array-move",
+      "rule": "agree",
+      "sha": "eb93aa311a97bb9b40e96440e05c9121021c9130",
+      "yes": true
+    },
+    {
+      "bits": [
+        0,
+        1
+      ],
+      "checks": [
+        "empty",
+        "legacy"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/array-move",
+      "rule": "agree",
+      "sha": "eb93aa311a97bb9b40e96440e05c9121021c9130",
+      "yes": false
+    },
+    {
+      "bits": [
+        0,
+        0
+      ],
+      "checks": [
+        "trim",
+        "invalid"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/strip-indent",
+      "rule": "differ",
+      "sha": "a554228432c72f531fc93041d711399001ffffa9",
+      "yes": false
+    },
+    {
+      "bits": [
+        0,
+        0
+      ],
+      "checks": [
+        "oneshot",
+        "array"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/chunkify",
+      "rule": "differ",
+      "sha": "974b6bf50374b3d2ce4791cf3587249c903bd667",
+      "yes": false
+    },
+    {
+      "bits": [
+        1,
+        0
+      ],
+      "checks": [
+        "legacy",
+        "array"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/chunkify",
+      "rule": "agree",
+      "sha": "974b6bf50374b3d2ce4791cf3587249c903bd667",
+      "yes": false
+    },
+    {
+      "bits": [
+        0,
+        0
+      ],
+      "checks": [
+        "block",
+        "invalid"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/array-move",
+      "rule": "agree",
+      "sha": "eb93aa311a97bb9b40e96440e05c9121021c9130",
+      "yes": true
+    },
+    {
+      "bits": [
+        1,
+        0
+      ],
+      "checks": [
+        "full",
+        "oneshot"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/chunkify",
+      "rule": "differ",
+      "sha": "974b6bf50374b3d2ce4791cf3587249c903bd667",
+      "yes": true
+    },
+    {
+      "bits": [
+        1,
+        0
+      ],
+      "checks": [
+        "legacy",
+        "block"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/array-move",
+      "rule": "agree",
+      "sha": "eb93aa311a97bb9b40e96440e05c9121021c9130",
+      "yes": false
+    },
+    {
+      "bits": [
+        0,
+        1
+      ],
+      "checks": [
+        "oneshot",
+        "legacy"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/chunkify",
+      "rule": "differ",
+      "sha": "974b6bf50374b3d2ce4791cf3587249c903bd667",
+      "yes": true
+    },
+    {
+      "bits": [
+        0,
+        0
+      ],
+      "checks": [
+        "empty",
+        "block"
+      ],
+      "receipt": "0-3.json",
+      "repo": "sindresorhus/array-move",
+      "rule": "agree",
+      "sha": "eb93aa311a97bb9b40e96440e05c9121021c9130",
+      "yes": true
+    },
+    {
+      "bits": [
+        1,
+        0
+      ],
+      "checks": [
+        "legacy",
+        "identity"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/array-union",
+      "rule": "differ",
+      "sha": "95c54b24c7f898392b565a5824549e357709fa4c",
+      "yes": true
+    },
+    {
+      "bits": [
+        1,
+        0
+      ],
+      "checks": [
+        "legacy",
+        "invalid"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/strip-indent",
+      "rule": "agree",
+      "sha": "a554228432c72f531fc93041d711399001ffffa9",
+      "yes": false
+    },
+    {
+      "bits": [
+        0,
+        1
+      ],
+      "checks": [
+        "identity",
+        "legacy"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/array-union",
+      "rule": "agree",
+      "sha": "95c54b24c7f898392b565a5824549e357709fa4c",
+      "yes": false
+    },
+    {
+      "bits": [
+        0,
+        1
+      ],
+      "checks": [
+        "invalid",
+        "legacy"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/strip-indent",
+      "rule": "differ",
+      "sha": "a554228432c72f531fc93041d711399001ffffa9",
+      "yes": true
+    },
+    {
+      "bits": [
+        1,
+        0
+      ],
+      "checks": [
+        "invalid",
+        "empty"
+      ],
+      "receipt": "0-3.json",
+      "repo": "sindresorhus/array-move",
+      "rule": "differ",
+      "sha": "eb93aa311a97bb9b40e96440e05c9121021c9130",
+      "yes": true
+    },
+    {
+      "bits": [
+        1,
+        1
+      ],
+      "checks": [
+        "empty",
+        "block"
+      ],
+      "receipt": "0-1.json",
+      "repo": "sindresorhus/array-move",
+      "rule": "differ",
+      "sha": "eb93aa311a97bb9b40e96440e05c9121021c9130",
+      "yes": false
+    },
+    {
+      "bits": [
+        1,
+        0
+      ],
+      "checks": [
+        "full",
+        "array"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/chunkify",
+      "rule": "agree",
+      "sha": "974b6bf50374b3d2ce4791cf3587249c903bd667",
+      "yes": false
+    },
+    {
+      "bits": [
+        1,
+        1
+      ],
+      "checks": [
+        "keys",
+        "identity"
+      ],
+      "receipt": "1-1.json",
+      "repo": "sindresorhus/array-union",
+      "rule": "agree",
+      "sha": "95c54b24c7f898392b565a5824549e357709fa4c",
+      "yes": true
+    },
+    {
+      "bits": [
+        1,
+        0
+      ],
+      "checks": [
+        "invalid",
+        "block"
+      ],
+      "receipt": "0-3.json",
+      "repo": "sindresorhus/array-move",
+      "rule": "differ",
+      "sha": "eb93aa311a97bb9b40e96440e05c9121021c9130",
+      "yes": true
+    },
+    {
+      "bits": [
+        0,
+        1
+      ],
+      "checks": [
+        "identity",
+        "legacy"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/array-union",
+      "rule": "differ",
+      "sha": "95c54b24c7f898392b565a5824549e357709fa4c",
+      "yes": true
+    },
+    {
+      "bits": [
+        0,
+        0
+      ],
+      "checks": [
+        "array",
+        "oneshot"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/chunkify",
+      "rule": "agree",
+      "sha": "974b6bf50374b3d2ce4791cf3587249c903bd667",
+      "yes": true
+    },
+    {
+      "bits": [
+        1,
+        0
+      ],
+      "checks": [
+        "legacy",
+        "oneshot"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/chunkify",
+      "rule": "differ",
+      "sha": "974b6bf50374b3d2ce4791cf3587249c903bd667",
+      "yes": true
+    },
+    {
+      "bits": [
+        0,
+        1
+      ],
+      "checks": [
+        "trim",
+        "legacy"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/strip-indent",
+      "rule": "differ",
+      "sha": "a554228432c72f531fc93041d711399001ffffa9",
+      "yes": true
+    },
+    {
+      "bits": [
+        1,
+        0
+      ],
+      "checks": [
+        "block",
+        "invalid"
+      ],
+      "receipt": "0-1.json",
+      "repo": "sindresorhus/array-move",
+      "rule": "differ",
+      "sha": "eb93aa311a97bb9b40e96440e05c9121021c9130",
+      "yes": true
+    },
+    {
+      "bits": [
+        1,
+        1
+      ],
+      "checks": [
+        "trim",
+        "cap"
+      ],
+      "receipt": "4-1.json",
+      "repo": "sindresorhus/strip-indent",
+      "rule": "agree",
+      "sha": "a554228432c72f531fc93041d711399001ffffa9",
+      "yes": true
+    },
+    {
+      "bits": [
+        1,
+        1
+      ],
+      "checks": [
+        "block",
+        "legacy"
+      ],
+      "receipt": "0-1.json",
+      "repo": "sindresorhus/array-move",
+      "rule": "differ",
+      "sha": "eb93aa311a97bb9b40e96440e05c9121021c9130",
+      "yes": false
+    },
+    {
+      "bits": [
+        1,
+        0
+      ],
+      "checks": [
+        "legacy",
+        "keys"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/array-union",
+      "rule": "differ",
+      "sha": "95c54b24c7f898392b565a5824549e357709fa4c",
+      "yes": true
+    },
+    {
+      "bits": [
+        1,
+        1
+      ],
+      "checks": [
+        "array",
+        "oneshot"
+      ],
+      "receipt": "2-1.json",
+      "repo": "sindresorhus/chunkify",
+      "rule": "differ",
+      "sha": "974b6bf50374b3d2ce4791cf3587249c903bd667",
+      "yes": false
+    },
+    {
+      "bits": [
+        1,
+        0
+      ],
+      "checks": [
+        "legacy",
+        "order"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/array-union",
+      "rule": "agree",
+      "sha": "95c54b24c7f898392b565a5824549e357709fa4c",
+      "yes": false
+    },
+    {
+      "bits": [
+        0,
+        1
+      ],
+      "checks": [
+        "keys",
+        "legacy"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/array-union",
+      "rule": "differ",
+      "sha": "95c54b24c7f898392b565a5824549e357709fa4c",
+      "yes": true
+    },
+    {
+      "bits": [
+        0,
+        0
+      ],
+      "checks": [
+        "identity",
+        "order"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/array-union",
+      "rule": "agree",
+      "sha": "95c54b24c7f898392b565a5824549e357709fa4c",
+      "yes": true
+    },
+    {
+      "bits": [
+        1,
+        1
+      ],
+      "checks": [
+        "order",
+        "legacy"
+      ],
+      "receipt": "1-1.json",
+      "repo": "sindresorhus/array-union",
+      "rule": "agree",
+      "sha": "95c54b24c7f898392b565a5824549e357709fa4c",
+      "yes": true
+    },
+    {
+      "bits": [
+        0,
+        0
+      ],
+      "checks": [
+        "invalid",
+        "trim"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/strip-indent",
+      "rule": "differ",
+      "sha": "a554228432c72f531fc93041d711399001ffffa9",
+      "yes": false
+    },
+    {
+      "bits": [
+        0,
+        1
+      ],
+      "checks": [
+        "block",
+        "legacy"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/array-move",
+      "rule": "agree",
+      "sha": "eb93aa311a97bb9b40e96440e05c9121021c9130",
+      "yes": false
+    },
+    {
+      "bits": [
+        1,
+        1
+      ],
+      "checks": [
+        "block",
+        "legacy"
+      ],
+      "receipt": "0-1.json",
+      "repo": "sindresorhus/array-move",
+      "rule": "agree",
+      "sha": "eb93aa311a97bb9b40e96440e05c9121021c9130",
+      "yes": true
+    },
+    {
+      "bits": [
+        0,
+        1
+      ],
+      "checks": [
+        "cap",
+        "legacy"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/strip-indent",
+      "rule": "agree",
+      "sha": "a554228432c72f531fc93041d711399001ffffa9",
+      "yes": false
+    },
+    {
+      "bits": [
+        0,
+        0
+      ],
+      "checks": [
+        "cap",
+        "invalid"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/strip-indent",
+      "rule": "differ",
+      "sha": "a554228432c72f531fc93041d711399001ffffa9",
+      "yes": false
+    },
+    {
+      "bits": [
+        0,
+        0
+      ],
+      "checks": [
+        "keys",
+        "order"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/array-union",
+      "rule": "agree",
+      "sha": "95c54b24c7f898392b565a5824549e357709fa4c",
+      "yes": true
+    },
+    {
+      "bits": [
+        1,
+        0
+      ],
+      "checks": [
+        "legacy",
+        "trim"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/strip-indent",
+      "rule": "differ",
+      "sha": "a554228432c72f531fc93041d711399001ffffa9",
+      "yes": true
+    },
+    {
+      "bits": [
+        0,
+        1
+      ],
+      "checks": [
+        "block",
+        "legacy"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/array-move",
+      "rule": "differ",
+      "sha": "eb93aa311a97bb9b40e96440e05c9121021c9130",
+      "yes": true
+    },
+    {
+      "bits": [
+        0,
+        0
+      ],
+      "checks": [
+        "invalid",
+        "trim"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/strip-indent",
+      "rule": "agree",
+      "sha": "a554228432c72f531fc93041d711399001ffffa9",
+      "yes": true
+    },
+    {
+      "bits": [
+        0,
+        1
+      ],
+      "checks": [
+        "keys",
+        "legacy"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/array-union",
+      "rule": "agree",
+      "sha": "95c54b24c7f898392b565a5824549e357709fa4c",
+      "yes": false
+    },
+    {
+      "bits": [
+        0,
+        1
+      ],
+      "checks": [
+        "trim",
+        "legacy"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/strip-indent",
+      "rule": "agree",
+      "sha": "a554228432c72f531fc93041d711399001ffffa9",
+      "yes": false
+    },
+    {
+      "bits": [
+        0,
+        1
+      ],
+      "checks": [
+        "cap",
+        "legacy"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/strip-indent",
+      "rule": "differ",
+      "sha": "a554228432c72f531fc93041d711399001ffffa9",
+      "yes": true
+    },
+    {
+      "bits": [
+        1,
+        0
+      ],
+      "checks": [
+        "legacy",
+        "invalid"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/strip-indent",
+      "rule": "differ",
+      "sha": "a554228432c72f531fc93041d711399001ffffa9",
+      "yes": true
+    },
+    {
+      "bits": [
+        1,
+        1
+      ],
+      "checks": [
+        "oneshot",
+        "full"
+      ],
+      "receipt": "2-1.json",
+      "repo": "sindresorhus/chunkify",
+      "rule": "agree",
+      "sha": "974b6bf50374b3d2ce4791cf3587249c903bd667",
+      "yes": true
+    },
+    {
+      "bits": [
+        1,
+        1
+      ],
+      "checks": [
+        "oneshot",
+        "full"
+      ],
+      "receipt": "2-1.json",
+      "repo": "sindresorhus/chunkify",
+      "rule": "differ",
+      "sha": "974b6bf50374b3d2ce4791cf3587249c903bd667",
+      "yes": false
+    },
+    {
+      "bits": [
+        0,
+        0
+      ],
+      "checks": [
+        "block",
+        "legacy"
+      ],
+      "receipt": "0-3.json",
+      "repo": "sindresorhus/array-move",
+      "rule": "agree",
+      "sha": "eb93aa311a97bb9b40e96440e05c9121021c9130",
+      "yes": true
+    },
+    {
+      "bits": [
+        0,
+        1
+      ],
+      "checks": [
+        "invalid",
+        "block"
+      ],
+      "receipt": "0-1.json",
+      "repo": "sindresorhus/array-move",
+      "rule": "differ",
+      "sha": "eb93aa311a97bb9b40e96440e05c9121021c9130",
+      "yes": true
+    },
+    {
+      "bits": [
+        1,
+        0
+      ],
+      "checks": [
+        "legacy",
+        "keys"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/array-union",
+      "rule": "agree",
+      "sha": "95c54b24c7f898392b565a5824549e357709fa4c",
+      "yes": false
+    },
+    {
+      "bits": [
+        0,
+        1
+      ],
+      "checks": [
+        "block",
+        "invalid"
+      ],
+      "receipt": "0-3.json",
+      "repo": "sindresorhus/array-move",
+      "rule": "differ",
+      "sha": "eb93aa311a97bb9b40e96440e05c9121021c9130",
+      "yes": true
+    },
+    {
+      "bits": [
+        0,
+        0
+      ],
+      "checks": [
+        "oneshot",
+        "array"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/chunkify",
+      "rule": "agree",
+      "sha": "974b6bf50374b3d2ce4791cf3587249c903bd667",
+      "yes": true
+    },
+    {
+      "bits": [
+        1,
+        1
+      ],
+      "checks": [
+        "legacy",
+        "invalid"
+      ],
+      "receipt": "4-1.json",
+      "repo": "sindresorhus/strip-indent",
+      "rule": "agree",
+      "sha": "a554228432c72f531fc93041d711399001ffffa9",
+      "yes": true
+    },
+    {
+      "bits": [
+        0,
+        1
+      ],
+      "checks": [
+        "array",
+        "full"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/chunkify",
+      "rule": "agree",
+      "sha": "974b6bf50374b3d2ce4791cf3587249c903bd667",
+      "yes": false
+    },
+    {
+      "bits": [
+        1,
+        0
+      ],
+      "checks": [
+        "block",
+        "invalid"
+      ],
+      "receipt": "0-1.json",
+      "repo": "sindresorhus/array-move",
+      "rule": "agree",
+      "sha": "eb93aa311a97bb9b40e96440e05c9121021c9130",
+      "yes": false
+    },
+    {
+      "bits": [
+        1,
+        0
+      ],
+      "checks": [
+        "invalid",
+        "block"
+      ],
+      "receipt": "0-3.json",
+      "repo": "sindresorhus/array-move",
+      "rule": "agree",
+      "sha": "eb93aa311a97bb9b40e96440e05c9121021c9130",
+      "yes": false
+    },
+    {
+      "bits": [
+        1,
+        1
+      ],
+      "checks": [
+        "empty",
+        "invalid"
+      ],
+      "receipt": "0-2.json",
+      "repo": "sindresorhus/array-move",
+      "rule": "agree",
+      "sha": "eb93aa311a97bb9b40e96440e05c9121021c9130",
+      "yes": true
+    },
+    {
+      "bits": [
+        1,
+        0
+      ],
+      "checks": [
+        "legacy",
+        "cap"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/strip-indent",
+      "rule": "agree",
+      "sha": "a554228432c72f531fc93041d711399001ffffa9",
+      "yes": false
+    },
+    {
+      "bits": [
+        0,
+        1
+      ],
+      "checks": [
+        "array",
+        "legacy"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/chunkify",
+      "rule": "differ",
+      "sha": "974b6bf50374b3d2ce4791cf3587249c903bd667",
+      "yes": true
+    },
+    {
+      "bits": [
+        1,
+        1
+      ],
+      "checks": [
+        "empty",
+        "invalid"
+      ],
+      "receipt": "0-2.json",
+      "repo": "sindresorhus/array-move",
+      "rule": "differ",
+      "sha": "eb93aa311a97bb9b40e96440e05c9121021c9130",
+      "yes": false
+    },
+    {
+      "bits": [
+        0,
+        0
+      ],
+      "checks": [
+        "order",
+        "identity"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/array-union",
+      "rule": "agree",
+      "sha": "95c54b24c7f898392b565a5824549e357709fa4c",
+      "yes": true
+    },
+    {
+      "bits": [
+        0,
+        0
+      ],
+      "checks": [
+        "order",
+        "keys"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/array-union",
+      "rule": "differ",
+      "sha": "95c54b24c7f898392b565a5824549e357709fa4c",
+      "yes": false
+    },
+    {
+      "bits": [
+        0,
+        0
+      ],
+      "checks": [
+        "cap",
+        "invalid"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/strip-indent",
+      "rule": "agree",
+      "sha": "a554228432c72f531fc93041d711399001ffffa9",
+      "yes": true
+    },
+    {
+      "bits": [
+        0,
+        1
+      ],
+      "checks": [
+        "oneshot",
+        "full"
+      ],
+      "receipt": "base",
+      "repo": "sindresorhus/chunkify",
+      "rule": "agree",
+      "sha": "974b6bf50374b3d2ce4791cf3587249c903bd667",
+      "yes": false
+    },
+    {
+      "bits": [
+        1,
+        1
+      ],
+      "checks": [
+        "array",
+        "oneshot"
+      ],
+      "receipt": "2-1.json",
+      "repo": "sindresorhus/chunkify",
+      "rule": "agree",
+      "sha": "974b6bf50374b3d2ce4791cf3587249c903bd667",
+      "yes": true
+    }
+  ]
+}

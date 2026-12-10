@@ -1,0 +1,112 @@
+{
+  "job": "6b1b25567e960a4a6334e493",
+  "result_revision": "8e5cd7e5b69cdff73da66f985af9bedf485963cd",
+  "input_revision": "405dd9f76cd886e9f6c2b9b061829f032e661896",
+  "base_revision": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+  "created": "2026-12-10 22:19:02.708000+00:00",
+  "adapters": {
+    "structural": {
+      "updates": 29,
+      "parameters": 303200,
+      "sha256": "dd3d94bf12c484ef3b6458273234da17783883b43221d5ad7e5faf99ca839b5b",
+      "identity_before": true,
+      "identity_removed": true,
+      "reload_matches": true
+    },
+    "lora": {
+      "updates": 29,
+      "parameters": 302080,
+      "sha256": "7af141b21d44d256dac9f90c7c299d587c726c446e07eedeee4667b75c3a3767",
+      "identity_before": true,
+      "identity_removed": true,
+      "reload_matches": true
+    }
+  },
+  "scores": {
+    "ancestor": {
+      "choice": 53,
+      "unrestricted": 47,
+      "n": 56,
+      "gains": 0,
+      "losses": 0,
+      "by_repo": {
+        "sindresorhus/trim-newlines": [
+          27,
+          28
+        ],
+        "sindresorhus/yocto-queue": [
+          26,
+          28
+        ]
+      }
+    },
+    "structural_correct": {
+      "choice": 53,
+      "unrestricted": 47,
+      "n": 56,
+      "gains": 1,
+      "losses": 1,
+      "by_repo": {
+        "sindresorhus/trim-newlines": [
+          26,
+          28
+        ],
+        "sindresorhus/yocto-queue": [
+          27,
+          28
+        ]
+      }
+    },
+    "structural_zero": {
+      "choice": 52,
+      "unrestricted": 46,
+      "n": 56,
+      "gains": 1,
+      "losses": 2,
+      "by_repo": {
+        "sindresorhus/trim-newlines": [
+          25,
+          28
+        ],
+        "sindresorhus/yocto-queue": [
+          27,
+          28
+        ]
+      }
+    },
+    "structural_shuffle": {
+      "choice": 52,
+      "unrestricted": 46,
+      "n": 56,
+      "gains": 1,
+      "losses": 2,
+      "by_repo": {
+        "sindresorhus/trim-newlines": [
+          25,
+          28
+        ],
+        "sindresorhus/yocto-queue": [
+          27,
+          28
+        ]
+      }
+    },
+    "lora_correct": {
+      "choice": 52,
+      "unrestricted": 46,
+      "n": 56,
+      "gains": 1,
+      "losses": 2,
+      "by_repo": {
+        "sindresorhus/trim-newlines": [
+          25,
+          28
+        ],
+        "sindresorhus/yocto-queue": [
+          27,
+          28
+        ]
+      }
+    }
+  }
+}
