@@ -1,0 +1,262 @@
+[
+  {
+    "id": "jsonlines",
+    "sha": "43d1a30b9634f8b715b6af3f2473927caa1e704d",
+    "repo": "wbolster/jsonlines",
+    "family": "Streaming",
+    "suite": "tests/test_jsonlines.py",
+    "issue": "Reader.iter gains keyword-only limit, counting emitted values after filters. Zero consumes no input, a negative raises ValueError, and resuming via read() must see the first unconsumed record. Existing iteration stays unlimited.",
+    "deps": []
+  },
+  {
+    "id": "python-semver",
+    "sha": "a487048d1a9b49abbf2f9206f85bddf2526f1130",
+    "repo": "python-semver/python-semver",
+    "family": "Compatibility",
+    "suite": "tests/test_bump.py",
+    "issue": "Version.parse should accept an opt-in keyword allow_v_prefix to read release tags with one lowercase v, including bytes and abbreviated versions when optional_minor_and_patch is enabled. Preserve strict parsing by default and reject repeated or uppercase prefixes.",
+    "deps": [
+      "packaging"
+    ]
+  },
+  {
+    "id": "prettytable",
+    "sha": "a2aae1c13d5656de947f4ee9b8c7a8200e532861",
+    "repo": "jazzband/prettytable",
+    "family": "Serialization",
+    "suite": "tests/test_json.py",
+    "issue": "Add layout='records' to get_json_string to export a list containing just row dictionaries. Honor fields, slicing and JSON encoder options. Preserve existing header-bearing default layout, and make an empty records export [].",
+    "deps": [
+      "pytest-lazy-fixtures"
+    ]
+  },
+  {
+    "id": "cached-property",
+    "sha": "c032196d9afdf4b21d041c7d1492c95f5d1d6740",
+    "repo": "pydanny/cached-property",
+    "family": "State",
+    "suite": "tests/test_cached_property.py",
+    "issue": "Expose descriptor.invalidate(instance) on cached_property and threaded_cached_property. Evict only this property's existing per-instance value (including None). Return True on removal, False on miss, without invoking the getter. Subsequent access recalculates.",
+    "deps": [
+      "freezegun"
+    ]
+  },
+  {
+    "id": "tablib",
+    "sha": "b5181e1f0932b1ef7d424a9a91de2af896162047",
+    "repo": "jazzband/tablib",
+    "family": "Streaming",
+    "suite": "tests/test_tablib.py::CSVTests",
+    "issue": "Add skip_blank_records=True to Dataset.load for CSV. After skip_lines physical CSV records have been discarded, ignore empty records until finding the header. Keep empty cells within nonempty records and quoted multiline cells. Default header handling stays compatible.",
+    "deps": [
+      "xlrd",
+      "odfpy",
+      "openpyxl",
+      "xlwt",
+      "tabulate"
+    ]
+  },
+  {
+    "id": "attrs",
+    "sha": "024bf0140284fa1c8134d3b0e2d950438c54ee4a",
+    "repo": "python-attrs/attrs",
+    "family": "Compatibility",
+    "suite": "tests/test_converters.py",
+    "issue": "Allow ASCII byte tokens in attrs.converters.to_bool for environment integrations. Decode the same spellings case-insensitively. Reject undecodable bytes and spellings with whitespace using ValueError. Existing string, integer and boolean rules stay intact.",
+    "deps": [
+      "hypothesis"
+    ]
+  },
+  {
+    "id": "rich",
+    "sha": "3a109ccdffe5b2d0e30684a304fbd388e99ce57b",
+    "repo": "Textualize/rich",
+    "family": "Streaming",
+    "suite": "tests/test_text.py",
+    "issue": "Text.split gains maxsplit as a keyword-only integer (-1 means unlimited). Honor include_separator and allow_blank, preserve spans and never consume delimiters in the unsplit remainder. Zero returns a copy.",
+    "deps": [
+      "attrs"
+    ]
+  },
+  {
+    "id": "packaging",
+    "sha": "425291b989abca4e01e429e6ff08c8cc378b6a66",
+    "repo": "pypa/packaging",
+    "family": "Compatibility",
+    "suite": "tests/test_utils.py",
+    "issue": "Allow canonicalize_version(..., min_release_segments=N) to preserve a configurable minimum of one or more dotted release components while stripping trailing zeros. Never pad a shorter release. Preserve epoch and suffixes, legacy invalid-string passthrough, and strip_trailing_zero=False. Reject N less than one.",
+    "deps": [
+      "pretend"
+    ]
+  },
+  {
+    "id": "tomli-w",
+    "sha": "1210bb6f5708a4dc084cc3deb4a3a3e3939f4d6d",
+    "repo": "hukkin/tomli-w",
+    "family": "Serialization",
+    "suite": "tests/test_write_file.py",
+    "issue": "Support sort_keys=True on both dump and dumps, lexicographically sorting sibling keys recursively within scalar and child-table groups while retaining array element order. Default order and the binary stream API must remain compatible.",
+    "deps": []
+  },
+  {
+    "id": "icecream",
+    "sha": "851d1807c8436a239509a049fbe39533cd1d437a",
+    "repo": "gruns/icecream",
+    "family": "State",
+    "suite": "tests/test_icecream.py::TestIceCream::test_enable_disable",
+    "issue": "Add a disabled() context manager on IceCreamDebugger instances. Suppress output within the block, keep normal return values, support nesting and restore the previous enabled state on exception. Other debugger instances must be unaffected.",
+    "deps": [
+      "pytest",
+      "colorama"
+    ]
+  },
+  {
+    "id": "sqlite-utils",
+    "sha": "ced72c7bd160fd26a3475f3fdbcf1894436acb74",
+    "repo": "simonw/sqlite-utils",
+    "family": "Streaming",
+    "suite": "tests/test_rows.py",
+    "issue": "Provide table.rows_pages(page_size, **filters) yielding nonempty lists of at most page_size rows. Support rows_where options including order_by, where_args, offset and limit. The limit caps the total across pages. No phantom final page or eager materialization of the whole query; reject nonpositive page sizes.",
+    "deps": []
+  },
+  {
+    "id": "hyperlink",
+    "sha": "978f2e645578aad856fe5e03e2e2c017c8c0f7ca",
+    "repo": "python-hyper/hyperlink",
+    "family": "Compatibility",
+    "suite": "src/hyperlink/test/test_decoded_url.py",
+    "issue": "Expose getone(name, default=None) on EncodedURL and DecodedURL. Return the value of a unique query entry, the default only when absent, and raise ValueError for duplicate names (including identical values). A present valueless entry must still return None.",
+    "deps": [
+      "hypothesis",
+      "idna"
+    ]
+  },
+  {
+    "id": "pyyaml",
+    "sha": "29d7735966c3dbb9043bb3975a372d12f3e2fe75",
+    "repo": "yaml/pyyaml",
+    "family": "Serialization",
+    "suite": "tests/legacy_tests/test_input_output.py",
+    "issue": "Support omit_none_values=True for safe_dump and safe_dump_all. Omit mapping entries whose value is None recursively, including dicts inside lists. Preserve sequence None values, false/zero/empty values, input objects and existing defaults.",
+    "deps": []
+  },
+  {
+    "id": "mistune",
+    "sha": "f7ec702edfc1ad5579a76f881238841af266d93c",
+    "repo": "lepture/mistune",
+    "family": "State",
+    "suite": "tests/test_misc.py",
+    "issue": "Expose hard_wrap on mistune.markdown shorthand with the same semantics as create_markdown. Interleaved calls with opposite settings must not reuse a parser configured for the other. Cover HTML and AST outputs and preserve existing positional arguments.",
+    "deps": []
+  },
+  {
+    "id": "inflect",
+    "sha": "2084a52769175d8159474779f7cfa71f08f2f911",
+    "repo": "jaraco/inflect",
+    "family": "Streaming",
+    "suite": "tests/test_join.py",
+    "issue": "Allow engine.join to take one-shot word iterators in addition to sequences, including empty and single-element iterators. Preserve punctuation selection when a later word contains a comma, custom join options and existing sequence behavior.",
+    "deps": []
+  },
+  {
+    "id": "dateutil",
+    "sha": "261e2913961865300032cf30df1d59f4f0ff6f1a",
+    "repo": "dateutil/dateutil",
+    "family": "Compatibility",
+    "suite": "tests/test_utils.py",
+    "issue": "Add keyword-only inclusive to dateutil.utils.within_delta, default True. False excludes both endpoints, including when the tolerance is negative or zero. Comparisons of timezone-aware instants must keep their current semantics.",
+    "deps": [
+      "hypothesis"
+    ]
+  },
+  {
+    "id": "sqlglot",
+    "sha": "75b4528059733e919d0612bda0f5c64985d4ea9c",
+    "repo": "tobymao/sqlglot",
+    "family": "Serialization",
+    "suite": "tests/test_transpile.py",
+    "issue": "Add a keyword-only terminate option to sqlglot.transpile. When True, terminate each generated nonempty statement with one semicolon. Preserve the return type and existing default. Handle multiple statements and semicolons inside a string literal.",
+    "deps": []
+  },
+  {
+    "id": "marshmallow",
+    "sha": "567dfde1763c0bf84434f0fc180e6eed4f2c6801",
+    "repo": "marshmallow-code/marshmallow",
+    "family": "State",
+    "suite": "tests/test_validate.py",
+    "issue": "Add unique=True as an opt-in to validate.ContainsOnly. Reject repeated equal values with the configured ValidationError while retaining support for unhashable choices. Existing duplicate-accepting behavior, empty lists and membership validation must remain intact.",
+    "deps": [
+      "simplejson"
+    ]
+  },
+  {
+    "id": "pyexcel-io",
+    "sha": "37b06118b05087454d67045a954fc4f1fd52013f",
+    "repo": "pyexcel/pyexcel-io",
+    "family": "Streaming",
+    "suite": "tests/test_io.py::test_force_file_type",
+    "issue": "get_data should accept max_rows_per_sheet=N to limit rows independently in each returned sheet, including streaming=True. Zero keeps the sheet names with no rows, and negative limits raise ValueError. Without the option all rows remain available.",
+    "deps": [
+      "nose",
+      "mock",
+      "chardet"
+    ]
+  },
+  {
+    "id": "click",
+    "sha": "656c391b60c93f2cb052967f7e9c66a8d678900d",
+    "repo": "pallets/click",
+    "family": "Compatibility",
+    "suite": "tests/test_types/test_Choice.py",
+    "issue": "Support an opt-in strip_whitespace keyword on click.Choice. Trim surrounding whitespace when matching incoming strings, combine with case-insensitive matching and return the original choice object. Keep strict default matching and ordinary invalid-choice diagnostics.",
+    "deps": [
+      "pytest-mock"
+    ]
+  },
+  {
+    "id": "tqdm",
+    "sha": "9cf5a12b1f955468a17f0ba3c59092b23e4258ac",
+    "repo": "tqdm/tqdm",
+    "family": "Serialization",
+    "suite": "tests/tests_tqdm.py::test_SI_format",
+    "issue": "Support binary_prefix=True on tqdm.format_sizeof for byte-sized counters. Use 1024 steps with Ki, Mi, Gi, etc. Promote at powers of 1024, preserve negative sign and suffix, keep existing decimal defaults and precision conventions below 1000.",
+    "deps": [
+      "pytest-timeout"
+    ]
+  },
+  {
+    "id": "pyproject-hooks",
+    "sha": "184c9f56a87ede1276a5b33f5024204adb792cd2",
+    "repo": "pypa/pyproject-hooks",
+    "family": "State",
+    "suite": "tests/test_inplace_hooks.py",
+    "issue": "Add backend_env, an optional mapping on BuildBackendHookCaller. Merge its values into every hook subprocess environment, with the caller's internal backend-selection variables taking precedence. Snapshot the supplied mapping at construction and keep the parent environment unchanged.",
+    "deps": [
+      "testpath",
+      "setuptools"
+    ]
+  },
+  {
+    "id": "isort",
+    "sha": "09dcdcbb4c5e33aa068c26bb9420f081a66ca506",
+    "repo": "PyCQA/isort",
+    "family": "Serialization",
+    "suite": "tests/unit/test_api.py",
+    "issue": "isort.code should support preserve_final_newline=True for in-memory editor buffers. Sort imports as usual while retaining whether the input ended with a line terminator, including CRLF. Preserve the default behavior when the option is omitted and leave an empty buffer empty.",
+    "deps": [
+      "hypothesis"
+    ]
+  },
+  {
+    "id": "cloudpickle",
+    "sha": "b92b61d6fc4f01fd5670073449e04ba06a280fb6",
+    "repo": "cloudpipe/cloudpickle",
+    "family": "State",
+    "suite": "tests/cloudpickle_test.py::test_register_pickle_by_value",
+    "issue": "Expose cloudpickle.pickle_by_value(module) as a context manager around the existing registry. Preserve previously registered modules, including nested scopes on the same module. Restore state on exceptions. Keep manual register/unregister behavior compatible.",
+    "deps": [
+      "psutil",
+      "./tests/cloudpickle_testpkg"
+    ]
+  }
+]

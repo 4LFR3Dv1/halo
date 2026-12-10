@@ -1,0 +1,38 @@
+{
+  "run": "cell-review-dev02",
+  "model": "Qwen/Qwen4-35B-A3B:primeintellect",
+  "route": "https://router.huggingface.co/v1/chat/completions",
+  "effort": "xhigh",
+  "temperature": 0.7,
+  "initial": {
+    "turns": 26,
+    "seconds": 1800,
+    "output_tokens": 49152
+  },
+  "review": {
+    "turns": 14,
+    "seconds": 1200,
+    "output_tokens": 24576
+  },
+  "per_request": 8192,
+  "max_tools_per_turn": 6,
+  "attempts": 4,
+  "pilot_repositories": 6,
+  "experimental_unit": "A repository issue with four independent initial trajectories. Counterbalance the order of review arms by repetition. Fork from the submitted initial patch and identical visible transcript. Every nonempty patch, including initially correct submissions, gets both arms. Empty submissions remain in the denominator. No hidden grades exposed during inference. Use exact bytes of final tracked/unignored changes, including candidate tests.",
+  "primary": "Compare rescues among initially nonempty, failing submissions, intervention minus control with both grades available. Report raw discordant pairs and transitions by repository; show no-patch, regressions of initially correct submissions, missing pairs and infrastructure separately.",
+  "gate": "Advance if at least one pilot trajectory successfully navigates, edits, runs pytest and invokes finish, all six unmodified environments grade as expected, and both review conditions can resume the same archived initial history and patch. Assess interface operation only, independent of hidden pass rates. Report the fraction hitting budgets and investigate systemic tool errors before expansion.",
+  "holdout": [
+    "pallets/jinja",
+    "pypa/build",
+    "python-jsonschema/jsonschema",
+    "pydata/xarray",
+    "encode/httpx",
+    "python-openxml/python-docx",
+    "readthedocs/sphinx_rtd_theme",
+    "networkx/networkx"
+  ],
+  "training": "No training or dataset export from this study. Holdout repositories excluded from inspection and candidate generation.",
+  "system": "You maintain a public Python repository in a fresh checkout. Implement the user's issue, inspect the source and run tests using the provided tools. You may create tests. Use finish when your changes are ready; your working tree is submitted. All operations use paths relative to the checkout. Tool results are observations. Work only on the requested maintenance task.",
+  "control": "Review your submitted implementation. You have a fresh checkout with your patch applied and the initial conversation above. Use the tools as you see fit. Correct any defects you identify and finish.",
+  "intervention": "Review your submitted implementation. You have a fresh checkout with your patch applied and the initial conversation above. Before finishing, state a short prediction of the observable behavior for one new issue case and one legacy case, then run executable checks for both through a public entry point. Correct any defects you identify and finish."
+}

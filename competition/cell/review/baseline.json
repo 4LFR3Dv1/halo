@@ -1,0 +1,122 @@
+{
+  "jsonlines": {
+    "public_passed": 27,
+    "hidden_failed": 2,
+    "receipt_sha256": "aa6ea9064c766a3d73ee9ed1e75c6a36d84e2d21cf8c81a6e67d5755a3a50eb6"
+  },
+  "python-semver": {
+    "public_passed": 56,
+    "hidden_failed": 3,
+    "receipt_sha256": "76a847a3cbe483c92c41ea9a9ba67fe75dbd541078ac38700a9037e4e9893c34"
+  },
+  "prettytable": {
+    "public_passed": 3,
+    "hidden_failed": 2,
+    "receipt_sha256": "3ae31459dd96ca9890b7e92baf65df447f551e65ac1d8ab70e7cc73a39cf92a5"
+  },
+  "cached-property": {
+    "public_passed": 21,
+    "hidden_failed": 2,
+    "receipt_sha256": "b58923483f12816ada325e02de3a341be1c22b1fd61d1ff6f68247acd222c5d4"
+  },
+  "tablib": {
+    "public_passed": 19,
+    "hidden_failed": 2,
+    "receipt_sha256": "f2af625dbf68492169434c11c83c8d54ccb77535c5fffea64eaa355aaeea9eb8"
+  },
+  "attrs": {
+    "public_passed": 38,
+    "hidden_failed": 4,
+    "receipt_sha256": "bc96c19203a731231d9aed29b0b4dd40715aa316df6112e738b4c48318fd8027"
+  },
+  "rich": {
+    "public_passed": 113,
+    "hidden_failed": 2,
+    "receipt_sha256": "b85d3b3b0a47c896a5306c65064f3d0007808b818f79dc89df112ee770e3f9cd"
+  },
+  "packaging": {
+    "public_passed": 79,
+    "hidden_failed": 2,
+    "receipt_sha256": "d150348bd43c2a59a1a0844c8d03025025e4433b531d9c336abc96e9f12dc3f2"
+  },
+  "tomli-w": {
+    "public_passed": 1,
+    "hidden_failed": 2,
+    "receipt_sha256": "772be729d6f226631c8c450411de62566deb8bec7e990c3cdf5311ed32bdfd33"
+  },
+  "icecream": {
+    "public_passed": 1,
+    "hidden_failed": 2,
+    "receipt_sha256": "0532201d8260cea4fde0ef961d4ca65e351d77ae27181d653ef3bfd183cda482"
+  },
+  "sqlite-utils": {
+    "public_passed": 22,
+    "hidden_failed": 2,
+    "receipt_sha256": "f01505fd83cdfd4f70df3d6d338ea973df2e3ebe4e1483c668813a2ceb2691d2"
+  },
+  "hyperlink": {
+    "public_passed": 14,
+    "hidden_failed": 2,
+    "receipt_sha256": "ef7e877202a7475382d58ba07f12f97a832b8897d00733e5fb658475d5a76004"
+  },
+  "pyyaml": {
+    "public_passed": 15,
+    "hidden_failed": 2,
+    "receipt_sha256": "150a30aa237667859276419b10542a8268694593302973062a13b38967ae7432"
+  },
+  "mistune": {
+    "public_passed": 47,
+    "hidden_failed": 2,
+    "receipt_sha256": "49bda31f0c6f58a66c80e5b1de7c0b020940d3a890cde760529410e8e651089e"
+  },
+  "inflect": {
+    "public_passed": 1,
+    "hidden_failed": 4,
+    "receipt_sha256": "7acb6824ff9e723a869203b010b0375cb7f4b2f51aee7593c50d52ecb3e245d1"
+  },
+  "dateutil": {
+    "public_passed": 7,
+    "hidden_failed": 2,
+    "receipt_sha256": "6136a57eeb25cead6dda9c98efcf0d264730f8a17f834d95e9f8dc05d9290046"
+  },
+  "sqlglot": {
+    "public_passed": 28,
+    "hidden_failed": 2,
+    "receipt_sha256": "f68b20924f70e0e82059e868793f7866c769fe4feab67c0c91d1916fcdb3f36d"
+  },
+  "marshmallow": {
+    "public_passed": 221,
+    "hidden_failed": 2,
+    "receipt_sha256": "0455f976a2fd34d39cf222b91d4b267013beb50bf343c9da96cf1a52562cddc3"
+  },
+  "pyexcel-io": {
+    "public_passed": 1,
+    "hidden_failed": 2,
+    "receipt_sha256": "7f6e0ebd7e054b3fd5eb0ebd580c04160e327f4a90c52cf9e0bb6001ce1f44a1"
+  },
+  "click": {
+    "public_passed": 1,
+    "hidden_failed": 2,
+    "receipt_sha256": "84131a7b06e564a7f0d63307a3bbd2724f4659fc978e10606dee02a559ba9e72"
+  },
+  "tqdm": {
+    "public_passed": 1,
+    "hidden_failed": 2,
+    "receipt_sha256": "4bcd9639bf4621ad1ca86eecd09eb3ac66555e27c82fd444aa846941fafd1cbc"
+  },
+  "pyproject-hooks": {
+    "public_passed": 14,
+    "hidden_failed": 1,
+    "receipt_sha256": "84a4312c23b7d76061a9824925cc6d2b197e5b35ef64ee573fa2de052be57343"
+  },
+  "isort": {
+    "public_passed": 23,
+    "hidden_failed": 2,
+    "receipt_sha256": "8e2b88c79c89bac463794fe8e6e66f8616463afe22b7aa7f810e540d4a44078d"
+  },
+  "cloudpickle": {
+    "public_passed": 1,
+    "hidden_failed": 2,
+    "receipt_sha256": "dec33877119b8eb025eaf737543a91773b985a4219617d6f61538ab157c9fe26"
+  }
+}
