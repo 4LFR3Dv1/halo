@@ -38,7 +38,10 @@ def main():
     base,active=table['base']['all'],table['active']['all']
     passes=(active['witnesses']>base['witnesses'] and active['alarms']<=base['alarms'] and active['invalid']<=base['invalid']
             and decision_changes<=3*max(natural))
-    result=dict(scores=table,restored_identical_tokens=identical,restored_decision_changes=decision_changes,
+    active_rows=by_key(scores,'active')
+    gains=sum(not sb[k]['correct'] and active_rows[k]['correct'] for k in b)
+    losses=sum(sb[k]['correct'] and not active_rows[k]['correct'] for k in b)
+    result=dict(scores=table,paired_gains=gains,paired_losses=losses,restored_identical_tokens=identical,restored_decision_changes=decision_changes,
                 paired_runs=len(b),base_seed_pair_decision_changes_out_of_12=natural,advance=passes)
     (directory/'summary.json').write_text(json.dumps(result,indent=2),encoding='utf8')
     print(json.dumps(result))
