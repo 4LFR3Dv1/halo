@@ -1,0 +1,74 @@
+[
+  {
+    "name": "array-move",
+    "split": "train",
+    "version": "2.2.2",
+    "repo": "git+https://github.com/sindresorhus/array-move.git",
+    "commit": "e4b7365346e4489841a4aaef671cd22a328cb1e1",
+    "tarball": "https://registry.npmjs.org/array-move/-/array-move-2.2.2.tgz",
+    "sha256": "5a052a91d9f1955e1661170cea7a40891a0b8431a8021697296628aefdf2c452"
+  },
+  {
+    "name": "indent-string",
+    "split": "train",
+    "version": "4.0.0",
+    "repo": "git+https://github.com/sindresorhus/indent-string.git",
+    "commit": "99280aa24669a3fab303bb231d6caafd7d5029d3",
+    "tarball": "https://registry.npmjs.org/indent-string/-/indent-string-4.0.0.tgz",
+    "sha256": "bc6b74d3d74eb341c8b590c697c7fcd259c6fd1223c4b44dbfb11887ce9842a0"
+  },
+  {
+    "name": "repeat-string",
+    "split": "train",
+    "version": "1.6.1",
+    "repo": "git+https://github.com/jonschlinkert/repeat-string.git",
+    "commit": "1a95c5d99a02999ccd2cf4663959a18bd2def7b8",
+    "tarball": "https://registry.npmjs.org/repeat-string/-/repeat-string-1.6.1.tgz",
+    "sha256": "0be1cb94d6cb3c063946f502d39eb59ffe837a846951dc9d2ff1a49b8598b4fe"
+  },
+  {
+    "name": "decamelize",
+    "split": "train",
+    "version": "1.2.0",
+    "repo": "git+https://github.com/sindresorhus/decamelize.git",
+    "commit": "95980ab6fb44c40eaca7792bdf93aff7c210c805",
+    "tarball": "https://registry.npmjs.org/decamelize/-/decamelize-1.2.0.tgz",
+    "sha256": "b4adeff510e38c3a02703bcba72ffbe3c65b591f13c78c6a459b5e801a3e2864"
+  },
+  {
+    "name": "array-union",
+    "split": "train",
+    "version": "2.1.0",
+    "repo": "git+https://github.com/sindresorhus/array-union.git",
+    "commit": "b53b00cb2db48fa614511178a3c0d388d7bc47bb",
+    "tarball": "https://registry.npmjs.org/array-union/-/array-union-2.1.0.tgz",
+    "sha256": "a8d749e05f93e4b78a121a117337926d270413caa876514c38d48045625908c6"
+  },
+  {
+    "name": "arr-flatten",
+    "split": "eval",
+    "version": "1.1.0",
+    "repo": "git+https://github.com/jonschlinkert/arr-flatten.git",
+    "commit": "76a1ae28b03fdb1cbe5d49fa521bc4807b9f94d3",
+    "tarball": "https://registry.npmjs.org/arr-flatten/-/arr-flatten-1.1.0.tgz",
+    "sha256": "5e6d678d5ba687bd199b8ce1a1a51293976411f46945d672221279e303c0b62a"
+  },
+  {
+    "name": "strip-final-newline",
+    "split": "eval",
+    "version": "2.0.0",
+    "repo": "git+https://github.com/sindresorhus/strip-final-newline.git",
+    "commit": "51c93d6c8683d9fd1cacdb32f2afebac9a1155a1",
+    "tarball": "https://registry.npmjs.org/strip-final-newline/-/strip-final-newline-2.0.0.tgz",
+    "sha256": "691ffb2c808d6f64d02565f0e8e1e1cd25eace1e32c065e93d6c1aa24e2b0075"
+  },
+  {
+    "name": "longest",
+    "split": "eval",
+    "version": "2.0.1",
+    "repo": "git+https://github.com/jonschlinkert/longest.git",
+    "commit": "ac972ba4b20a4eb44ef119b8bc88cf20fa1aef22",
+    "tarball": "https://registry.npmjs.org/longest/-/longest-2.0.1.tgz",
+    "sha256": "f26e33f21be8f2a9b042796eacdf226c84ab4eef7771084862c12d8c2b6ca362"
+  }
+]

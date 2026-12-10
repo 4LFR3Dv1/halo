@@ -15,7 +15,7 @@ update this file in the same commit as the manifest, and state no number here th
 
 ## What changed and why
 
-<!-- Three to six sentences: what you changed, where in Halo, and why it is better. -->
+Cell evaluates whether a code reviewer can produce an executable counterexample to a partial implementation. The training examples and the blind evaluation use separate upstream repositories. The evaluator checks each proposed expected value against the upstream implementation.
 
 ## Result
 
@@ -32,7 +32,7 @@ count, model, sequence length, batch size, seed, repeats. Then one line per meas
 
 ## What it builds on
 
-<!-- Anyone else's published work you reused, with links, or "nothing". The same entries as builds_on. -->
+The pilot uses the Halo Qwen4 single-GPU LoRA recipe and eight MIT-licensed npm packages. The pinned repository revisions and licenses are in [the source manifest](cell/sources.json) and the corresponding fixture directories.
 
 ## Limits
 
