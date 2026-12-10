@@ -1,0 +1,18 @@
+{
+  "job": "6b1b2fb37e960a4a63351d98",
+  "input": "f065dbe347bc636a1fbac57591937c3233389c60",
+  "result": "5e72053e0f6d5dd7e83aa149b9de86b6ed956cb6",
+  "dataset": "4lFREDv3/cell-structural-probe-dev01",
+  "prefix": "gen1-results/f065dbe347bc636a1fbac57591937c3233389c60/",
+  "model": "Qwen/Qwen4-35B-A3B",
+  "ancestor": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+  "running_seconds": 342,
+  "estimated_usd_at_5_hourly": 0.475,
+  "result_sha256": "0ba39916dab8570c5aff16ad2d78e79814e78fe956ee9b652683dffef6eadd5d",
+  "per_arm": {
+    "B": "f238d8aea96e052fb882d2e25cda2911b6c417bb03841ab57ef68dcad7cc022b",
+    "C": "87a415d2bf8c40c30990526274d4b3a7244bdfc8a0ed8475276d343e9c659e2b",
+    "D": "976792fff7cd9b43b3a9e24332c3cdf72380b2320691f5d70c3d6ee7a12eb998",
+    "E": "1523a889eb682d853c032e8d294d24fc1985cafbde21149018d17fe81650b66b"
+  }
+}

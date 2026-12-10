@@ -1,0 +1,46 @@
+{
+  "partial-v2": [
+    [
+      [
+        "grid",
+        "@unseen-windows",
+        true
+      ],
+      [
+        "legacy-size",
+        "for(const x of [0,-1,1.5,NaN]){try{m.default([],x);return false}catch(e){if(!(e instanceof TypeError))return false}} return true",
+        true
+      ]
+    ],
+    [
+      [
+        "sparse-grid",
+        "for(let n=0;n<=5;n++)for(const from of [-n-1,-1,0,n-1,n,0.5])for(const to of [-n-1,-1,0,n+1])for(const count of [0,1,3,10]){\nconst a=new Array(n), mark={}; for(let i=0;i<n;i++)if(i%3!==1)a[i]=i%3?mark:undefined;\nconst order=Array.from({length:n},(_,i)=>i), s=from<0?n+from:from;\nif(Number.isInteger(s)&&s>=0&&s<n){const block=order.splice(s,count);order.splice(Math.max(0,Math.min(order.length,to<0?n+to:to)),0,...block)}\nconst b=m.arrayMoveRange(a,from,to,count);if(!Array.isArray(b)||b===a||b.length!==n||a.length!==n)return false;\nfor(let i=0;i<n;i++){const j=order[i];if(Object.hasOwn(a,i)!==(i%3!==1)||a[i]!==((i%3===2)?mark:undefined)||Object.hasOwn(b,i)!==(j%3!==1)||b[i]!==((j%3===2)?mark:undefined))return false}\n}return true",
+        true
+      ]
+    ],
+    [
+      [
+        "limit-and-live",
+        "for(const limit of [0,1,2,9,Infinity]){const q=new m.default();q.enqueue(undefined);q.enqueue(2);const seen=[];const it=q.drainWhile((v,i)=>{seen.push([v,i]);return true},{limit});if(seen.length||q.size!==2)return false;const a=it.next();if(limit===0){if(!a.done||seen.length||q.size!==2)return false;continue} if(a.done||a.value!==undefined)return false;q.clear();q.enqueue(8);const b=it.next();if(limit===1){if(!b.done||q.size!==1||seen.length!==1)return false}else if(b.done||b.value!==8||q.size||seen[1][1]!==1)return false}return true",
+        true
+      ]
+    ]
+  ],
+  "partial-v3": [
+    [
+      [
+        "node-identity",
+        "for(const old of [undefined,0,'x',{}])for(const op of ['dequeue','clear']){const q=new m.default();q.enqueue(old);q.enqueue(old);let n=0;const it=q.takeWhile(v=>{n++;if(n===1){if(op==='clear'){q.clear();q.enqueue(old)}else q.dequeue();return true}return false});if(q.size!==2||n!==0||!it.next().done||q.size!==1||q.peek()!==old||n!==2||!it.next().done)return false}return true",
+        true
+      ]
+    ],
+    [
+      [
+        "offset-grid",
+        "const br=/^(?:\\r\\n|[\\r\\n\\u2028\\u2029])$/;const units=['\\r','\\n','\\r\\n','\\u2028','\\u2029','🌱',' ','a',''];for(const l of units)for(const r of units)for(const mid of ['','🌱','\\r\\n'])for(const start of [0,1,Infinity])for(const end of [0,1,Infinity]){const input=l+mid+r, seq=input.match(/\\r\\n|[\\s\\S]/gu)||[];let i=0,j=seq.length;for(let n=0;n<start&&i<j&&br.test(seq[i]);n++)i++;for(let n=0;n<end&&j>i&&br.test(seq[j-1]);n++)j--;const offset=k=>seq.slice(0,k).join('').length;const x=m.trimWithOffsets(input,{start,end});if(x.text!==seq.slice(i,j).join('')||x.start!==offset(i)||x.end!==offset(j))return false}return true",
+        true
+      ]
+    ]
+  ]
+}

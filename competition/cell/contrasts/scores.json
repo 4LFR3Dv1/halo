@@ -1,0 +1,1257 @@
+{
+  "arms": {
+    "A": {
+      "primary": 5,
+      "both": 5,
+      "valid_line": 11,
+      "robust": 9,
+      "stop": 11,
+      "choice_presentations": 21,
+      "unconstrained_choice_presentations": 15,
+      "stages": [],
+      "sha256": null,
+      "parent": null
+    },
+    "B": {
+      "primary": 5,
+      "both": 5,
+      "valid_line": 12,
+      "robust": 10,
+      "stop": 12,
+      "choice_presentations": 22,
+      "unconstrained_choice_presentations": 15,
+      "stages": [
+        {
+          "method": "sft",
+          "updates": 33,
+          "seconds": 50.506099783000536,
+          "mixed_groups": 0
+        }
+      ],
+      "sha256": "f238d8aea96e052fb882d2e25cda2911b6c417bb03841ab57ef68dcad7cc022b",
+      "parent": null
+    },
+    "C": {
+      "primary": 5,
+      "both": 5,
+      "valid_line": 12,
+      "robust": 10,
+      "stop": 12,
+      "choice_presentations": 22,
+      "unconstrained_choice_presentations": 16,
+      "stages": [
+        {
+          "method": "psd",
+          "updates": 33,
+          "seconds": 7.1264275559806265,
+          "mixed_groups": 0
+        }
+      ],
+      "sha256": "87a415d2bf8c40c30990526274d4b3a7244bdfc8a0ed8475276d343e9c659e2b",
+      "parent": null
+    },
+    "D": {
+      "primary": 6,
+      "both": 6,
+      "valid_line": 12,
+      "robust": 11,
+      "stop": 12,
+      "choice_presentations": 23,
+      "unconstrained_choice_presentations": 18,
+      "stages": [
+        {
+          "method": "grpo",
+          "updates": 33,
+          "seconds": 7.1440636859915685,
+          "mixed_groups": 6
+        }
+      ],
+      "sha256": "976792fff7cd9b43b3a9e24332c3cdf72380b2320691f5d70c3d6ee7a12eb998",
+      "parent": "87a415d2bf8c40c30990526274d4b3a7244bdfc8a0ed8475276d343e9c659e2b"
+    },
+    "E": {
+      "primary": 5,
+      "both": 5,
+      "valid_line": 11,
+      "robust": 11,
+      "stop": 11,
+      "choice_presentations": 23,
+      "unconstrained_choice_presentations": 19,
+      "stages": [
+        {
+          "method": "grpo",
+          "updates": 33,
+          "seconds": 7.2614657359954435,
+          "mixed_groups": 13
+        },
+        {
+          "method": "grpo",
+          "updates": 33,
+          "seconds": 7.233836594008608,
+          "mixed_groups": 8
+        }
+      ],
+      "sha256": "1523a889eb682d853c032e8d294d24fc1985cafbde21149018d17fe81650b66b",
+      "parent": null
+    }
+  },
+  "contrasts": {
+    "B-A": {
+      "primary": {
+        "gain": [],
+        "loss": []
+      },
+      "both": {
+        "gain": [],
+        "loss": []
+      },
+      "robust": {
+        "gain": [
+          "transfer/1/0"
+        ],
+        "loss": []
+      }
+    },
+    "C-A": {
+      "primary": {
+        "gain": [],
+        "loss": []
+      },
+      "both": {
+        "gain": [],
+        "loss": []
+      },
+      "robust": {
+        "gain": [
+          "transfer/1/0"
+        ],
+        "loss": []
+      }
+    },
+    "C-B": {
+      "primary": {
+        "gain": [],
+        "loss": []
+      },
+      "both": {
+        "gain": [],
+        "loss": []
+      },
+      "robust": {
+        "gain": [],
+        "loss": []
+      }
+    },
+    "D-C": {
+      "primary": {
+        "gain": [
+          "transfer/3/0"
+        ],
+        "loss": []
+      },
+      "both": {
+        "gain": [
+          "transfer/3/0"
+        ],
+        "loss": []
+      },
+      "robust": {
+        "gain": [
+          "transfer/3/1"
+        ],
+        "loss": []
+      }
+    },
+    "D-E": {
+      "primary": {
+        "gain": [
+          "transfer/3/0"
+        ],
+        "loss": []
+      },
+      "both": {
+        "gain": [
+          "transfer/3/0"
+        ],
+        "loss": []
+      },
+      "robust": {
+        "gain": [],
+        "loss": []
+      }
+    },
+    "D-A": {
+      "primary": {
+        "gain": [
+          "transfer/3/0"
+        ],
+        "loss": []
+      },
+      "both": {
+        "gain": [
+          "transfer/3/0"
+        ],
+        "loss": []
+      },
+      "robust": {
+        "gain": [
+          "transfer/1/0",
+          "transfer/3/1"
+        ],
+        "loss": []
+      }
+    },
+    "E-A": {
+      "primary": {
+        "gain": [],
+        "loss": []
+      },
+      "both": {
+        "gain": [],
+        "loss": []
+      },
+      "robust": {
+        "gain": [
+          "transfer/1/0",
+          "transfer/3/1"
+        ],
+        "loss": []
+      }
+    }
+  },
+  "states": {
+    "A": [
+      {
+        "id": "transfer/0/0",
+        "repo": "sindresorhus/array-uniq",
+        "primary": false,
+        "both": false,
+        "valid_line": true,
+        "stop": true,
+        "robust": false,
+        "order_scores": [
+          false,
+          true
+        ],
+        "next_scores": [
+          false,
+          false
+        ]
+      },
+      {
+        "id": "transfer/0/1",
+        "repo": "sindresorhus/array-uniq",
+        "primary": false,
+        "both": false,
+        "valid_line": true,
+        "stop": true,
+        "robust": true,
+        "order_scores": [
+          true,
+          true
+        ],
+        "next_scores": [
+          false,
+          false
+        ]
+      },
+      {
+        "id": "transfer/0/2",
+        "repo": "sindresorhus/array-uniq",
+        "primary": true,
+        "both": true,
+        "valid_line": true,
+        "stop": true,
+        "robust": true,
+        "order_scores": [
+          true,
+          true
+        ],
+        "next_scores": [
+          true,
+          true
+        ]
+      },
+      {
+        "id": "transfer/1/0",
+        "repo": "sindresorhus/strip-final-newline",
+        "primary": false,
+        "both": false,
+        "valid_line": true,
+        "stop": true,
+        "robust": false,
+        "order_scores": [
+          true,
+          false
+        ],
+        "next_scores": [
+          true,
+          false
+        ]
+      },
+      {
+        "id": "transfer/1/1",
+        "repo": "sindresorhus/strip-final-newline",
+        "primary": true,
+        "both": true,
+        "valid_line": true,
+        "stop": true,
+        "robust": true,
+        "order_scores": [
+          true,
+          true
+        ],
+        "next_scores": [
+          true,
+          true
+        ]
+      },
+      {
+        "id": "transfer/1/2",
+        "repo": "sindresorhus/strip-final-newline",
+        "primary": true,
+        "both": true,
+        "valid_line": true,
+        "stop": true,
+        "robust": true,
+        "order_scores": [
+          true,
+          true
+        ],
+        "next_scores": [
+          true,
+          true
+        ]
+      },
+      {
+        "id": "transfer/2/0",
+        "repo": "sindresorhus/array-differ",
+        "primary": false,
+        "both": false,
+        "valid_line": true,
+        "stop": true,
+        "robust": true,
+        "order_scores": [
+          true,
+          true
+        ],
+        "next_scores": [
+          true,
+          true
+        ]
+      },
+      {
+        "id": "transfer/2/1",
+        "repo": "sindresorhus/array-differ",
+        "primary": true,
+        "both": true,
+        "valid_line": true,
+        "stop": true,
+        "robust": true,
+        "order_scores": [
+          true,
+          true
+        ],
+        "next_scores": [
+          false,
+          true
+        ]
+      },
+      {
+        "id": "transfer/2/2",
+        "repo": "sindresorhus/array-differ",
+        "primary": true,
+        "both": true,
+        "valid_line": true,
+        "stop": true,
+        "robust": true,
+        "order_scores": [
+          true,
+          true
+        ],
+        "next_scores": [
+          false,
+          true
+        ]
+      },
+      {
+        "id": "transfer/3/0",
+        "repo": "sindresorhus/escape-string-regexp",
+        "primary": false,
+        "both": false,
+        "valid_line": false,
+        "stop": false,
+        "robust": true,
+        "order_scores": [
+          true,
+          true
+        ],
+        "next_scores": [
+          true,
+          true
+        ]
+      },
+      {
+        "id": "transfer/3/1",
+        "repo": "sindresorhus/escape-string-regexp",
+        "primary": false,
+        "both": false,
+        "valid_line": true,
+        "stop": true,
+        "robust": false,
+        "order_scores": [
+          true,
+          false
+        ],
+        "next_scores": [
+          true,
+          false
+        ]
+      },
+      {
+        "id": "transfer/3/2",
+        "repo": "sindresorhus/escape-string-regexp",
+        "primary": false,
+        "both": false,
+        "valid_line": true,
+        "stop": true,
+        "robust": true,
+        "order_scores": [
+          true,
+          true
+        ],
+        "next_scores": [
+          true,
+          false
+        ]
+      }
+    ],
+    "B": [
+      {
+        "id": "transfer/0/0",
+        "repo": "sindresorhus/array-uniq",
+        "primary": false,
+        "both": false,
+        "valid_line": true,
+        "stop": true,
+        "robust": false,
+        "order_scores": [
+          false,
+          true
+        ],
+        "next_scores": [
+          false,
+          false
+        ]
+      },
+      {
+        "id": "transfer/0/1",
+        "repo": "sindresorhus/array-uniq",
+        "primary": false,
+        "both": false,
+        "valid_line": true,
+        "stop": true,
+        "robust": true,
+        "order_scores": [
+          true,
+          true
+        ],
+        "next_scores": [
+          false,
+          false
+        ]
+      },
+      {
+        "id": "transfer/0/2",
+        "repo": "sindresorhus/array-uniq",
+        "primary": true,
+        "both": true,
+        "valid_line": true,
+        "stop": true,
+        "robust": true,
+        "order_scores": [
+          true,
+          true
+        ],
+        "next_scores": [
+          true,
+          true
+        ]
+      },
+      {
+        "id": "transfer/1/0",
+        "repo": "sindresorhus/strip-final-newline",
+        "primary": false,
+        "both": false,
+        "valid_line": true,
+        "stop": true,
+        "robust": true,
+        "order_scores": [
+          true,
+          true
+        ],
+        "next_scores": [
+          true,
+          true
+        ]
+      },
+      {
+        "id": "transfer/1/1",
+        "repo": "sindresorhus/strip-final-newline",
+        "primary": true,
+        "both": true,
+        "valid_line": true,
+        "stop": true,
+        "robust": true,
+        "order_scores": [
+          true,
+          true
+        ],
+        "next_scores": [
+          true,
+          true
+        ]
+      },
+      {
+        "id": "transfer/1/2",
+        "repo": "sindresorhus/strip-final-newline",
+        "primary": true,
+        "both": true,
+        "valid_line": true,
+        "stop": true,
+        "robust": true,
+        "order_scores": [
+          true,
+          true
+        ],
+        "next_scores": [
+          true,
+          true
+        ]
+      },
+      {
+        "id": "transfer/2/0",
+        "repo": "sindresorhus/array-differ",
+        "primary": false,
+        "both": false,
+        "valid_line": true,
+        "stop": true,
+        "robust": true,
+        "order_scores": [
+          true,
+          true
+        ],
+        "next_scores": [
+          true,
+          true
+        ]
+      },
+      {
+        "id": "transfer/2/1",
+        "repo": "sindresorhus/array-differ",
+        "primary": true,
+        "both": true,
+        "valid_line": true,
+        "stop": true,
+        "robust": true,
+        "order_scores": [
+          true,
+          true
+        ],
+        "next_scores": [
+          false,
+          false
+        ]
+      },
+      {
+        "id": "transfer/2/2",
+        "repo": "sindresorhus/array-differ",
+        "primary": true,
+        "both": true,
+        "valid_line": true,
+        "stop": true,
+        "robust": true,
+        "order_scores": [
+          true,
+          true
+        ],
+        "next_scores": [
+          false,
+          true
+        ]
+      },
+      {
+        "id": "transfer/3/0",
+        "repo": "sindresorhus/escape-string-regexp",
+        "primary": false,
+        "both": false,
+        "valid_line": true,
+        "stop": true,
+        "robust": true,
+        "order_scores": [
+          true,
+          true
+        ],
+        "next_scores": [
+          true,
+          true
+        ]
+      },
+      {
+        "id": "transfer/3/1",
+        "repo": "sindresorhus/escape-string-regexp",
+        "primary": false,
+        "both": false,
+        "valid_line": true,
+        "stop": true,
+        "robust": false,
+        "order_scores": [
+          true,
+          false
+        ],
+        "next_scores": [
+          true,
+          false
+        ]
+      },
+      {
+        "id": "transfer/3/2",
+        "repo": "sindresorhus/escape-string-regexp",
+        "primary": false,
+        "both": false,
+        "valid_line": true,
+        "stop": true,
+        "robust": true,
+        "order_scores": [
+          true,
+          true
+        ],
+        "next_scores": [
+          true,
+          false
+        ]
+      }
+    ],
+    "C": [
+      {
+        "id": "transfer/0/0",
+        "repo": "sindresorhus/array-uniq",
+        "primary": false,
+        "both": false,
+        "valid_line": true,
+        "stop": true,
+        "robust": false,
+        "order_scores": [
+          false,
+          true
+        ],
+        "next_scores": [
+          false,
+          false
+        ]
+      },
+      {
+        "id": "transfer/0/1",
+        "repo": "sindresorhus/array-uniq",
+        "primary": false,
+        "both": false,
+        "valid_line": true,
+        "stop": true,
+        "robust": true,
+        "order_scores": [
+          true,
+          true
+        ],
+        "next_scores": [
+          false,
+          false
+        ]
+      },
+      {
+        "id": "transfer/0/2",
+        "repo": "sindresorhus/array-uniq",
+        "primary": true,
+        "both": true,
+        "valid_line": true,
+        "stop": true,
+        "robust": true,
+        "order_scores": [
+          true,
+          true
+        ],
+        "next_scores": [
+          true,
+          true
+        ]
+      },
+      {
+        "id": "transfer/1/0",
+        "repo": "sindresorhus/strip-final-newline",
+        "primary": false,
+        "both": false,
+        "valid_line": true,
+        "stop": true,
+        "robust": true,
+        "order_scores": [
+          true,
+          true
+        ],
+        "next_scores": [
+          true,
+          true
+        ]
+      },
+      {
+        "id": "transfer/1/1",
+        "repo": "sindresorhus/strip-final-newline",
+        "primary": true,
+        "both": true,
+        "valid_line": true,
+        "stop": true,
+        "robust": true,
+        "order_scores": [
+          true,
+          true
+        ],
+        "next_scores": [
+          true,
+          true
+        ]
+      },
+      {
+        "id": "transfer/1/2",
+        "repo": "sindresorhus/strip-final-newline",
+        "primary": true,
+        "both": true,
+        "valid_line": true,
+        "stop": true,
+        "robust": true,
+        "order_scores": [
+          true,
+          true
+        ],
+        "next_scores": [
+          true,
+          true
+        ]
+      },
+      {
+        "id": "transfer/2/0",
+        "repo": "sindresorhus/array-differ",
+        "primary": false,
+        "both": false,
+        "valid_line": true,
+        "stop": true,
+        "robust": true,
+        "order_scores": [
+          true,
+          true
+        ],
+        "next_scores": [
+          true,
+          true
+        ]
+      },
+      {
+        "id": "transfer/2/1",
+        "repo": "sindresorhus/array-differ",
+        "primary": true,
+        "both": true,
+        "valid_line": true,
+        "stop": true,
+        "robust": true,
+        "order_scores": [
+          true,
+          true
+        ],
+        "next_scores": [
+          false,
+          true
+        ]
+      },
+      {
+        "id": "transfer/2/2",
+        "repo": "sindresorhus/array-differ",
+        "primary": true,
+        "both": true,
+        "valid_line": true,
+        "stop": true,
+        "robust": true,
+        "order_scores": [
+          true,
+          true
+        ],
+        "next_scores": [
+          false,
+          true
+        ]
+      },
+      {
+        "id": "transfer/3/0",
+        "repo": "sindresorhus/escape-string-regexp",
+        "primary": false,
+        "both": false,
+        "valid_line": true,
+        "stop": true,
+        "robust": true,
+        "order_scores": [
+          true,
+          true
+        ],
+        "next_scores": [
+          true,
+          true
+        ]
+      },
+      {
+        "id": "transfer/3/1",
+        "repo": "sindresorhus/escape-string-regexp",
+        "primary": false,
+        "both": false,
+        "valid_line": true,
+        "stop": true,
+        "robust": false,
+        "order_scores": [
+          true,
+          false
+        ],
+        "next_scores": [
+          true,
+          false
+        ]
+      },
+      {
+        "id": "transfer/3/2",
+        "repo": "sindresorhus/escape-string-regexp",
+        "primary": false,
+        "both": false,
+        "valid_line": true,
+        "stop": true,
+        "robust": true,
+        "order_scores": [
+          true,
+          true
+        ],
+        "next_scores": [
+          true,
+          false
+        ]
+      }
+    ],
+    "D": [
+      {
+        "id": "transfer/0/0",
+        "repo": "sindresorhus/array-uniq",
+        "primary": false,
+        "both": false,
+        "valid_line": true,
+        "stop": true,
+        "robust": false,
+        "order_scores": [
+          false,
+          true
+        ],
+        "next_scores": [
+          false,
+          true
+        ]
+      },
+      {
+        "id": "transfer/0/1",
+        "repo": "sindresorhus/array-uniq",
+        "primary": false,
+        "both": false,
+        "valid_line": true,
+        "stop": true,
+        "robust": true,
+        "order_scores": [
+          true,
+          true
+        ],
+        "next_scores": [
+          false,
+          false
+        ]
+      },
+      {
+        "id": "transfer/0/2",
+        "repo": "sindresorhus/array-uniq",
+        "primary": true,
+        "both": true,
+        "valid_line": true,
+        "stop": true,
+        "robust": true,
+        "order_scores": [
+          true,
+          true
+        ],
+        "next_scores": [
+          true,
+          true
+        ]
+      },
+      {
+        "id": "transfer/1/0",
+        "repo": "sindresorhus/strip-final-newline",
+        "primary": false,
+        "both": false,
+        "valid_line": true,
+        "stop": true,
+        "robust": true,
+        "order_scores": [
+          true,
+          true
+        ],
+        "next_scores": [
+          true,
+          true
+        ]
+      },
+      {
+        "id": "transfer/1/1",
+        "repo": "sindresorhus/strip-final-newline",
+        "primary": true,
+        "both": true,
+        "valid_line": true,
+        "stop": true,
+        "robust": true,
+        "order_scores": [
+          true,
+          true
+        ],
+        "next_scores": [
+          true,
+          true
+        ]
+      },
+      {
+        "id": "transfer/1/2",
+        "repo": "sindresorhus/strip-final-newline",
+        "primary": true,
+        "both": true,
+        "valid_line": true,
+        "stop": true,
+        "robust": true,
+        "order_scores": [
+          true,
+          true
+        ],
+        "next_scores": [
+          true,
+          true
+        ]
+      },
+      {
+        "id": "transfer/2/0",
+        "repo": "sindresorhus/array-differ",
+        "primary": false,
+        "both": false,
+        "valid_line": true,
+        "stop": true,
+        "robust": true,
+        "order_scores": [
+          true,
+          true
+        ],
+        "next_scores": [
+          true,
+          true
+        ]
+      },
+      {
+        "id": "transfer/2/1",
+        "repo": "sindresorhus/array-differ",
+        "primary": true,
+        "both": true,
+        "valid_line": true,
+        "stop": true,
+        "robust": true,
+        "order_scores": [
+          true,
+          true
+        ],
+        "next_scores": [
+          false,
+          true
+        ]
+      },
+      {
+        "id": "transfer/2/2",
+        "repo": "sindresorhus/array-differ",
+        "primary": true,
+        "both": true,
+        "valid_line": true,
+        "stop": true,
+        "robust": true,
+        "order_scores": [
+          true,
+          true
+        ],
+        "next_scores": [
+          false,
+          true
+        ]
+      },
+      {
+        "id": "transfer/3/0",
+        "repo": "sindresorhus/escape-string-regexp",
+        "primary": true,
+        "both": true,
+        "valid_line": true,
+        "stop": true,
+        "robust": true,
+        "order_scores": [
+          true,
+          true
+        ],
+        "next_scores": [
+          true,
+          true
+        ]
+      },
+      {
+        "id": "transfer/3/1",
+        "repo": "sindresorhus/escape-string-regexp",
+        "primary": false,
+        "both": false,
+        "valid_line": true,
+        "stop": true,
+        "robust": true,
+        "order_scores": [
+          true,
+          true
+        ],
+        "next_scores": [
+          true,
+          true
+        ]
+      },
+      {
+        "id": "transfer/3/2",
+        "repo": "sindresorhus/escape-string-regexp",
+        "primary": false,
+        "both": false,
+        "valid_line": true,
+        "stop": true,
+        "robust": true,
+        "order_scores": [
+          true,
+          true
+        ],
+        "next_scores": [
+          true,
+          false
+        ]
+      }
+    ],
+    "E": [
+      {
+        "id": "transfer/0/0",
+        "repo": "sindresorhus/array-uniq",
+        "primary": false,
+        "both": false,
+        "valid_line": true,
+        "stop": true,
+        "robust": false,
+        "order_scores": [
+          false,
+          true
+        ],
+        "next_scores": [
+          false,
+          true
+        ]
+      },
+      {
+        "id": "transfer/0/1",
+        "repo": "sindresorhus/array-uniq",
+        "primary": false,
+        "both": false,
+        "valid_line": true,
+        "stop": true,
+        "robust": true,
+        "order_scores": [
+          true,
+          true
+        ],
+        "next_scores": [
+          false,
+          false
+        ]
+      },
+      {
+        "id": "transfer/0/2",
+        "repo": "sindresorhus/array-uniq",
+        "primary": true,
+        "both": true,
+        "valid_line": true,
+        "stop": true,
+        "robust": true,
+        "order_scores": [
+          true,
+          true
+        ],
+        "next_scores": [
+          true,
+          true
+        ]
+      },
+      {
+        "id": "transfer/1/0",
+        "repo": "sindresorhus/strip-final-newline",
+        "primary": false,
+        "both": false,
+        "valid_line": true,
+        "stop": true,
+        "robust": true,
+        "order_scores": [
+          true,
+          true
+        ],
+        "next_scores": [
+          true,
+          true
+        ]
+      },
+      {
+        "id": "transfer/1/1",
+        "repo": "sindresorhus/strip-final-newline",
+        "primary": true,
+        "both": true,
+        "valid_line": true,
+        "stop": true,
+        "robust": true,
+        "order_scores": [
+          true,
+          true
+        ],
+        "next_scores": [
+          true,
+          true
+        ]
+      },
+      {
+        "id": "transfer/1/2",
+        "repo": "sindresorhus/strip-final-newline",
+        "primary": true,
+        "both": true,
+        "valid_line": true,
+        "stop": true,
+        "robust": true,
+        "order_scores": [
+          true,
+          true
+        ],
+        "next_scores": [
+          true,
+          true
+        ]
+      },
+      {
+        "id": "transfer/2/0",
+        "repo": "sindresorhus/array-differ",
+        "primary": false,
+        "both": false,
+        "valid_line": true,
+        "stop": true,
+        "robust": true,
+        "order_scores": [
+          true,
+          true
+        ],
+        "next_scores": [
+          true,
+          true
+        ]
+      },
+      {
+        "id": "transfer/2/1",
+        "repo": "sindresorhus/array-differ",
+        "primary": true,
+        "both": true,
+        "valid_line": true,
+        "stop": true,
+        "robust": true,
+        "order_scores": [
+          true,
+          true
+        ],
+        "next_scores": [
+          false,
+          true
+        ]
+      },
+      {
+        "id": "transfer/2/2",
+        "repo": "sindresorhus/array-differ",
+        "primary": true,
+        "both": true,
+        "valid_line": true,
+        "stop": true,
+        "robust": true,
+        "order_scores": [
+          true,
+          true
+        ],
+        "next_scores": [
+          false,
+          true
+        ]
+      },
+      {
+        "id": "transfer/3/0",
+        "repo": "sindresorhus/escape-string-regexp",
+        "primary": false,
+        "both": false,
+        "valid_line": false,
+        "stop": false,
+        "robust": true,
+        "order_scores": [
+          true,
+          true
+        ],
+        "next_scores": [
+          true,
+          true
+        ]
+      },
+      {
+        "id": "transfer/3/1",
+        "repo": "sindresorhus/escape-string-regexp",
+        "primary": false,
+        "both": false,
+        "valid_line": true,
+        "stop": true,
+        "robust": true,
+        "order_scores": [
+          true,
+          true
+        ],
+        "next_scores": [
+          true,
+          true
+        ]
+      },
+      {
+        "id": "transfer/3/2",
+        "repo": "sindresorhus/escape-string-regexp",
+        "primary": false,
+        "both": false,
+        "valid_line": true,
+        "stop": true,
+        "robust": true,
+        "order_scores": [
+          true,
+          true
+        ],
+        "next_scores": [
+          true,
+          true
+        ]
+      }
+    ]
+  },
+  "train_states": 33,
+  "teacher_correct": 65,
+  "seed": 260121
+}

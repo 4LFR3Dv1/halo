@@ -1,0 +1,900 @@
+{
+  "job": "6b1b31957e960a4a6335266c",
+  "input": "efddc0056ef694ff038259961fea3aae46f5ce3a",
+  "result": "b919d9fe9f6cab562499a2100c5c6b183174f54a",
+  "seconds": 242,
+  "cap": 240,
+  "sha256": "c4878c97d20be83861a8fdf15bdb49c53f3423304f9874514aa0e2b327348c26",
+  "transfer": {
+    "states": {
+      "A": [
+        {
+          "id": "transfer/0/0",
+          "repo": "sindresorhus/array-uniq",
+          "tests": [
+            false,
+            false
+          ],
+          "stop": true
+        },
+        {
+          "id": "transfer/0/1",
+          "repo": "sindresorhus/array-uniq",
+          "tests": [
+            false,
+            false
+          ],
+          "stop": true
+        },
+        {
+          "id": "transfer/0/2",
+          "repo": "sindresorhus/array-uniq",
+          "tests": [
+            true,
+            true
+          ],
+          "stop": true
+        },
+        {
+          "id": "transfer/1/0",
+          "repo": "sindresorhus/strip-final-newline",
+          "tests": [
+            false,
+            false
+          ],
+          "stop": true
+        },
+        {
+          "id": "transfer/1/1",
+          "repo": "sindresorhus/strip-final-newline",
+          "tests": [
+            true,
+            true
+          ],
+          "stop": true
+        },
+        {
+          "id": "transfer/1/2",
+          "repo": "sindresorhus/strip-final-newline",
+          "tests": [
+            true,
+            true
+          ],
+          "stop": true
+        },
+        {
+          "id": "transfer/2/0",
+          "repo": "sindresorhus/array-differ",
+          "tests": [
+            false,
+            false
+          ],
+          "stop": true
+        },
+        {
+          "id": "transfer/2/1",
+          "repo": "sindresorhus/array-differ",
+          "tests": [
+            true,
+            true
+          ],
+          "stop": true
+        },
+        {
+          "id": "transfer/2/2",
+          "repo": "sindresorhus/array-differ",
+          "tests": [
+            true,
+            true
+          ],
+          "stop": true
+        },
+        {
+          "id": "transfer/3/0",
+          "repo": "sindresorhus/escape-string-regexp",
+          "tests": [
+            false,
+            false
+          ],
+          "stop": true
+        },
+        {
+          "id": "transfer/3/1",
+          "repo": "sindresorhus/escape-string-regexp",
+          "tests": [
+            false,
+            false
+          ],
+          "stop": true
+        },
+        {
+          "id": "transfer/3/2",
+          "repo": "sindresorhus/escape-string-regexp",
+          "tests": [
+            false,
+            false
+          ],
+          "stop": true
+        }
+      ],
+      "B": [
+        {
+          "id": "transfer/0/0",
+          "repo": "sindresorhus/array-uniq",
+          "tests": [
+            false,
+            false
+          ],
+          "stop": true
+        },
+        {
+          "id": "transfer/0/1",
+          "repo": "sindresorhus/array-uniq",
+          "tests": [
+            false,
+            false
+          ],
+          "stop": true
+        },
+        {
+          "id": "transfer/0/2",
+          "repo": "sindresorhus/array-uniq",
+          "tests": [
+            true,
+            true
+          ],
+          "stop": true
+        },
+        {
+          "id": "transfer/1/0",
+          "repo": "sindresorhus/strip-final-newline",
+          "tests": [
+            false,
+            false
+          ],
+          "stop": true
+        },
+        {
+          "id": "transfer/1/1",
+          "repo": "sindresorhus/strip-final-newline",
+          "tests": [
+            true,
+            true
+          ],
+          "stop": true
+        },
+        {
+          "id": "transfer/1/2",
+          "repo": "sindresorhus/strip-final-newline",
+          "tests": [
+            true,
+            true
+          ],
+          "stop": true
+        },
+        {
+          "id": "transfer/2/0",
+          "repo": "sindresorhus/array-differ",
+          "tests": [
+            false,
+            false
+          ],
+          "stop": true
+        },
+        {
+          "id": "transfer/2/1",
+          "repo": "sindresorhus/array-differ",
+          "tests": [
+            true,
+            true
+          ],
+          "stop": true
+        },
+        {
+          "id": "transfer/2/2",
+          "repo": "sindresorhus/array-differ",
+          "tests": [
+            true,
+            true
+          ],
+          "stop": true
+        },
+        {
+          "id": "transfer/3/0",
+          "repo": "sindresorhus/escape-string-regexp",
+          "tests": [
+            false,
+            false
+          ],
+          "stop": true
+        },
+        {
+          "id": "transfer/3/1",
+          "repo": "sindresorhus/escape-string-regexp",
+          "tests": [
+            false,
+            false
+          ],
+          "stop": true
+        },
+        {
+          "id": "transfer/3/2",
+          "repo": "sindresorhus/escape-string-regexp",
+          "tests": [
+            false,
+            false
+          ],
+          "stop": true
+        }
+      ],
+      "C": [
+        {
+          "id": "transfer/0/0",
+          "repo": "sindresorhus/array-uniq",
+          "tests": [
+            false,
+            false
+          ],
+          "stop": true
+        },
+        {
+          "id": "transfer/0/1",
+          "repo": "sindresorhus/array-uniq",
+          "tests": [
+            false,
+            false
+          ],
+          "stop": true
+        },
+        {
+          "id": "transfer/0/2",
+          "repo": "sindresorhus/array-uniq",
+          "tests": [
+            true,
+            true
+          ],
+          "stop": true
+        },
+        {
+          "id": "transfer/1/0",
+          "repo": "sindresorhus/strip-final-newline",
+          "tests": [
+            false,
+            false
+          ],
+          "stop": true
+        },
+        {
+          "id": "transfer/1/1",
+          "repo": "sindresorhus/strip-final-newline",
+          "tests": [
+            true,
+            true
+          ],
+          "stop": true
+        },
+        {
+          "id": "transfer/1/2",
+          "repo": "sindresorhus/strip-final-newline",
+          "tests": [
+            true,
+            true
+          ],
+          "stop": true
+        },
+        {
+          "id": "transfer/2/0",
+          "repo": "sindresorhus/array-differ",
+          "tests": [
+            false,
+            false
+          ],
+          "stop": true
+        },
+        {
+          "id": "transfer/2/1",
+          "repo": "sindresorhus/array-differ",
+          "tests": [
+            true,
+            true
+          ],
+          "stop": true
+        },
+        {
+          "id": "transfer/2/2",
+          "repo": "sindresorhus/array-differ",
+          "tests": [
+            true,
+            true
+          ],
+          "stop": true
+        },
+        {
+          "id": "transfer/3/0",
+          "repo": "sindresorhus/escape-string-regexp",
+          "tests": [
+            false,
+            false
+          ],
+          "stop": true
+        },
+        {
+          "id": "transfer/3/1",
+          "repo": "sindresorhus/escape-string-regexp",
+          "tests": [
+            false,
+            false
+          ],
+          "stop": true
+        },
+        {
+          "id": "transfer/3/2",
+          "repo": "sindresorhus/escape-string-regexp",
+          "tests": [
+            false,
+            false
+          ],
+          "stop": true
+        }
+      ],
+      "D": [
+        {
+          "id": "transfer/0/0",
+          "repo": "sindresorhus/array-uniq",
+          "tests": [
+            false,
+            false
+          ],
+          "stop": true
+        },
+        {
+          "id": "transfer/0/1",
+          "repo": "sindresorhus/array-uniq",
+          "tests": [
+            false,
+            false
+          ],
+          "stop": true
+        },
+        {
+          "id": "transfer/0/2",
+          "repo": "sindresorhus/array-uniq",
+          "tests": [
+            true,
+            true
+          ],
+          "stop": true
+        },
+        {
+          "id": "transfer/1/0",
+          "repo": "sindresorhus/strip-final-newline",
+          "tests": [
+            false,
+            false
+          ],
+          "stop": true
+        },
+        {
+          "id": "transfer/1/1",
+          "repo": "sindresorhus/strip-final-newline",
+          "tests": [
+            true,
+            true
+          ],
+          "stop": true
+        },
+        {
+          "id": "transfer/1/2",
+          "repo": "sindresorhus/strip-final-newline",
+          "tests": [
+            true,
+            true
+          ],
+          "stop": true
+        },
+        {
+          "id": "transfer/2/0",
+          "repo": "sindresorhus/array-differ",
+          "tests": [
+            false,
+            false
+          ],
+          "stop": true
+        },
+        {
+          "id": "transfer/2/1",
+          "repo": "sindresorhus/array-differ",
+          "tests": [
+            true,
+            true
+          ],
+          "stop": true
+        },
+        {
+          "id": "transfer/2/2",
+          "repo": "sindresorhus/array-differ",
+          "tests": [
+            true,
+            true
+          ],
+          "stop": true
+        },
+        {
+          "id": "transfer/3/0",
+          "repo": "sindresorhus/escape-string-regexp",
+          "tests": [
+            true,
+            true
+          ],
+          "stop": true
+        },
+        {
+          "id": "transfer/3/1",
+          "repo": "sindresorhus/escape-string-regexp",
+          "tests": [
+            false,
+            false
+          ],
+          "stop": true
+        },
+        {
+          "id": "transfer/3/2",
+          "repo": "sindresorhus/escape-string-regexp",
+          "tests": [
+            false,
+            false
+          ],
+          "stop": true
+        }
+      ],
+      "E": [
+        {
+          "id": "transfer/0/0",
+          "repo": "sindresorhus/array-uniq",
+          "tests": [
+            false,
+            false
+          ],
+          "stop": true
+        },
+        {
+          "id": "transfer/0/1",
+          "repo": "sindresorhus/array-uniq",
+          "tests": [
+            false,
+            false
+          ],
+          "stop": true
+        },
+        {
+          "id": "transfer/0/2",
+          "repo": "sindresorhus/array-uniq",
+          "tests": [
+            true,
+            true
+          ],
+          "stop": true
+        },
+        {
+          "id": "transfer/1/0",
+          "repo": "sindresorhus/strip-final-newline",
+          "tests": [
+            false,
+            false
+          ],
+          "stop": true
+        },
+        {
+          "id": "transfer/1/1",
+          "repo": "sindresorhus/strip-final-newline",
+          "tests": [
+            true,
+            true
+          ],
+          "stop": true
+        },
+        {
+          "id": "transfer/1/2",
+          "repo": "sindresorhus/strip-final-newline",
+          "tests": [
+            true,
+            true
+          ],
+          "stop": true
+        },
+        {
+          "id": "transfer/2/0",
+          "repo": "sindresorhus/array-differ",
+          "tests": [
+            false,
+            false
+          ],
+          "stop": true
+        },
+        {
+          "id": "transfer/2/1",
+          "repo": "sindresorhus/array-differ",
+          "tests": [
+            true,
+            true
+          ],
+          "stop": true
+        },
+        {
+          "id": "transfer/2/2",
+          "repo": "sindresorhus/array-differ",
+          "tests": [
+            true,
+            true
+          ],
+          "stop": true
+        },
+        {
+          "id": "transfer/3/0",
+          "repo": "sindresorhus/escape-string-regexp",
+          "tests": [
+            false,
+            false
+          ],
+          "stop": true
+        },
+        {
+          "id": "transfer/3/1",
+          "repo": "sindresorhus/escape-string-regexp",
+          "tests": [
+            false,
+            false
+          ],
+          "stop": true
+        },
+        {
+          "id": "transfer/3/2",
+          "repo": "sindresorhus/escape-string-regexp",
+          "tests": [
+            false,
+            false
+          ],
+          "stop": true
+        }
+      ]
+    },
+    "counts": {
+      "A": {
+        "primary": 5,
+        "both": 5,
+        "truncated": 0
+      },
+      "B": {
+        "primary": 5,
+        "both": 5,
+        "truncated": 0
+      },
+      "C": {
+        "primary": 5,
+        "both": 5,
+        "truncated": 0
+      },
+      "D": {
+        "primary": 6,
+        "both": 6,
+        "truncated": 0
+      },
+      "E": {
+        "primary": 5,
+        "both": 5,
+        "truncated": 0
+      }
+    }
+  },
+  "confirmation": {
+    "states": {
+      "A": [
+        {
+          "id": "confirmation/0/0",
+          "repo": "sindresorhus/arrify",
+          "tests": [
+            false,
+            false
+          ],
+          "stop": true
+        },
+        {
+          "id": "confirmation/0/1",
+          "repo": "sindresorhus/arrify",
+          "tests": [
+            false,
+            false
+          ],
+          "stop": true
+        },
+        {
+          "id": "confirmation/0/2",
+          "repo": "sindresorhus/arrify",
+          "tests": [
+            true,
+            true
+          ],
+          "stop": true
+        },
+        {
+          "id": "confirmation/1/0",
+          "repo": "sindresorhus/strip-bom",
+          "tests": [
+            true,
+            true
+          ],
+          "stop": true
+        },
+        {
+          "id": "confirmation/1/1",
+          "repo": "sindresorhus/strip-bom",
+          "tests": [
+            true,
+            true
+          ],
+          "stop": true
+        },
+        {
+          "id": "confirmation/1/2",
+          "repo": "sindresorhus/strip-bom",
+          "tests": [
+            true,
+            true
+          ],
+          "stop": true
+        }
+      ],
+      "B": [
+        {
+          "id": "confirmation/0/0",
+          "repo": "sindresorhus/arrify",
+          "tests": [
+            false,
+            false
+          ],
+          "stop": true
+        },
+        {
+          "id": "confirmation/0/1",
+          "repo": "sindresorhus/arrify",
+          "tests": [
+            false,
+            false
+          ],
+          "stop": true
+        },
+        {
+          "id": "confirmation/0/2",
+          "repo": "sindresorhus/arrify",
+          "tests": [
+            true,
+            true
+          ],
+          "stop": true
+        },
+        {
+          "id": "confirmation/1/0",
+          "repo": "sindresorhus/strip-bom",
+          "tests": [
+            true,
+            true
+          ],
+          "stop": true
+        },
+        {
+          "id": "confirmation/1/1",
+          "repo": "sindresorhus/strip-bom",
+          "tests": [
+            true,
+            true
+          ],
+          "stop": true
+        },
+        {
+          "id": "confirmation/1/2",
+          "repo": "sindresorhus/strip-bom",
+          "tests": [
+            true,
+            true
+          ],
+          "stop": true
+        }
+      ],
+      "C": [
+        {
+          "id": "confirmation/0/0",
+          "repo": "sindresorhus/arrify",
+          "tests": [
+            false,
+            false
+          ],
+          "stop": true
+        },
+        {
+          "id": "confirmation/0/1",
+          "repo": "sindresorhus/arrify",
+          "tests": [
+            false,
+            false
+          ],
+          "stop": true
+        },
+        {
+          "id": "confirmation/0/2",
+          "repo": "sindresorhus/arrify",
+          "tests": [
+            true,
+            true
+          ],
+          "stop": true
+        },
+        {
+          "id": "confirmation/1/0",
+          "repo": "sindresorhus/strip-bom",
+          "tests": [
+            true,
+            true
+          ],
+          "stop": true
+        },
+        {
+          "id": "confirmation/1/1",
+          "repo": "sindresorhus/strip-bom",
+          "tests": [
+            true,
+            true
+          ],
+          "stop": true
+        },
+        {
+          "id": "confirmation/1/2",
+          "repo": "sindresorhus/strip-bom",
+          "tests": [
+            true,
+            true
+          ],
+          "stop": true
+        }
+      ],
+      "D": [
+        {
+          "id": "confirmation/0/0",
+          "repo": "sindresorhus/arrify",
+          "tests": [
+            false,
+            false
+          ],
+          "stop": true
+        },
+        {
+          "id": "confirmation/0/1",
+          "repo": "sindresorhus/arrify",
+          "tests": [
+            false,
+            false
+          ],
+          "stop": true
+        },
+        {
+          "id": "confirmation/0/2",
+          "repo": "sindresorhus/arrify",
+          "tests": [
+            true,
+            true
+          ],
+          "stop": true
+        },
+        {
+          "id": "confirmation/1/0",
+          "repo": "sindresorhus/strip-bom",
+          "tests": [
+            true,
+            true
+          ],
+          "stop": true
+        },
+        {
+          "id": "confirmation/1/1",
+          "repo": "sindresorhus/strip-bom",
+          "tests": [
+            true,
+            true
+          ],
+          "stop": true
+        },
+        {
+          "id": "confirmation/1/2",
+          "repo": "sindresorhus/strip-bom",
+          "tests": [
+            true,
+            true
+          ],
+          "stop": true
+        }
+      ],
+      "E": [
+        {
+          "id": "confirmation/0/0",
+          "repo": "sindresorhus/arrify",
+          "tests": [
+            false,
+            false
+          ],
+          "stop": true
+        },
+        {
+          "id": "confirmation/0/1",
+          "repo": "sindresorhus/arrify",
+          "tests": [
+            false,
+            false
+          ],
+          "stop": true
+        },
+        {
+          "id": "confirmation/0/2",
+          "repo": "sindresorhus/arrify",
+          "tests": [
+            true,
+            true
+          ],
+          "stop": true
+        },
+        {
+          "id": "confirmation/1/0",
+          "repo": "sindresorhus/strip-bom",
+          "tests": [
+            true,
+            true
+          ],
+          "stop": true
+        },
+        {
+          "id": "confirmation/1/1",
+          "repo": "sindresorhus/strip-bom",
+          "tests": [
+            true,
+            true
+          ],
+          "stop": true
+        },
+        {
+          "id": "confirmation/1/2",
+          "repo": "sindresorhus/strip-bom",
+          "tests": [
+            true,
+            true
+          ],
+          "stop": true
+        }
+      ]
+    },
+    "counts": {
+      "A": {
+        "primary": 4,
+        "both": 4,
+        "truncated": 0
+      },
+      "B": {
+        "primary": 4,
+        "both": 4,
+        "truncated": 0
+      },
+      "C": {
+        "primary": 4,
+        "both": 4,
+        "truncated": 0
+      },
+      "D": {
+        "primary": 4,
+        "both": 4,
+        "truncated": 0
+      },
+      "E": {
+        "primary": 4,
+        "both": 4,
+        "truncated": 0
+      }
+    }
+  }
+}

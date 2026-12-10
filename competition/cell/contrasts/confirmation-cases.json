@@ -1,0 +1,46 @@
+[
+  {
+    "repo": "sindresorhus/arrify",
+    "sha": "fae2002125a4382e547761720f05308e0dede417",
+    "issue": "Add arrifyUpTo(value, limit). Return up to limit entries. Treat a string as a single item; null and undefined mean no items. At limit zero do not start an iterator. Stop pulling immediately at the limit and close the iterator. Return a fresh array and validate a nonnegative safe integer limit.",
+    "code": "export function arrifyUpTo(value,limit){\n if(!Number.isSafeInteger(limit)||limit<0)throw new RangeError();\n if(limit===0||value==null)return [];\n if(typeof value==='string'||typeof value[Symbol.iterator]!=='function')return [value];\n const out=[];\n for(const v of value){\n  out.push(v);\n  if(out.length===limit)break;\n }\n return out;\n}",
+    "edits": [
+      [
+        "limit===0||value==null",
+        "value==null"
+      ],
+      [
+        "typeof value==='string'||",
+        ""
+      ],
+      [
+        "out.length===limit",
+        "out.length>limit"
+      ]
+    ],
+    "test": "let pulled=0,closed=0;function* g(){try{for(const x of [1,2,3]){pulled++;yield x}}finally{closed++}}return m.arrifyUpTo(g(),0).length===0&&m.arrifyUpTo('ab',2).join()==='ab'&&m.arrifyUpTo(g(),2).join()==='1,2'&&pulled===2&&closed===1",
+    "grid": "for(const n of [0,1,2,4]){const a=[0,1,undefined];const r=m.arrifyUpTo(a,n);if(r===a||JSON.stringify(r)!==JSON.stringify(a.slice(0,n))||m.arrifyUpTo(undefined,n).length||m.arrifyUpTo('',n).length!==Math.min(n,1))return false}try{m.arrifyUpTo([],1.5);return false}catch(e){return e instanceof RangeError}"
+  },
+  {
+    "repo": "sindresorhus/strip-bom",
+    "sha": "c691ec5724be8bb61e9df269a2577fcba41353f7",
+    "issue": "Add stripSignature(text, signatures). Inspect a one-shot iterable of literal string prefixes. Remove the longest matching nonempty prefix exactly once. Leave unmatched text intact, support astral characters and return the remaining text.",
+    "code": "export function stripSignature(text,signatures){\n let best='';\n for(const s of signatures){\n  if(s.length>best.length && text.startsWith(s))best=s;\n }\n return text.slice(best.length);\n}",
+    "edits": [
+      [
+        "s.length>best.length",
+        "s.length<best.length"
+      ],
+      [
+        "text.startsWith(s)",
+        "text.includes(s)"
+      ],
+      [
+        "text.slice(best.length)",
+        "text.slice(Array.from(best).length)"
+      ]
+    ],
+    "test": "const cases=[['ababc',['ab','aba'],'bc'],['abc',['bc',''],'abc'],['🌱ab',['🌱','🌱a'],'b']];return cases.every(([s,p,w])=>m.stripSignature(s,(function*(){yield* p})())===w)",
+    "grid": "for(const s of ['','xxxy','x🌱','🌱xx','a.b','a+b'])for(const xs of [[],['','xx','x'],['x','xx','xxx'],['🌱','🌱x','x🌱'],['a.','a','+']]){const best=xs.filter(x=>x&&s.indexOf(x)===0).sort((a,b)=>b.length-a.length)[0]||'';if(m.stripSignature(s,xs)!==s.substring(best.length))return false}return true"
+  }
+]
