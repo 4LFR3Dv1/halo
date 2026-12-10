@@ -34,6 +34,8 @@ const resultLabel=r=>r ? (r.pass?'Patch aprovado':'Patch reprovado') : '';
 module.exports=function render(url,send){
   const root=process.env.CELL_MAINT_EVIDENCE;
   if (!root || !fs.existsSync(root)) return send(503,page('Trajetórias','<p>Configure CELL_MAINT_EVIDENCE com o diretório privado da rodada.</p>'),'text/html');
+  const audit=json(path.join(__dirname,'audit'),'results.json');
+  const reviews=new Map((audit?.pipe_cases || []).map(r=>[r.id,r]));
   const id=url.searchParams.get('id');
   if (!id) {
     let done=0;
@@ -42,9 +44,11 @@ module.exports=function render(url,send){
       const folder=path.join(root,key),r=json(folder,'result.json'),err=json(folder,'infra.json');
       const status=resultLabel(r) || (err ? 'Falha de infraestrutura' : fs.existsSync(path.join(folder,'session.json')) ? 'Em andamento' : 'Aguardando');
       if(r)done++;
-      list.push('<tr><td>'+esc(a.task.repo)+'</td><td>'+esc(a.arm)+' · '+esc(a.model.effort)+'</td><td>'+a.rep+'</td><td>'+status+'</td><td><a href="?id='+encodeURIComponent(key)+'">Inspecionar</a></td></tr>');
+      const review=reviews.get(key);
+      const auditStatus=review ? (review.audited_pass?'Aprovado':'Reprovado') : '—';
+      list.push('<tr><td>'+esc(a.task.repo)+'</td><td>'+esc(a.arm)+' · '+esc(a.model.effort)+'</td><td>'+a.rep+'</td><td>'+status+'</td><td>'+auditStatus+'</td><td><a href="?id='+encodeURIComponent(key)+'">Inspecionar</a></td></tr>');
     }
-    return send(200,page('Trajetórias de manutenção','<p>'+done+' de '+attempts.size+' tentativas pontuadas.</p><section class="panel scroll"><table><thead><tr><th>Repositório</th><th>Modelo</th><th>Repetição</th><th>Estado</th><th></th></tr></thead><tbody>'+list.join('')+'</tbody></table></section>'),'text/html');
+    return send(200,page('Trajetórias de manutenção','<p>'+done+' de '+attempts.size+' tentativas pontuadas.</p><section class="panel scroll"><table><thead><tr><th>Repositório</th><th>Modelo</th><th>Repetição</th><th>Placar congelado</th><th>Auditoria de streaming</th><th></th></tr></thead><tbody>'+list.join('')+'</tbody></table></section>'),'text/html');
   }
   const a=attempts.get(id);
   if(!a)return send(404,{error:'Tentativa ausente'});
@@ -60,6 +64,6 @@ module.exports=function render(url,send){
       details('Texto de raciocínio emitido',reasoning)+details('Resposta e ação',msg.content || msg.tool_calls)+
       details('Resultado das ferramentas',json(dir,'observation-'+suffix))+details('Uso reportado',resp.usage)+'</section>');
   }
-  const body='<p><a href="/maintenance">Todas as tentativas</a></p><section class="panel"><h2>'+esc(a.task.repo)+'</h2><p>'+esc(a.task.issue)+'</p><p>'+esc(a.model.id)+' · '+esc(a.model.provider)+' · '+esc(a.model.effort)+' · repetição '+a.rep+'</p>'+details('Commit inicial',a.task.sha)+details('Resultado da tentativa',result)+details('Infraestrutura',json(dir,'infra.json'))+details('Patch entregue',read(dir,'submission.patch'))+details('Execução dos testes',grade)+'</section>'+steps.join('');
+  const body='<p><a href="/maintenance">Todas as tentativas</a></p><section class="panel"><h2>'+esc(a.task.repo)+'</h2><p>'+esc(a.task.issue)+'</p><p>'+esc(a.model.id)+' · '+esc(a.model.provider)+' · '+esc(a.model.effort)+' · repetição '+a.rep+'</p>'+details('Commit inicial',a.task.sha)+details('Resultado congelado',result)+details('Auditoria de streaming',reviews.get(id))+details('Infraestrutura',json(dir,'infra.json'))+details('Patch entregue',read(dir,'submission.patch'))+details('Execução dos testes',grade)+'</section>'+steps.join('');
   return send(200,page(a.task.id+' · '+a.arm,body),'text/html');
 };

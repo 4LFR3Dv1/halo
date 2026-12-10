@@ -1,0 +1,118 @@
+{
+  "task": "batch-slugs",
+  "sandbox": "60c2fff5-7c2c-44d4-ac60-15af996670a0",
+  "pipe_cases": [
+    {
+      "id": "batch-slugs-qwen-1",
+      "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_pass": false,
+      "audited_pass": false,
+      "corrected_contract": {
+        "exit": 1,
+        "summary": "5 failed, 2 passed, 2 warnings in 0.40s"
+      },
+      "upstream": {
+        "exit": 0,
+        "summary": "82 passed, 1 warning in 0.07s"
+      }
+    },
+    {
+      "id": "batch-slugs-qwen-2",
+      "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_pass": false,
+      "audited_pass": false,
+      "corrected_contract": {
+        "exit": 1,
+        "summary": "5 failed, 2 passed, 2 warnings in 0.39s"
+      },
+      "upstream": {
+        "exit": 0,
+        "summary": "82 passed, 1 warning in 0.06s"
+      }
+    },
+    {
+      "id": "batch-slugs-qwen-3",
+      "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_pass": false,
+      "audited_pass": false,
+      "corrected_contract": {
+        "exit": 1,
+        "summary": "5 failed, 2 passed, 2 warnings in 0.40s"
+      },
+      "upstream": {
+        "exit": 0,
+        "summary": "82 passed, 1 warning in 0.06s"
+      }
+    },
+    {
+      "id": "batch-slugs-qwen-4",
+      "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_pass": false,
+      "audited_pass": false,
+      "corrected_contract": {
+        "exit": 1,
+        "summary": "5 failed, 2 passed, 2 warnings in 0.39s"
+      },
+      "upstream": {
+        "exit": 0,
+        "summary": "82 passed, 1 warning in 0.06s"
+      }
+    },
+    {
+      "id": "batch-slugs-deepseek-1",
+      "patch_sha256": "d867f3b4b4a08b6c6634b32a484bb1c531f7b8b63455d3184782fdcbf21b27fe",
+      "original_pass": false,
+      "audited_pass": true,
+      "corrected_contract": {
+        "exit": 0,
+        "summary": "7 passed, 1 warning in 0.41s"
+      },
+      "upstream": {
+        "exit": 0,
+        "summary": "82 passed, 1 warning in 0.06s"
+      }
+    },
+    {
+      "id": "batch-slugs-deepseek-2",
+      "patch_sha256": "b7018fa5e6c15318d94ac8a1509546fcd1d35750984d7a32676ee3ea3223599b",
+      "original_pass": true,
+      "audited_pass": true,
+      "corrected_contract": {
+        "exit": 0,
+        "summary": "7 passed, 1 warning in 0.41s"
+      },
+      "upstream": {
+        "exit": 0,
+        "summary": "82 passed, 1 warning in 0.06s"
+      }
+    },
+    {
+      "id": "batch-slugs-deepseek-3",
+      "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_pass": false,
+      "audited_pass": false,
+      "corrected_contract": {
+        "exit": 1,
+        "summary": "5 failed, 2 passed, 2 warnings in 0.39s"
+      },
+      "upstream": {
+        "exit": 0,
+        "summary": "82 passed, 1 warning in 0.06s"
+      }
+    },
+    {
+      "id": "batch-slugs-deepseek-4",
+      "patch_sha256": "d9466d9d4f730fbc345eb2eb94cd5fc7181a25a3cda4828a67b38303490ce0f9",
+      "original_pass": false,
+      "audited_pass": true,
+      "corrected_contract": {
+        "exit": 0,
+        "summary": "7 passed, 1 warning in 0.42s"
+      },
+      "upstream": {
+        "exit": 0,
+        "summary": "82 passed, 1 warning in 0.06s"
+      }
+    }
+  ]
+}

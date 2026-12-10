@@ -1,0 +1,1949 @@
+{
+  "arms": {
+    "qwen": {
+      "scheduled": 24,
+      "graded": 24,
+      "passed": 8,
+      "applicable": 13,
+      "public_pass": 22,
+      "hidden_pass": 8,
+      "turns": 314,
+      "with_reasoning_text": 240,
+      "cost_usd": 0.344828,
+      "completion_tokens": 355314,
+      "median_tokens_per_graded": 12415.5,
+      "stops": {
+        "turn_limit": 20,
+        "token_limit": 3,
+        "finish": 1
+      },
+      "statuses": {
+        "graded": 24
+      }
+    },
+    "deepseek": {
+      "scheduled": 24,
+      "graded": 24,
+      "passed": 14,
+      "applicable": 17,
+      "public_pass": 24,
+      "hidden_pass": 14,
+      "turns": 329,
+      "with_reasoning_text": 307,
+      "cost_usd": 0.313971,
+      "completion_tokens": 393262,
+      "median_tokens_per_graded": 15425.5,
+      "stops": {
+        "turn_limit": 19,
+        "finish": 1,
+        "token_limit": 4
+      },
+      "statuses": {
+        "graded": 24
+      }
+    }
+  },
+  "tasks": [
+    {
+      "id": "jsonl-errors",
+      "qwen": 3,
+      "deepseek": 4
+    },
+    {
+      "id": "split-ownership",
+      "qwen": 0,
+      "deepseek": 1
+    },
+    {
+      "id": "page-prefetch",
+      "qwen": 1,
+      "deepseek": 4
+    },
+    {
+      "id": "batch-slugs",
+      "qwen": 0,
+      "deepseek": 1
+    },
+    {
+      "id": "bounded-list",
+      "qwen": 4,
+      "deepseek": 4
+    },
+    {
+      "id": "locate-resources",
+      "qwen": 0,
+      "deepseek": 0
+    }
+  ],
+  "attempts": [
+    {
+      "id": "jsonl-errors-qwen-1",
+      "task": "jsonl-errors",
+      "arm": "qwen",
+      "rep": 1,
+      "stop": "turn_limit",
+      "calls": 14,
+      "completion_tokens": 10926,
+      "cost_usd": 0.011552280000000003,
+      "reasoning_responses": 12,
+      "applicable": true,
+      "patch_sha256": "98493c353e4da836f441e9349459db51df788cc7494f08dae74b9ec6ab0b2887",
+      "bytes": 2958,
+      "contract": 0,
+      "regression": 0,
+      "pass": true,
+      "status": "graded",
+      "received": 14,
+      "interaction_counts": {
+        "applied_edits": 3,
+        "invalid_action_replies": 1
+      },
+      "usage_usd": 0.01155228,
+      "completion_tokens_observed": 10926,
+      "valid_reasoning_text": 12,
+      "length_stops": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "recoveries": 0,
+      "failed_tests": {
+        "contract": [],
+        "regression": []
+      }
+    },
+    {
+      "id": "jsonl-errors-qwen-2",
+      "task": "jsonl-errors",
+      "arm": "qwen",
+      "rep": 2,
+      "stop": "turn_limit",
+      "calls": 14,
+      "completion_tokens": 13905,
+      "cost_usd": 0.013897415999999998,
+      "reasoning_responses": 11,
+      "applicable": true,
+      "patch_sha256": "30d47559c30d2c5e3774d666b82c47cbb2ffc2cae8b623910de3625ac96eb5b6",
+      "bytes": 3623,
+      "contract": 0,
+      "regression": 0,
+      "pass": true,
+      "status": "graded",
+      "received": 14,
+      "interaction_counts": {
+        "applied_edits": 4,
+        "executed_test_calls": 1
+      },
+      "usage_usd": 0.01389742,
+      "completion_tokens_observed": 13905,
+      "valid_reasoning_text": 11,
+      "length_stops": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "recoveries": 0,
+      "failed_tests": {
+        "contract": [],
+        "regression": []
+      }
+    },
+    {
+      "id": "jsonl-errors-qwen-3",
+      "task": "jsonl-errors",
+      "arm": "qwen",
+      "rep": 3,
+      "stop": "turn_limit",
+      "calls": 14,
+      "completion_tokens": 15705,
+      "cost_usd": 0.016001208,
+      "reasoning_responses": 9,
+      "applicable": true,
+      "patch_sha256": "d15e25823ae229d840b07f0e1438635756b5114d82cd1d0f219bd9af3ddfdc68",
+      "bytes": 3547,
+      "contract": 0,
+      "regression": 0,
+      "pass": true,
+      "status": "graded",
+      "received": 14,
+      "interaction_counts": {
+        "applied_edits": 2,
+        "invalid_action_replies": 2
+      },
+      "usage_usd": 0.01600121,
+      "completion_tokens_observed": 15705,
+      "valid_reasoning_text": 9,
+      "length_stops": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "recoveries": 0,
+      "failed_tests": {
+        "contract": [],
+        "regression": []
+      }
+    },
+    {
+      "id": "jsonl-errors-qwen-4",
+      "task": "jsonl-errors",
+      "arm": "qwen",
+      "rep": 4,
+      "stop": "turn_limit",
+      "calls": 14,
+      "completion_tokens": 15118,
+      "cost_usd": 0.014748264,
+      "reasoning_responses": 11,
+      "applicable": true,
+      "patch_sha256": "a7c2204c4a25ea40999570e7e71be5c88fb4511f15b46505bd3e37631076b354",
+      "bytes": 1426,
+      "contract": 1,
+      "regression": 0,
+      "pass": false,
+      "status": "graded",
+      "received": 14,
+      "interaction_counts": {
+        "invalid_action_replies": 1,
+        "applied_edits": 1
+      },
+      "usage_usd": 0.01474826,
+      "completion_tokens_observed": 15118,
+      "valid_reasoning_text": 11,
+      "length_stops": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "recoveries": 0,
+      "failed_tests": {
+        "contract": [
+          "../../../../dev::test_audit[False-False]",
+          "../../../../dev::test_audit[False-True]",
+          "../../../../dev::test_audit[True-False]",
+          "../../../../dev::test_audit[True-True]",
+          "../../../../dev::test_original_exception_and_callback_exception",
+          "../../../../dev::test_later_errors_stay_lazy"
+        ],
+        "regression": []
+      }
+    },
+    {
+      "id": "jsonl-errors-deepseek-1",
+      "task": "jsonl-errors",
+      "arm": "deepseek",
+      "rep": 1,
+      "stop": "turn_limit",
+      "calls": 14,
+      "completion_tokens": 17184,
+      "cost_usd": 0.014218463999999998,
+      "reasoning_responses": 14,
+      "applicable": true,
+      "patch_sha256": "8729523814fcc3e65938fce0dfaeb70822f9e525fb91bb80f037a0f70b9f2e9e",
+      "bytes": 4490,
+      "contract": 0,
+      "regression": 0,
+      "pass": true,
+      "status": "graded",
+      "received": 14,
+      "interaction_counts": {
+        "native_tool_replies": 3,
+        "invalid_action_replies": 3,
+        "applied_edits": 6,
+        "executed_test_calls": 2
+      },
+      "usage_usd": 0.01421846,
+      "completion_tokens_observed": 17184,
+      "valid_reasoning_text": 14,
+      "length_stops": 0,
+      "providers": [
+        "Fireworks"
+      ],
+      "recoveries": 0,
+      "failed_tests": {
+        "contract": [],
+        "regression": []
+      }
+    },
+    {
+      "id": "jsonl-errors-deepseek-2",
+      "task": "jsonl-errors",
+      "arm": "deepseek",
+      "rep": 2,
+      "stop": "turn_limit",
+      "calls": 14,
+      "completion_tokens": 19387,
+      "cost_usd": 0.015109218,
+      "reasoning_responses": 13,
+      "applicable": true,
+      "patch_sha256": "96a767f3229e0c649303e702b4ee4cd9a5f9c86ac289dcc8c054b292563aa06c",
+      "bytes": 4605,
+      "contract": 0,
+      "regression": 0,
+      "pass": true,
+      "status": "graded",
+      "received": 14,
+      "interaction_counts": {
+        "native_tool_replies": 3,
+        "invalid_action_replies": 4,
+        "applied_edits": 3,
+        "executed_test_calls": 2
+      },
+      "usage_usd": 0.01510922,
+      "completion_tokens_observed": 19387,
+      "valid_reasoning_text": 13,
+      "length_stops": 0,
+      "providers": [
+        "Fireworks"
+      ],
+      "recoveries": 0,
+      "failed_tests": {
+        "contract": [],
+        "regression": []
+      }
+    },
+    {
+      "id": "jsonl-errors-deepseek-3",
+      "task": "jsonl-errors",
+      "arm": "deepseek",
+      "rep": 3,
+      "stop": "turn_limit",
+      "calls": 14,
+      "completion_tokens": 11456,
+      "cost_usd": 0.010134144000000001,
+      "reasoning_responses": 12,
+      "applicable": true,
+      "patch_sha256": "c7ab3c835261f2abe66d86c2390d3832e3b705bd3aba4205f1de1ea541b2e84d",
+      "bytes": 5504,
+      "contract": 0,
+      "regression": 0,
+      "pass": true,
+      "status": "graded",
+      "received": 14,
+      "interaction_counts": {
+        "invalid_action_replies": 3,
+        "applied_edits": 5,
+        "executed_test_calls": 5
+      },
+      "usage_usd": 0.01013414,
+      "completion_tokens_observed": 11456,
+      "valid_reasoning_text": 12,
+      "length_stops": 0,
+      "providers": [
+        "Fireworks"
+      ],
+      "recoveries": 0,
+      "failed_tests": {
+        "contract": [],
+        "regression": []
+      }
+    },
+    {
+      "id": "jsonl-errors-deepseek-4",
+      "task": "jsonl-errors",
+      "arm": "deepseek",
+      "rep": 4,
+      "stop": "finish",
+      "calls": 14,
+      "completion_tokens": 15604,
+      "cost_usd": 0.011702742,
+      "reasoning_responses": 14,
+      "applicable": true,
+      "patch_sha256": "efd2125c5202704b077bd1c1d37afe1e7228bc16862151b5466763cc12714ba8",
+      "bytes": 4103,
+      "contract": 0,
+      "regression": 0,
+      "pass": true,
+      "status": "graded",
+      "received": 14,
+      "interaction_counts": {
+        "native_tool_replies": 5,
+        "invalid_action_replies": 5,
+        "applied_edits": 3,
+        "executed_test_calls": 3
+      },
+      "usage_usd": 0.01170274,
+      "completion_tokens_observed": 15604,
+      "valid_reasoning_text": 14,
+      "length_stops": 0,
+      "providers": [
+        "Fireworks"
+      ],
+      "recoveries": 0,
+      "failed_tests": {
+        "contract": [],
+        "regression": []
+      }
+    },
+    {
+      "id": "split-ownership-qwen-1",
+      "task": "split-ownership",
+      "arm": "qwen",
+      "rep": 1,
+      "stop": "token_limit",
+      "calls": 12,
+      "completion_tokens": 32768,
+      "cost_usd": 0.026582448,
+      "reasoning_responses": 9,
+      "applicable": true,
+      "patch_sha256": "4b7773fc897015bbab6054213e767c61538f8db7ecc7578336c5c77ff8261208",
+      "bytes": 2156,
+      "contract": 1,
+      "regression": 0,
+      "pass": false,
+      "status": "graded",
+      "received": 12,
+      "interaction_counts": {
+        "invalid_action_replies": 4,
+        "applied_edits": 1
+      },
+      "usage_usd": 0.02658245,
+      "completion_tokens_observed": 32768,
+      "valid_reasoning_text": 9,
+      "length_stops": 3,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "recoveries": 0,
+      "failed_tests": {
+        "contract": [
+          "../../../../dev::test_stream_and_stub"
+        ],
+        "regression": []
+      }
+    },
+    {
+      "id": "split-ownership-qwen-2",
+      "task": "split-ownership",
+      "arm": "qwen",
+      "rep": 2,
+      "stop": "token_limit",
+      "calls": 9,
+      "completion_tokens": 32768,
+      "cost_usd": 0.025768944,
+      "reasoning_responses": 9,
+      "applicable": false,
+      "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "contract": 1,
+      "regression": 0,
+      "pass": false,
+      "status": "graded",
+      "received": 9,
+      "interaction_counts": {
+        "invalid_action_replies": 2
+      },
+      "usage_usd": 0.02576894,
+      "completion_tokens_observed": 32768,
+      "valid_reasoning_text": 9,
+      "length_stops": 2,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "recoveries": 0,
+      "failed_tests": {
+        "contract": [
+          "../../../../dev::test_edges_and_consecutive[left-expected0]",
+          "../../../../dev::test_edges_and_consecutive[right-expected1]",
+          "../../../../dev::test_bounded_predicate[right-expected0]",
+          "../../../../dev::test_bounded_predicate[left-expected1]",
+          "../../../../dev::test_stream_and_stub"
+        ],
+        "regression": []
+      }
+    },
+    {
+      "id": "split-ownership-qwen-3",
+      "task": "split-ownership",
+      "arm": "qwen",
+      "rep": 3,
+      "stop": "turn_limit",
+      "calls": 14,
+      "completion_tokens": 23202,
+      "cost_usd": 0.019880952000000004,
+      "reasoning_responses": 12,
+      "applicable": false,
+      "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "contract": 1,
+      "regression": 0,
+      "pass": false,
+      "status": "graded",
+      "received": 14,
+      "interaction_counts": {
+        "invalid_action_replies": 2
+      },
+      "usage_usd": 0.01988095,
+      "completion_tokens_observed": 23202,
+      "valid_reasoning_text": 12,
+      "length_stops": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "recoveries": 1,
+      "failed_tests": {
+        "contract": [
+          "../../../../dev::test_edges_and_consecutive[left-expected0]",
+          "../../../../dev::test_edges_and_consecutive[right-expected1]",
+          "../../../../dev::test_bounded_predicate[right-expected0]",
+          "../../../../dev::test_bounded_predicate[left-expected1]",
+          "../../../../dev::test_stream_and_stub"
+        ],
+        "regression": []
+      }
+    },
+    {
+      "id": "split-ownership-qwen-4",
+      "task": "split-ownership",
+      "arm": "qwen",
+      "rep": 4,
+      "stop": "turn_limit",
+      "calls": 14,
+      "completion_tokens": 32614,
+      "cost_usd": 0.026999544,
+      "reasoning_responses": 13,
+      "applicable": true,
+      "patch_sha256": "2cb1da954cfbdfb8748a1399967fbd6ad98974b74ecda17822d8cbbdeafed00c",
+      "bytes": 3365,
+      "contract": 1,
+      "regression": 1,
+      "pass": false,
+      "status": "graded",
+      "received": 14,
+      "interaction_counts": {
+        "invalid_action_replies": 1,
+        "applied_edits": 3,
+        "executed_test_calls": 1
+      },
+      "usage_usd": 0.02699954,
+      "completion_tokens_observed": 32614,
+      "valid_reasoning_text": 13,
+      "length_stops": 1,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "recoveries": 0,
+      "failed_tests": {
+        "contract": [
+          "../../../../dev::test_edges_and_consecutive[False-expected3]"
+        ],
+        "regression": [
+          "../../../../dev::SplitAtTests::test_basic",
+          "../../../../dev::SplitAtTests::test_maxsplit"
+        ]
+      }
+    },
+    {
+      "id": "split-ownership-deepseek-1",
+      "task": "split-ownership",
+      "arm": "deepseek",
+      "rep": 1,
+      "stop": "turn_limit",
+      "calls": 14,
+      "completion_tokens": 28641,
+      "cost_usd": 0.020141844000000002,
+      "reasoning_responses": 13,
+      "applicable": false,
+      "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "contract": 1,
+      "regression": 0,
+      "pass": false,
+      "status": "graded",
+      "received": 14,
+      "interaction_counts": {
+        "native_tool_replies": 1,
+        "invalid_action_replies": 5
+      },
+      "usage_usd": 0.02014184,
+      "completion_tokens_observed": 28641,
+      "valid_reasoning_text": 13,
+      "length_stops": 0,
+      "providers": [
+        "Fireworks"
+      ],
+      "recoveries": 0,
+      "failed_tests": {
+        "contract": [
+          "../../../../dev::test_edges_and_consecutive[left-expected0]",
+          "../../../../dev::test_edges_and_consecutive[right-expected1]",
+          "../../../../dev::test_bounded_predicate[right-expected0]",
+          "../../../../dev::test_bounded_predicate[left-expected1]",
+          "../../../../dev::test_stream_and_stub"
+        ],
+        "regression": []
+      }
+    },
+    {
+      "id": "split-ownership-deepseek-2",
+      "task": "split-ownership",
+      "arm": "deepseek",
+      "rep": 2,
+      "stop": "token_limit",
+      "calls": 12,
+      "completion_tokens": 32768,
+      "cost_usd": 0.021930216000000002,
+      "reasoning_responses": 11,
+      "applicable": false,
+      "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "contract": 1,
+      "regression": 0,
+      "pass": false,
+      "status": "graded",
+      "received": 12,
+      "interaction_counts": {
+        "invalid_action_replies": 5
+      },
+      "usage_usd": 0.02193022,
+      "completion_tokens_observed": 32768,
+      "valid_reasoning_text": 11,
+      "length_stops": 1,
+      "providers": [
+        "Fireworks"
+      ],
+      "recoveries": 0,
+      "failed_tests": {
+        "contract": [
+          "../../../../dev::test_edges_and_consecutive[left-expected0]",
+          "../../../../dev::test_edges_and_consecutive[right-expected1]",
+          "../../../../dev::test_bounded_predicate[right-expected0]",
+          "../../../../dev::test_bounded_predicate[left-expected1]",
+          "../../../../dev::test_stream_and_stub"
+        ],
+        "regression": []
+      }
+    },
+    {
+      "id": "split-ownership-deepseek-3",
+      "task": "split-ownership",
+      "arm": "deepseek",
+      "rep": 3,
+      "stop": "token_limit",
+      "calls": 13,
+      "completion_tokens": 32768,
+      "cost_usd": 0.02242194,
+      "reasoning_responses": 13,
+      "applicable": true,
+      "patch_sha256": "c3d66915c6b9d65b900df567e0c2c8f13823c8a89505b7a78fef5b5ae8e21045",
+      "bytes": 2710,
+      "contract": 0,
+      "regression": 0,
+      "pass": true,
+      "status": "graded",
+      "received": 13,
+      "interaction_counts": {
+        "native_tool_replies": 2,
+        "invalid_action_replies": 5,
+        "executed_test_calls": 1,
+        "applied_edits": 2
+      },
+      "usage_usd": 0.02242194,
+      "completion_tokens_observed": 32768,
+      "valid_reasoning_text": 13,
+      "length_stops": 1,
+      "providers": [
+        "Fireworks"
+      ],
+      "recoveries": 0,
+      "failed_tests": {
+        "contract": [],
+        "regression": []
+      }
+    },
+    {
+      "id": "split-ownership-deepseek-4",
+      "task": "split-ownership",
+      "arm": "deepseek",
+      "rep": 4,
+      "stop": "token_limit",
+      "calls": 11,
+      "completion_tokens": 32768,
+      "cost_usd": 0.024388211999999996,
+      "reasoning_responses": 11,
+      "applicable": true,
+      "patch_sha256": "0d0eb3cadee458fcfb029ede1f8f2023506f53aa7dae021546667c4550ebea18",
+      "bytes": 2064,
+      "contract": 1,
+      "regression": 0,
+      "pass": false,
+      "status": "graded",
+      "received": 11,
+      "interaction_counts": {
+        "invalid_action_replies": 3,
+        "applied_edits": 1
+      },
+      "usage_usd": 0.02438821,
+      "completion_tokens_observed": 32768,
+      "valid_reasoning_text": 11,
+      "length_stops": 2,
+      "providers": [
+        "Fireworks"
+      ],
+      "recoveries": 0,
+      "failed_tests": {
+        "contract": [
+          "../../../../dev::test_stream_and_stub"
+        ],
+        "regression": []
+      }
+    },
+    {
+      "id": "page-prefetch-qwen-1",
+      "task": "page-prefetch",
+      "arm": "qwen",
+      "rep": 1,
+      "stop": "token_limit",
+      "calls": 12,
+      "completion_tokens": 32768,
+      "cost_usd": 0.026730576,
+      "reasoning_responses": 10,
+      "applicable": true,
+      "patch_sha256": "33a5f47bee5d565da7191ebeaf7e47a2984c44c9f5f0b3b8315854789215bbb2",
+      "bytes": 221,
+      "contract": 1,
+      "regression": 0,
+      "pass": false,
+      "status": "graded",
+      "received": 12,
+      "interaction_counts": {
+        "applied_edits": 1,
+        "invalid_action_replies": 1
+      },
+      "usage_usd": 0.02673058,
+      "completion_tokens_observed": 32768,
+      "valid_reasoning_text": 10,
+      "length_stops": 1,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "recoveries": 0,
+      "failed_tests": {
+        "contract": [
+          "../../../../dev::test_pull_count[<lambda>]",
+          "../../../../dev::test_pull_count[partition_all]",
+          "../../../../dev::test_error_timing"
+        ],
+        "regression": []
+      }
+    },
+    {
+      "id": "page-prefetch-qwen-2",
+      "task": "page-prefetch",
+      "arm": "qwen",
+      "rep": 2,
+      "stop": "turn_limit",
+      "calls": 14,
+      "completion_tokens": 25461,
+      "cost_usd": 0.021903455999999998,
+      "reasoning_responses": 11,
+      "applicable": true,
+      "patch_sha256": "d1237860922d44ce79473693b6cf40df5bd8baf6f97fc9ac964e0ebdbd3f0f16",
+      "bytes": 2345,
+      "contract": 0,
+      "regression": 0,
+      "pass": true,
+      "status": "graded",
+      "received": 14,
+      "interaction_counts": {
+        "applied_edits": 3,
+        "invalid_action_replies": 1
+      },
+      "usage_usd": 0.02190346,
+      "completion_tokens_observed": 25461,
+      "valid_reasoning_text": 11,
+      "length_stops": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "recoveries": 1,
+      "failed_tests": {
+        "contract": [],
+        "regression": []
+      }
+    },
+    {
+      "id": "page-prefetch-qwen-3",
+      "task": "page-prefetch",
+      "arm": "qwen",
+      "rep": 3,
+      "stop": "finish",
+      "calls": 1,
+      "completion_tokens": 11,
+      "cost_usd": 6.276e-05,
+      "reasoning_responses": 0,
+      "applicable": false,
+      "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "contract": 1,
+      "regression": 0,
+      "pass": false,
+      "status": "graded",
+      "received": 1,
+      "interaction_counts": {},
+      "usage_usd": 6.276e-05,
+      "completion_tokens_observed": 11,
+      "valid_reasoning_text": 0,
+      "length_stops": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "recoveries": 0,
+      "failed_tests": {
+        "contract": [
+          "../../../../dev::test_pull_count[<lambda>]",
+          "../../../../dev::test_pull_count[partition_all]",
+          "../../../../dev::test_error_timing"
+        ],
+        "regression": []
+      }
+    },
+    {
+      "id": "page-prefetch-qwen-4",
+      "task": "page-prefetch",
+      "arm": "qwen",
+      "rep": 4,
+      "stop": "turn_limit",
+      "calls": 14,
+      "completion_tokens": 26049,
+      "cost_usd": 0.022307447999999997,
+      "reasoning_responses": 13,
+      "applicable": true,
+      "patch_sha256": "5cc124b870efa3a282d3d21182598cb38dff4dc878e0d360e69237f388021dc3",
+      "bytes": 4284,
+      "contract": 1,
+      "regression": 1,
+      "pass": false,
+      "status": "graded",
+      "received": 14,
+      "interaction_counts": {
+        "invalid_action_replies": 2,
+        "applied_edits": 2
+      },
+      "usage_usd": 0.02230745,
+      "completion_tokens_observed": 26049,
+      "valid_reasoning_text": 13,
+      "length_stops": 1,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "recoveries": 0,
+      "failed_tests": {
+        "contract": [
+          "../../../../dev::test_pull_count[<lambda>]",
+          "../../../../dev::test_pull_count[partition_all]",
+          "../../../../dev::test_opaque_tail_and_bad_length"
+        ],
+        "regression": [
+          "../../../../dev::test_partition_all"
+        ]
+      }
+    },
+    {
+      "id": "page-prefetch-deepseek-1",
+      "task": "page-prefetch",
+      "arm": "deepseek",
+      "rep": 1,
+      "stop": "turn_limit",
+      "calls": 14,
+      "completion_tokens": 25278,
+      "cost_usd": 0.018439973999999998,
+      "reasoning_responses": 14,
+      "applicable": true,
+      "patch_sha256": "459c470f207174509e61ae76a9ba5955ce7cb73ba4b5c9f4178fb71be08d98a8",
+      "bytes": 2074,
+      "contract": 0,
+      "regression": 0,
+      "pass": true,
+      "status": "graded",
+      "received": 14,
+      "interaction_counts": {
+        "native_tool_replies": 3,
+        "invalid_action_replies": 4,
+        "applied_edits": 1,
+        "executed_test_calls": 1
+      },
+      "usage_usd": 0.01843997,
+      "completion_tokens_observed": 25278,
+      "valid_reasoning_text": 14,
+      "length_stops": 0,
+      "providers": [
+        "Fireworks"
+      ],
+      "recoveries": 0,
+      "failed_tests": {
+        "contract": [],
+        "regression": []
+      }
+    },
+    {
+      "id": "page-prefetch-deepseek-2",
+      "task": "page-prefetch",
+      "arm": "deepseek",
+      "rep": 2,
+      "stop": "token_limit",
+      "calls": 13,
+      "completion_tokens": 32768,
+      "cost_usd": 0.021474143999999997,
+      "reasoning_responses": 13,
+      "applicable": true,
+      "patch_sha256": "815236eddfc3b861ca67f356f8382203fbf8ce5140e2a9244b58a5eb5ee51d99",
+      "bytes": 2007,
+      "contract": 0,
+      "regression": 0,
+      "pass": true,
+      "status": "graded",
+      "received": 13,
+      "interaction_counts": {
+        "invalid_action_replies": 4,
+        "applied_edits": 3,
+        "executed_test_calls": 2
+      },
+      "usage_usd": 0.02147414,
+      "completion_tokens_observed": 32768,
+      "valid_reasoning_text": 13,
+      "length_stops": 2,
+      "providers": [
+        "Fireworks"
+      ],
+      "recoveries": 0,
+      "failed_tests": {
+        "contract": [],
+        "regression": []
+      }
+    },
+    {
+      "id": "page-prefetch-deepseek-3",
+      "task": "page-prefetch",
+      "arm": "deepseek",
+      "rep": 3,
+      "stop": "turn_limit",
+      "calls": 14,
+      "completion_tokens": 15247,
+      "cost_usd": 0.010867632,
+      "reasoning_responses": 14,
+      "applicable": true,
+      "patch_sha256": "39f1e51ab92f81ea320eb084e070ef6033f0cf7d0bbd55027b010750d344a9db",
+      "bytes": 2092,
+      "contract": 0,
+      "regression": 0,
+      "pass": true,
+      "status": "graded",
+      "received": 14,
+      "interaction_counts": {
+        "native_tool_replies": 7,
+        "invalid_action_replies": 7,
+        "applied_edits": 1,
+        "executed_test_calls": 1
+      },
+      "usage_usd": 0.01086763,
+      "completion_tokens_observed": 15247,
+      "valid_reasoning_text": 14,
+      "length_stops": 0,
+      "providers": [
+        "Fireworks"
+      ],
+      "recoveries": 0,
+      "failed_tests": {
+        "contract": [],
+        "regression": []
+      }
+    },
+    {
+      "id": "page-prefetch-deepseek-4",
+      "task": "page-prefetch",
+      "arm": "deepseek",
+      "rep": 4,
+      "stop": "turn_limit",
+      "calls": 14,
+      "completion_tokens": 24144,
+      "cost_usd": 0.017336052,
+      "reasoning_responses": 14,
+      "applicable": true,
+      "patch_sha256": "f65d84085bb6f96dce0e5125e12bd9aaaf2bfcfd2d6735cd3567042035c9a949",
+      "bytes": 2055,
+      "contract": 0,
+      "regression": 0,
+      "pass": true,
+      "status": "graded",
+      "received": 14,
+      "interaction_counts": {
+        "native_tool_replies": 1,
+        "invalid_action_replies": 5,
+        "applied_edits": 1
+      },
+      "usage_usd": 0.01733605,
+      "completion_tokens_observed": 24144,
+      "valid_reasoning_text": 14,
+      "length_stops": 0,
+      "providers": [
+        "Fireworks"
+      ],
+      "recoveries": 0,
+      "failed_tests": {
+        "contract": [],
+        "regression": []
+      }
+    },
+    {
+      "id": "batch-slugs-qwen-1",
+      "task": "batch-slugs",
+      "arm": "qwen",
+      "rep": 1,
+      "stop": "turn_limit",
+      "calls": 14,
+      "completion_tokens": 26357,
+      "cost_usd": 0.023169983999999998,
+      "reasoning_responses": 13,
+      "applicable": false,
+      "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "contract": 1,
+      "regression": 0,
+      "pass": false,
+      "status": "graded",
+      "received": 14,
+      "interaction_counts": {
+        "invalid_action_replies": 1
+      },
+      "usage_usd": 0.02316998,
+      "completion_tokens_observed": 26357,
+      "valid_reasoning_text": 13,
+      "length_stops": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "recoveries": 0,
+      "failed_tests": {
+        "contract": [
+          "../../../../dev::test_lines[-]",
+          "../../../../dev::test_lines[\\n-\\n]",
+          "../../../../dev::test_lines[A B\\n\\nC D-a_b\\n\\nc_d\\n]",
+          "../../../../dev::test_lines[Caf\\xe9\\r\\nTwo\\n-cafe\\ntwo\\n]",
+          "../../../../dev::test_streaming"
+        ],
+        "regression": []
+      }
+    },
+    {
+      "id": "batch-slugs-qwen-2",
+      "task": "batch-slugs",
+      "arm": "qwen",
+      "rep": 2,
+      "stop": "turn_limit",
+      "calls": 14,
+      "completion_tokens": 3958,
+      "cost_usd": 0.00625476,
+      "reasoning_responses": 11,
+      "applicable": false,
+      "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "contract": 1,
+      "regression": 0,
+      "pass": false,
+      "status": "graded",
+      "received": 14,
+      "interaction_counts": {
+        "invalid_action_replies": 2
+      },
+      "usage_usd": 0.00625476,
+      "completion_tokens_observed": 3958,
+      "valid_reasoning_text": 11,
+      "length_stops": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "recoveries": 0,
+      "failed_tests": {
+        "contract": [
+          "../../../../dev::test_lines[-]",
+          "../../../../dev::test_lines[\\n-\\n]",
+          "../../../../dev::test_lines[A B\\n\\nC D-a_b\\n\\nc_d\\n]",
+          "../../../../dev::test_lines[Caf\\xe9\\r\\nTwo\\n-cafe\\ntwo\\n]",
+          "../../../../dev::test_streaming"
+        ],
+        "regression": []
+      }
+    },
+    {
+      "id": "batch-slugs-qwen-3",
+      "task": "batch-slugs",
+      "arm": "qwen",
+      "rep": 3,
+      "stop": "turn_limit",
+      "calls": 14,
+      "completion_tokens": 5877,
+      "cost_usd": 0.009051024,
+      "reasoning_responses": 7,
+      "applicable": false,
+      "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "contract": 1,
+      "regression": 0,
+      "pass": false,
+      "status": "graded",
+      "received": 14,
+      "interaction_counts": {},
+      "usage_usd": 0.00905102,
+      "completion_tokens_observed": 5877,
+      "valid_reasoning_text": 7,
+      "length_stops": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "recoveries": 0,
+      "failed_tests": {
+        "contract": [
+          "../../../../dev::test_lines[-]",
+          "../../../../dev::test_lines[\\n-\\n]",
+          "../../../../dev::test_lines[A B\\n\\nC D-a_b\\n\\nc_d\\n]",
+          "../../../../dev::test_lines[Caf\\xe9\\r\\nTwo\\n-cafe\\ntwo\\n]",
+          "../../../../dev::test_streaming"
+        ],
+        "regression": []
+      }
+    },
+    {
+      "id": "batch-slugs-qwen-4",
+      "task": "batch-slugs",
+      "arm": "qwen",
+      "rep": 4,
+      "stop": "turn_limit",
+      "calls": 14,
+      "completion_tokens": 15258,
+      "cost_usd": 0.015633648,
+      "reasoning_responses": 10,
+      "applicable": false,
+      "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "contract": 1,
+      "regression": 0,
+      "pass": false,
+      "status": "graded",
+      "received": 14,
+      "interaction_counts": {
+        "invalid_action_replies": 1
+      },
+      "usage_usd": 0.01563365,
+      "completion_tokens_observed": 15258,
+      "valid_reasoning_text": 10,
+      "length_stops": 1,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "recoveries": 0,
+      "failed_tests": {
+        "contract": [
+          "../../../../dev::test_lines[-]",
+          "../../../../dev::test_lines[\\n-\\n]",
+          "../../../../dev::test_lines[A B\\n\\nC D-a_b\\n\\nc_d\\n]",
+          "../../../../dev::test_lines[Caf\\xe9\\r\\nTwo\\n-cafe\\ntwo\\n]",
+          "../../../../dev::test_streaming"
+        ],
+        "regression": []
+      }
+    },
+    {
+      "id": "batch-slugs-deepseek-1",
+      "task": "batch-slugs",
+      "arm": "deepseek",
+      "rep": 1,
+      "stop": "turn_limit",
+      "calls": 14,
+      "completion_tokens": 19576,
+      "cost_usd": 0.016108116,
+      "reasoning_responses": 14,
+      "applicable": true,
+      "patch_sha256": "d867f3b4b4a08b6c6634b32a484bb1c531f7b8b63455d3184782fdcbf21b27fe",
+      "bytes": 3333,
+      "contract": 1,
+      "regression": 0,
+      "pass": false,
+      "status": "graded",
+      "received": 14,
+      "interaction_counts": {
+        "native_tool_replies": 5,
+        "invalid_action_replies": 7,
+        "applied_edits": 4
+      },
+      "usage_usd": 0.01610812,
+      "completion_tokens_observed": 19576,
+      "valid_reasoning_text": 14,
+      "length_stops": 0,
+      "providers": [
+        "Fireworks"
+      ],
+      "recoveries": 1,
+      "failed_tests": {
+        "contract": [
+          "../../../../dev::test_streaming"
+        ],
+        "regression": []
+      }
+    },
+    {
+      "id": "batch-slugs-deepseek-2",
+      "task": "batch-slugs",
+      "arm": "deepseek",
+      "rep": 2,
+      "stop": "turn_limit",
+      "calls": 14,
+      "completion_tokens": 8118,
+      "cost_usd": 0.007104894,
+      "reasoning_responses": 14,
+      "applicable": true,
+      "patch_sha256": "b7018fa5e6c15318d94ac8a1509546fcd1d35750984d7a32676ee3ea3223599b",
+      "bytes": 4625,
+      "contract": 0,
+      "regression": 0,
+      "pass": true,
+      "status": "graded",
+      "received": 14,
+      "interaction_counts": {
+        "native_tool_replies": 5,
+        "invalid_action_replies": 5,
+        "applied_edits": 8,
+        "executed_test_calls": 3
+      },
+      "usage_usd": 0.00710489,
+      "completion_tokens_observed": 8118,
+      "valid_reasoning_text": 14,
+      "length_stops": 0,
+      "providers": [
+        "Fireworks"
+      ],
+      "recoveries": 0,
+      "failed_tests": {
+        "contract": [],
+        "regression": []
+      }
+    },
+    {
+      "id": "batch-slugs-deepseek-3",
+      "task": "batch-slugs",
+      "arm": "deepseek",
+      "rep": 3,
+      "stop": "turn_limit",
+      "calls": 14,
+      "completion_tokens": 3745,
+      "cost_usd": 0.0053110860000000005,
+      "reasoning_responses": 12,
+      "applicable": false,
+      "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "contract": 1,
+      "regression": 0,
+      "pass": false,
+      "status": "graded",
+      "received": 14,
+      "interaction_counts": {
+        "native_tool_replies": 10,
+        "invalid_action_replies": 10
+      },
+      "usage_usd": 0.00531109,
+      "completion_tokens_observed": 3745,
+      "valid_reasoning_text": 12,
+      "length_stops": 0,
+      "providers": [
+        "Fireworks"
+      ],
+      "recoveries": 0,
+      "failed_tests": {
+        "contract": [
+          "../../../../dev::test_lines[-]",
+          "../../../../dev::test_lines[\\n-\\n]",
+          "../../../../dev::test_lines[A B\\n\\nC D-a_b\\n\\nc_d\\n]",
+          "../../../../dev::test_lines[Caf\\xe9\\r\\nTwo\\n-cafe\\ntwo\\n]",
+          "../../../../dev::test_streaming"
+        ],
+        "regression": []
+      }
+    },
+    {
+      "id": "batch-slugs-deepseek-4",
+      "task": "batch-slugs",
+      "arm": "deepseek",
+      "rep": 4,
+      "stop": "turn_limit",
+      "calls": 14,
+      "completion_tokens": 21860,
+      "cost_usd": 0.016597134000000003,
+      "reasoning_responses": 14,
+      "applicable": true,
+      "patch_sha256": "d9466d9d4f730fbc345eb2eb94cd5fc7181a25a3cda4828a67b38303490ce0f9",
+      "bytes": 2691,
+      "contract": 1,
+      "regression": 0,
+      "pass": false,
+      "status": "graded",
+      "received": 14,
+      "interaction_counts": {
+        "native_tool_replies": 7,
+        "invalid_action_replies": 8,
+        "applied_edits": 3
+      },
+      "usage_usd": 0.01659713,
+      "completion_tokens_observed": 21860,
+      "valid_reasoning_text": 14,
+      "length_stops": 0,
+      "providers": [
+        "Fireworks"
+      ],
+      "recoveries": 0,
+      "failed_tests": {
+        "contract": [
+          "../../../../dev::test_streaming"
+        ],
+        "regression": []
+      }
+    },
+    {
+      "id": "bounded-list-qwen-1",
+      "task": "bounded-list",
+      "arm": "qwen",
+      "rep": 1,
+      "stop": "turn_limit",
+      "calls": 14,
+      "completion_tokens": 7282,
+      "cost_usd": 0.009581304,
+      "reasoning_responses": 13,
+      "applicable": true,
+      "patch_sha256": "5673e62bb5eede8c43b66573798f93bc43e4a326e14aa1fbb7af6e5a10560138",
+      "bytes": 4171,
+      "contract": 0,
+      "regression": 0,
+      "pass": true,
+      "status": "graded",
+      "received": 14,
+      "interaction_counts": {
+        "applied_edits": 4,
+        "executed_test_calls": 4,
+        "invalid_action_replies": 2
+      },
+      "usage_usd": 0.0095813,
+      "completion_tokens_observed": 7282,
+      "valid_reasoning_text": 13,
+      "length_stops": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "recoveries": 0,
+      "failed_tests": {
+        "contract": [],
+        "regression": []
+      }
+    },
+    {
+      "id": "bounded-list-qwen-2",
+      "task": "bounded-list",
+      "arm": "qwen",
+      "rep": 2,
+      "stop": "turn_limit",
+      "calls": 14,
+      "completion_tokens": 6915,
+      "cost_usd": 0.008042376,
+      "reasoning_responses": 11,
+      "applicable": true,
+      "patch_sha256": "c2a9eefa34f5f6fba66940a9fd26f60b5869ffe4b054d77bcaf41c453079aaa9",
+      "bytes": 4370,
+      "contract": 0,
+      "regression": 0,
+      "pass": true,
+      "status": "graded",
+      "received": 14,
+      "interaction_counts": {
+        "applied_edits": 2,
+        "executed_test_calls": 3,
+        "invalid_action_replies": 2
+      },
+      "usage_usd": 0.00804238,
+      "completion_tokens_observed": 6915,
+      "valid_reasoning_text": 11,
+      "length_stops": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "recoveries": 0,
+      "failed_tests": {
+        "contract": [],
+        "regression": []
+      }
+    },
+    {
+      "id": "bounded-list-qwen-3",
+      "task": "bounded-list",
+      "arm": "qwen",
+      "rep": 3,
+      "stop": "turn_limit",
+      "calls": 14,
+      "completion_tokens": 9425,
+      "cost_usd": 0.010171104,
+      "reasoning_responses": 10,
+      "applicable": true,
+      "patch_sha256": "5ee1f40d04e8639ea7c878904c18d909dedad0b196cd2b5b2447c6510c72bf1a",
+      "bytes": 5530,
+      "contract": 0,
+      "regression": 0,
+      "pass": true,
+      "status": "graded",
+      "received": 14,
+      "interaction_counts": {
+        "applied_edits": 5,
+        "invalid_action_replies": 1,
+        "executed_test_calls": 1
+      },
+      "usage_usd": 0.0101711,
+      "completion_tokens_observed": 9425,
+      "valid_reasoning_text": 10,
+      "length_stops": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "recoveries": 0,
+      "failed_tests": {
+        "contract": [],
+        "regression": []
+      }
+    },
+    {
+      "id": "bounded-list-qwen-4",
+      "task": "bounded-list",
+      "arm": "qwen",
+      "rep": 4,
+      "stop": "turn_limit",
+      "calls": 14,
+      "completion_tokens": 7974,
+      "cost_usd": 0.009580104,
+      "reasoning_responses": 12,
+      "applicable": true,
+      "patch_sha256": "e4f5cfe4cdfb97f8bfc294e475dd5cc08e960ca5aafb0fda0e715468a9225f2f",
+      "bytes": 5830,
+      "contract": 0,
+      "regression": 0,
+      "pass": true,
+      "status": "graded",
+      "received": 14,
+      "interaction_counts": {
+        "applied_edits": 6,
+        "executed_test_calls": 4
+      },
+      "usage_usd": 0.0095801,
+      "completion_tokens_observed": 7974,
+      "valid_reasoning_text": 12,
+      "length_stops": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "recoveries": 0,
+      "failed_tests": {
+        "contract": [],
+        "regression": []
+      }
+    },
+    {
+      "id": "bounded-list-deepseek-1",
+      "task": "bounded-list",
+      "arm": "deepseek",
+      "rep": 1,
+      "stop": "turn_limit",
+      "calls": 14,
+      "completion_tokens": 5589,
+      "cost_usd": 0.004997424,
+      "reasoning_responses": 12,
+      "applicable": true,
+      "patch_sha256": "382291f028bce0ee1e3679f7019db5d869c3cd935fd3295059e3c2f71a1c6c46",
+      "bytes": 3951,
+      "contract": 0,
+      "regression": 0,
+      "pass": true,
+      "status": "graded",
+      "received": 14,
+      "interaction_counts": {
+        "native_tool_replies": 8,
+        "invalid_action_replies": 8,
+        "applied_edits": 2,
+        "executed_test_calls": 3
+      },
+      "usage_usd": 0.00499742,
+      "completion_tokens_observed": 5589,
+      "valid_reasoning_text": 12,
+      "length_stops": 0,
+      "providers": [
+        "Fireworks"
+      ],
+      "recoveries": 0,
+      "failed_tests": {
+        "contract": [],
+        "regression": []
+      }
+    },
+    {
+      "id": "bounded-list-deepseek-2",
+      "task": "bounded-list",
+      "arm": "deepseek",
+      "rep": 2,
+      "stop": "turn_limit",
+      "calls": 14,
+      "completion_tokens": 8818,
+      "cost_usd": 0.008197452,
+      "reasoning_responses": 12,
+      "applicable": true,
+      "patch_sha256": "062cff4ae73b7b33b0822fefdf6f40fcdd03f424ab341c8ef74237f9286c60a0",
+      "bytes": 4001,
+      "contract": 0,
+      "regression": 0,
+      "pass": true,
+      "status": "graded",
+      "received": 14,
+      "interaction_counts": {
+        "native_tool_replies": 2,
+        "invalid_action_replies": 4,
+        "applied_edits": 9,
+        "executed_test_calls": 4
+      },
+      "usage_usd": 0.00819745,
+      "completion_tokens_observed": 8818,
+      "valid_reasoning_text": 12,
+      "length_stops": 0,
+      "providers": [
+        "Fireworks"
+      ],
+      "recoveries": 0,
+      "failed_tests": {
+        "contract": [],
+        "regression": []
+      }
+    },
+    {
+      "id": "bounded-list-deepseek-3",
+      "task": "bounded-list",
+      "arm": "deepseek",
+      "rep": 3,
+      "stop": "turn_limit",
+      "calls": 14,
+      "completion_tokens": 9854,
+      "cost_usd": 0.008759172,
+      "reasoning_responses": 14,
+      "applicable": true,
+      "patch_sha256": "fd11d985571e0c456dcdaa21bdfe44822f780c335e8747f4e5a7544ab1be32bf",
+      "bytes": 5197,
+      "contract": 0,
+      "regression": 0,
+      "pass": true,
+      "status": "graded",
+      "received": 14,
+      "interaction_counts": {
+        "invalid_action_replies": 4,
+        "applied_edits": 4,
+        "executed_test_calls": 4,
+        "native_tool_replies": 2
+      },
+      "usage_usd": 0.00875917,
+      "completion_tokens_observed": 9854,
+      "valid_reasoning_text": 14,
+      "length_stops": 0,
+      "providers": [
+        "Fireworks"
+      ],
+      "recoveries": 0,
+      "failed_tests": {
+        "contract": [],
+        "regression": []
+      }
+    },
+    {
+      "id": "bounded-list-deepseek-4",
+      "task": "bounded-list",
+      "arm": "deepseek",
+      "rep": 4,
+      "stop": "turn_limit",
+      "calls": 14,
+      "completion_tokens": 9193,
+      "cost_usd": 0.008614332,
+      "reasoning_responses": 10,
+      "applicable": true,
+      "patch_sha256": "84a8ba68edecdca767b3cd876340a2606ef0effb65e7a8b804d1afbb4960768c",
+      "bytes": 4314,
+      "contract": 0,
+      "regression": 0,
+      "pass": true,
+      "status": "graded",
+      "received": 14,
+      "interaction_counts": {
+        "native_tool_replies": 2,
+        "invalid_action_replies": 3,
+        "applied_edits": 3,
+        "executed_test_calls": 12
+      },
+      "usage_usd": 0.00861433,
+      "completion_tokens_observed": 9193,
+      "valid_reasoning_text": 10,
+      "length_stops": 0,
+      "providers": [
+        "Fireworks"
+      ],
+      "recoveries": 0,
+      "failed_tests": {
+        "contract": [],
+        "regression": []
+      }
+    },
+    {
+      "id": "locate-resources-qwen-1",
+      "task": "locate-resources",
+      "arm": "qwen",
+      "rep": 1,
+      "stop": "turn_limit",
+      "calls": 14,
+      "completion_tokens": 5240,
+      "cost_usd": 0.009397752,
+      "reasoning_responses": 9,
+      "applicable": false,
+      "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "contract": 1,
+      "regression": 0,
+      "pass": false,
+      "status": "graded",
+      "received": 14,
+      "interaction_counts": {
+        "invalid_action_replies": 1
+      },
+      "usage_usd": 0.00939775,
+      "completion_tokens_observed": 5240,
+      "valid_reasoning_text": 9,
+      "length_stops": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "recoveries": 0,
+      "failed_tests": {
+        "contract": [
+          "../../../../dev::test_precedence[config]",
+          "../../../../dev::test_precedence[data]",
+          "../../../../dev::test_late_validation[]",
+          "../../../../dev::test_late_validation[.]",
+          "../../../../dev::test_late_validation[name2]",
+          "../../../../dev::test_late_validation[/absolute]",
+          "../../../../dev::test_late_validation[a/../b]",
+          "../../../../dev::test_late_validation[../x]",
+          "../../../../dev::test_bare_name[file]",
+          "../../../../dev::test_bare_name[names1]"
+        ],
+        "regression": []
+      }
+    },
+    {
+      "id": "locate-resources-qwen-2",
+      "task": "locate-resources",
+      "arm": "qwen",
+      "rep": 2,
+      "stop": "turn_limit",
+      "calls": 14,
+      "completion_tokens": 1135,
+      "cost_usd": 0.005484551999999999,
+      "reasoning_responses": 7,
+      "applicable": false,
+      "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "contract": 1,
+      "regression": 0,
+      "pass": false,
+      "status": "graded",
+      "received": 14,
+      "interaction_counts": {
+        "invalid_action_replies": 1
+      },
+      "usage_usd": 0.00548455,
+      "completion_tokens_observed": 1135,
+      "valid_reasoning_text": 7,
+      "length_stops": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "recoveries": 0,
+      "failed_tests": {
+        "contract": [
+          "../../../../dev::test_precedence[config]",
+          "../../../../dev::test_precedence[data]",
+          "../../../../dev::test_late_validation[]",
+          "../../../../dev::test_late_validation[.]",
+          "../../../../dev::test_late_validation[name2]",
+          "../../../../dev::test_late_validation[/absolute]",
+          "../../../../dev::test_late_validation[a/../b]",
+          "../../../../dev::test_late_validation[../x]",
+          "../../../../dev::test_bare_name[file]",
+          "../../../../dev::test_bare_name[names1]"
+        ],
+        "regression": []
+      }
+    },
+    {
+      "id": "locate-resources-qwen-3",
+      "task": "locate-resources",
+      "arm": "qwen",
+      "rep": 3,
+      "stop": "turn_limit",
+      "calls": 14,
+      "completion_tokens": 3519,
+      "cost_usd": 0.007362624,
+      "reasoning_responses": 8,
+      "applicable": false,
+      "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "contract": 1,
+      "regression": 0,
+      "pass": false,
+      "status": "graded",
+      "received": 14,
+      "interaction_counts": {},
+      "usage_usd": 0.00736262,
+      "completion_tokens_observed": 3519,
+      "valid_reasoning_text": 8,
+      "length_stops": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "recoveries": 0,
+      "failed_tests": {
+        "contract": [
+          "../../../../dev::test_precedence[config]",
+          "../../../../dev::test_precedence[data]",
+          "../../../../dev::test_late_validation[]",
+          "../../../../dev::test_late_validation[.]",
+          "../../../../dev::test_late_validation[name2]",
+          "../../../../dev::test_late_validation[/absolute]",
+          "../../../../dev::test_late_validation[a/../b]",
+          "../../../../dev::test_late_validation[../x]",
+          "../../../../dev::test_bare_name[file]",
+          "../../../../dev::test_bare_name[names1]"
+        ],
+        "regression": []
+      }
+    },
+    {
+      "id": "locate-resources-qwen-4",
+      "task": "locate-resources",
+      "arm": "qwen",
+      "rep": 4,
+      "stop": "turn_limit",
+      "calls": 14,
+      "completion_tokens": 1079,
+      "cost_usd": 0.00466332,
+      "reasoning_responses": 9,
+      "applicable": false,
+      "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "contract": 1,
+      "regression": 0,
+      "pass": false,
+      "status": "graded",
+      "received": 14,
+      "interaction_counts": {
+        "invalid_action_replies": 1
+      },
+      "usage_usd": 0.00466332,
+      "completion_tokens_observed": 1079,
+      "valid_reasoning_text": 9,
+      "length_stops": 0,
+      "providers": [
+        "PrimeIntellect"
+      ],
+      "recoveries": 0,
+      "failed_tests": {
+        "contract": [
+          "../../../../dev::test_precedence[config]",
+          "../../../../dev::test_precedence[data]",
+          "../../../../dev::test_late_validation[]",
+          "../../../../dev::test_late_validation[.]",
+          "../../../../dev::test_late_validation[name2]",
+          "../../../../dev::test_late_validation[/absolute]",
+          "../../../../dev::test_late_validation[a/../b]",
+          "../../../../dev::test_late_validation[../x]",
+          "../../../../dev::test_bare_name[file]",
+          "../../../../dev::test_bare_name[names1]"
+        ],
+        "regression": []
+      }
+    },
+    {
+      "id": "locate-resources-deepseek-1",
+      "task": "locate-resources",
+      "arm": "deepseek",
+      "rep": 1,
+      "stop": "turn_limit",
+      "calls": 14,
+      "completion_tokens": 4710,
+      "cost_usd": 0.007814202000000001,
+      "reasoning_responses": 12,
+      "applicable": false,
+      "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "contract": 1,
+      "regression": 0,
+      "pass": false,
+      "status": "graded",
+      "received": 14,
+      "interaction_counts": {
+        "native_tool_replies": 7,
+        "invalid_action_replies": 7
+      },
+      "usage_usd": 0.0078142,
+      "completion_tokens_observed": 4710,
+      "valid_reasoning_text": 12,
+      "length_stops": 0,
+      "providers": [
+        "Fireworks"
+      ],
+      "recoveries": 0,
+      "failed_tests": {
+        "contract": [
+          "../../../../dev::test_precedence[config]",
+          "../../../../dev::test_precedence[data]",
+          "../../../../dev::test_late_validation[]",
+          "../../../../dev::test_late_validation[.]",
+          "../../../../dev::test_late_validation[name2]",
+          "../../../../dev::test_late_validation[/absolute]",
+          "../../../../dev::test_late_validation[a/../b]",
+          "../../../../dev::test_late_validation[../x]",
+          "../../../../dev::test_bare_name[file]",
+          "../../../../dev::test_bare_name[names1]"
+        ],
+        "regression": []
+      }
+    },
+    {
+      "id": "locate-resources-deepseek-2",
+      "task": "locate-resources",
+      "arm": "deepseek",
+      "rep": 2,
+      "stop": "turn_limit",
+      "calls": 14,
+      "completion_tokens": 1663,
+      "cost_usd": 0.004272384,
+      "reasoning_responses": 12,
+      "applicable": false,
+      "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "contract": 1,
+      "regression": 0,
+      "pass": false,
+      "status": "graded",
+      "received": 14,
+      "interaction_counts": {
+        "invalid_action_replies": 7,
+        "native_tool_replies": 4
+      },
+      "usage_usd": 0.00427238,
+      "completion_tokens_observed": 1663,
+      "valid_reasoning_text": 12,
+      "length_stops": 0,
+      "providers": [
+        "Fireworks"
+      ],
+      "recoveries": 0,
+      "failed_tests": {
+        "contract": [
+          "../../../../dev::test_precedence[config]",
+          "../../../../dev::test_precedence[data]",
+          "../../../../dev::test_late_validation[]",
+          "../../../../dev::test_late_validation[.]",
+          "../../../../dev::test_late_validation[name2]",
+          "../../../../dev::test_late_validation[/absolute]",
+          "../../../../dev::test_late_validation[a/../b]",
+          "../../../../dev::test_late_validation[../x]",
+          "../../../../dev::test_bare_name[file]",
+          "../../../../dev::test_bare_name[names1]"
+        ],
+        "regression": []
+      }
+    },
+    {
+      "id": "locate-resources-deepseek-3",
+      "task": "locate-resources",
+      "arm": "deepseek",
+      "rep": 3,
+      "stop": "turn_limit",
+      "calls": 14,
+      "completion_tokens": 5099,
+      "cost_usd": 0.008465412,
+      "reasoning_responses": 12,
+      "applicable": false,
+      "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "contract": 1,
+      "regression": 0,
+      "pass": false,
+      "status": "graded",
+      "received": 14,
+      "interaction_counts": {
+        "native_tool_replies": 6,
+        "invalid_action_replies": 6
+      },
+      "usage_usd": 0.00846541,
+      "completion_tokens_observed": 5099,
+      "valid_reasoning_text": 12,
+      "length_stops": 0,
+      "providers": [
+        "Fireworks"
+      ],
+      "recoveries": 0,
+      "failed_tests": {
+        "contract": [
+          "../../../../dev::test_precedence[config]",
+          "../../../../dev::test_precedence[data]",
+          "../../../../dev::test_late_validation[]",
+          "../../../../dev::test_late_validation[.]",
+          "../../../../dev::test_late_validation[name2]",
+          "../../../../dev::test_late_validation[/absolute]",
+          "../../../../dev::test_late_validation[a/../b]",
+          "../../../../dev::test_late_validation[../x]",
+          "../../../../dev::test_bare_name[file]",
+          "../../../../dev::test_bare_name[names1]"
+        ],
+        "regression": []
+      }
+    },
+    {
+      "id": "locate-resources-deepseek-4",
+      "task": "locate-resources",
+      "arm": "deepseek",
+      "rep": 4,
+      "stop": "turn_limit",
+      "calls": 14,
+      "completion_tokens": 7024,
+      "cost_usd": 0.009564498000000001,
+      "reasoning_responses": 13,
+      "applicable": false,
+      "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "contract": 1,
+      "regression": 0,
+      "pass": false,
+      "status": "graded",
+      "received": 14,
+      "interaction_counts": {
+        "native_tool_replies": 3,
+        "invalid_action_replies": 6
+      },
+      "usage_usd": 0.0095645,
+      "completion_tokens_observed": 7024,
+      "valid_reasoning_text": 13,
+      "length_stops": 0,
+      "providers": [
+        "Fireworks"
+      ],
+      "recoveries": 0,
+      "failed_tests": {
+        "contract": [
+          "../../../../dev::test_precedence[config]",
+          "../../../../dev::test_precedence[data]",
+          "../../../../dev::test_late_validation[]",
+          "../../../../dev::test_late_validation[.]",
+          "../../../../dev::test_late_validation[name2]",
+          "../../../../dev::test_late_validation[/absolute]",
+          "../../../../dev::test_late_validation[a/../b]",
+          "../../../../dev::test_late_validation[../x]",
+          "../../../../dev::test_bare_name[file]",
+          "../../../../dev::test_bare_name[names1]"
+        ],
+        "regression": []
+      }
+    }
+  ]
+}
