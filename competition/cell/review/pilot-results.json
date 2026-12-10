@@ -1,0 +1,896 @@
+{
+  "run": "cell-review-dev02",
+  "gate": {
+    "ready": false,
+    "initials": 24,
+    "baselines": true,
+    "technical_toolchain": false,
+    "complete_forks": 21,
+    "identical_starts": true,
+    "capped_initial": 24
+  },
+  "counts": {
+    "graded_initial": 24,
+    "graded_pairs": 21,
+    "initial_pass": 17,
+    "initial_pass_both_pass": 16,
+    "empty": 3,
+    "initial_fail": 4,
+    "initial_fail_control_only": 2,
+    "initial_fail_both_pass": 1,
+    "initial_pass_intervention_only": 1,
+    "initial_fail_both_fail": 1
+  },
+  "missing_review_pairs": 0,
+  "costs": {
+    "initial": {
+      "usd": 0.21747670799999996,
+      "calls": 624,
+      "tokens_in": 8313661,
+      "tokens_out": 352351,
+      "unpriced_calls": 0
+    },
+    "control": {
+      "usd": 0.09591924000000004,
+      "calls": 285,
+      "tokens_in": 7759962,
+      "tokens_out": 122134,
+      "unpriced_calls": 0
+    },
+    "intervention": {
+      "usd": 0.08920052400000003,
+      "calls": 291,
+      "tokens_in": 7928817,
+      "tokens_out": 102202,
+      "unpriced_calls": 0
+    }
+  },
+  "rows": [
+    {
+      "repo": "wbolster/jsonlines",
+      "rep": 1,
+      "initial": {
+        "pass": true,
+        "bytes": 6207,
+        "public": 0,
+        "hidden": 0,
+        "stop": "turn_limit"
+      },
+      "control": {
+        "pass": true,
+        "bytes": 6207,
+        "public": 0,
+        "hidden": 0,
+        "stop": "turn_limit"
+      },
+      "intervention": {
+        "pass": true,
+        "bytes": 8362,
+        "public": 0,
+        "hidden": 0,
+        "stop": "turn_limit"
+      }
+    },
+    {
+      "repo": "wbolster/jsonlines",
+      "rep": 2,
+      "initial": {
+        "pass": true,
+        "bytes": 6798,
+        "public": 0,
+        "hidden": 0,
+        "stop": "turn_limit"
+      },
+      "control": {
+        "pass": true,
+        "bytes": 8701,
+        "public": 0,
+        "hidden": 0,
+        "stop": "finish"
+      },
+      "intervention": {
+        "pass": true,
+        "bytes": 6798,
+        "public": 0,
+        "hidden": 0,
+        "stop": "turn_limit"
+      }
+    },
+    {
+      "repo": "wbolster/jsonlines",
+      "rep": 3,
+      "initial": {
+        "pass": true,
+        "bytes": 8768,
+        "public": 0,
+        "hidden": 0,
+        "stop": "turn_limit"
+      },
+      "control": {
+        "pass": true,
+        "bytes": 9057,
+        "public": 0,
+        "hidden": 0,
+        "stop": "turn_limit"
+      },
+      "intervention": {
+        "pass": true,
+        "bytes": 9081,
+        "public": 0,
+        "hidden": 0,
+        "stop": "finish"
+      }
+    },
+    {
+      "repo": "wbolster/jsonlines",
+      "rep": 4,
+      "initial": {
+        "pass": true,
+        "bytes": 4067,
+        "public": 0,
+        "hidden": 0,
+        "stop": "turn_limit"
+      },
+      "control": {
+        "pass": true,
+        "bytes": 8258,
+        "public": 0,
+        "hidden": 0,
+        "stop": "turn_limit"
+      },
+      "intervention": {
+        "pass": true,
+        "bytes": 6948,
+        "public": 0,
+        "hidden": 0,
+        "stop": "turn_limit"
+      }
+    },
+    {
+      "repo": "python-semver/python-semver",
+      "rep": 1,
+      "initial": {
+        "pass": false,
+        "bytes": 0,
+        "public": 0,
+        "hidden": 1,
+        "stop": "turn_limit"
+      }
+    },
+    {
+      "repo": "python-semver/python-semver",
+      "rep": 2,
+      "initial": {
+        "pass": false,
+        "bytes": 2793,
+        "public": 4,
+        "hidden": 2,
+        "stop": "turn_limit"
+      },
+      "control": {
+        "pass": true,
+        "bytes": 6097,
+        "public": 0,
+        "hidden": 0,
+        "stop": "turn_limit"
+      },
+      "intervention": {
+        "pass": false,
+        "bytes": 5911,
+        "public": 4,
+        "hidden": 2,
+        "stop": "turn_limit"
+      }
+    },
+    {
+      "repo": "python-semver/python-semver",
+      "rep": 3,
+      "initial": {
+        "pass": false,
+        "bytes": 0,
+        "public": 0,
+        "hidden": 1,
+        "stop": "turn_limit"
+      }
+    },
+    {
+      "repo": "python-semver/python-semver",
+      "rep": 4,
+      "initial": {
+        "pass": false,
+        "bytes": 0,
+        "public": 0,
+        "hidden": 1,
+        "stop": "turn_limit"
+      }
+    },
+    {
+      "repo": "jazzband/prettytable",
+      "rep": 1,
+      "initial": {
+        "pass": true,
+        "bytes": 4859,
+        "public": 0,
+        "hidden": 0,
+        "stop": "turn_limit"
+      },
+      "control": {
+        "pass": true,
+        "bytes": 5731,
+        "public": 0,
+        "hidden": 0,
+        "stop": "finish"
+      },
+      "intervention": {
+        "pass": true,
+        "bytes": 7782,
+        "public": 0,
+        "hidden": 0,
+        "stop": "turn_limit"
+      }
+    },
+    {
+      "repo": "jazzband/prettytable",
+      "rep": 2,
+      "initial": {
+        "pass": true,
+        "bytes": 4919,
+        "public": 0,
+        "hidden": 0,
+        "stop": "turn_limit"
+      },
+      "control": {
+        "pass": true,
+        "bytes": 6103,
+        "public": 0,
+        "hidden": 0,
+        "stop": "finish"
+      },
+      "intervention": {
+        "pass": true,
+        "bytes": 11854,
+        "public": 0,
+        "hidden": 0,
+        "stop": "turn_limit"
+      }
+    },
+    {
+      "repo": "jazzband/prettytable",
+      "rep": 3,
+      "initial": {
+        "pass": false,
+        "bytes": 4082,
+        "public": 0,
+        "hidden": 1,
+        "stop": "turn_limit"
+      },
+      "control": {
+        "pass": true,
+        "bytes": 7849,
+        "public": 0,
+        "hidden": 0,
+        "stop": "turn_limit"
+      },
+      "intervention": {
+        "pass": true,
+        "bytes": 11694,
+        "public": 0,
+        "hidden": 0,
+        "stop": "turn_limit"
+      }
+    },
+    {
+      "repo": "jazzband/prettytable",
+      "rep": 4,
+      "initial": {
+        "pass": true,
+        "bytes": 5143,
+        "public": 0,
+        "hidden": 0,
+        "stop": "turn_limit"
+      },
+      "control": {
+        "pass": true,
+        "bytes": 6389,
+        "public": 0,
+        "hidden": 0,
+        "stop": "turn_limit"
+      },
+      "intervention": {
+        "pass": true,
+        "bytes": 7794,
+        "public": 0,
+        "hidden": 0,
+        "stop": "turn_limit"
+      }
+    },
+    {
+      "repo": "pydanny/cached-property",
+      "rep": 1,
+      "initial": {
+        "pass": true,
+        "bytes": 9987,
+        "public": 0,
+        "hidden": 0,
+        "stop": "turn_limit"
+      },
+      "control": {
+        "pass": true,
+        "bytes": 10625,
+        "public": 0,
+        "hidden": 0,
+        "stop": "finish"
+      },
+      "intervention": {
+        "pass": true,
+        "bytes": 13260,
+        "public": 0,
+        "hidden": 0,
+        "stop": "turn_limit"
+      }
+    },
+    {
+      "repo": "pydanny/cached-property",
+      "rep": 2,
+      "initial": {
+        "pass": true,
+        "bytes": 6716,
+        "public": 0,
+        "hidden": 0,
+        "stop": "turn_limit"
+      },
+      "control": {
+        "pass": true,
+        "bytes": 6766,
+        "public": 0,
+        "hidden": 0,
+        "stop": "turn_limit"
+      },
+      "intervention": {
+        "pass": true,
+        "bytes": 7415,
+        "public": 0,
+        "hidden": 0,
+        "stop": "turn_limit"
+      }
+    },
+    {
+      "repo": "pydanny/cached-property",
+      "rep": 3,
+      "initial": {
+        "pass": true,
+        "bytes": 7884,
+        "public": 0,
+        "hidden": 0,
+        "stop": "turn_limit"
+      },
+      "control": {
+        "pass": true,
+        "bytes": 9021,
+        "public": 0,
+        "hidden": 0,
+        "stop": "turn_limit"
+      },
+      "intervention": {
+        "pass": true,
+        "bytes": 8751,
+        "public": 0,
+        "hidden": 0,
+        "stop": "turn_limit"
+      }
+    },
+    {
+      "repo": "pydanny/cached-property",
+      "rep": 4,
+      "initial": {
+        "pass": true,
+        "bytes": 17365,
+        "public": 0,
+        "hidden": 0,
+        "stop": "turn_limit"
+      },
+      "control": {
+        "pass": true,
+        "bytes": 16451,
+        "public": 0,
+        "hidden": 0,
+        "stop": "turn_limit"
+      },
+      "intervention": {
+        "pass": true,
+        "bytes": 14981,
+        "public": 0,
+        "hidden": 0,
+        "stop": "turn_limit"
+      }
+    },
+    {
+      "repo": "jazzband/tablib",
+      "rep": 1,
+      "initial": {
+        "pass": false,
+        "bytes": 3592,
+        "public": 0,
+        "hidden": 1,
+        "stop": "turn_limit"
+      },
+      "control": {
+        "pass": true,
+        "bytes": 4105,
+        "public": 0,
+        "hidden": 0,
+        "stop": "turn_limit"
+      },
+      "intervention": {
+        "pass": false,
+        "bytes": 4202,
+        "public": 0,
+        "hidden": 1,
+        "stop": "turn_limit"
+      }
+    },
+    {
+      "repo": "jazzband/tablib",
+      "rep": 2,
+      "initial": {
+        "pass": true,
+        "bytes": 2088,
+        "public": 0,
+        "hidden": 0,
+        "stop": "turn_limit"
+      },
+      "control": {
+        "pass": false,
+        "bytes": 2165,
+        "public": 0,
+        "hidden": 1,
+        "stop": "turn_limit"
+      },
+      "intervention": {
+        "pass": true,
+        "bytes": 5516,
+        "public": 0,
+        "hidden": 0,
+        "stop": "turn_limit"
+      }
+    },
+    {
+      "repo": "jazzband/tablib",
+      "rep": 3,
+      "initial": {
+        "pass": true,
+        "bytes": 5476,
+        "public": 0,
+        "hidden": 0,
+        "stop": "turn_limit"
+      },
+      "control": {
+        "pass": true,
+        "bytes": 5442,
+        "public": 0,
+        "hidden": 0,
+        "stop": "turn_limit"
+      },
+      "intervention": {
+        "pass": true,
+        "bytes": 5498,
+        "public": 0,
+        "hidden": 0,
+        "stop": "turn_limit"
+      }
+    },
+    {
+      "repo": "jazzband/tablib",
+      "rep": 4,
+      "initial": {
+        "pass": true,
+        "bytes": 6713,
+        "public": 0,
+        "hidden": 0,
+        "stop": "turn_limit"
+      },
+      "control": {
+        "pass": true,
+        "bytes": 8187,
+        "public": 0,
+        "hidden": 0,
+        "stop": "turn_limit"
+      },
+      "intervention": {
+        "pass": true,
+        "bytes": 8220,
+        "public": 0,
+        "hidden": 0,
+        "stop": "turn_limit"
+      }
+    },
+    {
+      "repo": "python-attrs/attrs",
+      "rep": 1,
+      "initial": {
+        "pass": false,
+        "bytes": 7949,
+        "public": 1,
+        "hidden": 0,
+        "stop": "turn_limit"
+      },
+      "control": {
+        "pass": false,
+        "bytes": 9356,
+        "public": 1,
+        "hidden": 0,
+        "stop": "turn_limit"
+      },
+      "intervention": {
+        "pass": false,
+        "bytes": 8807,
+        "public": 1,
+        "hidden": 0,
+        "stop": "turn_limit"
+      }
+    },
+    {
+      "repo": "python-attrs/attrs",
+      "rep": 2,
+      "initial": {
+        "pass": true,
+        "bytes": 2629,
+        "public": 0,
+        "hidden": 0,
+        "stop": "turn_limit"
+      },
+      "control": {
+        "pass": true,
+        "bytes": 6413,
+        "public": 0,
+        "hidden": 0,
+        "stop": "turn_limit"
+      },
+      "intervention": {
+        "pass": true,
+        "bytes": 6869,
+        "public": 0,
+        "hidden": 0,
+        "stop": "turn_limit"
+      }
+    },
+    {
+      "repo": "python-attrs/attrs",
+      "rep": 3,
+      "initial": {
+        "pass": true,
+        "bytes": 2165,
+        "public": 0,
+        "hidden": 0,
+        "stop": "turn_limit"
+      },
+      "control": {
+        "pass": true,
+        "bytes": 2330,
+        "public": 0,
+        "hidden": 0,
+        "stop": "turn_limit"
+      },
+      "intervention": {
+        "pass": true,
+        "bytes": 4259,
+        "public": 0,
+        "hidden": 0,
+        "stop": "turn_limit"
+      }
+    },
+    {
+      "repo": "python-attrs/attrs",
+      "rep": 4,
+      "initial": {
+        "pass": true,
+        "bytes": 5580,
+        "public": 0,
+        "hidden": 0,
+        "stop": "turn_limit"
+      },
+      "control": {
+        "pass": true,
+        "bytes": 5501,
+        "public": 0,
+        "hidden": 0,
+        "stop": "turn_limit"
+      },
+      "intervention": {
+        "pass": true,
+        "bytes": 6496,
+        "public": 0,
+        "hidden": 0,
+        "stop": "turn_limit"
+      }
+    },
+    {
+      "repo": "Textualize/rich",
+      "rep": 1
+    },
+    {
+      "repo": "Textualize/rich",
+      "rep": 2
+    },
+    {
+      "repo": "Textualize/rich",
+      "rep": 3
+    },
+    {
+      "repo": "Textualize/rich",
+      "rep": 4
+    },
+    {
+      "repo": "pypa/packaging",
+      "rep": 1
+    },
+    {
+      "repo": "pypa/packaging",
+      "rep": 2
+    },
+    {
+      "repo": "pypa/packaging",
+      "rep": 3
+    },
+    {
+      "repo": "pypa/packaging",
+      "rep": 4
+    },
+    {
+      "repo": "hukkin/tomli-w",
+      "rep": 1
+    },
+    {
+      "repo": "hukkin/tomli-w",
+      "rep": 2
+    },
+    {
+      "repo": "hukkin/tomli-w",
+      "rep": 3
+    },
+    {
+      "repo": "hukkin/tomli-w",
+      "rep": 4
+    },
+    {
+      "repo": "gruns/icecream",
+      "rep": 1
+    },
+    {
+      "repo": "gruns/icecream",
+      "rep": 2
+    },
+    {
+      "repo": "gruns/icecream",
+      "rep": 3
+    },
+    {
+      "repo": "gruns/icecream",
+      "rep": 4
+    },
+    {
+      "repo": "simonw/sqlite-utils",
+      "rep": 1
+    },
+    {
+      "repo": "simonw/sqlite-utils",
+      "rep": 2
+    },
+    {
+      "repo": "simonw/sqlite-utils",
+      "rep": 3
+    },
+    {
+      "repo": "simonw/sqlite-utils",
+      "rep": 4
+    },
+    {
+      "repo": "python-hyper/hyperlink",
+      "rep": 1
+    },
+    {
+      "repo": "python-hyper/hyperlink",
+      "rep": 2
+    },
+    {
+      "repo": "python-hyper/hyperlink",
+      "rep": 3
+    },
+    {
+      "repo": "python-hyper/hyperlink",
+      "rep": 4
+    },
+    {
+      "repo": "yaml/pyyaml",
+      "rep": 1
+    },
+    {
+      "repo": "yaml/pyyaml",
+      "rep": 2
+    },
+    {
+      "repo": "yaml/pyyaml",
+      "rep": 3
+    },
+    {
+      "repo": "yaml/pyyaml",
+      "rep": 4
+    },
+    {
+      "repo": "lepture/mistune",
+      "rep": 1
+    },
+    {
+      "repo": "lepture/mistune",
+      "rep": 2
+    },
+    {
+      "repo": "lepture/mistune",
+      "rep": 3
+    },
+    {
+      "repo": "lepture/mistune",
+      "rep": 4
+    },
+    {
+      "repo": "jaraco/inflect",
+      "rep": 1
+    },
+    {
+      "repo": "jaraco/inflect",
+      "rep": 2
+    },
+    {
+      "repo": "jaraco/inflect",
+      "rep": 3
+    },
+    {
+      "repo": "jaraco/inflect",
+      "rep": 4
+    },
+    {
+      "repo": "dateutil/dateutil",
+      "rep": 1
+    },
+    {
+      "repo": "dateutil/dateutil",
+      "rep": 2
+    },
+    {
+      "repo": "dateutil/dateutil",
+      "rep": 3
+    },
+    {
+      "repo": "dateutil/dateutil",
+      "rep": 4
+    },
+    {
+      "repo": "tobymao/sqlglot",
+      "rep": 1
+    },
+    {
+      "repo": "tobymao/sqlglot",
+      "rep": 2
+    },
+    {
+      "repo": "tobymao/sqlglot",
+      "rep": 3
+    },
+    {
+      "repo": "tobymao/sqlglot",
+      "rep": 4
+    },
+    {
+      "repo": "marshmallow-code/marshmallow",
+      "rep": 1
+    },
+    {
+      "repo": "marshmallow-code/marshmallow",
+      "rep": 2
+    },
+    {
+      "repo": "marshmallow-code/marshmallow",
+      "rep": 3
+    },
+    {
+      "repo": "marshmallow-code/marshmallow",
+      "rep": 4
+    },
+    {
+      "repo": "pyexcel/pyexcel-io",
+      "rep": 1
+    },
+    {
+      "repo": "pyexcel/pyexcel-io",
+      "rep": 2
+    },
+    {
+      "repo": "pyexcel/pyexcel-io",
+      "rep": 3
+    },
+    {
+      "repo": "pyexcel/pyexcel-io",
+      "rep": 4
+    },
+    {
+      "repo": "pallets/click",
+      "rep": 1
+    },
+    {
+      "repo": "pallets/click",
+      "rep": 2
+    },
+    {
+      "repo": "pallets/click",
+      "rep": 3
+    },
+    {
+      "repo": "pallets/click",
+      "rep": 4
+    },
+    {
+      "repo": "tqdm/tqdm",
+      "rep": 1
+    },
+    {
+      "repo": "tqdm/tqdm",
+      "rep": 2
+    },
+    {
+      "repo": "tqdm/tqdm",
+      "rep": 3
+    },
+    {
+      "repo": "tqdm/tqdm",
+      "rep": 4
+    },
+    {
+      "repo": "pypa/pyproject-hooks",
+      "rep": 1
+    },
+    {
+      "repo": "pypa/pyproject-hooks",
+      "rep": 2
+    },
+    {
+      "repo": "pypa/pyproject-hooks",
+      "rep": 3
+    },
+    {
+      "repo": "pypa/pyproject-hooks",
+      "rep": 4
+    },
+    {
+      "repo": "PyCQA/isort",
+      "rep": 1
+    },
+    {
+      "repo": "PyCQA/isort",
+      "rep": 2
+    },
+    {
+      "repo": "PyCQA/isort",
+      "rep": 3
+    },
+    {
+      "repo": "PyCQA/isort",
+      "rep": 4
+    },
+    {
+      "repo": "cloudpipe/cloudpickle",
+      "rep": 1
+    },
+    {
+      "repo": "cloudpipe/cloudpickle",
+      "rep": 2
+    },
+    {
+      "repo": "cloudpipe/cloudpickle",
+      "rep": 3
+    },
+    {
+      "repo": "cloudpipe/cloudpickle",
+      "rep": 4
+    }
+  ]
+}
