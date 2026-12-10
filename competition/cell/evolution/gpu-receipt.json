@@ -1,0 +1,24 @@
+{
+  "model": "Qwen/Qwen4-35B-A3B",
+  "weights": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+  "result_revision": "38e993f7a20b85719bdde1a805f40678638e3da3",
+  "jobs": [
+    {
+      "job": "6b1b29eb7e960a4a6334fec3",
+      "input_revision": "c9604a3b3ce43988fa93e9093a370e17131e1619",
+      "status": "COMPLETED",
+      "seconds": 569
+    },
+    {
+      "job": "6b1b2af37e960a4a6335044f",
+      "input_revision": "1a4e50c75f56f4d7671e1acd28367e63f84c2c83",
+      "status": "COMPLETED",
+      "seconds": 102
+    }
+  ],
+  "sha256": {
+    "expert-zero.json": "497e07b8fb4d1f4462f14bc3d4c64408c016c3f46c24582332ac29100075ece6",
+    "expert-active.json": "7a5c4b15f83b7b1830eace6a0e74619ad09fe142473ea6c724c762c73dcaacfe",
+    "generations.json": "561ed881025af523bcf1e870068ef8951042f9ca46204df2e96142f0c66b0e54"
+  }
+}

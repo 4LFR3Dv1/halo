@@ -1,0 +1,229 @@
+[
+  {
+    "kind": "partial-patch",
+    "trace": "sortedcontainers-1",
+    "history_sha256": "9de093a315f965e49fcfc8099bd43276549ebf4d1ed6a51cab44162c7c2541b9",
+    "turns": [
+      {
+        "turn": 26,
+        "tools": [
+          "replace"
+        ],
+        "observation_sha256": [
+          "105e9895fe4911cc867094364a3b334628394c3504bfdfa8e53a42390fca3e9d"
+        ]
+      }
+    ],
+    "grade_sha256": "fc7658bca19397478c9f650a1cc0e4c5f57e7731583e9771006a6ccbf46f4d88",
+    "final_pass": false,
+    "same_task_success": "sortedcontainers-2",
+    "comparator_grade_sha256": "22a6e51724de55e9a64861f17be2c22745fdfbed8269878effebeae0f0a9d085",
+    "note": "Public suite passed. The keyed range and the empty range with an invalid limit failed.",
+    "evidence": "observational"
+  },
+  {
+    "kind": "legacy-regression",
+    "trace": "addict-4",
+    "history_sha256": "dc88edc6ae6f4c8e62c1b119ba95782ec9be1f9320f74d71d718f9c888ed6ff5",
+    "turns": [
+      {
+        "turn": 18,
+        "tools": [
+          "pytest"
+        ],
+        "observation_sha256": [
+          "969c8af9699cd597ecdd09b9528c802a4945095e9cf9ca636f795111d28e4e79"
+        ]
+      },
+      {
+        "turn": 19,
+        "tools": [
+          "pytest"
+        ],
+        "observation_sha256": [
+          "162821a09f43b2c878c2dd61cf7fd1199ce00d2fd0876508876a369cbaf08ed3"
+        ]
+      },
+      {
+        "turn": 21,
+        "tools": [
+          "replace"
+        ],
+        "observation_sha256": [
+          "105e9895fe4911cc867094364a3b334628394c3504bfdfa8e53a42390fca3e9d"
+        ]
+      },
+      {
+        "turn": 24,
+        "tools": [
+          "pytest"
+        ],
+        "observation_sha256": [
+          "2d6202ce0ddeb33042e75872bee4eba249abb8b9ad4d300296dff3df2ce34c7a"
+        ]
+      }
+    ],
+    "grade_sha256": "5cd3f14825fb21ac703c0565daa5747698b46427b640649870cfd10e78f903f4",
+    "final_pass": false,
+    "same_task_success": "addict-3",
+    "comparator_grade_sha256": "0d2037690793d1cdc48a5084ef6e89544bba57a5c255c7c0efced365271b29d3",
+    "note": "Two legacy setdefault tests failed after editing. Both recovered after the production edit. The independent final feature suite still failed.",
+    "evidence": "observational"
+  },
+  {
+    "kind": "exploration-before-edit",
+    "trace": "addict-1",
+    "history_sha256": "73fd606013171320a3ab2775fc6ff113f8b6ce1e42081f2720bbddbca0c268ec",
+    "turns": [
+      {
+        "turn": 17,
+        "tools": [
+          "pytest"
+        ],
+        "observation_sha256": [
+          "f52bd7b5f3c3ec3b4225fe9038d9a12c9a9df19aa94cc4657c2e6882a016ab47"
+        ]
+      },
+      {
+        "turn": 18,
+        "tools": [
+          "pytest"
+        ],
+        "observation_sha256": [
+          "14751f79bb4726eda7dfa985396610a6233f3a79884ff3fbbe5bdc056a372690"
+        ]
+      },
+      {
+        "turn": 19,
+        "tools": [
+          "pytest"
+        ],
+        "observation_sha256": [
+          "f52bd7b5f3c3ec3b4225fe9038d9a12c9a9df19aa94cc4657c2e6882a016ab47"
+        ]
+      },
+      {
+        "turn": 20,
+        "tools": [
+          "pytest"
+        ],
+        "observation_sha256": [
+          "f52bd7b5f3c3ec3b4225fe9038d9a12c9a9df19aa94cc4657c2e6882a016ab47"
+        ]
+      },
+      {
+        "turn": 21,
+        "tools": [
+          "pytest"
+        ],
+        "observation_sha256": [
+          "f52bd7b5f3c3ec3b4225fe9038d9a12c9a9df19aa94cc4657c2e6882a016ab47"
+        ]
+      },
+      {
+        "turn": 22,
+        "tools": [
+          "replace"
+        ],
+        "observation_sha256": [
+          "105e9895fe4911cc867094364a3b334628394c3504bfdfa8e53a42390fca3e9d"
+        ]
+      }
+    ],
+    "grade_sha256": "771383290cda47ba36c46faee729a5c69c74cab8b51ccfdd167d1ce528f21953",
+    "final_pass": false,
+    "same_task_success": "addict-3",
+    "comparator_grade_sha256": "0d2037690793d1cdc48a5084ef6e89544bba57a5c255c7c0efced365271b29d3",
+    "note": "Five filtered pytest calls before the first accepted edit at turn 22. The successful comparator began editing at turn 11.",
+    "evidence": "observational"
+  },
+  {
+    "kind": "edit-operation",
+    "trace": "addict-2",
+    "history_sha256": "c5499561ec899b4e947e90e9782c5cb7f003438ae0f1845b74557f1fb81c8477",
+    "turns": [
+      {
+        "turn": 20,
+        "tools": [
+          "replace"
+        ],
+        "observation_sha256": [
+          "b6abcbb78b85271eca027ab02ba59042defb739b514c7f45a82466e1d54a9c06"
+        ]
+      },
+      {
+        "turn": 21,
+        "tools": [
+          "read"
+        ],
+        "observation_sha256": [
+          "a3d0853eff8274ee3acfb15ad55c3cac184311254e72d30a92ee1518899c4451"
+        ]
+      },
+      {
+        "turn": 22,
+        "tools": [
+          "replace"
+        ],
+        "observation_sha256": [
+          "105e9895fe4911cc867094364a3b334628394c3504bfdfa8e53a42390fca3e9d"
+        ]
+      }
+    ],
+    "grade_sha256": "d4485cef2b4b1016a3aefffd41ddadd76134edfb8a6ada5397825326ef6b8fed",
+    "final_pass": true,
+    "same_task_success": "addict-3",
+    "comparator_grade_sha256": "0d2037690793d1cdc48a5084ef6e89544bba57a5c255c7c0efced365271b29d3",
+    "note": "Exact replacement was rejected. The model read the file and submitted an accepted replacement; the final patch passed.",
+    "evidence": "observational"
+  },
+  {
+    "kind": "test-expectation",
+    "trace": "sortedcontainers-3",
+    "history_sha256": "6b573f6d8881a9dc1809a04ff5ef57059245cad276640500926d9ec439e4118b",
+    "turns": [
+      {
+        "turn": 19,
+        "tools": [
+          "write"
+        ],
+        "observation_sha256": [
+          "105e9895fe4911cc867094364a3b334628394c3504bfdfa8e53a42390fca3e9d"
+        ]
+      },
+      {
+        "turn": 20,
+        "tools": [
+          "pytest"
+        ],
+        "observation_sha256": [
+          "3a208c5a3ff24fc3b07c0d6aa16bf191ba7bf0e4c6e06be62006c8f88c39b165"
+        ]
+      },
+      {
+        "turn": 21,
+        "tools": [
+          "replace"
+        ],
+        "observation_sha256": [
+          "105e9895fe4911cc867094364a3b334628394c3504bfdfa8e53a42390fca3e9d"
+        ]
+      },
+      {
+        "turn": 22,
+        "tools": [
+          "pytest"
+        ],
+        "observation_sha256": [
+          "e8e9b49ad7d8403169cb83d013d507058ab5baedb8115e5868ac703abcac4b31"
+        ]
+      }
+    ],
+    "grade_sha256": "7b8d6a72e1a66ddf65b8bc447aad30b26dece353ace47ed2699fc8f6f2c127b7",
+    "final_pass": true,
+    "same_task_success": "sortedcontainers-2",
+    "comparator_grade_sha256": "22a6e51724de55e9a64861f17be2c22745fdfbed8269878effebeae0f0a9d085",
+    "note": "A model-written test expected ascending values with a descending key. It corrected the expectation and all nine local tests passed; the independent suites also passed.",
+    "evidence": "observational"
+  }
+]

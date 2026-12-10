@@ -1,0 +1,156 @@
+[
+  {
+    "repo": "sindresorhus/yocto-queue",
+    "issue": "Add takeWhile(predicate) returning a lazy single-use iterator. At next(), inspect the live FIFO head and call predicate(value). A false result ends iteration immediately. On a true result remove and yield exactly the node tested, only if it is still the head. Predicates may dequeue, clear, enqueue or advance another iterator over the queue synchronously. When the tested node has already been removed, retry from the current head; never consume its successor on that result. Duplicate and undefined payloads are supported. Propagate exceptions without removing any additional node. Validate callability immediately even on an empty queue. Keep existing methods.",
+    "cue": "Trace the identity of the queue node across the predicate call, including when the next node has the same payload and when a nested drain changes the head.",
+    "ref": [
+      [
+        "\t* drain() {",
+        "\ttakeWhile(predicate) {\n        if (typeof predicate !== 'function') throw new TypeError();\n        const queue = this;\n        return (function* () {\n            while (queue.#head) {\n                const node = queue.#head;\n                if (!predicate(node.value)) return;\n                if (queue.#head === node) yield queue.dequeue();\n            }\n        })();\n    }\n    * drain() {"
+      ]
+    ],
+    "tests": [
+      [
+        "legacy",
+        "const q=new m.default(); q.enqueue(1);return [...q.drain()]",
+        [
+          1
+        ]
+      ],
+      [
+        "reported",
+        "const q=new m.default();[1,2,3].forEach(x=>q.enqueue(x));return [[...q.takeWhile(x=>x<3)],[...q]]",
+        [
+          [
+            1,
+            2
+          ],
+          [
+            3
+          ]
+        ]
+      ],
+      [
+        "same-payload",
+        "const q=new m.default();[7,7,4].forEach(x=>q.enqueue(x));let n=0;const i=q.takeWhile(()=>{if(++n===1)q.dequeue();return n<2});return [[...i],[...q],n]",
+        [
+          [],
+          [
+            7,
+            4
+          ],
+          2
+        ]
+      ],
+      [
+        "clear-reinsert",
+        "const q=new m.default();q.enqueue(undefined);let n=0;const i=q.takeWhile(()=>{if(++n===1){q.clear();q.enqueue(undefined)}return n===1});return [[...i],q.size,n]",
+        [
+          [],
+          1,
+          2
+        ]
+      ],
+      [
+        "nested",
+        "const q=new m.default();[2,3,4].forEach(x=>q.enqueue(x));let n=0;const i=q.takeWhile(x=>{if(++n===1)q.takeWhile(()=>true).next();return x<4});return [[...i],[...q],n]",
+        [
+          [
+            3
+          ],
+          [
+            4
+          ],
+          3
+        ]
+      ],
+      [
+        "eager",
+        "try{new m.default().takeWhile(null);return false}catch(e){return e instanceof TypeError}",
+        true
+      ],
+      [
+        "throws",
+        "const q=new m.default();q.enqueue(1);q.enqueue(2);try{q.takeWhile(()=>{q.dequeue();throw 3}).next()}catch(e){return [e,[...q]]}",
+        [
+          3,
+          [
+            2
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "repo": "sindresorhus/trim-newlines",
+    "issue": "Add named trimWithOffsets(text, {start=Infinity,end=Infinity}={}). Remove up to start logical breaks from the left, then up to end from the remaining right edge. One CRLF is indivisible; CR, LF, U+2028 and U+2029 individually count as breaks. Never remove other whitespace. Return {text, start, end} with half-open offsets in original UTF-16 code units; when the left edge consumes all input anchor both offsets at the original length. Budgets must be nonnegative safe integers or positive Infinity; strictly validate both even on empty strings and when no breaks exist. Keep the older three exports' exact semantics, including their behavior on Unicode separators.",
+    "cue": "Trace the right-hand scan when the remaining string is a single CRLF, the empty slice after left trimming, and how original offsets count astral characters.",
+    "append": "export function trimWithOffsets(text,{start=Infinity,end=Infinity}={}) {\n for(const n of [start,end])if(n!==Infinity&&(!Number.isSafeInteger(n)||n<0))throw new RangeError();\n let a=0,b=text.length;\n const br=x=>x==='\\r'||x==='\\n'||x==='\\u2028'||x==='\\u2029';\n while(start>0&&a<b&&br(text[a])){a+=text[a]==='\\r'&&text[a+1]==='\\n'?2:1;start--}\n while(end>0&&b>a&&br(text[b-1])){b-=text[b-1]==='\\n'&&b-2>=a&&text[b-2]==='\\r'?2:1;end--}\n return {text:text.slice(a,b),start:a,end:b};\n}",
+    "tests": [
+      [
+        "legacy",
+        "return [m.trimNewlines('\\u2028x\\r\\n'),m.trimNewlinesEnd('x\\u2029')]",
+        [
+          " x",
+          "x "
+        ]
+      ],
+      [
+        "reported",
+        "const r=m.trimWithOffsets(\"\\r\\nabc\\n\",{\"start\":1,\"end\":1});return [r.text,r.start,r.end]",
+        [
+          "abc",
+          2,
+          5
+        ]
+      ],
+      [
+        "overlap",
+        "const r=m.trimWithOffsets(\"\\r\\n\\r\\n\",{\"start\":1,\"end\":3});return [r.text,r.start,r.end]",
+        [
+          "",
+          2,
+          2
+        ]
+      ],
+      [
+        "anchor",
+        "const r=m.trimWithOffsets(\"\\n\\r\\n\",{\"start\":4,\"end\":0});return [r.text,r.start,r.end]",
+        [
+          "",
+          3,
+          3
+        ]
+      ],
+      [
+        "astral",
+        "const r=m.trimWithOffsets(\" 🍀\\r\\n \",{\"start\":1,\"end\":1});return [r.text,r.start,r.end]",
+        [
+          "🍀\r\n",
+          1,
+          5
+        ]
+      ],
+      [
+        "barrier",
+        "const r=m.trimWithOffsets(\"\\r \\n\",{\"start\":3,\"end\":3});return [r.text,r.start,r.end]",
+        [
+          " ",
+          1,
+          2
+        ]
+      ],
+      [
+        "invalid",
+        "return [NaN,-1,2**53,'1',1.5].map(end=>{try{m.trimWithOffsets('',{end});return false}catch(e){return e instanceof RangeError}})",
+        [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      ]
+    ]
+  }
+]

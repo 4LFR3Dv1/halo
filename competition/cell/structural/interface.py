@@ -47,7 +47,7 @@ class Interface(nn.Module):
             raise ValueError(f"Expected {expected}, got {count}")
 
     @contextmanager
-    def attached(self, model, positions, message):
+    def attached(self, model, positions, message, *, prefill_only=False):
         handles = []
         modules = dict(model.named_modules())
         hits = set()
@@ -59,6 +59,8 @@ class Interface(nn.Module):
             return hook
 
         def writer(module, args, result):
+            if prefill_only and "writer" in hits:
+                return result
             hidden = result[0] if isinstance(result, tuple) else result
             rows = torch.arange(len(positions), device=hidden.device)
             selected = hidden[rows, positions]

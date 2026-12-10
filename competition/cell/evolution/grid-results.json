@@ -1,0 +1,137 @@
+[
+  {
+    "file": "0-1-control-1-recovered-partial.json",
+    "repo": "sindresorhus/chunkify",
+    "tests": [
+      true,
+      true,
+      false,
+      true,
+      true,
+      true,
+      false
+    ],
+    "pass": false,
+    "cost": 0.0057975
+  },
+  {
+    "file": "0-1-control-1-witness.json",
+    "repo": "sindresorhus/chunkify",
+    "tests": [
+      true,
+      true,
+      true,
+      false,
+      true,
+      true,
+      false
+    ],
+    "pass": false,
+    "cost": 0.00421926
+  },
+  {
+    "file": "0-1-control-2-recovered-partial.json",
+    "repo": "sindresorhus/chunkify",
+    "tests": [
+      true,
+      true,
+      false,
+      true,
+      true,
+      true,
+      false
+    ],
+    "pass": false,
+    "cost": 0.00392118
+  },
+  {
+    "file": "0-1-control-2-witness.json",
+    "repo": "sindresorhus/chunkify",
+    "tests": [
+      true,
+      true,
+      false,
+      false,
+      true,
+      true,
+      false
+    ],
+    "pass": false,
+    "cost": 0.00454182
+  },
+  {
+    "file": "0-1-cue-1-recovered-partial.json",
+    "repo": "sindresorhus/chunkify",
+    "tests": [
+      true,
+      true,
+      false,
+      true,
+      true,
+      true,
+      false
+    ],
+    "pass": false,
+    "cost": 0.0061785
+  },
+  {
+    "file": "0-1-cue-1-witness.json",
+    "repo": "sindresorhus/chunkify",
+    "tests": [
+      true,
+      true,
+      false,
+      true,
+      true,
+      true,
+      false
+    ],
+    "pass": false,
+    "cost": 0.00183288
+  },
+  {
+    "file": "0-1-cue-2-recovered-partial.json",
+    "repo": "sindresorhus/chunkify",
+    "tests": [
+      true,
+      true,
+      true,
+      false,
+      true,
+      true,
+      false
+    ],
+    "pass": false,
+    "cost": 0.00432414
+  },
+  {
+    "file": "0-1-cue-2-witness.json",
+    "repo": "sindresorhus/chunkify",
+    "tests": [
+      true,
+      false,
+      true,
+      true,
+      true,
+      true,
+      false
+    ],
+    "pass": false,
+    "cost": 0.00417828
+  },
+  {
+    "file": "0-parent.json",
+    "repo": "sindresorhus/chunkify",
+    "tests": [
+      true,
+      true,
+      false,
+      false,
+      true,
+      true,
+      false
+    ],
+    "pass": false,
+    "cost": 0.00266778
+  }
+]

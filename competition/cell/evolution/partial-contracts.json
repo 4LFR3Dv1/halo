@@ -1,0 +1,243 @@
+[
+  {
+    "repo": "sindresorhus/chunkify",
+    "issue": "Add named windows(source, size, {step=1, partial=false}={}), returning a lazy iterable of arrays at start offsets 0, step, 2*step, ... strictly below source length. With partial, include every nonempty trailing window. A single-pass source works without materializing it. Eagerly reject invalid size/step (positive safe integers) with RangeError without starting the source. At the first yield pull exactly size values if available; never read ahead of the requested window. On early consumer termination, close the active source iterator exactly once if it has return(). Preserve chunkify and its validation.",
+    "cue": "Trace how the source iterator is advanced and closed when the consumer requests one window and then stops, and when overlapping trailing windows remain.",
+    "append": "export function windows(source,size,{step=1,partial=false}={}) {\n if(!Number.isSafeInteger(size)||size<1||!Number.isSafeInteger(step)||step<1)throw new RangeError();\n return {*[Symbol.iterator](){const it=source[Symbol.iterator]();let done=false;const buf=[];function take(){const r=it.next();done=!!r.done;if(!done)buf.push(r.value)}\n try{while(true){while(!done&&buf.length<size)take();if(!buf.length||(!partial&&buf.length<size))return;yield buf.slice();let skip=step-Math.min(step,buf.length);buf.splice(0,step);while(skip-->0&&!done)done=!!it.next().done}}\n finally{if(!done&&it.return)it.return()}}};\n}",
+    "tests": [
+      [
+        "legacy",
+        "return [...m.default([1,2,3],2)]",
+        [
+          [
+            1,
+            2
+          ],
+          [
+            3
+          ]
+        ]
+      ],
+      [
+        "reported",
+        "return [...m.windows([1,2,3,4],3)]",
+        [
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            2,
+            3,
+            4
+          ]
+        ]
+      ],
+      [
+        "trailing",
+        "return [...m.windows([1,2,3,4],3,{partial:true})]",
+        [
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            2,
+            3,
+            4
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4
+          ]
+        ]
+      ],
+      [
+        "stride",
+        "return [...m.windows(new Set([1,2,3,4,5,6,7]),2,{step:3,partial:true})]",
+        [
+          [
+            1,
+            2
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            7
+          ]
+        ]
+      ],
+      [
+        "close",
+        "let pulls=0,ends=0;const src={[Symbol.iterator](){return {next(){return {value:++pulls,done:false}},return(){ends++;return {done:true}}}}};const obj=m.windows(src,2,{step:4});const start=pulls;for(const w of obj){break}return [start,pulls,ends]",
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      [
+        "validation",
+        "let n=0;const s={[Symbol.iterator](){n++;throw Error()}};try{m.windows(s,2,{step:0});return false}catch(e){return e instanceof RangeError&&n===0}",
+        true
+      ]
+    ]
+  },
+  {
+    "repo": "sindresorhus/array-move",
+    "issue": "Add named arrayMoveRange(array, from, to, count=1) returning a fresh shallow sparse Array. For valid integer source indices remove up to count slots from from and insert them at to in the shortened array. Both negative indices resolve against the original length; clamp the resolved destination to the shortened array. Preserve absent own indexed properties as holes and explicit undefined values as own entries, including within the moved block and on no-ops. Do not mutate input. A nonnegative safe integer count is required; throw RangeError even when from is invalid. Out-of-range or noninteger from or zero count returns a fresh shallow sparse copy. Existing exports retain their semantics.",
+    "cue": "Check own index membership before and after moving a mixture of holes and explicit undefined. Also follow the validation order for an invalid source and count.",
+    "append": "export function arrayMoveRange(arr,from,to,count=1){\n if(!Number.isSafeInteger(count)||count<0)throw new RangeError();\n const n=arr.length, start=from<0?n+from:from,valid=Number.isInteger(from)&&start>=0&&start<n;\n const k=valid?Math.min(n-start,count):0,target=Math.min(n-k,Math.max(0,to<0?n+to:to));\n const out=new Array(n);\n for(let i=0;i<n;i++){if(!Object.hasOwn(arr,i))continue;let j=i;if(k){if(i>=start&&i<start+k)j=target+i-start;else{j=i<start?i:i-k;if(j>=target)j+=k;}}out[j]=arr[i]}return out\n}",
+    "tests": [
+      [
+        "legacy",
+        "return m.arrayMoveImmutable([1,2,3],0,-1)",
+        [
+          2,
+          3,
+          1
+        ]
+      ],
+      [
+        "reported",
+        "return m.arrayMoveRange([0,1,2,3,4],1,-1,2)",
+        [
+          0,
+          3,
+          4,
+          1,
+          2
+        ]
+      ],
+      [
+        "sparse",
+        "const a=new Array(6);a[1]=undefined;a[3]='x';a[5]='z';const b=m.arrayMoveRange(a,0,3,3);return [Object.keys(b),b[0],b[2],Object.keys(a)]",
+        [
+          [
+            "0",
+            "2",
+            "4"
+          ],
+          "x",
+          "z",
+          [
+            "1",
+            "3",
+            "5"
+          ]
+        ]
+      ],
+      [
+        "noop",
+        "const a=new Array(4);a[3]={};const b=m.arrayMoveRange(a,1.5,0);return [b!==a,b[3]===a[3],Object.keys(b)]",
+        [
+          true,
+          true,
+          [
+            "3"
+          ]
+        ]
+      ],
+      [
+        "inherited",
+        "const a=new Array(4);const proto=Object.create(Array.prototype);proto[1]='inherited';Object.setPrototypeOf(a,proto);a[2]='x';const b=m.arrayMoveRange(a,0,2,2);return [Object.keys(b),b[0]]",
+        [
+          [
+            "0"
+          ],
+          "x"
+        ]
+      ],
+      [
+        "invalid",
+        "try{m.arrayMoveRange([],42,0,-1);return false}catch(e){return e instanceof RangeError}",
+        true
+      ]
+    ]
+  },
+  {
+    "repo": "sindresorhus/yocto-queue",
+    "issue": "Add Queue.prototype.drainWhile(predicate,{limit=Infinity}={}). On each next(), test the current head, consume it only if predicate(value, numberAlreadyYielded) is truthy, and yield it. Stop before the first rejected head, leaving it queued. A throwing predicate must also leave that head queued. The queue remains live between yields, including enqueue, dequeue and clear operations by the consumer. Validate predicate (TypeError) and limit (nonnegative safe integer or positive Infinity, RangeError) synchronously at drainWhile() call time. Do not read or consume the first item until iteration. Treat queued undefined like any value. Preserve drain() and ordinary FIFO behavior.",
+    "cue": "Separate empty-queue detection from the head value, and check the queue after an exception and after a consumer changes it between yields.",
+    "ref": [
+      [
+        "\t* drain() {",
+        "\tdrainWhile(predicate,{limit=Infinity}={}) {\n if(typeof predicate!=='function')throw new TypeError();\n if(limit!==Infinity&&(!Number.isSafeInteger(limit)||limit<0))throw new RangeError();\n const q=this;return (function*(){for(let n=0;n<limit&&q.size;n++){if(!predicate(q.peek(),n))return;yield q.dequeue()}})()\n }\n\t* drain() {"
+      ]
+    ],
+    "tests": [
+      [
+        "legacy",
+        "const q=new m.default();q.enqueue(2);return [...q.drain()]",
+        [
+          2
+        ]
+      ],
+      [
+        "reported",
+        "const q=new m.default();[1,2,4,1].forEach(x=>q.enqueue(x));return [[...q.drainWhile(x=>x<3)],[...q]]",
+        [
+          [
+            1,
+            2
+          ],
+          [
+            4,
+            1
+          ]
+        ]
+      ],
+      [
+        "undefined",
+        "const q=new m.default();q.enqueue(undefined);q.enqueue(3);let seen=[];const it=q.drainWhile((v,i)=>{seen.push([v===undefined,i]);return true});return [[...it].length,seen,q.size]",
+        [
+          2,
+          [
+            [
+              true,
+              0
+            ],
+            [
+              false,
+              1
+            ]
+          ],
+          0
+        ]
+      ],
+      [
+        "live",
+        "const q=new m.default();[1,2].forEach(x=>q.enqueue(x));const it=q.drainWhile(()=>true);const one=it.next().value;q.clear();q.enqueue(9);return [one,it.next().value,q.size]",
+        [
+          1,
+          9,
+          0
+        ]
+      ],
+      [
+        "throw",
+        "const q=new m.default();q.enqueue(4);const x={};try{[...q.drainWhile(()=>{throw x})]}catch(e){return [e===x,q.peek(),q.size]}return []",
+        [
+          true,
+          4,
+          1
+        ]
+      ],
+      [
+        "validate",
+        "const q=new m.default();let t=false,r=false;try{q.drainWhile(2)}catch(e){t=e instanceof TypeError}try{q.drainWhile(()=>true,{limit:0.5})}catch(e){r=e instanceof RangeError}return [t,r]",
+        [
+          true,
+          true
+        ]
+      ]
+    ]
+  }
+]

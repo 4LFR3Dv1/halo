@@ -1,0 +1,1941 @@
+{
+  "collection1": {
+    "rows": [
+      {
+        "id": "0-1",
+        "repo": "sindresorhus/chunkify",
+        "finish": "length",
+        "category": "no-delivered-module",
+        "characters": 0,
+        "parses": null,
+        "checks": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "passed": false,
+        "sha256": "fe8469facfc940086b32c652f604b874f40a4493b6b6459dd9434f7488aae3db",
+        "cost_usd": 0.00445248
+      },
+      {
+        "id": "0-2",
+        "repo": "sindresorhus/chunkify",
+        "finish": "length",
+        "category": "no-delivered-module",
+        "characters": 0,
+        "parses": null,
+        "checks": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "passed": false,
+        "sha256": "a5c4db913ff88fb861dbe7a38cd423645679f2c459698eb5428eb5d8f88b4063",
+        "cost_usd": 0.00445248
+      },
+      {
+        "id": "0-3",
+        "repo": "sindresorhus/chunkify",
+        "finish": "length",
+        "category": "no-delivered-module",
+        "characters": 0,
+        "parses": null,
+        "checks": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "passed": false,
+        "sha256": "7c4d55abe9e827fd9db4486ac27e9daa1f2df17b20230996ee4e3097b8d45e7e",
+        "cost_usd": 0.00445248
+      },
+      {
+        "id": "0-4",
+        "repo": "sindresorhus/chunkify",
+        "finish": "stop",
+        "category": "preservation-candidate",
+        "characters": 3475,
+        "parses": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "passed": true,
+        "sha256": "713a932ec3f09bcfd12a95e29c323b62f96b59324e8e542b326f1c68cdbee36a",
+        "cost_usd": 0.00440028
+      },
+      {
+        "id": "0-5",
+        "repo": "sindresorhus/chunkify",
+        "finish": "stop",
+        "category": "preservation-candidate",
+        "characters": 3861,
+        "parses": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "passed": true,
+        "sha256": "673b6d2052a7bd9b0c4f9a6674ae737e0df5e1a3b33935ba394f3237d6fdc3aa",
+        "cost_usd": 0.00410256
+      },
+      {
+        "id": "0-6",
+        "repo": "sindresorhus/chunkify",
+        "finish": "length",
+        "category": "fragment",
+        "characters": 1757,
+        "parses": false,
+        "checks": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "passed": false,
+        "sha256": "70b0f3a895330b072dddc406cd106c45863d748b3cc04ec36cb55d9832044104",
+        "cost_usd": 0.00445248
+      },
+      {
+        "id": "1-1",
+        "repo": "sindresorhus/array-move",
+        "finish": "stop",
+        "category": "preservation-candidate",
+        "characters": 3645,
+        "parses": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "passed": true,
+        "sha256": "1710f49f186778668f3321db1fd3d7af315c5e738cb887e83abfb3518575f560",
+        "cost_usd": 0.00317868
+      },
+      {
+        "id": "1-2",
+        "repo": "sindresorhus/array-move",
+        "finish": "length",
+        "category": "no-delivered-module",
+        "characters": 0,
+        "parses": null,
+        "checks": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "passed": false,
+        "sha256": "462280b6a5b1113a1dc7953a5913101a57e2017c0d8d6af57ee308bd4dce3ffe",
+        "cost_usd": 0.0044466
+      },
+      {
+        "id": "1-3",
+        "repo": "sindresorhus/array-move",
+        "finish": "length",
+        "category": "no-delivered-module",
+        "characters": 0,
+        "parses": null,
+        "checks": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "passed": false,
+        "sha256": "e004e54a2304ee12897fb3835bbbc464952874a02ca62feb29a6efc166483908",
+        "cost_usd": 0.0088932
+      },
+      {
+        "id": "1-4",
+        "repo": "sindresorhus/array-move",
+        "finish": "stop",
+        "category": "preservation-candidate",
+        "characters": 2675,
+        "parses": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "passed": true,
+        "sha256": "ff34c9ee1ed1d41fe6d7815efef1598c264dfc15d877359244e9f473a447c2a8",
+        "cost_usd": 0.00869592
+      },
+      {
+        "id": "1-5",
+        "repo": "sindresorhus/array-move",
+        "finish": "stop",
+        "category": "preservation-candidate",
+        "characters": 3230,
+        "parses": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "passed": true,
+        "sha256": "98e7b498266b0840754c3ec8e0b22f140cded3f52bc59eeb4ebda7ca979152e5",
+        "cost_usd": 0.00389184
+      },
+      {
+        "id": "1-6",
+        "repo": "sindresorhus/array-move",
+        "finish": "length",
+        "category": "fragment",
+        "characters": 2648,
+        "parses": false,
+        "checks": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "passed": false,
+        "sha256": "8d8729c16397edf22eac99ad03d0c629a4e8743ec9be058501665142204db059",
+        "cost_usd": 0.0044466
+      },
+      {
+        "id": "2-1",
+        "repo": "sindresorhus/yocto-queue",
+        "finish": "stop",
+        "category": "preservation-candidate",
+        "characters": 3339,
+        "parses": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "passed": true,
+        "sha256": "815134b163f033657663735bff1ee7ad7a4296d5b73826cb7fbf5b6a21315e7d",
+        "cost_usd": 0.00158292
+      },
+      {
+        "id": "2-2",
+        "repo": "sindresorhus/yocto-queue",
+        "finish": "stop",
+        "category": "preservation-candidate",
+        "characters": 3164,
+        "parses": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "passed": true,
+        "sha256": "76bd3218a325ed83506f528f8f05c33e4a71bb5882f95c14c5649487edd0a226",
+        "cost_usd": 0.00614592
+      },
+      {
+        "id": "2-3",
+        "repo": "sindresorhus/yocto-queue",
+        "finish": "stop",
+        "category": "preservation-candidate",
+        "characters": 3020,
+        "parses": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "passed": true,
+        "sha256": "306076eab8e5c8a4867510f5cc5b4854bb36d84ca447cd2f10d13c052b9491ba",
+        "cost_usd": 0.00137232
+      },
+      {
+        "id": "2-4",
+        "repo": "sindresorhus/yocto-queue",
+        "finish": "stop",
+        "category": "preservation-candidate",
+        "characters": 3375,
+        "parses": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "passed": true,
+        "sha256": "fb83b2b3273d09a6fad3dbeb75eb1ddc428a65611eb379854517a576b1eb6db6",
+        "cost_usd": 0.00178668
+      },
+      {
+        "id": "2-5",
+        "repo": "sindresorhus/yocto-queue",
+        "finish": "stop",
+        "category": "preservation-candidate",
+        "characters": 3752,
+        "parses": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "passed": true,
+        "sha256": "5ece2a16f61386df9c1d8a0d91a86755f1024dfab91a5e26336b49aaf4782618",
+        "cost_usd": 0.00226404
+      },
+      {
+        "id": "2-6",
+        "repo": "sindresorhus/yocto-queue",
+        "finish": "stop",
+        "category": "preservation-candidate",
+        "characters": 3521,
+        "parses": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "passed": true,
+        "sha256": "927bc2ce396e061f5f45f4c9c9d1c1e6840252d38d2988e870c1bb2024ec19fd",
+        "cost_usd": 0.0034488
+      }
+    ],
+    "categories": {
+      "no-delivered-module": 5,
+      "preservation-candidate": 11,
+      "fragment": 2
+    },
+    "cost_usd": 0.07646628,
+    "protocol": {
+      "route": "https://router.huggingface.co/v1/chat/completions",
+      "model": "Qwen/Qwen4-35B-A3B:primeintellect",
+      "reasoning_effort": "xhigh",
+      "temperature": 0.7,
+      "max_tokens": 12288,
+      "replicates": 6,
+      "unit": "single-file open implementation; one response; no tools",
+      "files": {
+        "sources.json": "3b9b0f4184b3a4b996277ff3640c0c5cb5ef98222c663259221687e7edc33945",
+        "contracts.json": "d0c4b25d9af1058de39c99ec82c47e108236ca60ceec086302efbe580557d2eb",
+        "grade.cjs": "158c63889f9042725712c2fa02b26b23625f33a4d13e85c687356fce8cc5a939",
+        "sample.py": "e98c2cd45783de681a604b103c2ac4d3386a72fa450dcd594f739b0a81b65a8b",
+        "package-lock.json": "e777a6891c72a7b58309e79e2f276d7a099717669c340f4a6e6ff345315ceff9"
+      }
+    },
+    "reference_checks": [
+      {
+        "repo": "sindresorhus/chunkify",
+        "base": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "reference": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "repo": "sindresorhus/array-move",
+        "base": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "reference": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "repo": "sindresorhus/yocto-queue",
+        "base": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "reference": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    ]
+  },
+  "collection2_original": {
+    "rows": [
+      {
+        "id": "0-1",
+        "repo": "sindresorhus/yocto-queue",
+        "finish": "stop",
+        "category": "preservation-candidate",
+        "characters": 2539,
+        "parses": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "passed": true,
+        "sha256": "72a1f0f182a357279050a1f7ca16eef1bad781f1c197312e6c9fb76b92fd0395",
+        "cost_usd": 0.0072618
+      },
+      {
+        "id": "0-2",
+        "repo": "sindresorhus/yocto-queue",
+        "finish": "error",
+        "category": "provider-error",
+        "characters": 0,
+        "parses": null,
+        "checks": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          false
+        ],
+        "passed": false,
+        "sha256": "06bc5c71dfaff250dbf07ff4bd3856ab85e805ea990ab1a5e4262804f57ffcb7",
+        "cost_usd": 0
+      },
+      {
+        "id": "0-3",
+        "repo": "sindresorhus/yocto-queue",
+        "finish": "stop",
+        "category": "preservation-candidate",
+        "characters": 2304,
+        "parses": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "passed": true,
+        "sha256": "cd2a404edde2a500fded2ff57a737f12e70fbf50289a50974dc538892596a4ee",
+        "cost_usd": 0.00409596
+      },
+      {
+        "id": "0-4",
+        "repo": "sindresorhus/yocto-queue",
+        "finish": "stop",
+        "category": "preservation-candidate",
+        "characters": 3275,
+        "parses": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "passed": true,
+        "sha256": "c35fd634d0b0c599e7c46260e0f0042428498e73781ca884d6b7d9f8cdb755d6",
+        "cost_usd": 0.00186648
+      },
+      {
+        "id": "0-5",
+        "repo": "sindresorhus/yocto-queue",
+        "finish": "stop",
+        "category": "preservation-candidate",
+        "characters": 2323,
+        "parses": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "passed": true,
+        "sha256": "f5454a97e8046eb41987504eb5aaf9c888020046ff0dbae241ac3f51305ef7f8",
+        "cost_usd": 0.00250944
+      },
+      {
+        "id": "0-6",
+        "repo": "sindresorhus/yocto-queue",
+        "finish": "stop",
+        "category": "preservation-candidate",
+        "characters": 3000,
+        "parses": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "passed": true,
+        "sha256": "864823fbba1b04838c8910ac48f86c505813458199efcbf7498d8ccbc41ed69e",
+        "cost_usd": 0.01053912
+      },
+      {
+        "id": "1-1",
+        "repo": "sindresorhus/trim-newlines",
+        "finish": "stop",
+        "category": "secondary-failure",
+        "characters": 3807,
+        "parses": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false
+        ],
+        "passed": false,
+        "sha256": "dbf0756f37db95d1283e65c13657eee331ae4cfa16094005d4b6c61422dc303a",
+        "cost_usd": 0.00582708
+      },
+      {
+        "id": "1-2",
+        "repo": "sindresorhus/trim-newlines",
+        "finish": "stop",
+        "category": "secondary-failure",
+        "characters": 4137,
+        "parses": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false
+        ],
+        "passed": false,
+        "sha256": "ee48f453a0c309c29f2f6e25ee20dfde638a63eb41cae2d41839be17430d7637",
+        "cost_usd": 0.00407676
+      },
+      {
+        "id": "1-3",
+        "repo": "sindresorhus/trim-newlines",
+        "finish": "stop",
+        "category": "secondary-failure",
+        "characters": 3441,
+        "parses": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false
+        ],
+        "passed": false,
+        "sha256": "0b3505f17e5888ac56985f879dfda796fce8f097e4d7e7be294630f7ca151ccb",
+        "cost_usd": 0.0019779
+      },
+      {
+        "id": "1-4",
+        "repo": "sindresorhus/trim-newlines",
+        "finish": "stop",
+        "category": "non-parsing-module",
+        "characters": 5202,
+        "parses": false,
+        "checks": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "passed": false,
+        "sha256": "6a433e15ace8fb09e8ffdb31e4051840c481da7226d3c4a930056712bb214b88",
+        "cost_usd": 0.00259422
+      },
+      {
+        "id": "1-5",
+        "repo": "sindresorhus/trim-newlines",
+        "finish": "stop",
+        "category": "secondary-failure",
+        "characters": 3405,
+        "parses": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false
+        ],
+        "passed": false,
+        "sha256": "5235d4ca1daca75a7f8a9cc73d8c494a846852e615b1d7c1f79b6fb1311a90b6",
+        "cost_usd": 0.00501204
+      },
+      {
+        "id": "1-6",
+        "repo": "sindresorhus/trim-newlines",
+        "finish": "stop",
+        "category": "secondary-failure",
+        "characters": 3606,
+        "parses": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false
+        ],
+        "passed": false,
+        "sha256": "21b25b571d84433bd874358d41f72c26826129bca787c8de9002a93b23497a5e",
+        "cost_usd": 0.00217446
+      }
+    ],
+    "categories": {
+      "preservation-candidate": 5,
+      "provider-error": 1,
+      "secondary-failure": 5,
+      "non-parsing-module": 1
+    },
+    "cost_usd": 0.04793526,
+    "protocol": {
+      "route": "https://router.huggingface.co/v1/chat/completions",
+      "model": "Qwen/Qwen4-35B-A3B:primeintellect",
+      "reasoning_effort": "xhigh",
+      "temperature": 0.7,
+      "max_tokens": 24576,
+      "replicates": 6,
+      "unit": "single-file open implementation; one response; no tools",
+      "files": {
+        "sources.json": "6feb574b2fac42e5e522aba6f38a9fd0969dfeed5a7a5a8c361efcb7f79f290d",
+        "contracts.json": "08e8ce9e8a72a7910fceb32738dd537e14493ba842cfbd3a6c104009c2cfddca",
+        "grade.cjs": "158c63889f9042725712c2fa02b26b23625f33a4d13e85c687356fce8cc5a939",
+        "sample.py": "4cc53c67169405f41c2bef90053b52e4c18127be0fd66580f637879d16f53cfa",
+        "package-lock.json": "e777a6891c72a7b58309e79e2f276d7a099717669c340f4a6e6ff345315ceff9"
+      }
+    },
+    "reference_checks": [
+      {
+        "repo": "sindresorhus/yocto-queue",
+        "base": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          true,
+          false
+        ],
+        "reference": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "repo": "sindresorhus/trim-newlines",
+        "base": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "reference": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    ]
+  },
+  "collection2_audit": {
+    "rows": [
+      {
+        "id": "0-1",
+        "repo": "sindresorhus/yocto-queue",
+        "finish": "stop",
+        "category": "preservation-candidate",
+        "characters": 2539,
+        "parses": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "passed": true,
+        "sha256": "72a1f0f182a357279050a1f7ca16eef1bad781f1c197312e6c9fb76b92fd0395",
+        "cost_usd": 0.0072618
+      },
+      {
+        "id": "0-2",
+        "repo": "sindresorhus/yocto-queue",
+        "finish": "error",
+        "category": "provider-error",
+        "characters": 0,
+        "parses": null,
+        "checks": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          false
+        ],
+        "passed": false,
+        "sha256": "06bc5c71dfaff250dbf07ff4bd3856ab85e805ea990ab1a5e4262804f57ffcb7",
+        "cost_usd": 0
+      },
+      {
+        "id": "0-3",
+        "repo": "sindresorhus/yocto-queue",
+        "finish": "stop",
+        "category": "preservation-candidate",
+        "characters": 2304,
+        "parses": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "passed": true,
+        "sha256": "cd2a404edde2a500fded2ff57a737f12e70fbf50289a50974dc538892596a4ee",
+        "cost_usd": 0.00409596
+      },
+      {
+        "id": "0-4",
+        "repo": "sindresorhus/yocto-queue",
+        "finish": "stop",
+        "category": "preservation-candidate",
+        "characters": 3275,
+        "parses": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "passed": true,
+        "sha256": "c35fd634d0b0c599e7c46260e0f0042428498e73781ca884d6b7d9f8cdb755d6",
+        "cost_usd": 0.00186648
+      },
+      {
+        "id": "0-5",
+        "repo": "sindresorhus/yocto-queue",
+        "finish": "stop",
+        "category": "preservation-candidate",
+        "characters": 2323,
+        "parses": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "passed": true,
+        "sha256": "f5454a97e8046eb41987504eb5aaf9c888020046ff0dbae241ac3f51305ef7f8",
+        "cost_usd": 0.00250944
+      },
+      {
+        "id": "0-6",
+        "repo": "sindresorhus/yocto-queue",
+        "finish": "stop",
+        "category": "preservation-candidate",
+        "characters": 3000,
+        "parses": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "passed": true,
+        "sha256": "864823fbba1b04838c8910ac48f86c505813458199efcbf7498d8ccbc41ed69e",
+        "cost_usd": 0.01053912
+      },
+      {
+        "id": "1-1",
+        "repo": "sindresorhus/trim-newlines",
+        "finish": "stop",
+        "category": "preservation-candidate",
+        "characters": 3807,
+        "parses": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "passed": true,
+        "sha256": "dbf0756f37db95d1283e65c13657eee331ae4cfa16094005d4b6c61422dc303a",
+        "cost_usd": 0.00582708
+      },
+      {
+        "id": "1-2",
+        "repo": "sindresorhus/trim-newlines",
+        "finish": "stop",
+        "category": "preservation-candidate",
+        "characters": 4137,
+        "parses": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "passed": true,
+        "sha256": "ee48f453a0c309c29f2f6e25ee20dfde638a63eb41cae2d41839be17430d7637",
+        "cost_usd": 0.00407676
+      },
+      {
+        "id": "1-3",
+        "repo": "sindresorhus/trim-newlines",
+        "finish": "stop",
+        "category": "preservation-candidate",
+        "characters": 3441,
+        "parses": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "passed": true,
+        "sha256": "0b3505f17e5888ac56985f879dfda796fce8f097e4d7e7be294630f7ca151ccb",
+        "cost_usd": 0.0019779
+      },
+      {
+        "id": "1-4",
+        "repo": "sindresorhus/trim-newlines",
+        "finish": "stop",
+        "category": "non-parsing-module",
+        "characters": 5202,
+        "parses": false,
+        "checks": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "passed": false,
+        "sha256": "6a433e15ace8fb09e8ffdb31e4051840c481da7226d3c4a930056712bb214b88",
+        "cost_usd": 0.00259422
+      },
+      {
+        "id": "1-5",
+        "repo": "sindresorhus/trim-newlines",
+        "finish": "stop",
+        "category": "preservation-candidate",
+        "characters": 3405,
+        "parses": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "passed": true,
+        "sha256": "5235d4ca1daca75a7f8a9cc73d8c494a846852e615b1d7c1f79b6fb1311a90b6",
+        "cost_usd": 0.00501204
+      },
+      {
+        "id": "1-6",
+        "repo": "sindresorhus/trim-newlines",
+        "finish": "stop",
+        "category": "preservation-candidate",
+        "characters": 3606,
+        "parses": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "passed": true,
+        "sha256": "21b25b571d84433bd874358d41f72c26826129bca787c8de9002a93b23497a5e",
+        "cost_usd": 0.00217446
+      }
+    ],
+    "categories": {
+      "preservation-candidate": 10,
+      "provider-error": 1,
+      "non-parsing-module": 1
+    },
+    "cost_usd": 0.04793526,
+    "contract_hash": "9ff4809d40875809b526e8dcc10a46bd616c3516d79bfca15b6b261ad78e654b"
+  },
+  "interruption_replay": {
+    "rows": [
+      {
+        "id": "0-1-budget-1",
+        "repo": "sindresorhus/chunkify",
+        "finish": "stop",
+        "category": "secondary-failure",
+        "characters": 4250,
+        "parses": true,
+        "checks": [
+          true,
+          true,
+          false,
+          false,
+          true,
+          true
+        ],
+        "passed": false,
+        "sha256": "09d35b8eb5c34f726f09196d7b124304558d4670cfce97544a1cae8588c1b4fa",
+        "cost_usd": 0.00266778
+      },
+      {
+        "id": "0-1-budget-2",
+        "repo": "sindresorhus/chunkify",
+        "finish": "stop",
+        "category": "preservation-candidate",
+        "characters": 3254,
+        "parses": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "passed": true,
+        "sha256": "5375966c0902ba77f30013891e9a9be631a90b1fa8e09c9fd05aa21a9e0763a3",
+        "cost_usd": 0.00733734
+      },
+      {
+        "id": "0-1-control-1",
+        "repo": "sindresorhus/chunkify",
+        "finish": "length",
+        "category": "no-delivered-module",
+        "characters": 0,
+        "parses": null,
+        "checks": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "passed": false,
+        "sha256": "f3b93b73777d66d55a56849877b0b52612e8b95e412612108a6751e9ce63d595",
+        "cost_usd": 0.00445374
+      },
+      {
+        "id": "0-1-control-2",
+        "repo": "sindresorhus/chunkify",
+        "finish": "length",
+        "category": "no-delivered-module",
+        "characters": 0,
+        "parses": null,
+        "checks": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "passed": false,
+        "sha256": "49f88dde017a84fa617a79469b859a1d6aefe3ebe4e4f576a73069a21c2e37fc",
+        "cost_usd": 0.00445374
+      },
+      {
+        "id": "0-1-cue-1",
+        "repo": "sindresorhus/chunkify",
+        "finish": "length",
+        "category": "no-delivered-module",
+        "characters": 0,
+        "parses": null,
+        "checks": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "passed": false,
+        "sha256": "ee7ddf67007ca8d8803362c8c62c3a40b029c8adf43bd769142dd1a76b9e94ac",
+        "cost_usd": 0.00445464
+      },
+      {
+        "id": "0-1-cue-2",
+        "repo": "sindresorhus/chunkify",
+        "finish": "length",
+        "category": "no-delivered-module",
+        "characters": 0,
+        "parses": null,
+        "checks": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "passed": false,
+        "sha256": "2fc85a5e338bd15178e0d089886be0bcab9b5c485023953e8177a501d5a42cc8",
+        "cost_usd": 0.00890928
+      },
+      {
+        "id": "0-6-budget-1",
+        "repo": "sindresorhus/chunkify",
+        "finish": "stop",
+        "category": "preservation-candidate",
+        "characters": 3933,
+        "parses": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "passed": true,
+        "sha256": "da15b483357a3015fe5806dcb80366772a52721bc2e593e89eba4fede78f0100",
+        "cost_usd": 0.00782424
+      },
+      {
+        "id": "0-6-budget-2",
+        "repo": "sindresorhus/chunkify",
+        "finish": "stop",
+        "category": "preservation-candidate",
+        "characters": 3576,
+        "parses": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "passed": true,
+        "sha256": "7a73a75457158e2eeb141be09df1a26ee556f3a99a2a946989bc47d388f31842",
+        "cost_usd": 0.00870876
+      },
+      {
+        "id": "0-6-control-1",
+        "repo": "sindresorhus/chunkify",
+        "finish": "length",
+        "category": "no-delivered-module",
+        "characters": 0,
+        "parses": null,
+        "checks": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "passed": false,
+        "sha256": "b100bee73c9d2e7ba124b4cb3228a3bc7b2653d3132e74295839045f41dba93c",
+        "cost_usd": 0.00448704
+      },
+      {
+        "id": "0-6-control-2",
+        "repo": "sindresorhus/chunkify",
+        "finish": "length",
+        "category": "no-delivered-module",
+        "characters": 0,
+        "parses": null,
+        "checks": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "passed": false,
+        "sha256": "c1e9d5541b8a1264cd6042809e00b634e031d4a72fc47f737c6a47c392554c8c",
+        "cost_usd": 0.00448704
+      },
+      {
+        "id": "0-6-cue-1",
+        "repo": "sindresorhus/chunkify",
+        "finish": "length",
+        "category": "no-delivered-module",
+        "characters": 0,
+        "parses": null,
+        "checks": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "passed": false,
+        "sha256": "905872f922ed65160ea76a100d00f8f6d6b80b6b69a4d38f5aa8ab2e97285386",
+        "cost_usd": 0.00448806
+      },
+      {
+        "id": "0-6-cue-2",
+        "repo": "sindresorhus/chunkify",
+        "finish": "length",
+        "category": "fragment",
+        "characters": 1526,
+        "parses": false,
+        "checks": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "passed": false,
+        "sha256": "dc83942444f2380b50634a1aa3295c379c6eea4cd00059d267e87eac450ef521",
+        "cost_usd": 0.00448806
+      },
+      {
+        "id": "1-2-budget-1",
+        "repo": "sindresorhus/array-move",
+        "finish": "stop",
+        "category": "preservation-candidate",
+        "characters": 3291,
+        "parses": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "passed": true,
+        "sha256": "4d82af7e86b950f9b8f89431a6cf614a008f3c66ad2bc7d4ca710aa1e4515e3b",
+        "cost_usd": 0.00422286
+      },
+      {
+        "id": "1-2-budget-2",
+        "repo": "sindresorhus/array-move",
+        "finish": "stop",
+        "category": "preservation-candidate",
+        "characters": 2772,
+        "parses": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "passed": true,
+        "sha256": "1ba9670d95092b5bea008708f9c178e7a5ecc20632b397e30048be7ce38717f3",
+        "cost_usd": 0.00327822
+      },
+      {
+        "id": "1-2-control-1",
+        "repo": "sindresorhus/array-move",
+        "finish": "length",
+        "category": "no-delivered-module",
+        "characters": 0,
+        "parses": null,
+        "checks": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "passed": false,
+        "sha256": "7725adbca2f1e8db07d358d6f04b3fe04504eff2f36ed7014bc0ed97c5ea4644",
+        "cost_usd": 0.00444786
+      },
+      {
+        "id": "1-2-control-2",
+        "repo": "sindresorhus/array-move",
+        "finish": "length",
+        "category": "fragment",
+        "characters": 2459,
+        "parses": false,
+        "checks": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "passed": false,
+        "sha256": "63586042853c8955365879cf480416e9d54702005244c6c5bd5cf6d4294599c8",
+        "cost_usd": 0.00444786
+      },
+      {
+        "id": "1-2-cue-1",
+        "repo": "sindresorhus/array-move",
+        "finish": "stop",
+        "category": "preservation-candidate",
+        "characters": 2663,
+        "parses": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "passed": true,
+        "sha256": "669d4cc5fb0200db3c0953cd497fb03cba6a18b8f2514c7dd63e728475163f36",
+        "cost_usd": 0.00248388
+      },
+      {
+        "id": "1-2-cue-2",
+        "repo": "sindresorhus/array-move",
+        "finish": "stop",
+        "category": "preservation-candidate",
+        "characters": 2983,
+        "parses": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "passed": true,
+        "sha256": "d36e25d2ca9f6267e15013411757b1f81bc7842d712b759af5529ea8947c2306",
+        "cost_usd": 0.00609168
+      },
+      {
+        "id": "1-6-budget-1",
+        "repo": "sindresorhus/array-move",
+        "finish": "stop",
+        "category": "preservation-candidate",
+        "characters": 4995,
+        "parses": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "passed": true,
+        "sha256": "2a40570263fcf459274248301e49811c708ae48352d07c779cd12480b13ff8e8",
+        "cost_usd": 0.0022806
+      },
+      {
+        "id": "1-6-budget-2",
+        "repo": "sindresorhus/array-move",
+        "finish": "stop",
+        "category": "other-executable",
+        "characters": 3840,
+        "parses": true,
+        "checks": [
+          true,
+          false,
+          true,
+          true,
+          true,
+          true
+        ],
+        "passed": false,
+        "sha256": "e0baaba0d1568cc4a053cc0a568ab7b9e957286a428109a89ee343aba9f69a6c",
+        "cost_usd": 0.00151272
+      },
+      {
+        "id": "1-6-control-1",
+        "repo": "sindresorhus/array-move",
+        "finish": "stop",
+        "category": "preservation-candidate",
+        "characters": 4254,
+        "parses": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "passed": true,
+        "sha256": "dc9630ce1f0fcffc3718eb3daf65007a60e2456179841c409172a8fbdad2b3d5",
+        "cost_usd": 0.00249876
+      },
+      {
+        "id": "1-6-control-2",
+        "repo": "sindresorhus/array-move",
+        "finish": "stop",
+        "category": "preservation-candidate",
+        "characters": 3702,
+        "parses": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "passed": true,
+        "sha256": "c6294560dda4269cead7133d4c59e7a9577b0c3ba4f66bca7ef6953afc4497ad",
+        "cost_usd": 0.00420552
+      },
+      {
+        "id": "1-6-cue-1",
+        "repo": "sindresorhus/array-move",
+        "finish": "length",
+        "category": "no-delivered-module",
+        "characters": 0,
+        "parses": null,
+        "checks": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "passed": false,
+        "sha256": "fbaf79d4fa515676b4725760770a4d367d291eb198a09848905ff769eecb4662",
+        "cost_usd": 0.00449346
+      },
+      {
+        "id": "1-6-cue-2",
+        "repo": "sindresorhus/array-move",
+        "finish": "stop",
+        "category": "preservation-candidate",
+        "characters": 3799,
+        "parses": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "passed": true,
+        "sha256": "a87601562fe567ef826cc37e20fdf904c3502f111ec1a54e6e10fe6f1354428b",
+        "cost_usd": 0.00244434
+      }
+    ],
+    "categories": {
+      "secondary-failure": 1,
+      "preservation-candidate": 11,
+      "no-delivered-module": 9,
+      "fragment": 2,
+      "other-executable": 1
+    },
+    "cost_usd": 0.10916748,
+    "manifest": [
+      {
+        "id": "0-1-control-1",
+        "context": "49ef7375029d93e2cceb96f5654d2888fe2f0c9dacf1d2cf289a73bff4f7300f",
+        "budget": 12288,
+        "category": "no-delivery"
+      },
+      {
+        "id": "0-1-control-2",
+        "context": "49ef7375029d93e2cceb96f5654d2888fe2f0c9dacf1d2cf289a73bff4f7300f",
+        "budget": 12288,
+        "category": "no-delivery"
+      },
+      {
+        "id": "0-1-cue-1",
+        "context": "74b41a9883d2e6528a5b3fbe2346c5c31eae76974cb1d2008476f4bfc295011a",
+        "budget": 12288,
+        "category": "no-delivery"
+      },
+      {
+        "id": "0-1-cue-2",
+        "context": "74b41a9883d2e6528a5b3fbe2346c5c31eae76974cb1d2008476f4bfc295011a",
+        "budget": 12288,
+        "category": "no-delivery"
+      },
+      {
+        "id": "0-1-budget-1",
+        "context": "49ef7375029d93e2cceb96f5654d2888fe2f0c9dacf1d2cf289a73bff4f7300f",
+        "budget": 24576,
+        "category": "no-delivery"
+      },
+      {
+        "id": "0-1-budget-2",
+        "context": "49ef7375029d93e2cceb96f5654d2888fe2f0c9dacf1d2cf289a73bff4f7300f",
+        "budget": 24576,
+        "category": "no-delivery"
+      },
+      {
+        "id": "0-6-control-1",
+        "context": "5ef568bbaae77ddb125ddda4c5a881ef8c2daeecc58f759948a26d7fbe0ed059",
+        "budget": 12288,
+        "category": "fragment"
+      },
+      {
+        "id": "0-6-control-2",
+        "context": "5ef568bbaae77ddb125ddda4c5a881ef8c2daeecc58f759948a26d7fbe0ed059",
+        "budget": 12288,
+        "category": "fragment"
+      },
+      {
+        "id": "0-6-cue-1",
+        "context": "723fec6c830828d550e60906a5ad8305af31da27cb580f5fff17949abb596b3a",
+        "budget": 12288,
+        "category": "fragment"
+      },
+      {
+        "id": "0-6-cue-2",
+        "context": "723fec6c830828d550e60906a5ad8305af31da27cb580f5fff17949abb596b3a",
+        "budget": 12288,
+        "category": "fragment"
+      },
+      {
+        "id": "0-6-budget-1",
+        "context": "5ef568bbaae77ddb125ddda4c5a881ef8c2daeecc58f759948a26d7fbe0ed059",
+        "budget": 24576,
+        "category": "fragment"
+      },
+      {
+        "id": "0-6-budget-2",
+        "context": "5ef568bbaae77ddb125ddda4c5a881ef8c2daeecc58f759948a26d7fbe0ed059",
+        "budget": 24576,
+        "category": "fragment"
+      },
+      {
+        "id": "1-2-control-1",
+        "context": "1b4dd71dfa5eaa808bb8127027afe677277332e351601b23c1061fa09464f37d",
+        "budget": 12288,
+        "category": "no-delivery"
+      },
+      {
+        "id": "1-2-control-2",
+        "context": "1b4dd71dfa5eaa808bb8127027afe677277332e351601b23c1061fa09464f37d",
+        "budget": 12288,
+        "category": "no-delivery"
+      },
+      {
+        "id": "1-2-cue-1",
+        "context": "cd3daae5f955bd26a9e0b9d8be322cdc8ac428ce3e7132175689682d8c56c07b",
+        "budget": 12288,
+        "category": "no-delivery"
+      },
+      {
+        "id": "1-2-cue-2",
+        "context": "cd3daae5f955bd26a9e0b9d8be322cdc8ac428ce3e7132175689682d8c56c07b",
+        "budget": 12288,
+        "category": "no-delivery"
+      },
+      {
+        "id": "1-2-budget-1",
+        "context": "1b4dd71dfa5eaa808bb8127027afe677277332e351601b23c1061fa09464f37d",
+        "budget": 24576,
+        "category": "no-delivery"
+      },
+      {
+        "id": "1-2-budget-2",
+        "context": "1b4dd71dfa5eaa808bb8127027afe677277332e351601b23c1061fa09464f37d",
+        "budget": 24576,
+        "category": "no-delivery"
+      },
+      {
+        "id": "1-6-control-1",
+        "context": "675a294102fd4bc4d8f95f18004c06a0460ee39cabfa54a65e609755d2a721e8",
+        "budget": 12288,
+        "category": "fragment"
+      },
+      {
+        "id": "1-6-control-2",
+        "context": "675a294102fd4bc4d8f95f18004c06a0460ee39cabfa54a65e609755d2a721e8",
+        "budget": 12288,
+        "category": "fragment"
+      },
+      {
+        "id": "1-6-cue-1",
+        "context": "8c42e3794acd93e20b28fbdb3b3bc2a3e0e7a83d34c02f3ad81a4fb0cd9b11f9",
+        "budget": 12288,
+        "category": "fragment"
+      },
+      {
+        "id": "1-6-cue-2",
+        "context": "8c42e3794acd93e20b28fbdb3b3bc2a3e0e7a83d34c02f3ad81a4fb0cd9b11f9",
+        "budget": 12288,
+        "category": "fragment"
+      },
+      {
+        "id": "1-6-budget-1",
+        "context": "675a294102fd4bc4d8f95f18004c06a0460ee39cabfa54a65e609755d2a721e8",
+        "budget": 24576,
+        "category": "fragment"
+      },
+      {
+        "id": "1-6-budget-2",
+        "context": "675a294102fd4bc4d8f95f18004c06a0460ee39cabfa54a65e609755d2a721e8",
+        "budget": 24576,
+        "category": "fragment"
+      }
+    ]
+  },
+  "syntax_replay": {
+    "rows": [
+      {
+        "id": "1-4-control-1",
+        "repo": "sindresorhus/trim-newlines",
+        "finish": "stop",
+        "category": "preservation-candidate",
+        "characters": 4378,
+        "parses": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "passed": true,
+        "sha256": "cc8db5975980555fa0b376dbd6072d42aa59626e5afb5d7cb02c44cba553ac4a",
+        "cost_usd": 0.00600036
+      },
+      {
+        "id": "1-4-control-2",
+        "repo": "sindresorhus/trim-newlines",
+        "finish": "stop",
+        "category": "preservation-candidate",
+        "characters": 4351,
+        "parses": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "passed": true,
+        "sha256": "ae63ab007a18757cd577bde191c3bbce05c5d5b2198378249db75f97bf539fb9",
+        "cost_usd": 0.00586284
+      },
+      {
+        "id": "1-4-cue-1",
+        "repo": "sindresorhus/trim-newlines",
+        "finish": "stop",
+        "category": "preservation-candidate",
+        "characters": 4745,
+        "parses": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "passed": true,
+        "sha256": "c016297e0c5ce19b5459e66c7fd0fa3c24135276bfd5564ea3d664347e347f5c",
+        "cost_usd": 0.002980056
+      },
+      {
+        "id": "1-4-cue-2",
+        "repo": "sindresorhus/trim-newlines",
+        "finish": "stop",
+        "category": "preservation-candidate",
+        "characters": 4171,
+        "parses": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "passed": true,
+        "sha256": "9d505695da67e2d6dfe4058f913f9537487ef0d72537a036fc47d7286c0e6788",
+        "cost_usd": 0.00402876
+      }
+    ],
+    "categories": {
+      "preservation-candidate": 4
+    },
+    "cost_usd": 0.018872016,
+    "manifest": [
+      {
+        "id": "1-4-control-1",
+        "context": "09ffd18b17c5b3ab1c047fdbf039a6c2dc4289da0d9af7151518d0978fada403",
+        "budget": 24576,
+        "category": "non-parsing-module"
+      },
+      {
+        "id": "1-4-control-2",
+        "context": "09ffd18b17c5b3ab1c047fdbf039a6c2dc4289da0d9af7151518d0978fada403",
+        "budget": 24576,
+        "category": "non-parsing-module"
+      },
+      {
+        "id": "1-4-cue-1",
+        "context": "7830dc36fc17eb1b4d8341c20fab599b05324de5e5e9be8ac4eac0a6e0a90d3a",
+        "budget": 24576,
+        "category": "non-parsing-module"
+      },
+      {
+        "id": "1-4-cue-2",
+        "context": "7830dc36fc17eb1b4d8341c20fab599b05324de5e5e9be8ac4eac0a6e0a90d3a",
+        "budget": 24576,
+        "category": "non-parsing-module"
+      }
+    ]
+  },
+  "partial_replay": {
+    "rows": [
+      {
+        "id": "0-1-control-1",
+        "repo": "sindresorhus/chunkify",
+        "finish": "stop",
+        "category": "secondary-failure",
+        "characters": 5744,
+        "parses": true,
+        "checks": [
+          true,
+          true,
+          false,
+          true,
+          true,
+          true
+        ],
+        "passed": false,
+        "sha256": "2584602e24bf914ca41e52db020fb70a9b8c374d95d68e1e5e29d0dd25a1d4af",
+        "cost_usd": 0.0057975
+      },
+      {
+        "id": "0-1-control-2",
+        "repo": "sindresorhus/chunkify",
+        "finish": "stop",
+        "category": "secondary-failure",
+        "characters": 5523,
+        "parses": true,
+        "checks": [
+          true,
+          true,
+          false,
+          true,
+          true,
+          true
+        ],
+        "passed": false,
+        "sha256": "86ed010ae53fb06549b801f1915921e327fcb779498e6f268aeddbc3a0f9cb54",
+        "cost_usd": 0.00392118
+      },
+      {
+        "id": "0-1-cue-1",
+        "repo": "sindresorhus/chunkify",
+        "finish": "stop",
+        "category": "secondary-failure",
+        "characters": 5951,
+        "parses": true,
+        "checks": [
+          true,
+          true,
+          false,
+          true,
+          true,
+          true
+        ],
+        "passed": false,
+        "sha256": "d43d28a59094ad542a12b13dc1d21a69bac24dea83ece0b243cc1509eb1c2c4f",
+        "cost_usd": 0.0061785
+      },
+      {
+        "id": "0-1-cue-2",
+        "repo": "sindresorhus/chunkify",
+        "finish": "stop",
+        "category": "secondary-failure",
+        "characters": 5735,
+        "parses": true,
+        "checks": [
+          true,
+          true,
+          true,
+          false,
+          true,
+          true
+        ],
+        "passed": false,
+        "sha256": "626c694ad44f8d5a55b06c251049dac116beb90295ac08b6d5e05921a7085083",
+        "cost_usd": 0.00432414
+      }
+    ],
+    "categories": {
+      "secondary-failure": 4
+    },
+    "cost_usd": 0.02022132,
+    "manifest": [
+      {
+        "id": "0-1-control-1",
+        "context": "78917e2249c9f6de8ecb8b83e5dfc106674ea3a655577840965e457c68e0a07f",
+        "budget": 24576,
+        "category": "partial"
+      },
+      {
+        "id": "0-1-control-2",
+        "context": "78917e2249c9f6de8ecb8b83e5dfc106674ea3a655577840965e457c68e0a07f",
+        "budget": 24576,
+        "category": "partial"
+      },
+      {
+        "id": "0-1-cue-1",
+        "context": "c7727f6de0a1ddfee8d79ea6f67296cabf5a101edffbfe7aa6093470ae0fc399",
+        "budget": 24576,
+        "category": "partial"
+      },
+      {
+        "id": "0-1-cue-2",
+        "context": "c7727f6de0a1ddfee8d79ea6f67296cabf5a101edffbfe7aa6093470ae0fc399",
+        "budget": 24576,
+        "category": "partial"
+      }
+    ]
+  },
+  "witness_replay": {
+    "rows": [
+      {
+        "id": "0-1-control-1",
+        "repo": "sindresorhus/chunkify",
+        "finish": "stop",
+        "category": "secondary-failure",
+        "characters": 4907,
+        "parses": true,
+        "checks": [
+          true,
+          true,
+          true,
+          false,
+          true,
+          true
+        ],
+        "passed": false,
+        "sha256": "51f92b5f3b1727d84bca6e97e67c5c07f1a5aea918f40771fb16b6c38c4b941d",
+        "cost_usd": 0.00421926
+      },
+      {
+        "id": "0-1-control-2",
+        "repo": "sindresorhus/chunkify",
+        "finish": "stop",
+        "category": "secondary-failure",
+        "characters": 4785,
+        "parses": true,
+        "checks": [
+          true,
+          true,
+          false,
+          false,
+          true,
+          true
+        ],
+        "passed": false,
+        "sha256": "a3e6ef40ad4994a467ad13b080730001ecd495db6bf6d3aa8377b107f92e1140",
+        "cost_usd": 0.00454182
+      },
+      {
+        "id": "0-1-cue-1",
+        "repo": "sindresorhus/chunkify",
+        "finish": "stop",
+        "category": "secondary-failure",
+        "characters": 4557,
+        "parses": true,
+        "checks": [
+          true,
+          true,
+          false,
+          true,
+          true,
+          true
+        ],
+        "passed": false,
+        "sha256": "8a9cba5e4e44f67c159502296e85dac45c77065877b89206a76e6af5bf88d030",
+        "cost_usd": 0.00183288
+      },
+      {
+        "id": "0-1-cue-2",
+        "repo": "sindresorhus/chunkify",
+        "finish": "stop",
+        "category": "other-executable",
+        "characters": 4948,
+        "parses": true,
+        "checks": [
+          true,
+          false,
+          true,
+          true,
+          true,
+          true
+        ],
+        "passed": false,
+        "sha256": "7ffc554ba18ad5f41a5d8ad019debd1d6d3d974b392bf0c4b308a5aaf9e2579a",
+        "cost_usd": 0.00417828
+      }
+    ],
+    "categories": {
+      "secondary-failure": 3,
+      "other-executable": 1
+    },
+    "cost_usd": 0.01477224,
+    "manifest": [
+      {
+        "id": "0-1-control-1",
+        "context": "78917e2249c9f6de8ecb8b83e5dfc106674ea3a655577840965e457c68e0a07f",
+        "budget": 24576,
+        "category": "partial"
+      },
+      {
+        "id": "0-1-control-2",
+        "context": "78917e2249c9f6de8ecb8b83e5dfc106674ea3a655577840965e457c68e0a07f",
+        "budget": 24576,
+        "category": "partial"
+      },
+      {
+        "id": "0-1-cue-1",
+        "context": "54fa109e9ffd05fbdf70e70f3ede09dbcd1bab6d110fe6793ec2fc0cbcaf2bf4",
+        "budget": 24576,
+        "category": "partial"
+      },
+      {
+        "id": "0-1-cue-2",
+        "context": "54fa109e9ffd05fbdf70e70f3ede09dbcd1bab6d110fe6793ec2fc0cbcaf2bf4",
+        "budget": 24576,
+        "category": "partial"
+      }
+    ]
+  },
+  "unique_inference_cost_usd": 0.287434596
+}

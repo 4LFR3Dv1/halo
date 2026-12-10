@@ -1,0 +1,2256 @@
+{
+  "cases": [
+    {
+      "id": "0-0-0.json",
+      "arm": "ancestor",
+      "condition": "correct",
+      "message": [
+        1,
+        1
+      ],
+      "stop": "eos",
+      "status": "keep",
+      "original": true,
+      "tests": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "pass": true
+    },
+    {
+      "id": "0-0-1.json",
+      "arm": "ancestor",
+      "condition": "correct",
+      "message": [
+        1,
+        1
+      ],
+      "stop": "eos",
+      "status": "edit",
+      "original": false,
+      "tests": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "pass": true
+    },
+    {
+      "id": "0-1-0.json",
+      "arm": "ancestor",
+      "condition": "correct",
+      "message": [
+        1,
+        1
+      ],
+      "stop": "eos",
+      "status": "keep",
+      "original": true,
+      "tests": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "pass": true
+    },
+    {
+      "id": "0-1-1.json",
+      "arm": "ancestor",
+      "condition": "correct",
+      "message": [
+        1,
+        1
+      ],
+      "stop": "eos",
+      "status": "invalid",
+      "original": false,
+      "tests": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "pass": false
+    },
+    {
+      "id": "0-2-0.json",
+      "arm": "ancestor",
+      "condition": "correct",
+      "message": [
+        1,
+        1
+      ],
+      "stop": "eos",
+      "status": "keep",
+      "original": true,
+      "tests": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "pass": true
+    },
+    {
+      "id": "0-2-1.json",
+      "arm": "ancestor",
+      "condition": "correct",
+      "message": [
+        1,
+        -1
+      ],
+      "stop": "eos",
+      "status": "edit",
+      "original": false,
+      "tests": [
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "pass": false
+    },
+    {
+      "id": "0-3-0.json",
+      "arm": "ancestor",
+      "condition": "correct",
+      "message": [
+        1,
+        1
+      ],
+      "stop": "eos",
+      "status": "keep",
+      "original": true,
+      "tests": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "pass": true
+    },
+    {
+      "id": "0-3-1.json",
+      "arm": "ancestor",
+      "condition": "correct",
+      "message": [
+        1,
+        1
+      ],
+      "stop": "eos",
+      "status": "keep",
+      "original": false,
+      "tests": [
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "pass": false
+    },
+    {
+      "id": "1-0-0.json",
+      "arm": "ancestor",
+      "condition": "correct",
+      "message": [
+        1,
+        1
+      ],
+      "stop": "eos",
+      "status": "edit",
+      "original": true,
+      "tests": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true
+      ],
+      "pass": false
+    },
+    {
+      "id": "1-0-1.json",
+      "arm": "ancestor",
+      "condition": "correct",
+      "message": [
+        1,
+        -1
+      ],
+      "stop": "length",
+      "status": "truncated",
+      "original": false,
+      "tests": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "pass": false
+    },
+    {
+      "id": "1-1-0.json",
+      "arm": "ancestor",
+      "condition": "correct",
+      "message": [
+        1,
+        1
+      ],
+      "stop": "length",
+      "status": "truncated",
+      "original": true,
+      "tests": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "pass": false
+    },
+    {
+      "id": "1-1-1.json",
+      "arm": "ancestor",
+      "condition": "correct",
+      "message": [
+        1,
+        1
+      ],
+      "stop": "length",
+      "status": "truncated",
+      "original": false,
+      "tests": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "pass": false
+    },
+    {
+      "id": "1-2-0.json",
+      "arm": "ancestor",
+      "condition": "correct",
+      "message": [
+        1,
+        1
+      ],
+      "stop": "length",
+      "status": "truncated",
+      "original": true,
+      "tests": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "pass": false
+    },
+    {
+      "id": "1-2-1.json",
+      "arm": "ancestor",
+      "condition": "correct",
+      "message": [
+        1,
+        1
+      ],
+      "stop": "eos",
+      "status": "edit",
+      "original": false,
+      "tests": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "pass": true
+    },
+    {
+      "id": "1-3-0.json",
+      "arm": "ancestor",
+      "condition": "correct",
+      "message": [
+        1,
+        1
+      ],
+      "stop": "eos",
+      "status": "edit",
+      "original": true,
+      "tests": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "pass": true
+    },
+    {
+      "id": "1-3-1.json",
+      "arm": "ancestor",
+      "condition": "correct",
+      "message": [
+        1,
+        1
+      ],
+      "stop": "length",
+      "status": "truncated",
+      "original": false,
+      "tests": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "pass": false
+    },
+    {
+      "id": "0-0-0.json",
+      "arm": "structural",
+      "condition": "correct",
+      "message": [
+        1,
+        1
+      ],
+      "stop": "eos",
+      "status": "keep",
+      "original": true,
+      "tests": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "pass": true
+    },
+    {
+      "id": "0-0-1.json",
+      "arm": "structural",
+      "condition": "correct",
+      "message": [
+        1,
+        1
+      ],
+      "stop": "eos",
+      "status": "edit",
+      "original": false,
+      "tests": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "pass": true
+    },
+    {
+      "id": "0-1-0.json",
+      "arm": "structural",
+      "condition": "correct",
+      "message": [
+        1,
+        1
+      ],
+      "stop": "eos",
+      "status": "keep",
+      "original": true,
+      "tests": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "pass": true
+    },
+    {
+      "id": "0-1-1.json",
+      "arm": "structural",
+      "condition": "correct",
+      "message": [
+        1,
+        1
+      ],
+      "stop": "eos",
+      "status": "edit",
+      "original": false,
+      "tests": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "pass": true
+    },
+    {
+      "id": "0-2-0.json",
+      "arm": "structural",
+      "condition": "correct",
+      "message": [
+        1,
+        1
+      ],
+      "stop": "eos",
+      "status": "keep",
+      "original": true,
+      "tests": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "pass": true
+    },
+    {
+      "id": "0-2-1.json",
+      "arm": "structural",
+      "condition": "correct",
+      "message": [
+        1,
+        -1
+      ],
+      "stop": "eos",
+      "status": "edit",
+      "original": false,
+      "tests": [
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "pass": false
+    },
+    {
+      "id": "0-3-0.json",
+      "arm": "structural",
+      "condition": "correct",
+      "message": [
+        1,
+        1
+      ],
+      "stop": "eos",
+      "status": "keep",
+      "original": true,
+      "tests": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "pass": true
+    },
+    {
+      "id": "0-3-1.json",
+      "arm": "structural",
+      "condition": "correct",
+      "message": [
+        1,
+        1
+      ],
+      "stop": "eos",
+      "status": "keep",
+      "original": false,
+      "tests": [
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "pass": false
+    },
+    {
+      "id": "1-0-0.json",
+      "arm": "structural",
+      "condition": "correct",
+      "message": [
+        1,
+        1
+      ],
+      "stop": "length",
+      "status": "truncated",
+      "original": true,
+      "tests": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "pass": false
+    },
+    {
+      "id": "1-0-1.json",
+      "arm": "structural",
+      "condition": "correct",
+      "message": [
+        1,
+        -1
+      ],
+      "stop": "length",
+      "status": "truncated",
+      "original": false,
+      "tests": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "pass": false
+    },
+    {
+      "id": "1-1-0.json",
+      "arm": "structural",
+      "condition": "correct",
+      "message": [
+        1,
+        1
+      ],
+      "stop": "length",
+      "status": "truncated",
+      "original": true,
+      "tests": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "pass": false
+    },
+    {
+      "id": "1-1-1.json",
+      "arm": "structural",
+      "condition": "correct",
+      "message": [
+        1,
+        1
+      ],
+      "stop": "length",
+      "status": "truncated",
+      "original": false,
+      "tests": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "pass": false
+    },
+    {
+      "id": "1-2-0.json",
+      "arm": "structural",
+      "condition": "correct",
+      "message": [
+        1,
+        1
+      ],
+      "stop": "eos",
+      "status": "edit",
+      "original": true,
+      "tests": [
+        true,
+        false,
+        true,
+        true,
+        true,
+        false,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "pass": false
+    },
+    {
+      "id": "1-2-1.json",
+      "arm": "structural",
+      "condition": "correct",
+      "message": [
+        1,
+        1
+      ],
+      "stop": "eos",
+      "status": "edit",
+      "original": false,
+      "tests": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "pass": true
+    },
+    {
+      "id": "1-3-0.json",
+      "arm": "structural",
+      "condition": "correct",
+      "message": [
+        1,
+        1
+      ],
+      "stop": "eos",
+      "status": "edit",
+      "original": true,
+      "tests": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "pass": true
+    },
+    {
+      "id": "1-3-1.json",
+      "arm": "structural",
+      "condition": "correct",
+      "message": [
+        1,
+        1
+      ],
+      "stop": "length",
+      "status": "truncated",
+      "original": false,
+      "tests": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "pass": false
+    },
+    {
+      "id": "0-0-0.json",
+      "arm": "structural",
+      "condition": "zero",
+      "message": [
+        0,
+        0
+      ],
+      "stop": "eos",
+      "status": "keep",
+      "original": true,
+      "tests": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "pass": true
+    },
+    {
+      "id": "0-0-1.json",
+      "arm": "structural",
+      "condition": "zero",
+      "message": [
+        0,
+        0
+      ],
+      "stop": "eos",
+      "status": "edit",
+      "original": false,
+      "tests": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "pass": true
+    },
+    {
+      "id": "0-1-0.json",
+      "arm": "structural",
+      "condition": "zero",
+      "message": [
+        0,
+        0
+      ],
+      "stop": "eos",
+      "status": "keep",
+      "original": true,
+      "tests": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "pass": true
+    },
+    {
+      "id": "0-1-1.json",
+      "arm": "structural",
+      "condition": "zero",
+      "message": [
+        0,
+        0
+      ],
+      "stop": "eos",
+      "status": "invalid",
+      "original": false,
+      "tests": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "pass": false
+    },
+    {
+      "id": "0-2-0.json",
+      "arm": "structural",
+      "condition": "zero",
+      "message": [
+        0,
+        0
+      ],
+      "stop": "eos",
+      "status": "keep",
+      "original": true,
+      "tests": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "pass": true
+    },
+    {
+      "id": "0-2-1.json",
+      "arm": "structural",
+      "condition": "zero",
+      "message": [
+        0,
+        0
+      ],
+      "stop": "eos",
+      "status": "edit",
+      "original": false,
+      "tests": [
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "pass": false
+    },
+    {
+      "id": "0-3-0.json",
+      "arm": "structural",
+      "condition": "zero",
+      "message": [
+        0,
+        0
+      ],
+      "stop": "eos",
+      "status": "keep",
+      "original": true,
+      "tests": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "pass": true
+    },
+    {
+      "id": "0-3-1.json",
+      "arm": "structural",
+      "condition": "zero",
+      "message": [
+        0,
+        0
+      ],
+      "stop": "eos",
+      "status": "keep",
+      "original": false,
+      "tests": [
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "pass": false
+    },
+    {
+      "id": "1-0-0.json",
+      "arm": "structural",
+      "condition": "zero",
+      "message": [
+        0,
+        0
+      ],
+      "stop": "length",
+      "status": "truncated",
+      "original": true,
+      "tests": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "pass": false
+    },
+    {
+      "id": "1-0-1.json",
+      "arm": "structural",
+      "condition": "zero",
+      "message": [
+        0,
+        0
+      ],
+      "stop": "length",
+      "status": "truncated",
+      "original": false,
+      "tests": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "pass": false
+    },
+    {
+      "id": "1-1-0.json",
+      "arm": "structural",
+      "condition": "zero",
+      "message": [
+        0,
+        0
+      ],
+      "stop": "length",
+      "status": "truncated",
+      "original": true,
+      "tests": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "pass": false
+    },
+    {
+      "id": "1-1-1.json",
+      "arm": "structural",
+      "condition": "zero",
+      "message": [
+        0,
+        0
+      ],
+      "stop": "length",
+      "status": "truncated",
+      "original": false,
+      "tests": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "pass": false
+    },
+    {
+      "id": "1-2-0.json",
+      "arm": "structural",
+      "condition": "zero",
+      "message": [
+        0,
+        0
+      ],
+      "stop": "eos",
+      "status": "edit",
+      "original": true,
+      "tests": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "pass": true
+    },
+    {
+      "id": "1-2-1.json",
+      "arm": "structural",
+      "condition": "zero",
+      "message": [
+        0,
+        0
+      ],
+      "stop": "eos",
+      "status": "edit",
+      "original": false,
+      "tests": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "pass": true
+    },
+    {
+      "id": "1-3-0.json",
+      "arm": "structural",
+      "condition": "zero",
+      "message": [
+        0,
+        0
+      ],
+      "stop": "eos",
+      "status": "edit",
+      "original": true,
+      "tests": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "pass": true
+    },
+    {
+      "id": "1-3-1.json",
+      "arm": "structural",
+      "condition": "zero",
+      "message": [
+        0,
+        0
+      ],
+      "stop": "length",
+      "status": "truncated",
+      "original": false,
+      "tests": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "pass": false
+    },
+    {
+      "id": "0-0-0.json",
+      "arm": "structural",
+      "condition": "shuffle",
+      "message": [
+        1,
+        1
+      ],
+      "stop": "eos",
+      "status": "keep",
+      "original": true,
+      "tests": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "pass": true
+    },
+    {
+      "id": "0-0-1.json",
+      "arm": "structural",
+      "condition": "shuffle",
+      "message": [
+        1,
+        1
+      ],
+      "stop": "eos",
+      "status": "edit",
+      "original": false,
+      "tests": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "pass": true
+    },
+    {
+      "id": "0-1-0.json",
+      "arm": "structural",
+      "condition": "shuffle",
+      "message": [
+        1,
+        1
+      ],
+      "stop": "eos",
+      "status": "keep",
+      "original": true,
+      "tests": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "pass": true
+    },
+    {
+      "id": "0-1-1.json",
+      "arm": "structural",
+      "condition": "shuffle",
+      "message": [
+        1,
+        -1
+      ],
+      "stop": "eos",
+      "status": "edit",
+      "original": false,
+      "tests": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "pass": true
+    },
+    {
+      "id": "0-2-0.json",
+      "arm": "structural",
+      "condition": "shuffle",
+      "message": [
+        1,
+        1
+      ],
+      "stop": "eos",
+      "status": "keep",
+      "original": true,
+      "tests": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "pass": true
+    },
+    {
+      "id": "0-2-1.json",
+      "arm": "structural",
+      "condition": "shuffle",
+      "message": [
+        1,
+        1
+      ],
+      "stop": "eos",
+      "status": "edit",
+      "original": false,
+      "tests": [
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "pass": false
+    },
+    {
+      "id": "0-3-0.json",
+      "arm": "structural",
+      "condition": "shuffle",
+      "message": [
+        1,
+        1
+      ],
+      "stop": "eos",
+      "status": "keep",
+      "original": true,
+      "tests": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "pass": true
+    },
+    {
+      "id": "0-3-1.json",
+      "arm": "structural",
+      "condition": "shuffle",
+      "message": [
+        1,
+        1
+      ],
+      "stop": "eos",
+      "status": "keep",
+      "original": false,
+      "tests": [
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "pass": false
+    },
+    {
+      "id": "1-0-0.json",
+      "arm": "structural",
+      "condition": "shuffle",
+      "message": [
+        1,
+        1
+      ],
+      "stop": "length",
+      "status": "truncated",
+      "original": true,
+      "tests": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "pass": false
+    },
+    {
+      "id": "1-0-1.json",
+      "arm": "structural",
+      "condition": "shuffle",
+      "message": [
+        1,
+        1
+      ],
+      "stop": "length",
+      "status": "truncated",
+      "original": false,
+      "tests": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "pass": false
+    },
+    {
+      "id": "1-1-0.json",
+      "arm": "structural",
+      "condition": "shuffle",
+      "message": [
+        1,
+        1
+      ],
+      "stop": "length",
+      "status": "truncated",
+      "original": true,
+      "tests": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "pass": false
+    },
+    {
+      "id": "1-1-1.json",
+      "arm": "structural",
+      "condition": "shuffle",
+      "message": [
+        1,
+        1
+      ],
+      "stop": "length",
+      "status": "truncated",
+      "original": false,
+      "tests": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "pass": false
+    },
+    {
+      "id": "1-2-0.json",
+      "arm": "structural",
+      "condition": "shuffle",
+      "message": [
+        1,
+        1
+      ],
+      "stop": "eos",
+      "status": "edit",
+      "original": true,
+      "tests": [
+        true,
+        false,
+        true,
+        true,
+        true,
+        false,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "pass": false
+    },
+    {
+      "id": "1-2-1.json",
+      "arm": "structural",
+      "condition": "shuffle",
+      "message": [
+        1,
+        1
+      ],
+      "stop": "eos",
+      "status": "edit",
+      "original": false,
+      "tests": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "pass": true
+    },
+    {
+      "id": "1-3-0.json",
+      "arm": "structural",
+      "condition": "shuffle",
+      "message": [
+        1,
+        1
+      ],
+      "stop": "eos",
+      "status": "edit",
+      "original": true,
+      "tests": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "pass": true
+    },
+    {
+      "id": "1-3-1.json",
+      "arm": "structural",
+      "condition": "shuffle",
+      "message": [
+        1,
+        -1
+      ],
+      "stop": "length",
+      "status": "truncated",
+      "original": false,
+      "tests": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "pass": false
+    },
+    {
+      "id": "0-0-0.json",
+      "arm": "lora",
+      "condition": "correct",
+      "message": [
+        1,
+        1
+      ],
+      "stop": "eos",
+      "status": "keep",
+      "original": true,
+      "tests": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "pass": true
+    },
+    {
+      "id": "0-0-1.json",
+      "arm": "lora",
+      "condition": "correct",
+      "message": [
+        1,
+        1
+      ],
+      "stop": "eos",
+      "status": "edit",
+      "original": false,
+      "tests": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "pass": true
+    },
+    {
+      "id": "0-1-0.json",
+      "arm": "lora",
+      "condition": "correct",
+      "message": [
+        1,
+        1
+      ],
+      "stop": "eos",
+      "status": "keep",
+      "original": true,
+      "tests": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "pass": true
+    },
+    {
+      "id": "0-1-1.json",
+      "arm": "lora",
+      "condition": "correct",
+      "message": [
+        1,
+        1
+      ],
+      "stop": "eos",
+      "status": "edit",
+      "original": false,
+      "tests": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "pass": true
+    },
+    {
+      "id": "0-2-0.json",
+      "arm": "lora",
+      "condition": "correct",
+      "message": [
+        1,
+        1
+      ],
+      "stop": "eos",
+      "status": "edit",
+      "original": true,
+      "tests": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "pass": true
+    },
+    {
+      "id": "0-2-1.json",
+      "arm": "lora",
+      "condition": "correct",
+      "message": [
+        1,
+        -1
+      ],
+      "stop": "eos",
+      "status": "edit",
+      "original": false,
+      "tests": [
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "pass": false
+    },
+    {
+      "id": "0-3-0.json",
+      "arm": "lora",
+      "condition": "correct",
+      "message": [
+        1,
+        1
+      ],
+      "stop": "eos",
+      "status": "keep",
+      "original": true,
+      "tests": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "pass": true
+    },
+    {
+      "id": "0-3-1.json",
+      "arm": "lora",
+      "condition": "correct",
+      "message": [
+        1,
+        1
+      ],
+      "stop": "eos",
+      "status": "keep",
+      "original": false,
+      "tests": [
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "pass": false
+    },
+    {
+      "id": "1-0-0.json",
+      "arm": "lora",
+      "condition": "correct",
+      "message": [
+        1,
+        1
+      ],
+      "stop": "length",
+      "status": "truncated",
+      "original": true,
+      "tests": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "pass": false
+    },
+    {
+      "id": "1-0-1.json",
+      "arm": "lora",
+      "condition": "correct",
+      "message": [
+        1,
+        -1
+      ],
+      "stop": "length",
+      "status": "truncated",
+      "original": false,
+      "tests": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "pass": false
+    },
+    {
+      "id": "1-1-0.json",
+      "arm": "lora",
+      "condition": "correct",
+      "message": [
+        1,
+        1
+      ],
+      "stop": "length",
+      "status": "truncated",
+      "original": true,
+      "tests": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "pass": false
+    },
+    {
+      "id": "1-1-1.json",
+      "arm": "lora",
+      "condition": "correct",
+      "message": [
+        1,
+        1
+      ],
+      "stop": "length",
+      "status": "truncated",
+      "original": false,
+      "tests": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "pass": false
+    },
+    {
+      "id": "1-2-0.json",
+      "arm": "lora",
+      "condition": "correct",
+      "message": [
+        1,
+        1
+      ],
+      "stop": "eos",
+      "status": "edit",
+      "original": true,
+      "tests": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "pass": true
+    },
+    {
+      "id": "1-2-1.json",
+      "arm": "lora",
+      "condition": "correct",
+      "message": [
+        1,
+        1
+      ],
+      "stop": "eos",
+      "status": "edit",
+      "original": false,
+      "tests": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "pass": true
+    },
+    {
+      "id": "1-3-0.json",
+      "arm": "lora",
+      "condition": "correct",
+      "message": [
+        1,
+        1
+      ],
+      "stop": "eos",
+      "status": "edit",
+      "original": true,
+      "tests": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "pass": true
+    },
+    {
+      "id": "1-3-1.json",
+      "arm": "lora",
+      "condition": "correct",
+      "message": [
+        1,
+        1
+      ],
+      "stop": "length",
+      "status": "truncated",
+      "original": false,
+      "tests": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "pass": false
+    }
+  ],
+  "controls": {
+    "zero": {
+      "changed_message": 16,
+      "changed_tokens": 5,
+      "changed_verdict": 2
+    },
+    "shuffle": {
+      "changed_message": 4,
+      "changed_tokens": 2,
+      "changed_verdict": 0
+    }
+  }
+}

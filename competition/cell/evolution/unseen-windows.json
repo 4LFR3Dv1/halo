@@ -1,0 +1,5 @@
+[
+  "grid",
+  "for(let n=0;n<=8;n++)for(let size=1;size<=4;size++)for(let step=1;step<=5;step++)for(const partial of [false,true]){const a=Array.from({length:n},(_,i)=>i*7-3);const expected=[];for(let i=0;i<n;i+=step){const b=a.slice(i,i+size);if(partial||b.length===size)expected.push(b)}const source=(function*(){yield* a})();if(JSON.stringify([...m.windows(source,size,{step,partial})])!==JSON.stringify(expected))return false}return true",
+  true
+]
