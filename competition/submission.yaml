@@ -63,7 +63,7 @@ finetune:
     --revision 631f54a1c486d3b7727db7c04e3b59a02aa872d7 --path checkpoint
     --out /tmp/sne-moderator-e01
   eval_data: competition/sne-moderator/data/gibench-v1-eval.jsonl
-  post: ''
+  post: https://x.com/byrenanmelo/status/2131489384767615028
 partner:
   used: Baseten hosted counterfactual selection and blind review for E01. Firecrawl
     MCP extracted public pip cache documentation.
