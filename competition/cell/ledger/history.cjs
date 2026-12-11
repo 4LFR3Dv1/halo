@@ -249,9 +249,10 @@ function importHistory() {
   const originalFile = 'genesis/release/halo-low-results.json';
   const replayFile = 'genesis/release/halo-low-span-results.json';
   const freezeFile = 'genesis/release/halo-low-span-reserve-plan.json';
+  const reserveFile = 'genesis/release/halo-low-span-reserve-results.json';
   const original = json(originalFile);
   const replay = json(replayFile);
-  [originalFile, replayFile, freezeFile].forEach((file) => artifacts.add(file));
+  [originalFile, replayFile, freezeFile, reserveFile].forEach((file) => artifacts.add(file));
   event(lowRun, 'registered', original.generation.runs[0].started, { title: 'Halo Low · extração dos reparos' });
   for (const [key, title, source, time, scores] of [
     ['original', 'Placar original', originalFile, replay.original_judge_completed, original.scores],

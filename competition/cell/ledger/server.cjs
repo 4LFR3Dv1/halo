@@ -113,7 +113,9 @@ const server = http.createServer(async (req, res) => {
       if (url.pathname === '/artifact') {
         const f = url.searchParams.get('path');
         if (!history.artifacts.has(f)) return send(404, { error: 'Artefato ausente' });
-        return send(200, fs.readFileSync(path.join(ROOT, f), 'utf8'), 'text/plain');
+        const file = path.join(ROOT, f);
+        if (!fs.existsSync(file)) return send(404, { error: 'Artefato ausente' });
+        return send(200, fs.readFileSync(file, 'utf8'), 'text/plain');
       }
       if (Object.hasOwn(assets, url.pathname)) {
         const [f, type] = assets[url.pathname];
