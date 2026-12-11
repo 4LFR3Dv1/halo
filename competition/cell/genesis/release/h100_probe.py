@@ -1,4 +1,4 @@
-"""Measure two frozen Genesis profiles on a single H100."""
+"""Measure two frozen Genesis profiles on a single GPU."""
 import gc
 import json
 from pathlib import Path
@@ -128,3 +128,5 @@ if __name__=="__main__":
         finally:
             gc.collect()
             torch.cuda.empty_cache()
+    if any(entry["state"] != "complete" for entry in result["profiles"].values()):
+        raise SystemExit(1)

@@ -3,15 +3,19 @@
   "stages": [
     {
       "stage": "CG-01",
-      "operation": "Single H100 qualification",
+      "operation": "Single H200 qualification with the original H100 target pending",
       "goal": "Memory, model load, throughput and compute cost",
-      "state": "awaiting_gpu_access",
-      "evidence": "cg01-provisioning.json"
+      "state": "completed_on_h200",
+      "h100_state": "awaiting_gpu_access",
+      "evidence": "cg01-h200-results.json",
+      "provisioning": "cg01-provisioning.json"
     },
     {
       "stage": "CG-02",
       "operation": "simple-statistics",
-      "goal": "Independent evaluation of the descendants on the six frozen repairs"
+      "goal": "Independent evaluation of the descendants on the six frozen repairs",
+      "state": "pilot_incomplete_at_wall_time_limit",
+      "evidence": "cg02-pilot-results.json"
     },
     {
       "stage": "CG-03",

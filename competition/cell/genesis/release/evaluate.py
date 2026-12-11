@@ -62,7 +62,7 @@ def hosted_generate(name,prompt,cap):
     return msg.get("content") or "",msg.get("reasoning") or "",info
 
 
-def native_generate(model,prompt,cap,seed):
+def native_generate(model,prompt,cap,seed,**runtime):
     import torch
     tok=model.tokenizer
     close=tok.convert_tokens_to_ids("</think>")
@@ -72,7 +72,7 @@ def native_generate(model,prompt,cap,seed):
     torch.manual_seed(seed)
     generated=model.generate(prompt,max_new_tokens=cap,do_sample=True,temperature=GENERATION["temperature"],
                top_k=GENERATION["top_k"],top_p=GENERATION["top_p"],repetition_penalty=1.,
-               pad_token_id=eos,eos_token_id=eos)[0].tolist()
+               pad_token_id=eos,eos_token_id=eos,**runtime)[0].tolist()
     stop=eos in generated
     body=generated[:generated.index(eos)] if stop else generated
     closed=close in body
@@ -123,12 +123,12 @@ def generate(root,model_name,requested_profile,dest,reserve,root_seed):
             print(r["id"][:8],rep,info,flush=True)
 
 
-def validate_attempts(root,config,rows,attempts,reserve):
+def validate_attempts(root,config,rows,attempts,reserve,*,repetitions=None):
     chosen={r["id"] for r in rows}
     grouped=defaultdict(list)
     for a in attempts:
         grouped[a["id"]].append(a)
-    reps=set(range(GENERATION["attempts_per_task"]))
+    reps=set(range(GENERATION["attempts_per_task"])) if repetitions is None else set(repetitions)
     if set(grouped)!=chosen or any({x["rep"] for x in g}!=reps or len(g)!=len(reps)
                                  or len({a["variant"] for a in g})!=len(reps) for g in grouped.values()):
         raise ValueError("Proposal file does not cover the frozen panel exactly")

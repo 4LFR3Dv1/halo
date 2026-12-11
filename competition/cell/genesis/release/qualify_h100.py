@@ -38,7 +38,7 @@ for model in lineage["models"]:
 start=time.monotonic()
 for key in sorted(required):
     a=lineage["artifacts"][key]
-    path=Path(hf_hub_download(a["repo"],a["path"],repo_type="dataset",revision=a["revision"],token=token))
+    path=Path(hf_hub_download(a["repo"],a["path"],repo_type="dataset",revision=a["revision"],token=token)).resolve(strict=True)
     if sha256(path)!=a["sha256"]:
         raise ValueError(f"Digest mismatch for {key}")
     dst=root/a["file"]
@@ -84,7 +84,7 @@ exec python -u h100_probe.py /tmp/cell-cg01 /tmp/cell-cg01/result.json
 '''
 
 
-def archive(bundle):
+def archive(bundle, *, extra_files=None, run_script=SCRIPT):
     packed=io.BytesIO()
     with ZipFile(packed,"w",ZIP_DEFLATED) as z:
         z.write(bundle/"lineage.json","lineage.json")
@@ -94,7 +94,9 @@ def archive(bundle):
             z.write(file,file.relative_to(bundle).as_posix())
         z.write(HERE/"h100_probe.py","h100_probe.py")
         z.writestr("stage.py",STAGE)
-        z.writestr("run.sh",SCRIPT)
+        z.writestr("run.sh",run_script)
+        for name,content in (extra_files or {}).items():
+            z.writestr(name,content)
     return packed.getvalue()
 
 

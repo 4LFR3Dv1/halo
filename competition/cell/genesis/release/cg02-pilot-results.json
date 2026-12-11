@@ -1,0 +1,74 @@
+{
+  "stage": "CG-02",
+  "kind": "first repetition time-budget pilot",
+  "task": "chi_squared_goodness_of_fit",
+  "provider_receipt": {
+    "reports": "4lFREDv3/cell-structural-probe-dev01",
+    "prefix": "cg02/93cea92631",
+    "models": {
+      "Cell-Genesis-35B-Hereditary": "post-grpo",
+      "Cell-Genesis-36B": "integrated-auxiliary"
+    },
+    "policy_sha256": "26ce4b3152dee12f89163df5d62193f30a320fe5d699f71238417743f99ea79b",
+    "seconds_per_profile": 960,
+    "tasks": [
+      "894958aaedf234fca0b56cee903cff4c28c80477",
+      "a48dc2675b3bd7d2a8b8c44856ef41bdd2196eb6",
+      "2ed0e965e8ce954b752a9100e123cfb17d03b2cf",
+      "0779f22eebbbaeb4e6b4b37a477c27e4ce933cdc",
+      "3efbc0b6fa1b0db94431c6a890c48a23c3ba12b6",
+      "d9193da2ec5b5262466a75fcbf0f2e77e6d56300"
+    ],
+    "started": "2026-12-11T08:58:34.282258+00:00",
+    "timeout_minutes": 40,
+    "hourly_usd": 5.0,
+    "job_id": "6b1bbb491d2c2e31c0b5e87c",
+    "url": "https://huggingface.co/jobs/4lFREDv3/6b1bbb491d2c2e31c0b5e87c",
+    "status": "COMPLETED",
+    "message": null,
+    "data_revision": "8723ffd2cd0af0a30933ac0da57581448c7b05d6",
+    "downloads": 2,
+    "finished": "2026-12-11T09:33:18.751000+00:00",
+    "runtime_seconds": 2062.39,
+    "estimated_usd": 2.8644
+  },
+  "paired_outcomes": 0,
+  "reparations_without_attempt": 5,
+  "attempts": [
+    {
+      "model": "Cell-Genesis-35B-Hereditary",
+      "id": "894958aaedf234fca0b56cee903cff4c28c80477",
+      "complete": false,
+      "finish": "wall_budget",
+      "tokens": 9370,
+      "seconds": 933.642,
+      "revision": "a0a0e2e072ab55ca4f62f9e56dab5978da8a4e9d",
+      "path": "cg02/93cea92631/Cell-Genesis-35B-Hereditary/894958aaedf234fca0b56cee903cff4c28c80477.json",
+      "trajectory_sha256": "b258ec6be7139a71fd3680044664463d6226ced2b13627a291ce3c6fe3c96e55",
+      "retained_reasoning_characters": 34135
+    },
+    {
+      "model": "Cell-Genesis-36B",
+      "id": "894958aaedf234fca0b56cee903cff4c28c80477",
+      "complete": false,
+      "finish": "wall_budget",
+      "tokens": 9432,
+      "seconds": 946.332,
+      "revision": "8723ffd2cd0af0a30933ac0da57581448c7b05d6",
+      "path": "cg02/93cea92631/Cell-Genesis-36B/894958aaedf234fca0b56cee903cff4c28c80477.json",
+      "trajectory_sha256": "9195c1ad2599f89db34c125acc33ed0f3a228fbcc34c722fe9461216c6936d17",
+      "retained_reasoning_characters": 39730
+    }
+  ],
+  "scores": {
+    "paired": [],
+    "complete_by_profile": {
+      "Cell-Genesis-35B-Hereditary": 0,
+      "Cell-Genesis-36B": 0
+    },
+    "planned": 6,
+    "rep": 0,
+    "reports": {}
+  },
+  "checkpoint_scope": "Decoded trajectories and seeds; KV cache and sampling state were not retained."
+}
