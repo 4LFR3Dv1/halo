@@ -47,7 +47,7 @@ class LoadedGenesis:
         return result
 
 
-def load(root,model_name,profile_name=None,offline=False):
+def load(root,model_name,profile_name=None,offline=False,*,resident=None):
     import torch
     from torch import nn
     from safetensors.torch import load_file
@@ -89,17 +89,27 @@ def load(root,model_name,profile_name=None,offline=False):
     if not torch.cuda.is_available():
         raise RuntimeError("Genesis requires CUDA; use bundle.py for CPU verification")
     base=lineage["base"]
-    path=snapshot_download(base["repo"],revision=base["revision"],local_files_only=offline,token=False,
-                           allow_patterns=["*.json","tokenizer-compat/*","*.safetensors"])
-    cfg=resolve_build_config(path,revision=None,trust_remote_code=False)
-    attention=apply_family_patches(cfg,"sdpa") or "sdpa"
-    model=auto_load_model(path,config=cfg,text_only=True,dtype=torch.bfloat16,
-                          device_map={"":"cuda:0"},attn_implementation=attention)
-    finalize_loaded_model(model,weights_dir=path)
-    model.requires_grad_(False).eval()
-    tok=AutoTokenizer.from_pretrained(path,subfolder=lineage["runtime"]["tokenizer_subfolder"],trust_remote_code=False)
+    if resident is None:
+        path=snapshot_download(base["repo"],revision=base["revision"],local_files_only=offline,token=False,
+                               allow_patterns=["*.json","tokenizer-compat/*","*.safetensors"])
+        cfg=resolve_build_config(path,revision=None,trust_remote_code=False)
+        attention=apply_family_patches(cfg,"sdpa") or "sdpa"
+        model=auto_load_model(path,config=cfg,text_only=True,dtype=torch.bfloat16,
+                              device_map={"":"cuda:0"},attn_implementation=attention)
+        finalize_loaded_model(model,weights_dir=path)
+        model.requires_grad_(False).eval()
+        tok=AutoTokenizer.from_pretrained(path,subfolder=lineage["runtime"]["tokenizer_subfolder"],trust_remote_code=False)
+    else:
+        if ancestor or resident.profile!="base" or any(
+            item is not None for item in (resident.adapter,resident.families,resident.decoder)
+        ) or getattr(resident,"base_revision",None)!=base["revision"]:
+            raise ValueError("The resident model must be the matching pristine ancestor")
+        model,tok=resident.model,resident.tokenizer
+        resident.profile="consumed-base"
     if ancestor:
-        return LoadedGenesis(model,tok,None,None,None,profile_name)
+        loaded=LoadedGenesis(model,tok,None,None,None,profile_name)
+        loaded.base_revision=base["revision"]
+        return loaded
     adapter=Interface(model,False).cuda()
     adapter.load_state_dict(state("D"),strict=True)
     adapter.requires_grad_(False)

@@ -98,7 +98,9 @@ def archive(bundle, *, extra_files=None, run_script=SCRIPT):
         for manifest in (bundle/"models").glob("*/manifest.json"):
             z.write(manifest,manifest.relative_to(bundle).as_posix())
         for file in (bundle/"runtime").glob("*.py"):
-            z.write(file,file.relative_to(bundle).as_posix())
+            name=file.relative_to(bundle).as_posix()
+            if extra_files is None or name not in extra_files:
+                z.write(file,name)
         z.write(HERE/"h100_probe.py","h100_probe.py")
         z.writestr("stage.py",STAGE)
         z.writestr("run.sh",run_script)

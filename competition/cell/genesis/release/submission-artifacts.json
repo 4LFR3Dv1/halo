@@ -1,0 +1,10 @@
+{
+  "model": {
+    "repo": "4lFREDv3/cell-genesis-halo",
+    "revision": "38bdb20d0ca75cde179ce138db8bcb16e7375f50"
+  },
+  "data": {
+    "repo": "4lFREDv3/cell-genesis-halo-data",
+    "revision": "2225ee612c28bb3b20e4dbb8060351de126e97f6"
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "scored": 36,
+  "by_seed": {
+    "11": {
+      "base": 5,
+      "cell": 5
+    },
+    "29": {
+      "base": 5,
+      "cell": 4
+    },
+    "47": {
+      "base": 5,
+      "cell": 5
+    }
+  },
+  "passed": {
+    "base": 15,
+    "cell": 14
+  },
+  "pairs": [
+    {
+      "id": "06e0e7d5a0edf37bf6fa2d3d77c7849a5b880803",
+      "seed": 11,
+      "base": true,
+      "cell": true
+    },
+    {
+      "id": "06e0e7d5a0edf37bf6fa2d3d77c7849a5b880803",
+      "seed": 29,
+      "base": true,
+      "cell": false
+    },
+    {
+      "id": "06e0e7d5a0edf37bf6fa2d3d77c7849a5b880803",
+      "seed": 47,
+      "base": true,
+      "cell": true
+    },
+    {
+      "id": "1392dd774e0e1df864c57ae30897572a993ea7d9",
+      "seed": 11,
+      "base": false,
+      "cell": false
+    },
+    {
+      "id": "1392dd774e0e1df864c57ae30897572a993ea7d9",
+      "seed": 29,
+      "base": false,
+      "cell": false
+    },
+    {
+      "id": "1392dd774e0e1df864c57ae30897572a993ea7d9",
+      "seed": 47,
+      "base": false,
+      "cell": false
+    },
+    {
+      "id": "e028611f8b9c70cf0b4a50be5ba3fa5c6b82fe6d",
+      "seed": 11,
+      "base": true,
+      "cell": true
+    },
+    {
+      "id": "e028611f8b9c70cf0b4a50be5ba3fa5c6b82fe6d",
+      "seed": 29,
+      "base": true,
+      "cell": true
+    },
+    {
+      "id": "e028611f8b9c70cf0b4a50be5ba3fa5c6b82fe6d",
+      "seed": 47,
+      "base": true,
+      "cell": true
+    },
+    {
+      "id": "c366d3914429551f542131fed99792a2c8aaa025",
+      "seed": 11,
+      "base": true,
+      "cell": true
+    },
+    {
+      "id": "c366d3914429551f542131fed99792a2c8aaa025",
+      "seed": 29,
+      "base": true,
+      "cell": true
+    },
+    {
+      "id": "c366d3914429551f542131fed99792a2c8aaa025",
+      "seed": 47,
+      "base": true,
+      "cell": true
+    },
+    {
+      "id": "a0f79db53d8f093e5c71b6d789839274a20f7994",
+      "seed": 11,
+      "base": true,
+      "cell": true
+    },
+    {
+      "id": "a0f79db53d8f093e5c71b6d789839274a20f7994",
+      "seed": 29,
+      "base": true,
+      "cell": true
+    },
+    {
+      "id": "a0f79db53d8f093e5c71b6d789839274a20f7994",
+      "seed": 47,
+      "base": true,
+      "cell": true
+    },
+    {
+      "id": "6c782d90fc76adb75ebabee8f2b6a173841745ef",
+      "seed": 11,
+      "base": true,
+      "cell": true
+    },
+    {
+      "id": "6c782d90fc76adb75ebabee8f2b6a173841745ef",
+      "seed": 29,
+      "base": true,
+      "cell": true
+    },
+    {
+      "id": "6c782d90fc76adb75ebabee8f2b6a173841745ef",
+      "seed": 47,
+      "base": true,
+      "cell": true
+    }
+  ],
+  "sandbox": "2bf297a0-4347-470b-b6f1-3055540107af",
+  "backend": "daytona"
+}
