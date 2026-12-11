@@ -83,6 +83,16 @@ def native_generate(model,prompt,cap,seed,**runtime):
                  tokens=len(body),seed=seed))
 
 
+def completed_attempt(attempt):
+    receipts=attempt["receipt"]
+    if not receipts or not attempt.get("generation_complete",True):
+        return False
+    finish=receipts[-1]["finish"]
+    return finish in ("stop","missing_reasoning_close") or (
+        finish=="length" and len(receipts)==len(GENERATION["budgets"])
+    )
+
+
 def generate(root,model_name,requested_profile,dest,reserve,root_seed):
     config,rows=panel(root,reserve)
     hosted=model_name in HOSTED
@@ -94,10 +104,10 @@ def generate(root,model_name,requested_profile,dest,reserve,root_seed):
     prior=read_json(dest) if dest.exists() else []
     if any(any(r.get(k)!=v for k,v in metadata.items()) for r in prior):
         raise ValueError("Existing proposals use another checkpoint, panel or policy")
-    output=list(prior)
-    done={(r["id"],r["rep"]) for r in output}
-    if len(done)!=len(output):
+    if len({(r["id"],r["rep"]) for r in prior})!=len(prior):
         raise ValueError("Duplicate generations")
+    output=[r for r in prior if completed_attempt(r)]
+    done={(r["id"],r["rep"]) for r in output}
     if not hosted:
         from cell_genesis import load
         model=load(root,model_name,profile)
@@ -149,6 +159,10 @@ def validate_attempts(root,config,rows,attempts,reserve,*,repetitions=None):
             raise ValueError("Unexpected generation caps")
         if len(records)>1 and records[0]["finish"]!="length":
             raise ValueError("Retry occurred before the first generation exhausted its budget")
+        if not completed_attempt(attempt):
+            raise ValueError(f"Attempt has no final benchmark outcome: {attempt['id']} repetition {attempt['rep']}")
+        if attempt["stopped"]!=(records[-1]["finish"]=="stop"):
+            raise ValueError("Completion flag does not match the final generation receipt")
         if first["model"] in HOSTED:
             route=HOSTED[first["model"]]
             expected={k:GENERATION[k] for k in ("temperature","top_p","top_k")}
@@ -159,6 +173,8 @@ def validate_attempts(root,config,rows,attempts,reserve,*,repetitions=None):
             seed=first["root_seed"]+int(attempt["id"][:6],16)+1000003*attempt["rep"]
             if [x["seed"] for x in records]!=list(range(seed,seed+len(records))):
                 raise ValueError("Native seed schedule does not match the protocol")
+            if any(x["finish"]=="length" and x["tokens"]!=x["cap"] for x in records):
+                raise ValueError("Native generation did not reach the recorded token cap")
     return first
 
 
