@@ -37,9 +37,10 @@
       "stage": "CG-05",
       "operation": "Halo three seeds",
       "goal": "Measure the pinned Halo-trained descendant against the Qwen4 ancestor on all six held-out repairs at three seeds",
-      "state": "training_verified_evaluation_pending",
+      "state": "evaluation_complete_no_gain",
       "candidate": "Cell-Genesis-35B-Hereditary/halo-sft",
-      "training_evidence": "halo-repair-sft-results.json"
+      "training_evidence": "halo-repair-sft-results.json",
+      "evaluation_evidence": "halo-low-results.json"
     },
     {
       "stage": "CG-06",

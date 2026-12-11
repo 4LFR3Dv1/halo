@@ -14,6 +14,11 @@ GENERATION={
     "native":{"effort":"xhigh","seed_rule":"root_seed + first 6 hex digits of task id + 1000003 * repetition + retry"},
     "hosted":{"routes":HOSTED,"seed_rule":"independent requests without a provider seed"},
 }
+HALO_LOW_SEEDS=(11,29,47)
+HALO_LOW_GENERATION={
+    "format":1,"temperature":.7,"top_p":1.0,"top_k":0,"budgets":[3072],"attempts_per_task":1,
+    "retry":"none","native":{"effort":"low","seed_rule":"root_seed + first 6 hex digits of task id"},
+}
 ARCHIVE="archive-provider-defaults"
 
 

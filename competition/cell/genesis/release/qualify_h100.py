@@ -31,9 +31,16 @@ else:
     token=os.environ.pop("HF_TOKEN")
 lineage=read_json(root/"lineage.json")
 required=set()
+selection=json.loads(os.environ["CELL_STAGE_PROFILES"]) if "CELL_STAGE_PROFILES" in os.environ else None
+if selection is not None and not set(selection)<=set(lineage["models"]):
+    raise ValueError("Unknown model in staged profile selection")
 for model in lineage["models"]:
+    if selection is not None and model not in selection:
+        continue
     m=read_json(root/"models"/model/"manifest.json")
-    status="post-grpo" if "post-grpo" in m["profiles"] else m["default_profile"]
+    status=selection[model] if selection is not None else (
+        "post-grpo" if "post-grpo" in m["profiles"] else m["default_profile"]
+    )
     required.update(m["profiles"][status]["active_artifacts"])
 start=time.monotonic()
 for key in sorted(required):

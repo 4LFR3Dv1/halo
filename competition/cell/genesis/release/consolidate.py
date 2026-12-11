@@ -207,6 +207,8 @@ def build(lab,out):
     copy(HERE/"BENCHMARKS.md",out/"BENCHMARKS.md")
     qualifications=("qualification.json","cg01-provisioning.json","cg01-h200-results.json","cg02-pilot-results.json",
                     "halo-sft-one-update.json")
+    if (HERE/"halo-low-results.json").is_file():
+        qualifications+=("halo-low-results.json",)
     if halo_sft is not None:
         qualifications+= (HALO_SFT_RECEIPT,)
         source=hf_hub_download(halo_sft["private_repo"],halo_sft["private_path"]+"/training-input.json",
