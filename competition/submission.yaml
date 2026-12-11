@@ -69,7 +69,7 @@ partner:
     MCP extracted public pip cache documentation.
   url: https://huggingface.co/spaces/4lFREDv3/cell-research-ledger
   video: ''
-final_review: false
+final_review: true
 trajectories: []
 builds_on:
 - https://github.com/whitecircle/halo/tree/d18283633f241412d888c2d9a3c3858698be38bd
@@ -82,6 +82,7 @@ agents:
 notes: Official evaluation uses the independently verified BF16 snapshot pinned in
   submission-artifacts.json. The model and dataset revisions are anonymously accessible.
 limitations: Eight cases in four pairs from two held-out repositories. Three deterministic
-  inference repetitions reused the same panel.
+  inference repetitions reused the same panel. The final clean-checkout invocation with
+  the public checkpoint has not been rerun on a fresh H200.
 extra:
   model: openai/gpt-oss-20b
