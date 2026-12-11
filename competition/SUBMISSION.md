@@ -13,6 +13,8 @@ The evaluated official checkpoint is Cell Hereditary halo-grpo. On the independe
 
 Use Halo Hopper 1.3.1 for restoration, training and inference. The manifest training command restores `post-psd` and uses the pinned Ramda archive to rerun the 19-step Offline GRPO schedule on one H200. It writes the delta and verification record to `/tmp/cell-genesis-train`. The evaluation command uses the archived, pinned checkpoint and scores both arms. Its repair checker requires Node 22 or newer and tape 4.17.0. The `judge-preflight` action checks these dependencies before model downloads. The historical GPU evaluation used Daytona for CPU scoring. [Research Ledger](https://huggingface.co/spaces/4lFREDv3/cell-research-ledger)
 
+CPU replay of the 36 archived responses with the public, frozen fixtures reproduced the reported scores. The published Halo Dockerfile does not declare Node or tape, and a direct probe of that image on Daytona did not reach the running state. The manifest's 42-minute estimate exceeds the 30-minute judge budget. The clean-checkout neural run remains unverified on the judge image.
+
 ## Acknowledgment
 
 - Rules read and accepted by: @4LFR3Dv1, 2026-12-10

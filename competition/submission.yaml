@@ -54,7 +54,7 @@ partner:
   used: ''
   url: ''
   video: ''
-final_review: false
+final_review: true
 trajectories: []
 builds_on:
 - https://github.com/whitecircle/halo/tree/f46dfdbb0bd1217101ed308fd449485d0602d01e
@@ -71,6 +71,8 @@ notes: The 35B halo-grpo profile is the evaluated competition checkpoint. Genesi
   to the custom post-grpo ancestor branch.
 limitations: The official Halo GRPO descendant scored 14/18 against 15/18 on independent
   held-out repairs. Generalization gains and retention after Moderator SFT remain
-  unconfirmed.
+  unconfirmed. CPU replay reproduced the recorded scores. The no-install judge image
+  has not been verified to provide Node and tape. The estimated 42-minute rerun exceeds
+  the 30-minute budget. A clean-checkout neural rerun on the judge image remains unverified.
 extra:
   model: Qwen/Qwen4-35B-A3B
