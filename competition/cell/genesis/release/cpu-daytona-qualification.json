@@ -1,0 +1,73 @@
+{
+  "stage": "CPU runtime qualification",
+  "provider": "Daytona",
+  "status": "blocked_before_loading",
+  "candidate": {
+    "model": "Cell-Genesis-35B-Hereditary",
+    "profile": "halo-sft",
+    "fingerprint": "2138510db831f14b06823a46745802062b0c23037666f64f299e2d8f8998d6a1"
+  },
+  "precision": "BF16",
+  "maximum_cpu_sandbox": {
+    "vcpu": 4,
+    "memory_gib": 8,
+    "disk_gib": 10
+  },
+  "runtime_probe": {
+    "label": "runtime",
+    "requested": {
+      "cpu": 4,
+      "memory_gib": 8,
+      "disk_gib": 10
+    },
+    "time": "2026-12-11T11:46:33.250738+00:00",
+    "sandbox": "58452536-4511-495c-9618-524145573e26",
+    "probe": "x86_64\nvisible CPUs 64\ncpu.max 400000 100000\nmemory.max 8589934592\nmemory.peak 45027328\nmodel name\t: AMD EPYC 9354P 32-Core Processor\navx2\navx512_bf16\noverlay              10G    1G       10G   1% /\n",
+    "exit_code": 0,
+    "sandbox_deleted": true
+  },
+  "sandbox_deletion_verified": true,
+  "rejected_allocations": [
+    {
+      "requested": {
+        "cpu": 16,
+        "memory_gib": 160,
+        "disk_gib": 200
+      },
+      "time": "2026-12-11T11:46:00.884195+00:00",
+      "error": "DaytonaBadRequestError: Failed to create sandbox: CPU request 16 exceeds maximum allowed per sandbox (4).\nNeed higher resource limits per-sandbox? Contact us at support@daytona.io and let us know about your use case."
+    },
+    {
+      "label": "memory",
+      "requested": {
+        "cpu": 4,
+        "memory_gib": 160,
+        "disk_gib": 10
+      },
+      "time": "2026-12-11T11:46:32.572945+00:00",
+      "error": "DaytonaBadRequestError: Failed to create sandbox: Memory request 160GB exceeds maximum allowed per sandbox (8GB).\nNeed higher resource limits per-sandbox? Contact us at support@daytona.io and let us know about your use case."
+    },
+    {
+      "label": "disk",
+      "requested": {
+        "cpu": 4,
+        "memory_gib": 8,
+        "disk_gib": 200
+      },
+      "time": "2026-12-11T11:46:33.082510+00:00",
+      "error": "DaytonaBadRequestError: Failed to create sandbox: Disk request 200GB exceeds maximum allowed per sandbox (10GB).\nNeed higher resource limits per-sandbox? Contact us at support@daytona.io and let us know about your use case."
+    }
+  ],
+  "checkpoint": {
+    "ancestor": "Qwen/Qwen4-35B-A3B",
+    "revision": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+    "upstream_safetensors_shards": 33,
+    "upstream_safetensors_bytes": 113646722552,
+    "active_delta_bytes": 152306944,
+    "nominal_parameter_count": 35025500680,
+    "nominal_bf16_parameter_bytes": 70051001360
+  },
+  "shipped_loader": "CUDA-only device placement in cell_genesis.load",
+  "measured_model_peak_ram_bytes": null,
+  "measured_model_tokens_per_second": null
+}
