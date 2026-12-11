@@ -1,0 +1,138 @@
+{
+  "job": "6b1b3ea07e960a4a633565df",
+  "seconds": 115,
+  "rows": {
+    "db51f107ba080d25a3938ab87a66a9079d908ad7": {
+      "qualified": false,
+      "reference": {
+        "tests": 4,
+        "pass": 4,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 4,
+        "pass": 3,
+        "fail": 1,
+        "assertions": []
+      }
+    },
+    "b38449a714b81af28ffcdea4aa674ef5bb3d4929": {
+      "qualified": true,
+      "reference": {
+        "tests": 15,
+        "pass": 15,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 15,
+        "pass": 13,
+        "fail": 2,
+        "assertions": [
+          "empty returns empty typed array of equivalent type given typed array",
+          "isEmpty returns true for empty typed array"
+        ]
+      }
+    },
+    "f7de90bcb02dedd5bf799142b1127136c108b546": {
+      "qualified": false,
+      "reference": {
+        "tests": 1,
+        "pass": 1,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 1,
+        "pass": 0,
+        "fail": 1,
+        "assertions": []
+      }
+    },
+    "c29a727b350ad1d37c428ec94ccf9f1ef31ff6c1": {
+      "qualified": false,
+      "reference": {
+        "tests": 6,
+        "pass": 6,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 6,
+        "pass": 4,
+        "fail": 2,
+        "assertions": []
+      }
+    },
+    "f3023ea9fc16b2665be890e73d80746cdf2f4112": {
+      "qualified": true,
+      "reference": {
+        "tests": 10,
+        "pass": 10,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 10,
+        "pass": 7,
+        "fail": 3,
+        "assertions": [
+          "applySpec works with arrays of nested specs",
+          "applySpec works with arrays of spec objects",
+          "applySpec works with arrays of functions"
+        ]
+      }
+    },
+    "ac58c9647f1db3fb96b4730c3e5701ca914ba679": {
+      "qualified": false,
+      "reference": null,
+      "parent_with_tests": null
+    },
+    "7d55e91c3be5c4c0400ac124f71aa2367c1d412f": {
+      "qualified": false,
+      "reference": null,
+      "parent_with_tests": null
+    },
+    "efd899ba81cc5290330f5ca0833746a7ecbe165c": {
+      "qualified": false,
+      "reference": null,
+      "parent_with_tests": null
+    },
+    "235a370454ef2f67f59b975c69382b7ad98a9d3e": {
+      "qualified": false,
+      "reference": null,
+      "parent_with_tests": null
+    },
+    "f4c6b6232935e4ce790c34f76ee2fa1201fa19f4": {
+      "qualified": false,
+      "reference": null,
+      "parent_with_tests": null
+    },
+    "4cd4e4bb85ab9d7a532fbb45e5e70009cdbc2098": {
+      "qualified": false,
+      "reference": null,
+      "parent_with_tests": null
+    },
+    "1242d85c14dbfe5c6e795c78534a5188ef9c7f61": {
+      "qualified": false,
+      "reason": "install"
+    },
+    "c5ddc1ff45b66b16304d063e1e54815e7252ebe2": {
+      "qualified": false,
+      "reason": "install"
+    },
+    "15158a94e5a35f87bda37280d7d8ca2d2f2a7b02": {
+      "qualified": false,
+      "reason": "install"
+    },
+    "dc1d94d5f43cb8e76da17fe3db92c6fc7705e22b": {
+      "qualified": false,
+      "reason": "install"
+    },
+    "246b7f36534f598a573bfb404b4bf27aabc0908a": {
+      "qualified": false,
+      "reason": "install"
+    }
+  }
+}

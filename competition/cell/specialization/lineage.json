@@ -1,0 +1,96 @@
+{
+  "ancestor_D": "976792fff7cd9b43b3a9e24332c3cdf72380b2320691f5d70c3d6ee7a12eb998",
+  "training_corpus_sha256": "f78577b73de7d5632e8bb33c199e66e472426751056645be65a0e6397832f0c2",
+  "child_checkpoint": "400c4c85cdd351a54b4c7ae0b79b17fb9ca693c0cd9953daefbcec9726464064",
+  "router_checkpoint": "3122449e87bb4801945305b433df76f6d1dff82d14609cc26ec0965453e78cab",
+  "families": [
+    {
+      "layer": 3,
+      "parent_expert": 103,
+      "child_expert": 256,
+      "training_slots": 14783,
+      "parent_bf16_sha256": "02b0be257dad3eb72e58e8fb551634a3e4f4194fdc936e40663c1ca2e296f390",
+      "child_bf16_sha256": "c851b5440f7386d46667dfa18fa58a67abcc45cc890a5b81de0d4955e771cfdf",
+      "gate_sha256": "8171a67c3b625663ccaf9ffa406f1dd9a394101c6ca8be581ebd6001d9efc96e",
+      "changed_bf16_weights": 2657203,
+      "ffn_weights": 3145728
+    },
+    {
+      "layer": 8,
+      "parent_expert": 81,
+      "child_expert": 256,
+      "training_slots": 2749,
+      "parent_bf16_sha256": "c832e3cc4e19f6f1dd8c81cf55c9ad483a5a587d71cdd745fd1bb744d01ed4ab",
+      "child_bf16_sha256": "33b39b6f225ba392da7b61e906f36c350ea086d758608af92b1597dffea4595f",
+      "gate_sha256": "e05d5dea3bb934541311e6554413f1755b7bc17228d6f07c01a80d2e8690c81f",
+      "changed_bf16_weights": 2631007,
+      "ffn_weights": 3145728
+    },
+    {
+      "layer": 13,
+      "parent_expert": 37,
+      "child_expert": 256,
+      "training_slots": 3526,
+      "parent_bf16_sha256": "8ad5e690ebcb64f77cf26314041baa198ff9a92d10f4d66c08a34f75ba521287",
+      "child_bf16_sha256": "77a2a46c88c59f6755f011ab84ef33bd428f15606ff1c29386e8046d7f5b92fb",
+      "gate_sha256": "a52ec42691e27b78f48f16fde3a1e72405057db2c12dec0ca9bb796e16f80dd5",
+      "changed_bf16_weights": 2628347,
+      "ffn_weights": 3145728
+    },
+    {
+      "layer": 18,
+      "parent_expert": 175,
+      "child_expert": 256,
+      "training_slots": 3165,
+      "parent_bf16_sha256": "2c76d96e5f09475a9bcbddeba08ce9aa95492cd97f937d771ea34f782f25469b",
+      "child_bf16_sha256": "f6755cdb841e084ba14df8b38d0e3940147a634cd71789dcd2c7fc53a05d3875",
+      "gate_sha256": "e93e7ea94ba31854027aefd8c4af178c8d8b2aad9c160465fc805094e7e9887d",
+      "changed_bf16_weights": 2592245,
+      "ffn_weights": 3145728
+    },
+    {
+      "layer": 23,
+      "parent_expert": 38,
+      "child_expert": 256,
+      "training_slots": 4937,
+      "parent_bf16_sha256": "ea39e9335f3a4924a773ac54570856ab53b4e82930759ea61374e8f6eaafdff9",
+      "child_bf16_sha256": "b27be578d5d16ae8a39628df349adc0114adfd04251f350006dd2e0565e473ab",
+      "gate_sha256": "260428708a735812fb72d7490b3da16bf5a7439e8188874ef96a83e0bfd64524",
+      "changed_bf16_weights": 2598296,
+      "ffn_weights": 3145728
+    },
+    {
+      "layer": 27,
+      "parent_expert": 74,
+      "child_expert": 256,
+      "training_slots": 10323,
+      "parent_bf16_sha256": "bbfde1d5c216f7fc765f0a1f11a1d3cdffe09f4d4bcdee8edddc8ef5d95900e6",
+      "child_bf16_sha256": "939679c5bddb7cc1b69c6a9b8f6b5e649aff8bec54734d51b4077377444a2886",
+      "gate_sha256": "d3753d05f15c719a9d09f3d75e0ed787dd0bd0f8d9e3882f0670fb3d44c402ce",
+      "changed_bf16_weights": 2621834,
+      "ffn_weights": 3145728
+    },
+    {
+      "layer": 32,
+      "parent_expert": 180,
+      "child_expert": 256,
+      "training_slots": 6875,
+      "parent_bf16_sha256": "84988ed79ab043e92a266f6617a4a4927f0ecd5cbb7fd24c10aea6c20f272a8b",
+      "child_bf16_sha256": "d6d38bd28a253a4b9cf864e87fea9d5f87ef42fd9f700528a52828102f2baf4c",
+      "gate_sha256": "1602a36fdf2e9e670089a39a724706ceb9199bc8b1165b196affea7844507859",
+      "changed_bf16_weights": 2651507,
+      "ffn_weights": 3145728
+    },
+    {
+      "layer": 37,
+      "parent_expert": 46,
+      "child_expert": 256,
+      "training_slots": 8338,
+      "parent_bf16_sha256": "5f05d8f734760336d8898372ae4e00169d66470f7174c5651021955fc1461187",
+      "child_bf16_sha256": "1308aeebc0cd3467d13e8f043a514b25b75779335dc6dd8aff9b02ae9ecbce62",
+      "gate_sha256": "67766c296b3661cd3a57579b8e12dbc410729086c240d37b9c30fc2bf18e0528",
+      "changed_bf16_weights": 2606874,
+      "ffn_weights": 3145728
+    }
+  ]
+}

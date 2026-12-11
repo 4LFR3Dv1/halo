@@ -1,0 +1,13 @@
+{
+  "arm": "restore",
+  "id": "6b1b3f371d2c2e31c0b3600e",
+  "input": "43feb5bd9e40974ceb22468b9fc896918a735a6a",
+  "seconds": 154,
+  "result_revision": "5f39342379dda3865bdec6c1019c82fb57f5d806",
+  "sha256": "4700dc14acac4112ba85e2b0f3c6a0e7d0b7fe6a03ceaf786bdb05f3507414cd",
+  "matched_windows": {
+    "parents": 64,
+    "fixed": 64,
+    "learned": 64
+  }
+}

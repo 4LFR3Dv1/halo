@@ -1,0 +1,51 @@
+{
+  "input": "cba7e9eab85fb3bbb43bbf54ad754c2fe0aca37f",
+  "dataset": "4lFREDv3/cell-structural-probe-dev01",
+  "result_revision": "9c1be86d1cd65acf11a7719e86307b7fec611a6f",
+  "jobs": {
+    "F": {
+      "id": "6b1b347b1d2c2e31c0b32be5",
+      "seconds": 662,
+      "files": {
+        "outcome.json": "711d2e2ec9ba4a93397f316dd0e456a0df9e27781630998228a0eb43092ef195",
+        "F.safetensors": "ba2872e14c1c24d09bb5f38e5f68ba21b1c3305aa5876743bd0e1902f65fe2d2",
+        "F-probe.safetensors": "a6613264867dcf5384ae65404219523a748584a7efd939e11d53c4d2fd528a54"
+      },
+      "parent": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+      "prefix": "gen2-results/cba7e9eab85fb3bbb43bbf54ad754c2fe0aca37f/F/"
+    },
+    "G": {
+      "id": "6b1b349c1d2c2e31c0b32c7b",
+      "seconds": 770,
+      "files": {
+        "outcome.json": "072473c585eac74f904a135e59d97cb5237bfbb0bc5de4835a7ec0beb3014619",
+        "G.safetensors": "b035c4ae4fa9302577bedfede452619ddcff53d94a396497e6676802059caead",
+        "G-probe.safetensors": "3679cec3591129fc2a07c98881e22e42515389347cf46490e9042fb5041750cf"
+      },
+      "parent": "87a415d2bf8c40c30990526274d4b3a7244bdfc8a0ed8475276d343e9c659e2b",
+      "prefix": "gen2-results/cba7e9eab85fb3bbb43bbf54ad754c2fe0aca37f/G/"
+    },
+    "H": {
+      "id": "6b1b347b1d2c2e31c0b32be7",
+      "seconds": 792,
+      "files": {
+        "outcome.json": "3a5f2a4eeb66429b6b294208f3cd04822715291530727210ae645c558d63ddbd",
+        "H.safetensors": "13ef58216e82153a9aa0ed1d02cbbc9b2a63440e49c91c339bc6a15ac90e5af8",
+        "H-probe.safetensors": "03c44800e5e9b2329bd9e4a6dc27e7365ac8475ce056ac41bcb912a6e8fead6d"
+      },
+      "parent": "976792fff7cd9b43b3a9e24332c3cdf72380b2320691f5d70c3d6ee7a12eb998",
+      "prefix": "gen2-results/cba7e9eab85fb3bbb43bbf54ad754c2fe0aca37f/H/"
+    },
+    "I": {
+      "id": "6b1b349c1d2c2e31c0b32c7f",
+      "seconds": 776,
+      "files": {
+        "outcome.json": "026eed46f57e3f47e4e4aeb0bc527c25002c269f884162cd1eddc04558ef7c99",
+        "I.safetensors": "78e382b5d56ef20fd85e87c689591c69825f8842c3c435740a3caacf87190f7f",
+        "I-probe.safetensors": "0abc12e846c6ce13dc368b6928f5b459fa284e4e03b20ff27f5873ad1d6744f3"
+      },
+      "parent": "976792fff7cd9b43b3a9e24332c3cdf72380b2320691f5d70c3d6ee7a12eb998",
+      "prefix": "gen2-results/cba7e9eab85fb3bbb43bbf54ad754c2fe0aca37f/I/"
+    }
+  }
+}

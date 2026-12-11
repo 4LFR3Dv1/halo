@@ -1,0 +1,110 @@
+{
+  "sha256": "f78577b73de7d5632e8bb33c199e66e472426751056645be65a0e6397832f0c2",
+  "repositories": {
+    "ramda/ramda": {
+      "split": "train",
+      "commit": "f4b2e35ff433e18c751326b82acc3c6ab3585e18",
+      "windows": 28
+    },
+    "d3/d3-geo": {
+      "split": "train",
+      "commit": "2e0a8b54f2071838c695090754bf4ffc848477dd",
+      "windows": 28
+    },
+    "d3/d3-shape": {
+      "split": "train",
+      "commit": "48978638595cf677f6e6c0bdf195e132568fca58",
+      "windows": 28
+    },
+    "d3/d3-selection": {
+      "split": "train",
+      "commit": "ec6aa4a8eaa7d52eeb7a085190ebccdfc12a14b1",
+      "windows": 28
+    },
+    "d3/d3-interpolate": {
+      "split": "train",
+      "commit": "2f4cba6cdfe1e5fb4831fe3dc8939adf898d8556",
+      "windows": 28
+    },
+    "d3/d3-scale": {
+      "split": "train",
+      "commit": "69056cda92e3d1d72ddd68a84f42246da5b1560d",
+      "windows": 28
+    },
+    "gka/chroma.js": {
+      "split": "train",
+      "commit": "5f7e0bce31729f2134b5ffb734ac6a1d13f894e0",
+      "windows": 28
+    },
+    "d3/d3-force": {
+      "split": "train",
+      "commit": "bedeb2f0962c4ddd3557fc6021a8be99791e63c3",
+      "windows": 28
+    },
+    "d3/d3-hierarchy": {
+      "split": "train",
+      "commit": "41f11f82647566c90150272210c50188dec4071b",
+      "windows": 28
+    },
+    "d3/d3-transition": {
+      "split": "train",
+      "commit": "3205982958ea2050abbdc558387fbec7a14e6120",
+      "windows": 28
+    },
+    "d3/d3-ease": {
+      "split": "train",
+      "commit": "4a37057588130cd791ebaaaf079f1a8f9be2b88e",
+      "windows": 24
+    },
+    "d3/d3-time": {
+      "split": "train",
+      "commit": "9831a9355322c09188a50b00665f0a3e984c77ac",
+      "windows": 28
+    },
+    "d3/d3-quadtree": {
+      "split": "router",
+      "commit": "3dcc6fa10198186ad60e7460c56190c37b45863d",
+      "windows": 12
+    },
+    "d3/d3-color": {
+      "split": "router",
+      "commit": "67b05a924a85e79016254dbbd5ddccc46f51edc6",
+      "windows": 12
+    },
+    "d3/d3-format": {
+      "split": "router",
+      "commit": "36eed1a337bac2e38b5b4d70cf7cb127f5de554f",
+      "windows": 12
+    },
+    "d3/d3-zoom": {
+      "split": "router",
+      "commit": "6072b76679f94f3ca009b0001f56a9f71add1b4d",
+      "windows": 12
+    },
+    "d3/d3-contour": {
+      "split": "test",
+      "commit": "6e2fa9cd2eaa064ac44a671961d4a375373e5469",
+      "windows": 16
+    },
+    "d3/d3-brush": {
+      "split": "test",
+      "commit": "acc296dce40ae40f24ee794025dc0b568ad79a7f",
+      "windows": 16
+    },
+    "d3/d3-dsv": {
+      "split": "test",
+      "commit": "485751b00344f95f0fd9aee75e262ee09eef7f88",
+      "windows": 16
+    },
+    "d3/d3-random": {
+      "split": "test",
+      "commit": "f8929fd88321be572b3ba8da8eb5182bdfdb7134",
+      "windows": 16
+    }
+  },
+  "counts": {
+    "train": 332,
+    "router": 48,
+    "test": 64
+  }
+}

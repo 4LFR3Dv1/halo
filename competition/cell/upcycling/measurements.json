@@ -1,0 +1,365 @@
+{
+  "parent_sha": "976792fff7cd9b43b3a9e24332c3cdf72380b2320691f5d70c3d6ee7a12eb998",
+  "layers": [
+    3,
+    8,
+    13,
+    18,
+    23,
+    27,
+    32,
+    37
+  ],
+  "errors": {},
+  "lora": {
+    "105": {
+      "total": 2990080,
+      "logits": {
+        "exact": true,
+        "max_abs": 0.0,
+        "relative_norm": 0.0,
+        "argmax_agreements": 3,
+        "probes": 3
+      },
+      "identical_text": 12
+    },
+    "379": {
+      "total": 10004480,
+      "logits": {
+        "exact": true,
+        "max_abs": 0.0,
+        "relative_norm": 0.0,
+        "argmax_agreements": 3,
+        "probes": 3
+      },
+      "identical_text": 12
+    }
+  },
+  "depth": {
+    "source_layer": 39,
+    "index": 40,
+    "parameters": 846023425,
+    "at_zero": {
+      "logits": {
+        "exact": true,
+        "max_abs": 0.0,
+        "relative_norm": 0.0,
+        "argmax_agreements": 3,
+        "probes": 3
+      },
+      "identical_text": 12
+    },
+    "forward_calls": 164,
+    "at_001": {
+      "exact": false,
+      "max_abs": 0.125,
+      "relative_norm": 0.005497614853084087,
+      "argmax_agreements": 3,
+      "probes": 3
+    }
+  },
+  "experts": {
+    "parents": {
+      "3": {
+        "parent": 103,
+        "threshold": -3.71875,
+        "calibration_tokens": 1106,
+        "parent_admissions": 949
+      },
+      "8": {
+        "parent": 81,
+        "threshold": -4.0625,
+        "calibration_tokens": 1106,
+        "parent_admissions": 608
+      },
+      "13": {
+        "parent": 37,
+        "threshold": -4.28125,
+        "calibration_tokens": 1106,
+        "parent_admissions": 496
+      },
+      "18": {
+        "parent": 175,
+        "threshold": -3.9375,
+        "calibration_tokens": 1106,
+        "parent_admissions": 484
+      },
+      "23": {
+        "parent": 38,
+        "threshold": -3.984375,
+        "calibration_tokens": 1106,
+        "parent_admissions": 510
+      },
+      "27": {
+        "parent": 74,
+        "threshold": -3.390625,
+        "calibration_tokens": 1106,
+        "parent_admissions": 968
+      },
+      "32": {
+        "parent": 180,
+        "threshold": -3.96875,
+        "calibration_tokens": 1106,
+        "parent_admissions": 487
+      },
+      "37": {
+        "parent": 46,
+        "threshold": -4.5,
+        "calibration_tokens": 1106,
+        "parent_admissions": 440
+      }
+    },
+    "added": 25182208,
+    "delta_sha256": "e9070e336a38d16e9927424ac85c4fe9c2104626b9104cf66504d82b29661192",
+    "modes": {
+      "dormant": {
+        "logits": {
+          "exact": true,
+          "max_abs": 0.0,
+          "relative_norm": 0.0,
+          "argmax_agreements": 3,
+          "probes": 3
+        },
+        "routing": {
+          "3": [
+            561,
+            452,
+            0,
+            0
+          ],
+          "8": [
+            561,
+            229,
+            0,
+            0
+          ],
+          "13": [
+            561,
+            276,
+            0,
+            0
+          ],
+          "18": [
+            561,
+            183,
+            0,
+            0
+          ],
+          "23": [
+            561,
+            282,
+            0,
+            0
+          ],
+          "27": [
+            561,
+            433,
+            0,
+            0
+          ],
+          "32": [
+            561,
+            145,
+            0,
+            0
+          ],
+          "37": [
+            561,
+            220,
+            0,
+            0
+          ]
+        },
+        "identical_text": 12
+      },
+      "family": {
+        "logits": {
+          "exact": true,
+          "max_abs": 0.0,
+          "relative_norm": 0.0,
+          "argmax_agreements": 3,
+          "probes": 3
+        },
+        "routing": {
+          "3": [
+            561,
+            452,
+            193,
+            0
+          ],
+          "8": [
+            561,
+            229,
+            87,
+            0
+          ],
+          "13": [
+            561,
+            276,
+            121,
+            0
+          ],
+          "18": [
+            561,
+            183,
+            83,
+            0
+          ],
+          "23": [
+            561,
+            282,
+            167,
+            0
+          ],
+          "27": [
+            561,
+            433,
+            89,
+            0
+          ],
+          "32": [
+            561,
+            145,
+            71,
+            0
+          ],
+          "37": [
+            561,
+            220,
+            115,
+            0
+          ]
+        },
+        "identical_text": 12
+      },
+      "flat": {
+        "logits": {
+          "exact": false,
+          "max_abs": 2.96875,
+          "relative_norm": 0.14546112716197968,
+          "argmax_agreements": 3,
+          "probes": 3
+        },
+        "routing": {
+          "3": [
+            561,
+            452,
+            436,
+            436
+          ],
+          "8": [
+            561,
+            230,
+            214,
+            214
+          ],
+          "13": [
+            561,
+            284,
+            246,
+            246
+          ],
+          "18": [
+            561,
+            180,
+            164,
+            164
+          ],
+          "23": [
+            561,
+            286,
+            267,
+            267
+          ],
+          "27": [
+            561,
+            453,
+            438,
+            438
+          ],
+          "32": [
+            561,
+            143,
+            139,
+            139
+          ],
+          "37": [
+            561,
+            277,
+            250,
+            250
+          ]
+        },
+        "identical_text": 2
+      }
+    },
+    "ablation_max_abs": 2.578125
+  },
+  "passed": {
+    "D": [
+      "transfer/0/2",
+      "transfer/1/1",
+      "transfer/1/2",
+      "transfer/2/1",
+      "transfer/2/2",
+      "transfer/3/0"
+    ],
+    "lora105": [
+      "transfer/0/2",
+      "transfer/1/1",
+      "transfer/1/2",
+      "transfer/2/1",
+      "transfer/2/2",
+      "transfer/3/0"
+    ],
+    "lora379": [
+      "transfer/0/2",
+      "transfer/1/1",
+      "transfer/1/2",
+      "transfer/2/1",
+      "transfer/2/2",
+      "transfer/3/0"
+    ],
+    "block": [
+      "transfer/0/2",
+      "transfer/1/1",
+      "transfer/1/2",
+      "transfer/2/1",
+      "transfer/2/2",
+      "transfer/3/0"
+    ],
+    "dormant": [
+      "transfer/0/2",
+      "transfer/1/1",
+      "transfer/1/2",
+      "transfer/2/1",
+      "transfer/2/2",
+      "transfer/3/0"
+    ],
+    "family": [
+      "transfer/0/2",
+      "transfer/1/1",
+      "transfer/1/2",
+      "transfer/2/1",
+      "transfer/2/2",
+      "transfer/3/0"
+    ],
+    "flat": [
+      "transfer/0/2",
+      "transfer/1/1",
+      "transfer/2/1",
+      "transfer/2/2",
+      "transfer/3/0",
+      "transfer/3/2"
+    ]
+  },
+  "receipt": {
+    "job": "6b1b37897e960a4a633541d6",
+    "input": "b8f5fa9df7e6ac5b3326b50aa5f403743fe408ea",
+    "result_revision": "d72791735e5027edad62c5317774402ea96aeae4",
+    "dataset": "4lFREDv3/cell-structural-probe-dev01",
+    "prefix": "growth-results/b8f5fa9df7e6ac5b3326b50aa5f403743fe408ea/",
+    "seconds": 224,
+    "result_sha256": "3620e4ef15cc4e5b2e82b7a337fab7b9897ec53a5c43e8e86a30b276d5380a6d"
+  }
+}

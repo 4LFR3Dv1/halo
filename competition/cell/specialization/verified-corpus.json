@@ -1,0 +1,484 @@
+{
+  "qualified": 52,
+  "exposed": 4,
+  "candidate": 48,
+  "reference_patch_tokens": {
+    "exposed_diagnostic": 1301,
+    "candidate": 26582
+  },
+  "sha256": "205ca482cf12cf7e5562db1df713098e79edc809dfb2fd30bd86242321ae5a3e",
+  "by_repo": {
+    "ramda/ramda": 28,
+    "simple-statistics/simple-statistics": 24
+  },
+  "entries": [
+    {
+      "repo": "ramda/ramda",
+      "commit": "c5a0f9f03629ec8747b9e782e20d2f0cc7bc586c",
+      "parent": "94e864d0e2c645c2d5e33dbfeb16e5c20165eee6",
+      "split": "exposed_diagnostic",
+      "patch_sha256": "94ac074822e23be909aedc0ba117cd0905e109a81a02f7284168743b446dac0f",
+      "patch_tokens": 391,
+      "execution_job": "6b1b3e041d2c2e31c0b35a82"
+    },
+    {
+      "repo": "ramda/ramda",
+      "commit": "94e864d0e2c645c2d5e33dbfeb16e5c20165eee6",
+      "parent": "f64d990d06110b1a33e37bc57ea475fd7a095977",
+      "split": "exposed_diagnostic",
+      "patch_sha256": "ad65031a0c0d9888af5bfda05604bc02b5343f7c101f1c8d18fad52b71743916",
+      "patch_tokens": 313,
+      "execution_job": "6b1b3e041d2c2e31c0b35a82"
+    },
+    {
+      "repo": "ramda/ramda",
+      "commit": "f64d990d06110b1a33e37bc57ea475fd7a095977",
+      "parent": "5c8f6e6baab263685df807a94ce9ffbce9df1404",
+      "split": "exposed_diagnostic",
+      "patch_sha256": "54e69fcd896391d7b41125f9cd60f59519cbf74d52422a6a3980d9dcff29f907",
+      "patch_tokens": 219,
+      "execution_job": "6b1b3e041d2c2e31c0b35a82"
+    },
+    {
+      "repo": "ramda/ramda",
+      "commit": "5c8f6e6baab263685df807a94ce9ffbce9df1404",
+      "parent": "f6fd6051cba6b91d9bfb304beaab8074fc5a3a8d",
+      "split": "exposed_diagnostic",
+      "patch_sha256": "51457c840fcf91fdae2d7d201ab725e941b6d559ea8c8a4271bcbbefcf1fce78",
+      "patch_tokens": 378,
+      "execution_job": "6b1b3e041d2c2e31c0b35a82"
+    },
+    {
+      "repo": "ramda/ramda",
+      "commit": "f6fd6051cba6b91d9bfb304beaab8074fc5a3a8d",
+      "parent": "8f58cb762b5813f89762acfc5177a94646fdeb60",
+      "split": "candidate",
+      "patch_sha256": "2991083845cc405adff7b9034e6a7e659826384a96647fa939be4aa2ec2593b4",
+      "patch_tokens": 394,
+      "execution_job": "6b1b3e041d2c2e31c0b35a82"
+    },
+    {
+      "repo": "ramda/ramda",
+      "commit": "e31ee01d6f2ccd0570919c6b0fbb4c5296f63bc0",
+      "parent": "bcb320e60b5d91c958a6b02feb0bd8658d744298",
+      "split": "candidate",
+      "patch_sha256": "da1768d0cfd47b571a0ae93df6397db96b7731d0874f6d8d46f4d36d041ccdeb",
+      "patch_tokens": 771,
+      "execution_job": "6b1b3e041d2c2e31c0b35a82"
+    },
+    {
+      "repo": "ramda/ramda",
+      "commit": "bcb320e60b5d91c958a6b02feb0bd8658d744298",
+      "parent": "c6443a9943045b368fff0b51e2ee8f12ffc801ec",
+      "split": "candidate",
+      "patch_sha256": "8b6ba7952463c64e59979a1a3d261ec806866e98eb8a00f0afe2f631415f5343",
+      "patch_tokens": 437,
+      "execution_job": "6b1b3e041d2c2e31c0b35a82"
+    },
+    {
+      "repo": "ramda/ramda",
+      "commit": "c6443a9943045b368fff0b51e2ee8f12ffc801ec",
+      "parent": "7d9d8272b160bb6e25a7ea577deb01210f15146a",
+      "split": "candidate",
+      "patch_sha256": "80c046d6f50b7db66b0fae6af57d25cc5afb4d40a883ca78d93078209371b488",
+      "patch_tokens": 308,
+      "execution_job": "6b1b3e041d2c2e31c0b35a82"
+    },
+    {
+      "repo": "ramda/ramda",
+      "commit": "bf705db27e419a4d1a0cc33e814b3655470b1ca3",
+      "parent": "fdf8722d6cde38c4f8f85cc557100f83f431fd81",
+      "split": "candidate",
+      "patch_sha256": "d58c7ef53380c8c8fbd6fc4ceb6f6ec7c5989ebe74a91295afa4f7f9564ccaf9",
+      "patch_tokens": 644,
+      "execution_job": "6b1b3e041d2c2e31c0b35a82"
+    },
+    {
+      "repo": "ramda/ramda",
+      "commit": "6e8b68ff35ad995c9576f88fc574d8715b21590a",
+      "parent": "c1bb88aea3b132cd69819ad29d1f54b9ec62ad8b",
+      "split": "candidate",
+      "patch_sha256": "333896332ed4a7bf87fbe2907008d5b93205adbfa1f5b27897e279e869ce9636",
+      "patch_tokens": 782,
+      "execution_job": "6b1b3e041d2c2e31c0b35a82"
+    },
+    {
+      "repo": "ramda/ramda",
+      "commit": "84e04c1e61a46d7d60918add29ff864d9d6447ca",
+      "parent": "3f9eea09be8524e93ed2ae1671a052993c05c516",
+      "split": "candidate",
+      "patch_sha256": "ad51550276c09662d1a47d24c9d755472899a99de1869ddd6de700ffab119786",
+      "patch_tokens": 735,
+      "execution_job": "6b1b3e041d2c2e31c0b35a82"
+    },
+    {
+      "repo": "ramda/ramda",
+      "commit": "165d2ae662e6ce31cb4a56e22bbc8ee06eb32bcf",
+      "parent": "6dd4ac95f9e1ca5597188e12b5b7df9f50de4693",
+      "split": "candidate",
+      "patch_sha256": "ac97fd6c255e5b57feacd5c55bd81f47edb379119ca8dfc44f99d747605ab592",
+      "patch_tokens": 175,
+      "execution_job": "6b1b3e9f7e960a4a633565dd"
+    },
+    {
+      "repo": "ramda/ramda",
+      "commit": "241f81126cefe87147120b09ab4090c0ca89b244",
+      "parent": "de5803d77e9bb1b19cacfc4bc131eb341f996c97",
+      "split": "candidate",
+      "patch_sha256": "c049cbb57828aa578a45bd94e32c00bd90f47df396554412dacd54c77dd67b2c",
+      "patch_tokens": 242,
+      "execution_job": "6b1b3e9f7e960a4a633565dd"
+    },
+    {
+      "repo": "ramda/ramda",
+      "commit": "cb73de992692342790c91b798757c188d2122b62",
+      "parent": "171b34e9d3b38111bf3d909bf2f0e1467c6a5053",
+      "split": "candidate",
+      "patch_sha256": "1efc9970c6d3bb0ac31b04364e27c6f99d4dc32dbad18834dd745f4661724c6e",
+      "patch_tokens": 1569,
+      "execution_job": "6b1b3e9f7e960a4a633565dd"
+    },
+    {
+      "repo": "ramda/ramda",
+      "commit": "dec329da9cfc683523e8804e99121d48e5c73570",
+      "parent": "a4998cf763388534a07619a93bf13ec3823d5517",
+      "split": "candidate",
+      "patch_sha256": "f067cd857a2e7875e5192b7f38ec968e4a3333b46f4c6e7fe7185166a032d31e",
+      "patch_tokens": 664,
+      "execution_job": "6b1b3e9f7e960a4a633565dd"
+    },
+    {
+      "repo": "ramda/ramda",
+      "commit": "8b612438c2f6791632afe75fc67770c379d36580",
+      "parent": "c7aef9ad5e98edef184dffb03fc6c1e7e067f1a4",
+      "split": "candidate",
+      "patch_sha256": "b7190cedbc9c285a25abfcf018830d7d19511dc9c9193a3bb9aecfc721e1e65f",
+      "patch_tokens": 248,
+      "execution_job": "6b1b3e9f7e960a4a633565dd"
+    },
+    {
+      "repo": "ramda/ramda",
+      "commit": "37c568af5952a0bc7f9c9305be267a3a143af37e",
+      "parent": "7eefed339661440671aa770822af399bc50f944a",
+      "split": "candidate",
+      "patch_sha256": "a84675f15c286645e448aebebdf7e15b4df842a521da702f8876801d1566ba1b",
+      "patch_tokens": 1289,
+      "execution_job": "6b1b3e9f7e960a4a633565dd"
+    },
+    {
+      "repo": "ramda/ramda",
+      "commit": "e575baa5e3cb47a42648258298d976d526e61b1b",
+      "parent": "4bb8dd81cb5d8ba522836426543f72e35cdc2b90",
+      "split": "candidate",
+      "patch_sha256": "fe1011cf83e1e84fdbf3441ce3b758e077fb21069c04943a02e386ab9c4ea789",
+      "patch_tokens": 297,
+      "execution_job": "6b1b3e9f7e960a4a633565dd"
+    },
+    {
+      "repo": "ramda/ramda",
+      "commit": "ab928b3a9a3229b76bde2cd2f20f413cd50c3f78",
+      "parent": "049893d27c16b1632e8a3af76b813ebf1a2a407f",
+      "split": "candidate",
+      "patch_sha256": "0503aebcf57d2163b3a2c8adaba3c2c01b8dd681637976102092454a2dc2815b",
+      "patch_tokens": 221,
+      "execution_job": "6b1b3e9f7e960a4a633565dd"
+    },
+    {
+      "repo": "ramda/ramda",
+      "commit": "1bd60c53d18c04e93f51d6cff0070d8320a8a790",
+      "parent": "727770903c09351dc1a981b03ba87a97b9d1cd3e",
+      "split": "candidate",
+      "patch_sha256": "dfae9cfead7932b5f381d865b8689f4ab412f349da3f356d0b8e0f851997f34e",
+      "patch_tokens": 265,
+      "execution_job": "6b1b3e9f1d2c2e31c0b35d54"
+    },
+    {
+      "repo": "ramda/ramda",
+      "commit": "56072b23532058d99d2f85108ef7fb8387a98c8e",
+      "parent": "31ed57432232da47f697fe8bc0a9e4789558d5f2",
+      "split": "candidate",
+      "patch_sha256": "a33a8c440009cb165014b1e13711bf1bb8b53938bb20fe2b45e07a8a23d76d8b",
+      "patch_tokens": 487,
+      "execution_job": "6b1b3e9f1d2c2e31c0b35d54"
+    },
+    {
+      "repo": "ramda/ramda",
+      "commit": "84af16091e8c19518f189a8cf087d1318ff57d60",
+      "parent": "9dbcacbe4c3c7963984c44da9c23a2ed10e3bc8b",
+      "split": "candidate",
+      "patch_sha256": "b9c81eab8c1c070f65b6700d2e568cc9d82d6a259b670f6ceb00d237aff2690c",
+      "patch_tokens": 283,
+      "execution_job": "6b1b3e9f1d2c2e31c0b35d54"
+    },
+    {
+      "repo": "ramda/ramda",
+      "commit": "4e5fffe221e163591a6db2991461a500538a2bfd",
+      "parent": "cbc65c7f311a366aa3618a18c1a439a72f482218",
+      "split": "candidate",
+      "patch_sha256": "55a4c9e628fba15e0e1b6e60a7360e42e74dc98ea6052702cdeacafc4a283b4f",
+      "patch_tokens": 1654,
+      "execution_job": "6b1b3e9f1d2c2e31c0b35d54"
+    },
+    {
+      "repo": "ramda/ramda",
+      "commit": "058646e022e8f1cd6afdee1d5b5395aa39990583",
+      "parent": "60b1b80a7917598f5b3bb23c20beb8f971a8f72a",
+      "split": "candidate",
+      "patch_sha256": "0a470af7bbc805f3fe4c781794426be9f97c96a69db1cc89bbae8c7a5798e124",
+      "patch_tokens": 255,
+      "execution_job": "6b1b3e9f1d2c2e31c0b35d54"
+    },
+    {
+      "repo": "ramda/ramda",
+      "commit": "04fa9ef9ee976644d952ff6bc0d53b2ac66573ec",
+      "parent": "1cd34a0dc028c1eaf44f22b9900c4bde8e1b7848",
+      "split": "candidate",
+      "patch_sha256": "b2c642891f853d70b7d69130d2ddc11a03041a01573f1bbff15ae324af2b5d96",
+      "patch_tokens": 273,
+      "execution_job": "6b1b3e9f1d2c2e31c0b35d54"
+    },
+    {
+      "repo": "ramda/ramda",
+      "commit": "a09581f9b196352b58e89b5ec29e29ae932605c7",
+      "parent": "30b719b4ab4f7c805b0f066f3e55ef4fd707fbac",
+      "split": "candidate",
+      "patch_sha256": "235b64338a543314ff604e9054bdcd0dec8ca3cccf9497ba41ab593a09497a2d",
+      "patch_tokens": 195,
+      "execution_job": "6b1b3e9f1d2c2e31c0b35d54"
+    },
+    {
+      "repo": "ramda/ramda",
+      "commit": "b38449a714b81af28ffcdea4aa674ef5bb3d4929",
+      "parent": "f7de90bcb02dedd5bf799142b1127136c108b546",
+      "split": "candidate",
+      "patch_sha256": "491426c60d1642500588b819103d91d5879d96c75a7068911409601401665c0c",
+      "patch_tokens": 1261,
+      "execution_job": "6b1b3ea07e960a4a633565df"
+    },
+    {
+      "repo": "ramda/ramda",
+      "commit": "f3023ea9fc16b2665be890e73d80746cdf2f4112",
+      "parent": "af3d323e3e6ec208799b7bd0736eca14d6849aff",
+      "split": "candidate",
+      "patch_sha256": "8a3deb7ae59dfcae17589bed6fc1a8b035f178a812a55a9051b7b9525c157536",
+      "patch_tokens": 285,
+      "execution_job": "6b1b3ea07e960a4a633565df"
+    },
+    {
+      "repo": "simple-statistics/simple-statistics",
+      "commit": "361180e44f52604802a5ca655db7fc07ec29188a",
+      "parent": "551ad9eebea7daa85f145f2cf8fe5e70b847aeb4",
+      "split": "candidate",
+      "patch_sha256": "bf517c166c63a6bb3d5443a5fa796c1b8080b6151d359f537a41e2985c28f445",
+      "patch_tokens": 117,
+      "execution_job": "6b1b3f687e960a4a6335699b"
+    },
+    {
+      "repo": "simple-statistics/simple-statistics",
+      "commit": "20c4b1246754e4e9b22568a85ff12428195bc1ac",
+      "parent": "e13a4f6538f3a9f2a81726fccb9d62b6eb45516b",
+      "split": "candidate",
+      "patch_sha256": "64cf4e5d4b6fb454926a1dddf891d47e8d55a24a7e436a8255f26786867756a3",
+      "patch_tokens": 298,
+      "execution_job": "6b1b3f687e960a4a6335699b"
+    },
+    {
+      "repo": "simple-statistics/simple-statistics",
+      "commit": "d287f0b0c74e0df8e193550dd89c5c06001ee32e",
+      "parent": "2ed0e965e8ce954b752a9100e123cfb17d03b2cf",
+      "split": "candidate",
+      "patch_sha256": "f0eb0b3b9e194556323ef5b67422f8116a6eceb6858504ccbef7b2a7e8e22191",
+      "patch_tokens": 675,
+      "execution_job": "6b1b3f687e960a4a6335699b"
+    },
+    {
+      "repo": "simple-statistics/simple-statistics",
+      "commit": "2ed0e965e8ce954b752a9100e123cfb17d03b2cf",
+      "parent": "1af354f997bc3f11a3339cbe3de3f5bf246f5f02",
+      "split": "candidate",
+      "patch_sha256": "53867fb4905989f737fe921f56bd0204adeac3190865e176624ceee2fed53c9c",
+      "patch_tokens": 518,
+      "execution_job": "6b1b3f687e960a4a6335699b"
+    },
+    {
+      "repo": "simple-statistics/simple-statistics",
+      "commit": "3efbc0b6fa1b0db94431c6a890c48a23c3ba12b6",
+      "parent": "d9193da2ec5b5262466a75fcbf0f2e77e6d56300",
+      "split": "candidate",
+      "patch_sha256": "a82d58c0c4aae7c7cd903f6ab5679eba7bd1da7a3404c0b568d17d1212b20531",
+      "patch_tokens": 576,
+      "execution_job": "6b1b3f687e960a4a6335699b"
+    },
+    {
+      "repo": "simple-statistics/simple-statistics",
+      "commit": "d9193da2ec5b5262466a75fcbf0f2e77e6d56300",
+      "parent": "d3b45a0f955025e527a05a4942c4de3fc2141ad4",
+      "split": "candidate",
+      "patch_sha256": "5221e0e146ec635c96974fcc29eeeb83cd10b4c8984edc74a1fb463932d21915",
+      "patch_tokens": 168,
+      "execution_job": "6b1b3f687e960a4a6335699b"
+    },
+    {
+      "repo": "simple-statistics/simple-statistics",
+      "commit": "f52890d1649f45a7e7614803eac29b0e85985af3",
+      "parent": "e0bab0f11e0bea7451d7b7efd3803a511ee66f22",
+      "split": "candidate",
+      "patch_sha256": "da03cc54ae6632d6988f7272c41de2a124feab313b0b2539c4aeaddee493d932",
+      "patch_tokens": 766,
+      "execution_job": "6b1b3f687e960a4a6335699b"
+    },
+    {
+      "repo": "simple-statistics/simple-statistics",
+      "commit": "f364089afeb65774b72f0a7c303f6407d0f90d4d",
+      "parent": "5ee3e8be581ffd4a4b372d5da11cda8c53a0e6bd",
+      "split": "candidate",
+      "patch_sha256": "b13b7bc7ecf1e8474a556deefeda8544977ac3f981647131a913556666efe688",
+      "patch_tokens": 168,
+      "execution_job": "6b1b3f687e960a4a6335699b"
+    },
+    {
+      "repo": "simple-statistics/simple-statistics",
+      "commit": "d3e92a67b37c846afc38a7236edcf9fa0b1fc2b1",
+      "parent": "806fc5cc6ddc1b7a02d143368f0493537c7f7d69",
+      "split": "candidate",
+      "patch_sha256": "df562ce0325c56820cd7a73a41b5657ec1e01d2a04efd20ae7a4cca696bb9fde",
+      "patch_tokens": 550,
+      "execution_job": "6b1b3f687e960a4a6335699b"
+    },
+    {
+      "repo": "simple-statistics/simple-statistics",
+      "commit": "a7b0357b8da0f4f4061e9600d2864698fdf660c6",
+      "parent": "48b4edd39f924622c6b4274afa7bf8661c3233ff",
+      "split": "candidate",
+      "patch_sha256": "098a13d3f5dc850575a4749582ad1cb19fe1f51ce0aa937938df81a5970a32f9",
+      "patch_tokens": 175,
+      "execution_job": "6b1b3f687e960a4a6335699b"
+    },
+    {
+      "repo": "simple-statistics/simple-statistics",
+      "commit": "48b4edd39f924622c6b4274afa7bf8661c3233ff",
+      "parent": "2c1e37450ff11ac6dd5fae874dc4b79c1c0f0d52",
+      "split": "candidate",
+      "patch_sha256": "fa8ae65ba488e030f350acb9181421073fad26aa791f5e3e82615c8b44e4bfc7",
+      "patch_tokens": 286,
+      "execution_job": "6b1b3f687e960a4a6335699b"
+    },
+    {
+      "repo": "simple-statistics/simple-statistics",
+      "commit": "714d22ab60f2963574a7ed03a2f5917391079484",
+      "parent": "2363d930f6f60cb31acddb4b8ca5bfa1338dc987",
+      "split": "candidate",
+      "patch_sha256": "55848ef7ccdc0c99c3824c4d39461ad5d10b4cf93dea82594c70e7aa1c8ab121",
+      "patch_tokens": 296,
+      "execution_job": "6b1b3f687e960a4a6335699b"
+    },
+    {
+      "repo": "simple-statistics/simple-statistics",
+      "commit": "ec2cfc744b1ae33117eeaf24abc30dad73f69581",
+      "parent": "cbbae6d7e476dd64d059352146b4ccd1ced9fec8",
+      "split": "candidate",
+      "patch_sha256": "c20bc916b3736a58968fa0a2e1cdcf00bad0bd130fc03ab3553f3104d0965c51",
+      "patch_tokens": 324,
+      "execution_job": "6b1b3f687e960a4a6335699b"
+    },
+    {
+      "repo": "simple-statistics/simple-statistics",
+      "commit": "cbbae6d7e476dd64d059352146b4ccd1ced9fec8",
+      "parent": "3ca20c841dd6870c18a8f91a71e29226419b8e17",
+      "split": "candidate",
+      "patch_sha256": "193d72d34975e4d46d747edb3de7130b01418fc5983c6d032ce2872ab277f390",
+      "patch_tokens": 701,
+      "execution_job": "6b1b3f687e960a4a6335699b"
+    },
+    {
+      "repo": "simple-statistics/simple-statistics",
+      "commit": "e74db069bd4df558daadd5731e391bcb38d30adf",
+      "parent": "a48dc2675b3bd7d2a8b8c44856ef41bdd2196eb6",
+      "split": "candidate",
+      "patch_sha256": "16cb1120e41ca449c0fb3e1f3d82fb681591ed9ac667bc8a17b632e7e5470a06",
+      "patch_tokens": 875,
+      "execution_job": "6b1b3f687e960a4a6335699b"
+    },
+    {
+      "repo": "simple-statistics/simple-statistics",
+      "commit": "a48dc2675b3bd7d2a8b8c44856ef41bdd2196eb6",
+      "parent": "b6debf95b256d3d6c226fac7bf210363ff339bdf",
+      "split": "candidate",
+      "patch_sha256": "cac213889d6ec08cf510216b456c5a79d99ee4b88dac7edb3020c11945717929",
+      "patch_tokens": 154,
+      "execution_job": "6b1b3f687e960a4a6335699b"
+    },
+    {
+      "repo": "simple-statistics/simple-statistics",
+      "commit": "b6debf95b256d3d6c226fac7bf210363ff339bdf",
+      "parent": "2239688858150d922510077417f5327b89d57601",
+      "split": "candidate",
+      "patch_sha256": "a4f506e0f72744098986a8dd91c3352f0cd3b7c8ba38a0b505c860c95c40c666",
+      "patch_tokens": 761,
+      "execution_job": "6b1b3f687e960a4a6335699b"
+    },
+    {
+      "repo": "simple-statistics/simple-statistics",
+      "commit": "5b73a3c65243d6658511dc64ae25ed73774d349e",
+      "parent": "e8518facddde8f5a41eabd7fc92fffbb62aeb1f0",
+      "split": "candidate",
+      "patch_sha256": "270e9427d5314dfdae2d3adea85f1b1bd935cfd304970192c7e2821e09bb12f1",
+      "patch_tokens": 206,
+      "execution_job": "6b1b3f687e960a4a6335699b"
+    },
+    {
+      "repo": "simple-statistics/simple-statistics",
+      "commit": "e8518facddde8f5a41eabd7fc92fffbb62aeb1f0",
+      "parent": "f2a67a378334f0ba998786f150f94b5c8c062539",
+      "split": "candidate",
+      "patch_sha256": "cd7b25abe4fcf7becb30332628d8b83edfd5800af4733024f8cc5645659b1e66",
+      "patch_tokens": 240,
+      "execution_job": "6b1b3f687e960a4a6335699b"
+    },
+    {
+      "repo": "simple-statistics/simple-statistics",
+      "commit": "894958aaedf234fca0b56cee903cff4c28c80477",
+      "parent": "a078231c2f62ab1fc885d527b044e7d36a433b80",
+      "split": "candidate",
+      "patch_sha256": "acfbfe9aa6d642638b64713dc6b16f92aec3362f3a66c33b4031cfdbd5977808",
+      "patch_tokens": 976,
+      "execution_job": "6b1b3f687e960a4a6335699b"
+    },
+    {
+      "repo": "simple-statistics/simple-statistics",
+      "commit": "2149cff920f891d56d92420dc0224b02c8c88354",
+      "parent": "7e9884e94d1883224eac652a7db16346ccad1732",
+      "split": "candidate",
+      "patch_sha256": "f02211c6b5d985fb1b682ae0a14a662d167b7e10c2ffa91a9c3f08e951764d99",
+      "patch_tokens": 2667,
+      "execution_job": "6b1b3f687e960a4a6335699b"
+    },
+    {
+      "repo": "simple-statistics/simple-statistics",
+      "commit": "0779f22eebbbaeb4e6b4b37a477c27e4ce933cdc",
+      "parent": "13530b2557022647f8164d01ed9c9deeb14dbf1f",
+      "split": "candidate",
+      "patch_sha256": "655b96dcc85ef8aaafcb2a92d76aa8e1e4c7790f15843e41b304024206924541",
+      "patch_tokens": 920,
+      "execution_job": "6b1b3f687e960a4a6335699b"
+    },
+    {
+      "repo": "simple-statistics/simple-statistics",
+      "commit": "13530b2557022647f8164d01ed9c9deeb14dbf1f",
+      "parent": "43e343916c3829e0f56d3e67c6f79fe9e9a5cec7",
+      "split": "candidate",
+      "patch_sha256": "095e2756ac3665f55a547947b4f76e221fef4c8f912f661a47a1143f48f574a9",
+      "patch_tokens": 221,
+      "execution_job": "6b1b3f687e960a4a6335699b"
+    },
+    {
+      "repo": "simple-statistics/simple-statistics",
+      "commit": "43e343916c3829e0f56d3e67c6f79fe9e9a5cec7",
+      "parent": "f9d368f4878c0e99197296dce22f1add1ecf9601",
+      "split": "candidate",
+      "patch_sha256": "e55e0e56cfc107531b465a829bd66258a2be7ffe2fe0edb2fa924e20eed724b2",
+      "patch_tokens": 210,
+      "execution_job": "6b1b3f687e960a4a6335699b"
+    }
+  ]
+}

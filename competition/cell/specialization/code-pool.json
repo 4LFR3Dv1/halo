@@ -1,0 +1,88 @@
+{
+  "sha256": "2559a304366cde3dd48d1447451aab71eb847396cd810cc8626172fb1b39223f",
+  "tokenizer_revision": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+  "tokenizer_sha256": "acfb8b5f1aefe5b6705cb33f4bd82e0525efcd6c26658f26a15397696983262e",
+  "repos": {
+    "d3/d3-geo": {
+      "windows": 108,
+      "tokens": 32194,
+      "files": 55,
+      "license_blobs": {
+        "LICENSE": "ab12e8be96788f63449f10ee0035e7230b7b2563"
+      }
+    },
+    "d3/d3-hierarchy": {
+      "windows": 55,
+      "tokens": 12818,
+      "files": 33,
+      "license_blobs": {
+        "LICENSE": "a8918c41d974616d6c8d3e31d76af1923028083a"
+      }
+    },
+    "d3/d3-interpolate": {
+      "windows": 29,
+      "tokens": 5964,
+      "files": 25,
+      "license_blobs": {
+        "LICENSE": "a8918c41d974616d6c8d3e31d76af1923028083a"
+      }
+    },
+    "d3/d3-scale": {
+      "windows": 35,
+      "tokens": 10062,
+      "files": 22,
+      "license_blobs": {
+        "LICENSE": "a8918c41d974616d6c8d3e31d76af1923028083a"
+      }
+    },
+    "d3/d3-selection": {
+      "windows": 55,
+      "tokens": 8336,
+      "files": 49,
+      "license_blobs": {
+        "LICENSE": "a8918c41d974616d6c8d3e31d76af1923028083a"
+      }
+    },
+    "d3/d3-shape": {
+      "windows": 88,
+      "tokens": 22017,
+      "files": 55,
+      "license_blobs": {
+        "LICENSE": "a8918c41d974616d6c8d3e31d76af1923028083a"
+      }
+    },
+    "date-fns/date-fns": {
+      "windows": 1482,
+      "tokens": 401584,
+      "files": 815,
+      "license_blobs": {}
+    },
+    "gka/chroma.js": {
+      "windows": 161,
+      "tokens": 42438,
+      "files": 97,
+      "license_blobs": {
+        "LICENSE": "229c24a9072d6a5278b299ad7a32da13e0c497b6"
+      }
+    },
+    "mljs/matrix": {
+      "windows": 151,
+      "tokens": 51581,
+      "files": 35,
+      "license_blobs": {
+        "LICENSE": "4db90ab89db9b341a8d98ef167f6b109b1281a15"
+      }
+    },
+    "vega/vega-lite": {
+      "windows": 892,
+      "tokens": 312250,
+      "files": 189,
+      "license_blobs": {
+        "LICENSE": "850162439caa666a0761260bc6b7ecbc25a6dbf3"
+      }
+    }
+  },
+  "windows": 3056,
+  "tokens": 899244,
+  "files": 1375
+}

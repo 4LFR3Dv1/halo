@@ -1,0 +1,269 @@
+{
+  "job": "6b1b3e9f1d2c2e31c0b35d54",
+  "seconds": 296,
+  "rows": {
+    "3e100e9b899874bbe7d98ee43a8e89e6380cd986": {
+      "qualified": false,
+      "reference": {
+        "tests": 8,
+        "pass": 8,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 8,
+        "pass": 0,
+        "fail": 8,
+        "assertions": []
+      }
+    },
+    "1bd60c53d18c04e93f51d6cff0070d8320a8a790": {
+      "qualified": true,
+      "reference": {
+        "tests": 5,
+        "pass": 5,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 5,
+        "pass": 4,
+        "fail": 1,
+        "assertions": [
+          "test returns true if string matches dotAll pattern"
+        ]
+      }
+    },
+    "56072b23532058d99d2f85108ef7fb8387a98c8e": {
+      "qualified": true,
+      "reference": {
+        "tests": 6,
+        "pass": 6,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 6,
+        "pass": 5,
+        "fail": 1,
+        "assertions": [
+          "identical does not access the placeholder property of its arguments which is forbidden for cross-origin browser windows"
+        ]
+      }
+    },
+    "a1a90ddd34c66d8738598beccbb0d50c3ed9ad99": {
+      "qualified": false,
+      "reference": {
+        "tests": 7,
+        "pass": 7,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 7,
+        "pass": 7,
+        "fail": 0,
+        "assertions": []
+      }
+    },
+    "fd278f42f82cefebdfe9ef14b86b8880ee52668b": {
+      "qualified": false,
+      "reference": {
+        "tests": 3,
+        "pass": 3,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 3,
+        "pass": 0,
+        "fail": 3,
+        "assertions": []
+      }
+    },
+    "84af16091e8c19518f189a8cf087d1318ff57d60": {
+      "qualified": true,
+      "reference": {
+        "tests": 30,
+        "pass": 30,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 30,
+        "pass": 20,
+        "fail": 10,
+        "assertions": [
+          "deep clone typed arrays clones Uint16Array",
+          "deep clone typed arrays clones Int8Array",
+          "deep clone typed arrays clones Uint8Array",
+          "deep clone typed arrays clones Uint8ClampedArray",
+          "deep clone typed arrays clones Int16Array",
+          "deep clone typed arrays clones Uint16Array",
+          "deep clone typed arrays clones Int32Array",
+          "deep clone typed arrays clones Uint32Array",
+          "deep clone typed arrays clones Float32Array",
+          "deep clone typed arrays clones Float64Array"
+        ]
+      }
+    },
+    "95ed1c1a71d6c32af35318212ae2f3797e10e93f": {
+      "qualified": false,
+      "reference": {
+        "tests": 10,
+        "pass": 10,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 10,
+        "pass": 8,
+        "fail": 2,
+        "assertions": []
+      }
+    },
+    "39a16870c83089800909e564387706af7eb0b85f": {
+      "qualified": false,
+      "reference": {
+        "tests": 4,
+        "pass": 4,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 4,
+        "pass": 0,
+        "fail": 4,
+        "assertions": []
+      }
+    },
+    "4e5fffe221e163591a6db2991461a500538a2bfd": {
+      "qualified": true,
+      "reference": {
+        "tests": 11,
+        "pass": 11,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 11,
+        "pass": 0,
+        "fail": 11,
+        "assertions": [
+          "modifyPath throws error for non-function transformations"
+        ]
+      }
+    },
+    "058646e022e8f1cd6afdee1d5b5395aa39990583": {
+      "qualified": true,
+      "reference": {
+        "tests": 8,
+        "pass": 8,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 8,
+        "pass": 7,
+        "fail": 1,
+        "assertions": [
+          "evolve ignores transformations if the input value is not Array and Object"
+        ]
+      }
+    },
+    "04fa9ef9ee976644d952ff6bc0d53b2ac66573ec": {
+      "qualified": true,
+      "reference": {
+        "tests": 20,
+        "pass": 20,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 20,
+        "pass": 18,
+        "fail": 2,
+        "assertions": [
+          "deep clone objects only own properties be copied",
+          "deep clone objects the prototype should keep the same"
+        ]
+      }
+    },
+    "1e0e5006129f0369700308135f9f0a28fae617ed": {
+      "qualified": false,
+      "reference": {
+        "tests": 3,
+        "pass": 3,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 3,
+        "pass": 0,
+        "fail": 3,
+        "assertions": []
+      }
+    },
+    "937890662254efd2ed28572fb0703d24ed41f9ec": {
+      "qualified": false,
+      "reason": "install"
+    },
+    "34e88148ab3559516cd63b9d22fb9c4dfe67aaea": {
+      "qualified": false,
+      "reference": {
+        "tests": 3,
+        "pass": 3,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 3,
+        "pass": 0,
+        "fail": 3,
+        "assertions": []
+      }
+    },
+    "a09581f9b196352b58e89b5ec29e29ae932605c7": {
+      "qualified": true,
+      "reference": {
+        "tests": 6,
+        "pass": 6,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 6,
+        "pass": 5,
+        "fail": 1,
+        "assertions": [
+          "filter correctly uses fantasy-land implementations"
+        ]
+      }
+    },
+    "5b0ea82c88f0b50ffd5a013f7d64a4d6822dcf8d": {
+      "qualified": false,
+      "reference": {
+        "tests": 29,
+        "pass": 28,
+        "fail": 1,
+        "assertions": [
+          "propOr returns the value when supplied an object with a nil value"
+        ]
+      },
+      "parent_with_tests": {
+        "tests": 29,
+        "pass": 22,
+        "fail": 7,
+        "assertions": [
+          "path returns undefined for non-object items",
+          "pathOr returns the default for non-object items",
+          "paths takes paths and returns values at those paths",
+          "paths throws an error for items not found in an object",
+          "paths does not index into strings values",
+          "paths raises an error for items not found in a list",
+          "propOr returns the value when supplied an object with a nil value"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "revisions": {
+    "ramda/ramda": "f4b2e35ff433e18c751326b82acc3c6ab3585e18",
+    "d3/d3-geo": "2e0a8b54f2071838c695090754bf4ffc848477dd",
+    "d3/d3-shape": "48978638595cf677f6e6c0bdf195e132568fca58",
+    "d3/d3-scale": "69056cda92e3d1d72ddd68a84f42246da5b1560d",
+    "d3/d3-selection": "ec6aa4a8eaa7d52eeb7a085190ebccdfc12a14b1",
+    "d3/d3-interpolate": "2f4cba6cdfe1e5fb4831fe3dc8939adf898d8556",
+    "gka/chroma.js": "5f7e0bce31729f2134b5ffb734ac6a1d13f894e0",
+    "simple-statistics/simple-statistics": "cc130a5adac67d13fe775d98739b6692aaee379a",
+    "mljs/matrix": "da8f1f605ba315613f53de179cdb960b1bef5747",
+    "d3/d3-hierarchy": "41f11f82647566c90150272210c50188dec4071b",
+    "date-fns/date-fns": "a9739fb3e5384a810e90d7376446f6d84ecc5029",
+    "vega/vega-lite": "3b5f5d4c3f084420d8abbbfc7a8dd5bdbf7b1adc"
+  },
+  "counts": {
+    "ramda/ramda": 70,
+    "d3/d3-geo": 11,
+    "d3/d3-shape": 23,
+    "d3/d3-scale": 16,
+    "d3/d3-selection": 2,
+    "d3/d3-interpolate": 3,
+    "gka/chroma.js": 61,
+    "simple-statistics/simple-statistics": 52,
+    "mljs/matrix": 52,
+    "d3/d3-hierarchy": 14,
+    "date-fns/date-fns": 50,
+    "vega/vega-lite": 42
+  },
+  "total": 396,
+  "sha256": "b5b8f09ae911df609847cca783b59d5c2da21d54ecb52622b18aa1c9c611b20b",
+  "status": "candidates with co-changed tests; require red/green execution and autonomous ceiling qualification"
+}

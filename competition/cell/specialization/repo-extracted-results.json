@@ -1,0 +1,342 @@
+{
+  "job": "6b1b408a7e960a4a63356eef",
+  "receipts": [
+    {
+      "commit": "c5a0f9f03629ec8747b9e782e20d2f0cc7bc586c",
+      "rep": 0,
+      "prompt_sha256": "bb9ee268d3081d2b17ddcc5f602e7523e31475ba8692910349a02dfaca2264c6",
+      "source_sha256": "30c93ccb6c36313b56304ef37d0c3e0627720dc888d496d958014ef86bca35ed",
+      "attempts": [
+        {
+          "cap": 32768,
+          "finish": "stop",
+          "cost": 0.00814416,
+          "tokens": 22409,
+          "sha256": "637f1583408e49730ffab93259102695d56c190b997da1caf74c4264592a8ff9"
+        }
+      ],
+      "suite": [
+        14,
+        12,
+        2
+      ],
+      "pass": false
+    },
+    {
+      "commit": "94e864d0e2c645c2d5e33dbfeb16e5c20165eee6",
+      "rep": 0,
+      "prompt_sha256": "02a3590aaf10069a1f0b2231cff8f66b8ed70334231221b454b602ba1f2dc5cf",
+      "source_sha256": "0a918ec1b3e30cc79257947e2cd10aaeef4ea7687d1be0c07038af68c3fdcd0d",
+      "attempts": [
+        {
+          "cap": 32768,
+          "finish": "stop",
+          "cost": 0.00096252,
+          "tokens": 2557,
+          "sha256": "363548c0328e7546b6235ae0e9ae17aa68be722a0759aa5a21436a6f34673c1c"
+        }
+      ],
+      "suite": [
+        10,
+        10,
+        0
+      ],
+      "pass": true
+    },
+    {
+      "commit": "f64d990d06110b1a33e37bc57ea475fd7a095977",
+      "rep": 0,
+      "prompt_sha256": "123aec2a4c4a388417d9fd34809a49a2cb71790a57b31286bf3f6b146f9c4222",
+      "source_sha256": "e4c3c1976bc10ad08937dbc137a7d99dda0cc239dffb88a646ba75e70e08b2e5",
+      "attempts": [
+        {
+          "cap": 32768,
+          "finish": "stop",
+          "cost": 0.002598,
+          "tokens": 3266,
+          "sha256": "5c9eb21152d590e3cb29ff129f6e769fed59e72724616e22721487ac041d6b06"
+        }
+      ],
+      "suite": [
+        11,
+        11,
+        0
+      ],
+      "pass": true
+    },
+    {
+      "commit": "5c8f6e6baab263685df807a94ce9ffbce9df1404",
+      "rep": 0,
+      "prompt_sha256": "7204f09a263e93617bba1b929510de6a67b785edc23fe2f0bcfec6172f616b41",
+      "source_sha256": "1bea27811581ff774513bf58f929c6e5fe19ff9795103f969a86ae917524d894",
+      "attempts": [
+        {
+          "cap": 32768,
+          "finish": "stop",
+          "cost": 0.00042108,
+          "tokens": 1007,
+          "sha256": "35cdb98da06bed74b6000f43b0739a5cb400df3548ba6bd0f8831503aa99b715"
+        }
+      ],
+      "suite": [
+        6,
+        6,
+        0
+      ],
+      "pass": true
+    },
+    {
+      "commit": "c5a0f9f03629ec8747b9e782e20d2f0cc7bc586c",
+      "rep": 1,
+      "prompt_sha256": "bb9ee268d3081d2b17ddcc5f602e7523e31475ba8692910349a02dfaca2264c6",
+      "source_sha256": "b6d92638226d21ad43545e779d8c59cdb2d10607f7022fb45e1d7bdd3e54c244",
+      "attempts": [
+        {
+          "cap": 32768,
+          "finish": "stop",
+          "cost": 0.00534084,
+          "tokens": 14622,
+          "sha256": "0a1ca35c7f5d766f3dfd1d6c3b905499151c68972ba7b861c858eba229ab5f8f"
+        }
+      ],
+      "suite": [
+        14,
+        14,
+        0
+      ],
+      "pass": true
+    },
+    {
+      "commit": "94e864d0e2c645c2d5e33dbfeb16e5c20165eee6",
+      "rep": 1,
+      "prompt_sha256": "02a3590aaf10069a1f0b2231cff8f66b8ed70334231221b454b602ba1f2dc5cf",
+      "source_sha256": "5399f235d8db57fab286337ee5171318eb5ef653a3cfb295bb8bd6a6c18c3db5",
+      "attempts": [
+        {
+          "cap": 32768,
+          "finish": "stop",
+          "cost": 0.00428448,
+          "tokens": 5834,
+          "sha256": "9c86ea9f4d87b9bdda46d9bd43381023330bc8eebfd9c94d99d61427b18add86"
+        }
+      ],
+      "suite": [
+        10,
+        10,
+        0
+      ],
+      "pass": true
+    },
+    {
+      "commit": "f64d990d06110b1a33e37bc57ea475fd7a095977",
+      "rep": 1,
+      "prompt_sha256": "123aec2a4c4a388417d9fd34809a49a2cb71790a57b31286bf3f6b146f9c4222",
+      "source_sha256": "a9cb48df1e180a6388e1967e0d55c84751be54ca49ce7332de5fe3c28f3cb0ab",
+      "attempts": [
+        {
+          "cap": 32768,
+          "finish": "stop",
+          "cost": 0.00225516,
+          "tokens": 5922,
+          "sha256": "8afd3167105609d13a9c23b8fbef964c4dc9d15fd3070af48dd0fcc42c366b35"
+        }
+      ],
+      "suite": [
+        11,
+        11,
+        0
+      ],
+      "pass": true
+    },
+    {
+      "commit": "5c8f6e6baab263685df807a94ce9ffbce9df1404",
+      "rep": 1,
+      "prompt_sha256": "7204f09a263e93617bba1b929510de6a67b785edc23fe2f0bcfec6172f616b41",
+      "source_sha256": "d0d1f76d577da396c655393dc9e91f3487bab82c2f0ca0b2d678e83dbbb78dfc",
+      "attempts": [
+        {
+          "cap": 32768,
+          "finish": "stop",
+          "cost": 0.00044988,
+          "tokens": 1087,
+          "sha256": "05eeff2868ba8e207d1495a53d1e6ed21b87155ec79edf160e46cc62378cf779"
+        }
+      ],
+      "suite": [
+        6,
+        6,
+        0
+      ],
+      "pass": true
+    },
+    {
+      "commit": "c5a0f9f03629ec8747b9e782e20d2f0cc7bc586c",
+      "rep": 2,
+      "prompt_sha256": "bb9ee268d3081d2b17ddcc5f602e7523e31475ba8692910349a02dfaca2264c6",
+      "source_sha256": "a6eacc5eb7e7d9275789a20cf3c6aea06600c1dbea3641ee3917e6dff5d84012",
+      "attempts": [
+        {
+          "cap": 32768,
+          "finish": "stop",
+          "cost": 0.01014288,
+          "tokens": 27961,
+          "sha256": "8140143135928df0a3d7bd215f3e99467d1cd62ceaa996c175d3e5464578b82d"
+        }
+      ],
+      "suite": [
+        14,
+        14,
+        0
+      ],
+      "pass": true
+    },
+    {
+      "commit": "94e864d0e2c645c2d5e33dbfeb16e5c20165eee6",
+      "rep": 2,
+      "prompt_sha256": "02a3590aaf10069a1f0b2231cff8f66b8ed70334231221b454b602ba1f2dc5cf",
+      "source_sha256": "6b849f29df9e75dfd5a1e006e88d1e4de9f9d79dedb91532e5df7ed9094b1045",
+      "attempts": [
+        {
+          "cap": 32768,
+          "finish": "stop",
+          "cost": 0.00178044,
+          "tokens": 4829,
+          "sha256": "40e60ef468efa56fcf8475f35ed7160bd44fca3f98cc24902036e59bef8ddfee"
+        }
+      ],
+      "suite": [
+        10,
+        10,
+        0
+      ],
+      "pass": true
+    },
+    {
+      "commit": "f64d990d06110b1a33e37bc57ea475fd7a095977",
+      "rep": 2,
+      "prompt_sha256": "123aec2a4c4a388417d9fd34809a49a2cb71790a57b31286bf3f6b146f9c4222",
+      "source_sha256": "8be0a68dbbbd5e3fe1b3dd9cbb7a3981a5312cf55e4dda0c2ce3f1ee09777096",
+      "attempts": [
+        {
+          "cap": 32768,
+          "finish": "stop",
+          "cost": 0.00164064,
+          "tokens": 4215,
+          "sha256": "9af16120dd0d17eb37fa574942b8b8572aeab1468d98d35ff4be943454cb966b"
+        }
+      ],
+      "suite": [
+        11,
+        11,
+        0
+      ],
+      "pass": true
+    },
+    {
+      "commit": "5c8f6e6baab263685df807a94ce9ffbce9df1404",
+      "rep": 2,
+      "prompt_sha256": "7204f09a263e93617bba1b929510de6a67b785edc23fe2f0bcfec6172f616b41",
+      "source_sha256": "04b1481d859bbecbeeaf30ef32b107cc4889bd8e19939383a768029b4614c563",
+      "attempts": [
+        {
+          "cap": 32768,
+          "finish": "stop",
+          "cost": 0.00046752,
+          "tokens": 1136,
+          "sha256": "2fc66c21c9c4b11dbc4155e30f772c5353848999d299cd6ece52f791f10322d2"
+        }
+      ],
+      "suite": [
+        6,
+        6,
+        0
+      ],
+      "pass": true
+    },
+    {
+      "commit": "c5a0f9f03629ec8747b9e782e20d2f0cc7bc586c",
+      "rep": 3,
+      "prompt_sha256": "bb9ee268d3081d2b17ddcc5f602e7523e31475ba8692910349a02dfaca2264c6",
+      "source_sha256": "db328b1b1c397fa4d596455f9c6aeb8967318750473702c5f445dbe4c97f05d5",
+      "attempts": [
+        {
+          "cap": 32768,
+          "finish": "stop",
+          "cost": 0.01498512,
+          "tokens": 20599,
+          "sha256": "83adceaed70334064fbcb6ac6b17b8bdcc62738d6ea67d201a9bfcc34bc895d2"
+        }
+      ],
+      "suite": [
+        14,
+        14,
+        0
+      ],
+      "pass": true
+    },
+    {
+      "commit": "94e864d0e2c645c2d5e33dbfeb16e5c20165eee6",
+      "rep": 3,
+      "prompt_sha256": "02a3590aaf10069a1f0b2231cff8f66b8ed70334231221b454b602ba1f2dc5cf",
+      "source_sha256": "2f0d574d5920fad95bc2b96c5aeba2b3f142f6e5dd95df8fdf5c513ab9f5c460",
+      "attempts": [
+        {
+          "cap": 32768,
+          "finish": "stop",
+          "cost": 0.00213144,
+          "tokens": 5804,
+          "sha256": "2f59b56f826e82049409f5a8e4d65af4fdf230181067acd4a60f9d389cccb040"
+        }
+      ],
+      "suite": [
+        10,
+        10,
+        0
+      ],
+      "pass": true
+    },
+    {
+      "commit": "f64d990d06110b1a33e37bc57ea475fd7a095977",
+      "rep": 3,
+      "prompt_sha256": "123aec2a4c4a388417d9fd34809a49a2cb71790a57b31286bf3f6b146f9c4222",
+      "source_sha256": "e0a13c61f913208957794e47570493cbaa05e011eb1ad771265a9faa2520b318",
+      "attempts": [
+        {
+          "cap": 32768,
+          "finish": "stop",
+          "cost": 0.00256584,
+          "tokens": 6785,
+          "sha256": "824ba9af24b78227bdf6444b5956c24755c7e308c03219bac2720849f2ed64fa"
+        }
+      ],
+      "suite": [
+        11,
+        11,
+        0
+      ],
+      "pass": true
+    },
+    {
+      "commit": "5c8f6e6baab263685df807a94ce9ffbce9df1404",
+      "rep": 3,
+      "prompt_sha256": "7204f09a263e93617bba1b929510de6a67b785edc23fe2f0bcfec6172f616b41",
+      "source_sha256": "73334df017ea0e5f2484e6d09b361cbb841e4d9a1c371bf2ab7c15cb9021ebe7",
+      "attempts": [
+        {
+          "cap": 32768,
+          "finish": "stop",
+          "cost": 0.00134904,
+          "tokens": 1711,
+          "sha256": "293b1b5f065f73fc73af61c5a78093a0723fecff2c1415c4709336605353ff33"
+        }
+      ],
+      "suite": [
+        6,
+        6,
+        0
+      ],
+      "pass": true
+    }
+  ],
+  "cpu_seconds": 53
+}

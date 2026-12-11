@@ -1,0 +1,138 @@
+[
+  {
+    "task": "unwind",
+    "variant": "original",
+    "split": "eval",
+    "rep": 0,
+    "attempts": [
+      {
+        "cap": 32768,
+        "finish": "stop",
+        "tokens": 5051,
+        "cost": 0.00365856,
+        "sha256": "9aa0a3e151f338cd89652c43a09d7c7afd00ab1bb0b04fb192edc2f1661948da",
+        "primary": 26,
+        "stress": 40
+      }
+    ]
+  },
+  {
+    "task": "unwind",
+    "variant": "typed",
+    "split": "eval",
+    "rep": 0,
+    "attempts": [
+      {
+        "cap": 32768,
+        "finish": "stop",
+        "tokens": 2945,
+        "cost": 0.00107208,
+        "sha256": "95e2ad792518c1733492837654dfb9b0b0869979fdff136b441d671b8f47fb8b",
+        "primary": 25,
+        "stress": 40
+      }
+    ]
+  },
+  {
+    "task": "unwind",
+    "variant": "original",
+    "split": "eval",
+    "rep": 1,
+    "attempts": [
+      {
+        "cap": 32768,
+        "finish": "stop",
+        "tokens": 19318,
+        "cost": 0.0069654,
+        "sha256": "9c76a475732426ab1da5949b1e42297bbf622e24815016e23cf58a4dcf52fa27",
+        "primary": 26,
+        "stress": 40
+      }
+    ]
+  },
+  {
+    "task": "unwind",
+    "variant": "typed",
+    "split": "eval",
+    "rep": 1,
+    "attempts": [
+      {
+        "cap": 32768,
+        "finish": "stop",
+        "tokens": 1949,
+        "cost": 0.00071352,
+        "sha256": "b7ad773e0bcaa826a9f6535c1a57e56f322c8986e53ecf7913eb0b860450ca8b",
+        "primary": 30,
+        "stress": 48
+      }
+    ]
+  },
+  {
+    "task": "unwind",
+    "variant": "original",
+    "split": "eval",
+    "rep": 2,
+    "attempts": [
+      {
+        "cap": 32768,
+        "finish": "stop",
+        "tokens": 13508,
+        "cost": 0.0097476,
+        "sha256": "0f6d1e6d7b2e1d0d99b1c4c723755dd4840bfe9094c94beb19fdd5b1a8e43765",
+        "primary": 26,
+        "stress": 40
+      }
+    ]
+  },
+  {
+    "task": "unwind",
+    "variant": "typed",
+    "split": "eval",
+    "rep": 2,
+    "attempts": [
+      {
+        "cap": 32768,
+        "finish": "stop",
+        "tokens": 3258,
+        "cost": 0.00118476,
+        "sha256": "83e607107655f1e9b0c514f2c4b36a17ef55dd752fe1895cd532e282a4095c2a",
+        "primary": 30,
+        "stress": 48
+      }
+    ]
+  },
+  {
+    "task": "unwind",
+    "variant": "original",
+    "split": "eval",
+    "rep": 3,
+    "attempts": [
+      {
+        "cap": 32768,
+        "finish": "stop",
+        "tokens": 8864,
+        "cost": 0.00320196,
+        "sha256": "80fa7aad98779287a9bba610d8e7f9f16ccd0fd8d5287399a36980a466f8b7c1",
+        "primary": 19,
+        "stress": 27
+      }
+    ]
+  },
+  {
+    "task": "unwind",
+    "variant": "typed",
+    "split": "eval",
+    "rep": 3,
+    "attempts": [
+      {
+        "cap": 32768,
+        "finish": "stop",
+        "tokens": 3282,
+        "cost": 0.0011934,
+        "sha256": "c355ffd5d73f954f805137420775dff0b02e4176e413eb10bdae7314b1265897",
+        "primary": 30,
+        "stress": 48
+      }
+    ]
+  }
+]

@@ -1,0 +1,554 @@
+{
+  "job": "6b1b3f687e960a4a6335699b",
+  "seconds": 29,
+  "rows": {
+    "361180e44f52604802a5ca655db7fc07ec29188a": {
+      "qualified": true,
+      "reference": {
+        "tests": 4,
+        "pass": 4,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 4,
+        "pass": 2,
+        "fail": 2,
+        "assertions": [
+          "does not mutate the input array"
+        ]
+      }
+    },
+    "20c4b1246754e4e9b22568a85ff12428195bc1ac": {
+      "qualified": true,
+      "reference": {
+        "tests": 4,
+        "pass": 4,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 4,
+        "pass": 3,
+        "fail": 1,
+        "assertions": [
+          "interpolates finite extreme values when their difference overflows"
+        ]
+      }
+    },
+    "fb2d9ad1516ef6be7ee2609040d2c5157f28a3dc": {
+      "qualified": false,
+      "reference": {
+        "tests": 1,
+        "pass": 1,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 1,
+        "pass": 0,
+        "fail": 1,
+        "assertions": []
+      }
+    },
+    "b5f6c6c846a9e666fa58221178479e8a3b1f371f": {
+      "qualified": false,
+      "reference": {
+        "tests": 1,
+        "pass": 0,
+        "fail": 1,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 1,
+        "pass": 0,
+        "fail": 1,
+        "assertions": []
+      }
+    },
+    "d287f0b0c74e0df8e193550dd89c5c06001ee32e": {
+      "qualified": true,
+      "reference": {
+        "tests": 5,
+        "pass": 5,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 5,
+        "pass": 3,
+        "fail": 2,
+        "assertions": [
+          "matches reference values",
+          "inverts errorFunction"
+        ]
+      }
+    },
+    "2ed0e965e8ce954b752a9100e123cfb17d03b2cf": {
+      "qualified": true,
+      "reference": {
+        "tests": 4,
+        "pass": 4,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 4,
+        "pass": 2,
+        "fail": 2,
+        "assertions": [
+          "throws on empty input instead of returning NaN",
+          "throws on empty input instead of returning NaN"
+        ]
+      }
+    },
+    "3efbc0b6fa1b0db94431c6a890c48a23c3ba12b6": {
+      "qualified": true,
+      "reference": {
+        "tests": 9,
+        "pass": 9,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 9,
+        "pass": 8,
+        "fail": 1,
+        "assertions": [
+          "sorted"
+        ]
+      }
+    },
+    "d9193da2ec5b5262466a75fcbf0f2e77e6d56300": {
+      "qualified": true,
+      "reference": {
+        "tests": 9,
+        "pass": 9,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 9,
+        "pass": 7,
+        "fail": 2,
+        "assertions": [
+          "Coincident points in different clusters have silhouette 0",
+          "Coincident clusters leave separated clusters unchanged"
+        ]
+      }
+    },
+    "f52890d1649f45a7e7614803eac29b0e85985af3": {
+      "qualified": true,
+      "reference": {
+        "tests": 9,
+        "pass": 9,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 9,
+        "pass": 6,
+        "fail": 3,
+        "assertions": [
+          "returns NaN when any value is NaN, wherever it appears",
+          "returns NaN when any value is NaN, wherever it appears",
+          "returns NaN bounds when any value is NaN, wherever it appears"
+        ]
+      }
+    },
+    "f364089afeb65774b72f0a7c303f6407d0f90d4d": {
+      "qualified": true,
+      "reference": {
+        "tests": 9,
+        "pass": 9,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 9,
+        "pass": 7,
+        "fail": 2,
+        "assertions": [
+          "quickselect preserves a range ending at zero",
+          "quickselect preserves a zero right bound when left is omitted"
+        ]
+      }
+    },
+    "d3e92a67b37c846afc38a7236edcf9fa0b1fc2b1": {
+      "qualified": true,
+      "reference": {
+        "tests": 5,
+        "pass": 5,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 5,
+        "pass": 4,
+        "fail": 1,
+        "assertions": [
+          "equal weights match mean even with catastrophic cancellation"
+        ]
+      }
+    },
+    "a7b0357b8da0f4f4061e9600d2864698fdf660c6": {
+      "qualified": true,
+      "reference": {
+        "tests": 7,
+        "pass": 7,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 7,
+        "pass": 5,
+        "fail": 2,
+        "assertions": [
+          "propagates NaN when the other values are zero",
+          "propagates NaN alongside infinite values"
+        ]
+      }
+    },
+    "48b4edd39f924622c6b4274afa7bf8661c3233ff": {
+      "qualified": true,
+      "reference": {
+        "tests": 10,
+        "pass": 10,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 10,
+        "pass": 6,
+        "fail": 4,
+        "assertions": [
+          "generates one empty combination when choosing zero objects",
+          "generates one empty combination from an empty collection",
+          "generates one empty combination from an empty collection"
+        ]
+      }
+    },
+    "714d22ab60f2963574a7ed03a2f5917391079484": {
+      "qualified": true,
+      "reference": {
+        "tests": 5,
+        "pass": 5,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 5,
+        "pass": 4,
+        "fail": 1,
+        "assertions": [
+          "is translation invariant"
+        ]
+      }
+    },
+    "ec2cfc744b1ae33117eeaf24abc30dad73f69581": {
+      "qualified": true,
+      "reference": {
+        "tests": 6,
+        "pass": 6,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 6,
+        "pass": 4,
+        "fail": 2,
+        "assertions": [
+          "Two clusters with two points each has metric 0.6",
+          "A singleton cluster has silhouette value 0, not NaN"
+        ]
+      }
+    },
+    "cbbae6d7e476dd64d059352146b4ccd1ced9fec8": {
+      "qualified": true,
+      "reference": {
+        "tests": 8,
+        "pass": 8,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 8,
+        "pass": 6,
+        "fail": 2,
+        "assertions": [
+          "keeps its precision when x values share a large offset",
+          "agrees with weightedLinearRegression when the weights are equal"
+        ]
+      }
+    },
+    "3ca20c841dd6870c18a8f91a71e29226419b8e17": {
+      "qualified": false,
+      "reference": {
+        "tests": 14,
+        "pass": 14,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 14,
+        "pass": 14,
+        "fail": 0,
+        "assertions": []
+      }
+    },
+    "02907dd702cbc7c31ea840ca6a1bfec90cbff01c": {
+      "qualified": false,
+      "reference": {
+        "tests": 1,
+        "pass": 0,
+        "fail": 1,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 1,
+        "pass": 0,
+        "fail": 1,
+        "assertions": []
+      }
+    },
+    "e74db069bd4df558daadd5731e391bcb38d30adf": {
+      "qualified": true,
+      "reference": {
+        "tests": 9,
+        "pass": 9,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 9,
+        "pass": 7,
+        "fail": 2,
+        "assertions": [
+          "can calculate the biased skewness",
+          "biased and unadjusted skewness differ by the known factor"
+        ]
+      }
+    },
+    "a48dc2675b3bd7d2a8b8c44856ef41bdd2196eb6": {
+      "qualified": true,
+      "reference": {
+        "tests": 8,
+        "pass": 8,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 8,
+        "pass": 6,
+        "fail": 2,
+        "assertions": [
+          "train does not modify the caller's feature array",
+          "train does not keep a reference to the caller's array"
+        ]
+      }
+    },
+    "b6debf95b256d3d6c226fac7bf210363ff339bdf": {
+      "qualified": true,
+      "reference": {
+        "tests": 11,
+        "pass": 11,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 11,
+        "pass": 6,
+        "fail": 5,
+        "assertions": [
+          "gamma should satisfy the recurrence it is lifted by",
+          "gamma(0.5) should be very close to sqrt(pi)",
+          "gamma(1.5) should be very close to sqrt(pi) / 2",
+          "gamma just above 1 should be accurate",
+          "gamma in (0, 1) should be accurate"
+        ]
+      }
+    },
+    "2239688858150d922510077417f5327b89d57601": {
+      "qualified": false,
+      "reference": {
+        "tests": 7,
+        "pass": 7,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 1,
+        "pass": 0,
+        "fail": 1,
+        "assertions": []
+      }
+    },
+    "cc052d67c18258c836b5a67fc7c7b1bf93574510": {
+      "qualified": false,
+      "reference": {
+        "tests": 5,
+        "pass": 5,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 1,
+        "pass": 0,
+        "fail": 1,
+        "assertions": []
+      }
+    },
+    "5b73a3c65243d6658511dc64ae25ed73774d349e": {
+      "qualified": true,
+      "reference": {
+        "tests": 1,
+        "pass": 1,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 1,
+        "pass": 0,
+        "fail": 1,
+        "assertions": [
+          "has the published upper-tail critical value at 25 degrees of freedom"
+        ]
+      }
+    },
+    "e8518facddde8f5a41eabd7fc92fffbb62aeb1f0": {
+      "qualified": true,
+      "reference": {
+        "tests": 3,
+        "pass": 3,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 3,
+        "pass": 1,
+        "fail": 2,
+        "assertions": [
+          "matches published values where the series converges slowest",
+          "negative z stays the complement of positive z"
+        ]
+      }
+    },
+    "5c54a636c7c7dbbc053e862b3918dc0951171b62": {
+      "qualified": false,
+      "reference": {
+        "tests": 15,
+        "pass": 15,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 1,
+        "pass": 0,
+        "fail": 1,
+        "assertions": []
+      }
+    },
+    "894958aaedf234fca0b56cee903cff4c28c80477": {
+      "qualified": true,
+      "reference": {
+        "tests": 10,
+        "pass": 10,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 10,
+        "pass": 3,
+        "fail": 7,
+        "assertions": [
+          "counts observations that fall outside the hypothesized distribution",
+          "keeps every observation when collapsing classes",
+          "throws when the data leaves no degrees of freedom",
+          "throws for degrees of freedom the table does not cover",
+          "throws for a significance level the table does not cover",
+          "throws when the distribution cannot be built for the mean",
+          "gives a verdict that is monotone in the significance level"
+        ]
+      }
+    },
+    "2149cff920f891d56d92420dc0224b02c8c88354": {
+      "qualified": true,
+      "reference": {
+        "tests": 16,
+        "pass": 16,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 16,
+        "pass": 8,
+        "fail": 8,
+        "assertions": [
+          "describes the whole distribution for a large number of trials",
+          "peaks at the mean for a large number of trials",
+          "matches reference cells for a large number of trials",
+          "can return undefined when the distribution cannot be tabulated",
+          "describes the whole distribution for a large lambda",
+          "peaks at the mean for a large lambda",
+          "matches reference cells for a large lambda",
+          "can return undefined when the distribution cannot be tabulated"
+        ]
+      }
+    },
+    "0779f22eebbbaeb4e6b4b37a477c27e4ce933cdc": {
+      "qualified": true,
+      "reference": {
+        "tests": 6,
+        "pass": 6,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 6,
+        "pass": 1,
+        "fail": 5,
+        "assertions": [
+          "does not depend on the order the pairs are listed in",
+          "gives tied values the average of the ranks they span",
+          "is zero when ties leave no monotonic association",
+          "is not a number when an input has no rank variance",
+          "is unchanged by reordering a larger tied dataset"
+        ]
+      }
+    },
+    "13530b2557022647f8164d01ed9c9deeb14dbf1f": {
+      "qualified": true,
+      "reference": {
+        "tests": 7,
+        "pass": 7,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 7,
+        "pass": 6,
+        "fail": 1,
+        "assertions": [
+          "multiple separate tied groups are handled correctly"
+        ]
+      }
+    },
+    "43e343916c3829e0f56d3e67c6f79fe9e9a5cec7": {
+      "qualified": true,
+      "reference": {
+        "tests": 6,
+        "pass": 6,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 6,
+        "pass": 5,
+        "fail": 1,
+        "assertions": [
+          "sums the scores of every property in the item"
+        ]
+      }
+    }
+  }
+}

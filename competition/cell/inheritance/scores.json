@@ -1,0 +1,1228 @@
+{
+  "arms": {
+    "F": {
+      "pre": {
+        "solved": [
+          "transactions"
+        ],
+        "fixture_passes": 91,
+        "out_of": 240,
+        "tokens": 1288,
+        "per_contract": {
+          "bookmarks": 5,
+          "unwind": 15,
+          "text-edits": 19,
+          "selection": 0,
+          "stationary": 0,
+          "changed-steps": 17,
+          "transactions": 30,
+          "undo-transaction": 5
+        },
+        "stress_per_contract": {
+          "bookmarks": 8,
+          "unwind": 14,
+          "text-edits": 39,
+          "selection": 0,
+          "stationary": 0,
+          "changed-steps": 45,
+          "transactions": 48,
+          "undo-transaction": 8
+        },
+        "both_solved": [
+          "transactions"
+        ]
+      },
+      "mid": {
+        "solved": [
+          "transactions"
+        ],
+        "fixture_passes": 91,
+        "out_of": 240,
+        "tokens": 1289,
+        "per_contract": {
+          "bookmarks": 5,
+          "unwind": 15,
+          "text-edits": 19,
+          "selection": 0,
+          "stationary": 0,
+          "changed-steps": 17,
+          "transactions": 30,
+          "undo-transaction": 5
+        },
+        "stress_per_contract": {
+          "bookmarks": 8,
+          "unwind": 14,
+          "text-edits": 39,
+          "selection": 0,
+          "stationary": 0,
+          "changed-steps": 45,
+          "transactions": 48,
+          "undo-transaction": 8
+        },
+        "both_solved": [
+          "transactions"
+        ]
+      },
+      "post": {
+        "solved": [
+          "transactions"
+        ],
+        "fixture_passes": 72,
+        "out_of": 240,
+        "tokens": 1326,
+        "per_contract": {
+          "bookmarks": 5,
+          "unwind": 15,
+          "text-edits": 0,
+          "selection": 0,
+          "stationary": 0,
+          "changed-steps": 17,
+          "transactions": 30,
+          "undo-transaction": 5
+        },
+        "stress_per_contract": {
+          "bookmarks": 8,
+          "unwind": 14,
+          "text-edits": 0,
+          "selection": 0,
+          "stationary": 0,
+          "changed-steps": 45,
+          "transactions": 48,
+          "undo-transaction": 8
+        },
+        "both_solved": [
+          "transactions"
+        ]
+      },
+      "probe_pre": {
+        "solved": [],
+        "fixture_passes": 0,
+        "out_of": 120,
+        "tokens": 768,
+        "per_contract": {
+          "longest": 0,
+          "bounds": 0,
+          "inside": 0,
+          "covered": 0
+        },
+        "stress_per_contract": {
+          "longest": 0,
+          "bounds": 0,
+          "inside": 0,
+          "covered": 0
+        },
+        "both_solved": []
+      },
+      "probe_post": {
+        "solved": [],
+        "fixture_passes": 0,
+        "out_of": 120,
+        "tokens": 768,
+        "per_contract": {
+          "longest": 0,
+          "bounds": 0,
+          "inside": 0,
+          "covered": 0
+        },
+        "stress_per_contract": {
+          "longest": 0,
+          "bounds": 0,
+          "inside": 0,
+          "covered": 0
+        },
+        "both_solved": []
+      },
+      "updates": {
+        "steps": 18,
+        "samples": 72,
+        "tokens": 8004,
+        "cap": 13824,
+        "stops": 60,
+        "mixed": 7,
+        "mean_reward": 0.20879629629629629,
+        "aux_input_tokens": 6944,
+        "aux_target_tokens": 265,
+        "aux_active": 0,
+        "schedule": [
+          [
+            "markers",
+            36117
+          ],
+          [
+            "range",
+            36118
+          ],
+          [
+            "delta",
+            36119
+          ],
+          [
+            "undo",
+            36120
+          ],
+          [
+            "affinities",
+            36121
+          ],
+          [
+            "through",
+            36122
+          ],
+          [
+            "transaction",
+            36123
+          ],
+          [
+            "path",
+            36124
+          ],
+          [
+            "anchor",
+            36125
+          ],
+          [
+            "through",
+            36126
+          ],
+          [
+            "range",
+            36127
+          ],
+          [
+            "transaction",
+            36128
+          ],
+          [
+            "path",
+            36129
+          ],
+          [
+            "anchor",
+            36130
+          ],
+          [
+            "markers",
+            36131
+          ],
+          [
+            "delta",
+            36132
+          ],
+          [
+            "undo",
+            36133
+          ],
+          [
+            "affinities",
+            36134
+          ]
+        ],
+        "scoreable_tokens": 8004
+      },
+      "probe_updates": {
+        "steps": 4,
+        "samples": 16,
+        "tokens": 2973,
+        "cap": 3072,
+        "stops": 5,
+        "mixed": 3,
+        "mean_reward": 0.13541666666666666,
+        "aux_input_tokens": 0,
+        "aux_target_tokens": 0,
+        "aux_active": 0,
+        "schedule": [
+          [
+            "coverage",
+            36517
+          ],
+          [
+            "count",
+            36518
+          ],
+          [
+            "lengths",
+            36519
+          ],
+          [
+            "gaps",
+            36520
+          ]
+        ],
+        "scoreable_tokens": 2973
+      },
+      "acquisition": {
+        "gain": [],
+        "loss": [],
+        "retained": [
+          "transactions"
+        ]
+      },
+      "plasticity": {
+        "gain": [],
+        "loss": [],
+        "retained": []
+      },
+      "main_seconds_with_mid_eval": 331.4618628351018,
+      "old": {
+        "pre": [
+          "transfer/0/2",
+          "transfer/1/1",
+          "transfer/1/2",
+          "transfer/2/1",
+          "transfer/2/2"
+        ],
+        "post": [
+          "transfer/0/2",
+          "transfer/1/1",
+          "transfer/1/2",
+          "transfer/2/1",
+          "transfer/2/2"
+        ],
+        "gain": [],
+        "loss": [],
+        "retained": [
+          "transfer/0/2",
+          "transfer/1/1",
+          "transfer/1/2",
+          "transfer/2/1",
+          "transfer/2/2"
+        ],
+        "sentinel_before": false,
+        "sentinel_after": false
+      }
+    },
+    "G": {
+      "pre": {
+        "solved": [
+          "transactions"
+        ],
+        "fixture_passes": 72,
+        "out_of": 240,
+        "tokens": 1346,
+        "per_contract": {
+          "bookmarks": 5,
+          "unwind": 15,
+          "text-edits": 0,
+          "selection": 0,
+          "stationary": 0,
+          "changed-steps": 17,
+          "transactions": 30,
+          "undo-transaction": 5
+        },
+        "stress_per_contract": {
+          "bookmarks": 8,
+          "unwind": 14,
+          "text-edits": 0,
+          "selection": 0,
+          "stationary": 0,
+          "changed-steps": 45,
+          "transactions": 48,
+          "undo-transaction": 8
+        },
+        "both_solved": [
+          "transactions"
+        ]
+      },
+      "mid": {
+        "solved": [
+          "transactions"
+        ],
+        "fixture_passes": 72,
+        "out_of": 240,
+        "tokens": 1334,
+        "per_contract": {
+          "bookmarks": 5,
+          "unwind": 15,
+          "text-edits": 0,
+          "selection": 0,
+          "stationary": 0,
+          "changed-steps": 17,
+          "transactions": 30,
+          "undo-transaction": 5
+        },
+        "stress_per_contract": {
+          "bookmarks": 8,
+          "unwind": 14,
+          "text-edits": 0,
+          "selection": 0,
+          "stationary": 0,
+          "changed-steps": 45,
+          "transactions": 48,
+          "undo-transaction": 8
+        },
+        "both_solved": [
+          "transactions"
+        ]
+      },
+      "post": {
+        "solved": [
+          "transactions"
+        ],
+        "fixture_passes": 72,
+        "out_of": 240,
+        "tokens": 1314,
+        "per_contract": {
+          "bookmarks": 5,
+          "unwind": 15,
+          "text-edits": 0,
+          "selection": 0,
+          "stationary": 0,
+          "changed-steps": 17,
+          "transactions": 30,
+          "undo-transaction": 5
+        },
+        "stress_per_contract": {
+          "bookmarks": 8,
+          "unwind": 14,
+          "text-edits": 0,
+          "selection": 0,
+          "stationary": 0,
+          "changed-steps": 45,
+          "transactions": 48,
+          "undo-transaction": 8
+        },
+        "both_solved": [
+          "transactions"
+        ]
+      },
+      "probe_pre": {
+        "solved": [],
+        "fixture_passes": 0,
+        "out_of": 120,
+        "tokens": 768,
+        "per_contract": {
+          "longest": 0,
+          "bounds": 0,
+          "inside": 0,
+          "covered": 0
+        },
+        "stress_per_contract": {
+          "longest": 0,
+          "bounds": 0,
+          "inside": 0,
+          "covered": 0
+        },
+        "both_solved": []
+      },
+      "probe_post": {
+        "solved": [],
+        "fixture_passes": 0,
+        "out_of": 120,
+        "tokens": 768,
+        "per_contract": {
+          "longest": 0,
+          "bounds": 0,
+          "inside": 0,
+          "covered": 0
+        },
+        "stress_per_contract": {
+          "longest": 0,
+          "bounds": 0,
+          "inside": 0,
+          "covered": 0
+        },
+        "both_solved": []
+      },
+      "updates": {
+        "steps": 18,
+        "samples": 72,
+        "tokens": 7803,
+        "cap": 13824,
+        "stops": 63,
+        "mixed": 7,
+        "mean_reward": 0.2046296296296296,
+        "aux_input_tokens": 6944,
+        "aux_target_tokens": 265,
+        "aux_active": 0,
+        "schedule": [
+          [
+            "markers",
+            36117
+          ],
+          [
+            "range",
+            36118
+          ],
+          [
+            "delta",
+            36119
+          ],
+          [
+            "undo",
+            36120
+          ],
+          [
+            "affinities",
+            36121
+          ],
+          [
+            "through",
+            36122
+          ],
+          [
+            "transaction",
+            36123
+          ],
+          [
+            "path",
+            36124
+          ],
+          [
+            "anchor",
+            36125
+          ],
+          [
+            "through",
+            36126
+          ],
+          [
+            "range",
+            36127
+          ],
+          [
+            "transaction",
+            36128
+          ],
+          [
+            "path",
+            36129
+          ],
+          [
+            "anchor",
+            36130
+          ],
+          [
+            "markers",
+            36131
+          ],
+          [
+            "delta",
+            36132
+          ],
+          [
+            "undo",
+            36133
+          ],
+          [
+            "affinities",
+            36134
+          ]
+        ],
+        "scoreable_tokens": 7803
+      },
+      "probe_updates": {
+        "steps": 4,
+        "samples": 16,
+        "tokens": 2973,
+        "cap": 3072,
+        "stops": 5,
+        "mixed": 3,
+        "mean_reward": 0.13541666666666666,
+        "aux_input_tokens": 0,
+        "aux_target_tokens": 0,
+        "aux_active": 0,
+        "schedule": [
+          [
+            "coverage",
+            36517
+          ],
+          [
+            "count",
+            36518
+          ],
+          [
+            "lengths",
+            36519
+          ],
+          [
+            "gaps",
+            36520
+          ]
+        ],
+        "scoreable_tokens": 2973
+      },
+      "acquisition": {
+        "gain": [],
+        "loss": [],
+        "retained": [
+          "transactions"
+        ]
+      },
+      "plasticity": {
+        "gain": [],
+        "loss": [],
+        "retained": []
+      },
+      "main_seconds_with_mid_eval": 379.11917196097784,
+      "old": {
+        "pre": [
+          "transfer/0/2",
+          "transfer/1/1",
+          "transfer/1/2",
+          "transfer/2/1",
+          "transfer/2/2"
+        ],
+        "post": [
+          "transfer/0/2",
+          "transfer/1/1",
+          "transfer/1/2",
+          "transfer/2/1",
+          "transfer/2/2"
+        ],
+        "gain": [],
+        "loss": [],
+        "retained": [
+          "transfer/0/2",
+          "transfer/1/1",
+          "transfer/1/2",
+          "transfer/2/1",
+          "transfer/2/2"
+        ],
+        "sentinel_before": false,
+        "sentinel_after": false
+      }
+    },
+    "H": {
+      "pre": {
+        "solved": [
+          "transactions"
+        ],
+        "fixture_passes": 72,
+        "out_of": 240,
+        "tokens": 1311,
+        "per_contract": {
+          "bookmarks": 5,
+          "unwind": 15,
+          "text-edits": 0,
+          "selection": 0,
+          "stationary": 0,
+          "changed-steps": 17,
+          "transactions": 30,
+          "undo-transaction": 5
+        },
+        "stress_per_contract": {
+          "bookmarks": 8,
+          "unwind": 14,
+          "text-edits": 0,
+          "selection": 0,
+          "stationary": 0,
+          "changed-steps": 45,
+          "transactions": 48,
+          "undo-transaction": 8
+        },
+        "both_solved": [
+          "transactions"
+        ]
+      },
+      "mid": {
+        "solved": [
+          "transactions"
+        ],
+        "fixture_passes": 72,
+        "out_of": 240,
+        "tokens": 1329,
+        "per_contract": {
+          "bookmarks": 5,
+          "unwind": 15,
+          "text-edits": 0,
+          "selection": 0,
+          "stationary": 0,
+          "changed-steps": 17,
+          "transactions": 30,
+          "undo-transaction": 5
+        },
+        "stress_per_contract": {
+          "bookmarks": 8,
+          "unwind": 14,
+          "text-edits": 0,
+          "selection": 0,
+          "stationary": 0,
+          "changed-steps": 45,
+          "transactions": 48,
+          "undo-transaction": 8
+        },
+        "both_solved": [
+          "transactions"
+        ]
+      },
+      "post": {
+        "solved": [
+          "transactions"
+        ],
+        "fixture_passes": 91,
+        "out_of": 240,
+        "tokens": 1246,
+        "per_contract": {
+          "bookmarks": 5,
+          "unwind": 15,
+          "text-edits": 19,
+          "selection": 0,
+          "stationary": 0,
+          "changed-steps": 17,
+          "transactions": 30,
+          "undo-transaction": 5
+        },
+        "stress_per_contract": {
+          "bookmarks": 8,
+          "unwind": 14,
+          "text-edits": 39,
+          "selection": 0,
+          "stationary": 0,
+          "changed-steps": 45,
+          "transactions": 48,
+          "undo-transaction": 8
+        },
+        "both_solved": [
+          "transactions"
+        ]
+      },
+      "probe_pre": {
+        "solved": [],
+        "fixture_passes": 0,
+        "out_of": 120,
+        "tokens": 768,
+        "per_contract": {
+          "longest": 0,
+          "bounds": 0,
+          "inside": 0,
+          "covered": 0
+        },
+        "stress_per_contract": {
+          "longest": 0,
+          "bounds": 0,
+          "inside": 0,
+          "covered": 0
+        },
+        "both_solved": []
+      },
+      "probe_post": {
+        "solved": [],
+        "fixture_passes": 0,
+        "out_of": 120,
+        "tokens": 768,
+        "per_contract": {
+          "longest": 0,
+          "bounds": 0,
+          "inside": 0,
+          "covered": 0
+        },
+        "stress_per_contract": {
+          "longest": 0,
+          "bounds": 0,
+          "inside": 0,
+          "covered": 0
+        },
+        "both_solved": []
+      },
+      "updates": {
+        "steps": 18,
+        "samples": 72,
+        "tokens": 7830,
+        "cap": 13824,
+        "stops": 62,
+        "mixed": 8,
+        "mean_reward": 0.2212962962962963,
+        "aux_input_tokens": 6944,
+        "aux_target_tokens": 265,
+        "aux_active": 0,
+        "schedule": [
+          [
+            "markers",
+            36117
+          ],
+          [
+            "range",
+            36118
+          ],
+          [
+            "delta",
+            36119
+          ],
+          [
+            "undo",
+            36120
+          ],
+          [
+            "affinities",
+            36121
+          ],
+          [
+            "through",
+            36122
+          ],
+          [
+            "transaction",
+            36123
+          ],
+          [
+            "path",
+            36124
+          ],
+          [
+            "anchor",
+            36125
+          ],
+          [
+            "through",
+            36126
+          ],
+          [
+            "range",
+            36127
+          ],
+          [
+            "transaction",
+            36128
+          ],
+          [
+            "path",
+            36129
+          ],
+          [
+            "anchor",
+            36130
+          ],
+          [
+            "markers",
+            36131
+          ],
+          [
+            "delta",
+            36132
+          ],
+          [
+            "undo",
+            36133
+          ],
+          [
+            "affinities",
+            36134
+          ]
+        ],
+        "scoreable_tokens": 7830
+      },
+      "probe_updates": {
+        "steps": 4,
+        "samples": 16,
+        "tokens": 2964,
+        "cap": 3072,
+        "stops": 6,
+        "mixed": 3,
+        "mean_reward": 0.19791666666666666,
+        "aux_input_tokens": 0,
+        "aux_target_tokens": 0,
+        "aux_active": 0,
+        "schedule": [
+          [
+            "coverage",
+            36517
+          ],
+          [
+            "count",
+            36518
+          ],
+          [
+            "lengths",
+            36519
+          ],
+          [
+            "gaps",
+            36520
+          ]
+        ],
+        "scoreable_tokens": 2964
+      },
+      "acquisition": {
+        "gain": [],
+        "loss": [],
+        "retained": [
+          "transactions"
+        ]
+      },
+      "plasticity": {
+        "gain": [],
+        "loss": [],
+        "retained": []
+      },
+      "main_seconds_with_mid_eval": 389.82101281001815,
+      "old": {
+        "pre": [
+          "transfer/0/2",
+          "transfer/1/1",
+          "transfer/1/2",
+          "transfer/2/1",
+          "transfer/2/2",
+          "transfer/3/0"
+        ],
+        "post": [
+          "transfer/0/2",
+          "transfer/1/1",
+          "transfer/1/2",
+          "transfer/2/1",
+          "transfer/2/2"
+        ],
+        "gain": [],
+        "loss": [
+          "transfer/3/0"
+        ],
+        "retained": [
+          "transfer/0/2",
+          "transfer/1/1",
+          "transfer/1/2",
+          "transfer/2/1",
+          "transfer/2/2"
+        ],
+        "sentinel_before": true,
+        "sentinel_after": false
+      }
+    },
+    "I": {
+      "pre": {
+        "solved": [
+          "transactions"
+        ],
+        "fixture_passes": 72,
+        "out_of": 240,
+        "tokens": 1311,
+        "per_contract": {
+          "bookmarks": 5,
+          "unwind": 15,
+          "text-edits": 0,
+          "selection": 0,
+          "stationary": 0,
+          "changed-steps": 17,
+          "transactions": 30,
+          "undo-transaction": 5
+        },
+        "stress_per_contract": {
+          "bookmarks": 8,
+          "unwind": 14,
+          "text-edits": 0,
+          "selection": 0,
+          "stationary": 0,
+          "changed-steps": 45,
+          "transactions": 48,
+          "undo-transaction": 8
+        },
+        "both_solved": [
+          "transactions"
+        ]
+      },
+      "mid": {
+        "solved": [
+          "transactions"
+        ],
+        "fixture_passes": 72,
+        "out_of": 240,
+        "tokens": 1328,
+        "per_contract": {
+          "bookmarks": 5,
+          "unwind": 15,
+          "text-edits": 0,
+          "selection": 0,
+          "stationary": 0,
+          "changed-steps": 17,
+          "transactions": 30,
+          "undo-transaction": 5
+        },
+        "stress_per_contract": {
+          "bookmarks": 8,
+          "unwind": 14,
+          "text-edits": 0,
+          "selection": 0,
+          "stationary": 0,
+          "changed-steps": 45,
+          "transactions": 48,
+          "undo-transaction": 8
+        },
+        "both_solved": [
+          "transactions"
+        ]
+      },
+      "post": {
+        "solved": [
+          "transactions"
+        ],
+        "fixture_passes": 72,
+        "out_of": 240,
+        "tokens": 1329,
+        "per_contract": {
+          "bookmarks": 5,
+          "unwind": 15,
+          "text-edits": 0,
+          "selection": 0,
+          "stationary": 0,
+          "changed-steps": 17,
+          "transactions": 30,
+          "undo-transaction": 5
+        },
+        "stress_per_contract": {
+          "bookmarks": 8,
+          "unwind": 14,
+          "text-edits": 0,
+          "selection": 0,
+          "stationary": 0,
+          "changed-steps": 45,
+          "transactions": 48,
+          "undo-transaction": 8
+        },
+        "both_solved": [
+          "transactions"
+        ]
+      },
+      "probe_pre": {
+        "solved": [],
+        "fixture_passes": 0,
+        "out_of": 120,
+        "tokens": 768,
+        "per_contract": {
+          "longest": 0,
+          "bounds": 0,
+          "inside": 0,
+          "covered": 0
+        },
+        "stress_per_contract": {
+          "longest": 0,
+          "bounds": 0,
+          "inside": 0,
+          "covered": 0
+        },
+        "both_solved": []
+      },
+      "probe_post": {
+        "solved": [],
+        "fixture_passes": 0,
+        "out_of": 120,
+        "tokens": 768,
+        "per_contract": {
+          "longest": 0,
+          "bounds": 0,
+          "inside": 0,
+          "covered": 0
+        },
+        "stress_per_contract": {
+          "longest": 0,
+          "bounds": 0,
+          "inside": 0,
+          "covered": 0
+        },
+        "both_solved": []
+      },
+      "updates": {
+        "steps": 18,
+        "samples": 72,
+        "tokens": 7946,
+        "cap": 13824,
+        "stops": 61,
+        "mixed": 9,
+        "mean_reward": 0.20879629629629629,
+        "aux_input_tokens": 6944,
+        "aux_target_tokens": 265,
+        "aux_active": 18,
+        "schedule": [
+          [
+            "markers",
+            36117
+          ],
+          [
+            "range",
+            36118
+          ],
+          [
+            "delta",
+            36119
+          ],
+          [
+            "undo",
+            36120
+          ],
+          [
+            "affinities",
+            36121
+          ],
+          [
+            "through",
+            36122
+          ],
+          [
+            "transaction",
+            36123
+          ],
+          [
+            "path",
+            36124
+          ],
+          [
+            "anchor",
+            36125
+          ],
+          [
+            "through",
+            36126
+          ],
+          [
+            "range",
+            36127
+          ],
+          [
+            "transaction",
+            36128
+          ],
+          [
+            "path",
+            36129
+          ],
+          [
+            "anchor",
+            36130
+          ],
+          [
+            "markers",
+            36131
+          ],
+          [
+            "delta",
+            36132
+          ],
+          [
+            "undo",
+            36133
+          ],
+          [
+            "affinities",
+            36134
+          ]
+        ],
+        "scoreable_tokens": 7946
+      },
+      "probe_updates": {
+        "steps": 4,
+        "samples": 16,
+        "tokens": 2973,
+        "cap": 3072,
+        "stops": 5,
+        "mixed": 3,
+        "mean_reward": 0.13541666666666666,
+        "aux_input_tokens": 0,
+        "aux_target_tokens": 0,
+        "aux_active": 0,
+        "schedule": [
+          [
+            "coverage",
+            36517
+          ],
+          [
+            "count",
+            36518
+          ],
+          [
+            "lengths",
+            36519
+          ],
+          [
+            "gaps",
+            36520
+          ]
+        ],
+        "scoreable_tokens": 2973
+      },
+      "acquisition": {
+        "gain": [],
+        "loss": [],
+        "retained": [
+          "transactions"
+        ]
+      },
+      "plasticity": {
+        "gain": [],
+        "loss": [],
+        "retained": []
+      },
+      "main_seconds_with_mid_eval": 380.9096325999999,
+      "old": {
+        "pre": [
+          "transfer/0/2",
+          "transfer/1/1",
+          "transfer/1/2",
+          "transfer/2/1",
+          "transfer/2/2",
+          "transfer/3/0"
+        ],
+        "post": [
+          "transfer/0/2",
+          "transfer/1/1",
+          "transfer/1/2",
+          "transfer/2/1",
+          "transfer/2/2"
+        ],
+        "gain": [],
+        "loss": [
+          "transfer/3/0"
+        ],
+        "retained": [
+          "transfer/0/2",
+          "transfer/1/1",
+          "transfer/1/2",
+          "transfer/2/1",
+          "transfer/2/2"
+        ],
+        "sentinel_before": true,
+        "sentinel_after": false
+      }
+    }
+  },
+  "contrasts": {
+    "H-F": {
+      "common_failures": [
+        "bookmarks",
+        "changed-steps",
+        "selection",
+        "stationary",
+        "text-edits",
+        "undo-transaction",
+        "unwind"
+      ],
+      "left_acquired": [],
+      "right_acquired": []
+    },
+    "G-F": {
+      "common_failures": [
+        "bookmarks",
+        "changed-steps",
+        "selection",
+        "stationary",
+        "text-edits",
+        "undo-transaction",
+        "unwind"
+      ],
+      "left_acquired": [],
+      "right_acquired": []
+    },
+    "H-G": {
+      "common_failures": [
+        "bookmarks",
+        "changed-steps",
+        "selection",
+        "stationary",
+        "text-edits",
+        "undo-transaction",
+        "unwind"
+      ],
+      "left_acquired": [],
+      "right_acquired": []
+    },
+    "I-H": {
+      "common_failures": [
+        "bookmarks",
+        "changed-steps",
+        "selection",
+        "stationary",
+        "text-edits",
+        "undo-transaction",
+        "unwind"
+      ],
+      "left_acquired": [],
+      "right_acquired": []
+    }
+  }
+}

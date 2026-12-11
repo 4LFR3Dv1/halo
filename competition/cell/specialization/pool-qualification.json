@@ -1,0 +1,277 @@
+{
+  "job": "6b1b3e041d2c2e31c0b35a82",
+  "seconds": 149,
+  "rows": {
+    "c5a0f9f03629ec8747b9e782e20d2f0cc7bc586c": {
+      "qualified": true,
+      "reference": {
+        "tests": 14,
+        "pass": 14,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 14,
+        "pass": 10,
+        "fail": 4,
+        "assertions": [
+          "chain completes a downstream transformer once when every nested list is empty"
+        ]
+      }
+    },
+    "94e864d0e2c645c2d5e33dbfeb16e5c20165eee6": {
+      "qualified": true,
+      "reference": {
+        "tests": 10,
+        "pass": 10,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 10,
+        "pass": 6,
+        "fail": 4,
+        "assertions": [
+          "dropLastWhile stops when a downstream transducer finishes within the retained items",
+          "dropLastWhile stops when a downstream transducer finishes on the last retained item"
+        ]
+      }
+    },
+    "f64d990d06110b1a33e37bc57ea475fd7a095977": {
+      "qualified": true,
+      "reference": {
+        "tests": 11,
+        "pass": 11,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 11,
+        "pass": 9,
+        "fail": 2,
+        "assertions": [
+          "swap does nothing when either index equals the list length",
+          "swap does nothing when either index equals the string length"
+        ]
+      }
+    },
+    "5c8f6e6baab263685df807a94ce9ffbce9df1404": {
+      "qualified": true,
+      "reference": {
+        "tests": 6,
+        "pass": 6,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 6,
+        "pass": 4,
+        "fail": 2,
+        "assertions": [
+          "once rethrows the first error on every call without invoking the function again",
+          "once rethrows a non-Error value from the first call"
+        ]
+      }
+    },
+    "f6fd6051cba6b91d9bfb304beaab8074fc5a3a8d": {
+      "qualified": true,
+      "reference": {
+        "tests": 38,
+        "pass": 38,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 38,
+        "pass": 36,
+        "fail": 2,
+        "assertions": [
+          "deep clone objects clones own enumerable symbol properties and their values",
+          "deep clone objects preserves shared and circular references through symbol properties"
+        ]
+      }
+    },
+    "90b1fd22acf6283126e6352d1b82bdbd7ad8a62e": {
+      "qualified": false,
+      "reference": {
+        "tests": 36,
+        "pass": 36,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 36,
+        "pass": 34,
+        "fail": 2,
+        "assertions": []
+      }
+    },
+    "88bd7efa2823987dbc08cdeac4e5a22efd60cb18": {
+      "qualified": false,
+      "reference": {
+        "tests": 34,
+        "pass": 34,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 34,
+        "pass": 33,
+        "fail": 1,
+        "assertions": []
+      }
+    },
+    "e31ee01d6f2ccd0570919c6b0fbb4c5296f63bc0": {
+      "qualified": true,
+      "reference": {
+        "tests": 32,
+        "pass": 32,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 32,
+        "pass": 30,
+        "fail": 2,
+        "assertions": [
+          "equals compares Maps with value-equal, reference-distinct keys symmetrically",
+          "equals compares Sets with value-equal, reference-distinct members symmetrically"
+        ]
+      }
+    },
+    "bcb320e60b5d91c958a6b02feb0bd8658d744298": {
+      "qualified": true,
+      "reference": {
+        "tests": 34,
+        "pass": 34,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 34,
+        "pass": 32,
+        "fail": 2,
+        "assertions": [
+          "built-in types clones Error object without retaining a reference to the source",
+          "built-in types clones AggregateError including its non-enumerable errors"
+        ]
+      }
+    },
+    "c6443a9943045b368fff0b51e2ee8f12ffc801ec": {
+      "qualified": true,
+      "reference": {
+        "tests": 22,
+        "pass": 22,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 22,
+        "pass": 21,
+        "fail": 1,
+        "assertions": [
+          "toString does not dispatch to equals while checking seen values"
+        ]
+      }
+    },
+    "bf705db27e419a4d1a0cc33e814b3655470b1ca3": {
+      "qualified": true,
+      "reference": {
+        "tests": 8,
+        "pass": 8,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 8,
+        "pass": 7,
+        "fail": 1,
+        "assertions": [
+          "filter filters ES6 maps"
+        ]
+      }
+    },
+    "6e8b68ff35ad995c9576f88fc574d8715b21590a": {
+      "qualified": true,
+      "reference": {
+        "tests": 19,
+        "pass": 19,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 19,
+        "pass": 15,
+        "fail": 4,
+        "assertions": [
+          "empty returns empty Set",
+          "empty returns empty Map",
+          "isEmpty returns correctly for Set",
+          "isEmpty returns correctly for Map"
+        ]
+      }
+    },
+    "c7660837a18ce1d1581ed7ec4edc07acd1c5709e": {
+      "qualified": false,
+      "reference": {
+        "tests": 2,
+        "pass": 2,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 2,
+        "pass": 0,
+        "fail": 2,
+        "assertions": []
+      }
+    },
+    "84e04c1e61a46d7d60918add29ff864d9d6447ca": {
+      "qualified": true,
+      "reference": {
+        "tests": 2,
+        "pass": 2,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 2,
+        "pass": 0,
+        "fail": 2,
+        "assertions": [
+          "flow is a binary function"
+        ]
+      }
+    },
+    "246fbacab05ecc1840266432a2608ae45a81b1bd": {
+      "qualified": false,
+      "reference": {
+        "tests": 8,
+        "pass": 8,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 8,
+        "pass": 0,
+        "fail": 8,
+        "assertions": []
+      }
+    },
+    "677bff4db0650ba8a01854ac2d050f465ec2975b": {
+      "qualified": false,
+      "reference": {
+        "tests": 12,
+        "pass": 12,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 12,
+        "pass": 10,
+        "fail": 2,
+        "assertions": []
+      }
+    }
+  }
+}

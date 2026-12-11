@@ -1,0 +1,828 @@
+{
+  "job": "6b1b380b7e960a4a633543ba",
+  "rev": "6929a82f018b38fcb02deb97920ef87a7b2f9597",
+  "result": "012393a928137d9f4621b9586a8e48d11f76b712",
+  "seconds": 787,
+  "sha256": "c337f5b88ca37f2fdcc2a296b1fb1fe591e98c1d775ecad82717eadb602b1085",
+  "arms": {
+    "A": {
+      "eval": {
+        "solved": [
+          "transactions"
+        ],
+        "both": [
+          "transactions"
+        ],
+        "truncated": 0,
+        "rows": [
+          {
+            "id": "bookmarks",
+            "main": 5,
+            "stress": 8,
+            "stop": true,
+            "tokens": 165
+          },
+          {
+            "id": "unwind",
+            "main": 15,
+            "stress": 14,
+            "stop": true,
+            "tokens": 149
+          },
+          {
+            "id": "text-edits",
+            "main": 19,
+            "stress": 39,
+            "stop": true,
+            "tokens": 151
+          },
+          {
+            "id": "selection",
+            "main": 0,
+            "stress": 0,
+            "stop": true,
+            "tokens": 227
+          },
+          {
+            "id": "stationary",
+            "main": 0,
+            "stress": 0,
+            "stop": true,
+            "tokens": 272
+          },
+          {
+            "id": "changed-steps",
+            "main": 17,
+            "stress": 45,
+            "stop": true,
+            "tokens": 149
+          },
+          {
+            "id": "transactions",
+            "main": 30,
+            "stress": 48,
+            "stop": true,
+            "tokens": 127
+          },
+          {
+            "id": "undo-transaction",
+            "main": 5,
+            "stress": 8,
+            "stop": true,
+            "tokens": 163
+          }
+        ]
+      }
+    },
+    "C": {
+      "eval": {
+        "solved": [
+          "transactions"
+        ],
+        "both": [
+          "transactions"
+        ],
+        "truncated": 1,
+        "rows": [
+          {
+            "id": "bookmarks",
+            "main": 5,
+            "stress": 8,
+            "stop": true,
+            "tokens": 169
+          },
+          {
+            "id": "unwind",
+            "main": 15,
+            "stress": 14,
+            "stop": true,
+            "tokens": 149
+          },
+          {
+            "id": "text-edits",
+            "main": 0,
+            "stress": 0,
+            "stop": false,
+            "tokens": 512
+          },
+          {
+            "id": "selection",
+            "main": 0,
+            "stress": 0,
+            "stop": true,
+            "tokens": 273
+          },
+          {
+            "id": "stationary",
+            "main": 0,
+            "stress": 0,
+            "stop": true,
+            "tokens": 272
+          },
+          {
+            "id": "changed-steps",
+            "main": 17,
+            "stress": 45,
+            "stop": true,
+            "tokens": 162
+          },
+          {
+            "id": "transactions",
+            "main": 30,
+            "stress": 48,
+            "stop": true,
+            "tokens": 127
+          },
+          {
+            "id": "undo-transaction",
+            "main": 5,
+            "stress": 8,
+            "stop": true,
+            "tokens": 163
+          }
+        ]
+      }
+    },
+    "D": {
+      "eval": {
+        "solved": [
+          "transactions"
+        ],
+        "both": [
+          "transactions"
+        ],
+        "truncated": 1,
+        "rows": [
+          {
+            "id": "bookmarks",
+            "main": 5,
+            "stress": 8,
+            "stop": true,
+            "tokens": 165
+          },
+          {
+            "id": "unwind",
+            "main": 15,
+            "stress": 14,
+            "stop": true,
+            "tokens": 146
+          },
+          {
+            "id": "text-edits",
+            "main": 0,
+            "stress": 0,
+            "stop": false,
+            "tokens": 512
+          },
+          {
+            "id": "selection",
+            "main": 0,
+            "stress": 0,
+            "stop": true,
+            "tokens": 273
+          },
+          {
+            "id": "stationary",
+            "main": 0,
+            "stress": 0,
+            "stop": true,
+            "tokens": 239
+          },
+          {
+            "id": "changed-steps",
+            "main": 17,
+            "stress": 45,
+            "stop": true,
+            "tokens": 162
+          },
+          {
+            "id": "transactions",
+            "main": 30,
+            "stress": 48,
+            "stop": true,
+            "tokens": 127
+          },
+          {
+            "id": "undo-transaction",
+            "main": 5,
+            "stress": 8,
+            "stop": true,
+            "tokens": 135
+          }
+        ]
+      }
+    },
+    "F": {
+      "eval": {
+        "solved": [
+          "transactions"
+        ],
+        "both": [
+          "transactions"
+        ],
+        "truncated": 1,
+        "rows": [
+          {
+            "id": "bookmarks",
+            "main": 5,
+            "stress": 8,
+            "stop": true,
+            "tokens": 165
+          },
+          {
+            "id": "unwind",
+            "main": 15,
+            "stress": 14,
+            "stop": true,
+            "tokens": 146
+          },
+          {
+            "id": "text-edits",
+            "main": 0,
+            "stress": 0,
+            "stop": false,
+            "tokens": 512
+          },
+          {
+            "id": "selection",
+            "main": 0,
+            "stress": 0,
+            "stop": true,
+            "tokens": 273
+          },
+          {
+            "id": "stationary",
+            "main": 0,
+            "stress": 0,
+            "stop": true,
+            "tokens": 241
+          },
+          {
+            "id": "changed-steps",
+            "main": 17,
+            "stress": 45,
+            "stop": true,
+            "tokens": 149
+          },
+          {
+            "id": "transactions",
+            "main": 30,
+            "stress": 48,
+            "stop": true,
+            "tokens": 127
+          },
+          {
+            "id": "undo-transaction",
+            "main": 5,
+            "stress": 8,
+            "stop": true,
+            "tokens": 163
+          }
+        ]
+      },
+      "probe_eval": {
+        "solved": [
+          "inside",
+          "covered"
+        ],
+        "both": [
+          "inside",
+          "covered"
+        ],
+        "truncated": 0,
+        "rows": [
+          {
+            "id": "longest",
+            "main": 0,
+            "stress": 0,
+            "stop": true,
+            "tokens": 305
+          },
+          {
+            "id": "bounds",
+            "main": 0,
+            "stress": 0,
+            "stop": true,
+            "tokens": 267
+          },
+          {
+            "id": "inside",
+            "main": 30,
+            "stress": 48,
+            "stop": true,
+            "tokens": 227
+          },
+          {
+            "id": "covered",
+            "main": 30,
+            "stress": 48,
+            "stop": true,
+            "tokens": 198
+          }
+        ]
+      }
+    },
+    "G": {
+      "eval": {
+        "solved": [
+          "transactions"
+        ],
+        "both": [
+          "transactions"
+        ],
+        "truncated": 1,
+        "rows": [
+          {
+            "id": "bookmarks",
+            "main": 5,
+            "stress": 8,
+            "stop": true,
+            "tokens": 165
+          },
+          {
+            "id": "unwind",
+            "main": 15,
+            "stress": 14,
+            "stop": true,
+            "tokens": 149
+          },
+          {
+            "id": "text-edits",
+            "main": 0,
+            "stress": 0,
+            "stop": false,
+            "tokens": 512
+          },
+          {
+            "id": "selection",
+            "main": 0,
+            "stress": 0,
+            "stop": true,
+            "tokens": 273
+          },
+          {
+            "id": "stationary",
+            "main": 0,
+            "stress": 0,
+            "stop": true,
+            "tokens": 272
+          },
+          {
+            "id": "changed-steps",
+            "main": 17,
+            "stress": 45,
+            "stop": true,
+            "tokens": 162
+          },
+          {
+            "id": "transactions",
+            "main": 30,
+            "stress": 48,
+            "stop": true,
+            "tokens": 127
+          },
+          {
+            "id": "undo-transaction",
+            "main": 5,
+            "stress": 8,
+            "stop": true,
+            "tokens": 135
+          }
+        ]
+      },
+      "probe_eval": {
+        "solved": [
+          "inside",
+          "covered"
+        ],
+        "both": [
+          "inside",
+          "covered"
+        ],
+        "truncated": 0,
+        "rows": [
+          {
+            "id": "longest",
+            "main": 0,
+            "stress": 0,
+            "stop": true,
+            "tokens": 305
+          },
+          {
+            "id": "bounds",
+            "main": 0,
+            "stress": 0,
+            "stop": true,
+            "tokens": 261
+          },
+          {
+            "id": "inside",
+            "main": 30,
+            "stress": 48,
+            "stop": true,
+            "tokens": 227
+          },
+          {
+            "id": "covered",
+            "main": 30,
+            "stress": 48,
+            "stop": true,
+            "tokens": 198
+          }
+        ]
+      }
+    },
+    "H": {
+      "eval": {
+        "solved": [
+          "transactions"
+        ],
+        "both": [
+          "transactions"
+        ],
+        "truncated": 0,
+        "rows": [
+          {
+            "id": "bookmarks",
+            "main": 5,
+            "stress": 8,
+            "stop": true,
+            "tokens": 168
+          },
+          {
+            "id": "unwind",
+            "main": 15,
+            "stress": 14,
+            "stop": true,
+            "tokens": 131
+          },
+          {
+            "id": "text-edits",
+            "main": 19,
+            "stress": 39,
+            "stop": true,
+            "tokens": 152
+          },
+          {
+            "id": "selection",
+            "main": 0,
+            "stress": 0,
+            "stop": true,
+            "tokens": 273
+          },
+          {
+            "id": "stationary",
+            "main": 0,
+            "stress": 0,
+            "stop": true,
+            "tokens": 272
+          },
+          {
+            "id": "changed-steps",
+            "main": 17,
+            "stress": 45,
+            "stop": true,
+            "tokens": 149
+          },
+          {
+            "id": "transactions",
+            "main": 30,
+            "stress": 48,
+            "stop": true,
+            "tokens": 127
+          },
+          {
+            "id": "undo-transaction",
+            "main": 5,
+            "stress": 8,
+            "stop": true,
+            "tokens": 135
+          }
+        ]
+      },
+      "probe_eval": {
+        "solved": [
+          "inside",
+          "covered"
+        ],
+        "both": [
+          "inside",
+          "covered"
+        ],
+        "truncated": 0,
+        "rows": [
+          {
+            "id": "longest",
+            "main": 0,
+            "stress": 0,
+            "stop": true,
+            "tokens": 305
+          },
+          {
+            "id": "bounds",
+            "main": 0,
+            "stress": 0,
+            "stop": true,
+            "tokens": 261
+          },
+          {
+            "id": "inside",
+            "main": 30,
+            "stress": 48,
+            "stop": true,
+            "tokens": 227
+          },
+          {
+            "id": "covered",
+            "main": 30,
+            "stress": 48,
+            "stop": true,
+            "tokens": 198
+          }
+        ]
+      }
+    },
+    "I": {
+      "eval": {
+        "solved": [
+          "transactions"
+        ],
+        "both": [
+          "transactions"
+        ],
+        "truncated": 1,
+        "rows": [
+          {
+            "id": "bookmarks",
+            "main": 5,
+            "stress": 8,
+            "stop": true,
+            "tokens": 170
+          },
+          {
+            "id": "unwind",
+            "main": 15,
+            "stress": 14,
+            "stop": true,
+            "tokens": 131
+          },
+          {
+            "id": "text-edits",
+            "main": 0,
+            "stress": 0,
+            "stop": false,
+            "tokens": 512
+          },
+          {
+            "id": "selection",
+            "main": 0,
+            "stress": 0,
+            "stop": true,
+            "tokens": 227
+          },
+          {
+            "id": "stationary",
+            "main": 0,
+            "stress": 0,
+            "stop": true,
+            "tokens": 239
+          },
+          {
+            "id": "changed-steps",
+            "main": 17,
+            "stress": 45,
+            "stop": true,
+            "tokens": 162
+          },
+          {
+            "id": "transactions",
+            "main": 30,
+            "stress": 48,
+            "stop": true,
+            "tokens": 127
+          },
+          {
+            "id": "undo-transaction",
+            "main": 5,
+            "stress": 8,
+            "stop": true,
+            "tokens": 163
+          }
+        ]
+      },
+      "probe_eval": {
+        "solved": [
+          "inside",
+          "covered"
+        ],
+        "both": [
+          "inside",
+          "covered"
+        ],
+        "truncated": 0,
+        "rows": [
+          {
+            "id": "longest",
+            "main": 0,
+            "stress": 0,
+            "stop": true,
+            "tokens": 305
+          },
+          {
+            "id": "bounds",
+            "main": 0,
+            "stress": 0,
+            "stop": true,
+            "tokens": 261
+          },
+          {
+            "id": "inside",
+            "main": 30,
+            "stress": 48,
+            "stop": true,
+            "tokens": 227
+          },
+          {
+            "id": "covered",
+            "main": 30,
+            "stress": 48,
+            "stop": true,
+            "tokens": 198
+          }
+        ]
+      }
+    },
+    "F-probe": {
+      "probe_eval": {
+        "solved": [
+          "inside",
+          "covered"
+        ],
+        "both": [
+          "inside",
+          "covered"
+        ],
+        "truncated": 0,
+        "rows": [
+          {
+            "id": "longest",
+            "main": 0,
+            "stress": 0,
+            "stop": true,
+            "tokens": 305
+          },
+          {
+            "id": "bounds",
+            "main": 0,
+            "stress": 0,
+            "stop": true,
+            "tokens": 261
+          },
+          {
+            "id": "inside",
+            "main": 30,
+            "stress": 48,
+            "stop": true,
+            "tokens": 227
+          },
+          {
+            "id": "covered",
+            "main": 30,
+            "stress": 48,
+            "stop": true,
+            "tokens": 198
+          }
+        ]
+      }
+    },
+    "G-probe": {
+      "probe_eval": {
+        "solved": [
+          "inside",
+          "covered"
+        ],
+        "both": [
+          "inside",
+          "covered"
+        ],
+        "truncated": 0,
+        "rows": [
+          {
+            "id": "longest",
+            "main": 0,
+            "stress": 0,
+            "stop": true,
+            "tokens": 305
+          },
+          {
+            "id": "bounds",
+            "main": 0,
+            "stress": 0,
+            "stop": true,
+            "tokens": 261
+          },
+          {
+            "id": "inside",
+            "main": 30,
+            "stress": 48,
+            "stop": true,
+            "tokens": 227
+          },
+          {
+            "id": "covered",
+            "main": 30,
+            "stress": 48,
+            "stop": true,
+            "tokens": 198
+          }
+        ]
+      }
+    },
+    "H-probe": {
+      "probe_eval": {
+        "solved": [
+          "inside",
+          "covered"
+        ],
+        "both": [
+          "inside",
+          "covered"
+        ],
+        "truncated": 0,
+        "rows": [
+          {
+            "id": "longest",
+            "main": 0,
+            "stress": 0,
+            "stop": true,
+            "tokens": 305
+          },
+          {
+            "id": "bounds",
+            "main": 0,
+            "stress": 0,
+            "stop": true,
+            "tokens": 261
+          },
+          {
+            "id": "inside",
+            "main": 30,
+            "stress": 48,
+            "stop": true,
+            "tokens": 227
+          },
+          {
+            "id": "covered",
+            "main": 30,
+            "stress": 48,
+            "stop": true,
+            "tokens": 198
+          }
+        ]
+      }
+    },
+    "I-probe": {
+      "probe_eval": {
+        "solved": [
+          "inside",
+          "covered"
+        ],
+        "both": [
+          "inside",
+          "covered"
+        ],
+        "truncated": 0,
+        "rows": [
+          {
+            "id": "longest",
+            "main": 0,
+            "stress": 0,
+            "stop": true,
+            "tokens": 305
+          },
+          {
+            "id": "bounds",
+            "main": 0,
+            "stress": 0,
+            "stop": true,
+            "tokens": 261
+          },
+          {
+            "id": "inside",
+            "main": 30,
+            "stress": 48,
+            "stop": true,
+            "tokens": 227
+          },
+          {
+            "id": "covered",
+            "main": 30,
+            "stress": 48,
+            "stop": true,
+            "tokens": 198
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,262 @@
+{
+  "job": "6b1b3e9f7e960a4a633565dd",
+  "seconds": 161,
+  "rows": {
+    "165d2ae662e6ce31cb4a56e22bbc8ee06eb32bcf": {
+      "qualified": true,
+      "reference": {
+        "tests": 8,
+        "pass": 8,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 8,
+        "pass": 7,
+        "fail": 1,
+        "assertions": [
+          "swap works with lists of arrays"
+        ]
+      }
+    },
+    "241f81126cefe87147120b09ab4090c0ca89b244": {
+      "qualified": true,
+      "reference": {
+        "tests": 5,
+        "pass": 5,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 5,
+        "pass": 4,
+        "fail": 1,
+        "assertions": [
+          "modifyPath modifies the original object if path is empty array"
+        ]
+      }
+    },
+    "cb73de992692342790c91b798757c188d2122b62": {
+      "qualified": true,
+      "reference": {
+        "tests": 15,
+        "pass": 15,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 15,
+        "pass": 10,
+        "fail": 5,
+        "assertions": [
+          "sequence dispatches to `traverse` method"
+        ]
+      }
+    },
+    "dec329da9cfc683523e8804e99121d48e5c73570": {
+      "qualified": true,
+      "reference": {
+        "tests": 16,
+        "pass": 16,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 16,
+        "pass": 6,
+        "fail": 10,
+        "assertions": [
+          "of returns its argument as an Array",
+          "of dispatches to an available of method"
+        ]
+      }
+    },
+    "beafc3c79a7058b61c0420674b46fc2f24e1335e": {
+      "qualified": false,
+      "reference": {
+        "tests": 31,
+        "pass": 31,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 31,
+        "pass": 30,
+        "fail": 1,
+        "assertions": []
+      }
+    },
+    "ea8c8b156144656c1b28b43cdd1bd3e3c5edbed4": {
+      "qualified": false,
+      "reference": {
+        "tests": 6,
+        "pass": 6,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 6,
+        "pass": 2,
+        "fail": 4,
+        "assertions": []
+      }
+    },
+    "8b612438c2f6791632afe75fc67770c379d36580": {
+      "qualified": true,
+      "reference": {
+        "tests": 4,
+        "pass": 4,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 4,
+        "pass": 3,
+        "fail": 1,
+        "assertions": [
+          "groupBy works with R.into"
+        ]
+      }
+    },
+    "c7aef9ad5e98edef184dffb03fc6c1e7e067f1a4": {
+      "qualified": false,
+      "reference": {
+        "tests": 8,
+        "pass": 8,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 8,
+        "pass": 4,
+        "fail": 4,
+        "assertions": []
+      }
+    },
+    "37c568af5952a0bc7f9c9305be267a3a143af37e": {
+      "qualified": true,
+      "reference": {
+        "tests": 12,
+        "pass": 12,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 12,
+        "pass": 8,
+        "fail": 4,
+        "assertions": [
+          "max returns the alphabetically later type if neither argument is greater than the other",
+          "max returns the alphabetically later string coersion if no argument or type is greater than the other",
+          "min returns the alphabetically earlier type if neither argument is smaller than the other",
+          "min returns the alphabetically earlier string coersion if no argument or type is smaller than the other"
+        ]
+      }
+    },
+    "c2cafc2a42fc9d28fa25e17c3df54d67481fbba7": {
+      "qualified": false,
+      "reference": {
+        "tests": 8,
+        "pass": 8,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": null
+    },
+    "6d2f4776b493b189b658a835a548b39340dcf883": {
+      "qualified": false,
+      "reference": {
+        "tests": 5,
+        "pass": 5,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 5,
+        "pass": 5,
+        "fail": 0,
+        "assertions": []
+      }
+    },
+    "e575baa5e3cb47a42648258298d976d526e61b1b": {
+      "qualified": true,
+      "reference": {
+        "tests": 21,
+        "pass": 21,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 21,
+        "pass": 19,
+        "fail": 2,
+        "assertions": [
+          "toString returns the string representation of a Map object",
+          "toString returns the string representation of a Set object"
+        ]
+      }
+    },
+    "4bb8dd81cb5d8ba522836426543f72e35cdc2b90": {
+      "qualified": false,
+      "reference": {
+        "tests": 1,
+        "pass": 1,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 1,
+        "pass": 0,
+        "fail": 1,
+        "assertions": []
+      }
+    },
+    "ab928b3a9a3229b76bde2cd2f20f413cd50c3f78": {
+      "qualified": true,
+      "reference": {
+        "tests": 6,
+        "pass": 6,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 6,
+        "pass": 5,
+        "fail": 1,
+        "assertions": [
+          "assocPath overwrites primitive values with keys in the path"
+        ]
+      }
+    },
+    "9bffeb7c6e06d9617578e99d0d4abb4b1ac2bd90": {
+      "qualified": false,
+      "reference": {
+        "tests": 3,
+        "pass": 3,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 3,
+        "pass": 3,
+        "fail": 0,
+        "assertions": []
+      }
+    },
+    "6aadd7b7a7198001ba77b4af539d00e06fdcb06f": {
+      "qualified": false,
+      "reference": {
+        "tests": 6,
+        "pass": 6,
+        "fail": 0,
+        "assertions": []
+      },
+      "parent_with_tests": {
+        "tests": 6,
+        "pass": 5,
+        "fail": 1,
+        "assertions": []
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "parent_sha": "976792fff7cd9b43b3a9e24332c3cdf72380b2320691f5d70c3d6ee7a12eb998",
+  "delta_sha": "e9070e336a38d16e9927424ac85c4fe9c2104626b9104cf66504d82b29661192",
+  "same_logits": true,
+  "identical_edits": 12,
+  "counts_match": true,
+  "child_admissions": 926,
+  "job": "6b1b39a07e960a4a63354b06",
+  "input": "4e929c63c501c40140911aef81c0c67f8675fac4",
+  "result_revision": "012393a928137d9f4621b9586a8e48d11f76b712",
+  "seconds": 172,
+  "sha256": "064b125d3ce4f7f760b0a13c6bde094340f6c126967bf294794b8e972cb5f216"
+}
