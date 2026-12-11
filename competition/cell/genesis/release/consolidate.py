@@ -188,7 +188,9 @@ def build(lab,out):
     copy(HERE/"REPRODUCAO.md",out/"REPRODUCAO.md")
     copy(HERE/"FT-HF.md",out/"FT-HF.md")
     copy(HERE/"BENCHMARKS.md",out/"BENCHMARKS.md")
-    qualifications=("qualification.json","cg01-provisioning.json","cg01-h200-results.json","cg02-pilot-results.json")
+    qualifications=("qualification.json","cg01-provisioning.json","cg01-h200-results.json","cg02-pilot-results.json",
+                    "halo-sft-one-update.json")
+    copy(HERE/"halo_sft_smoke.py",out/"halo_sft_smoke.py")
     for name in qualifications:
         copy(HERE/name,out/name)
     if (HERE/"local-parity.json").is_file():
@@ -240,7 +242,7 @@ def build(lab,out):
              lineage_sha256=ls,dataset_manifest_sha256=ds,**m))
     provenance=(out/"reproduction").rglob("*")
     runtime=(out/"runtime").rglob("*")
-    other=[out/name for name in ("REPRODUCAO.md","FT-HF.md","BENCHMARKS.md",*qualifications)]
+    other=[out/name for name in ("REPRODUCAO.md","FT-HF.md","BENCHMARKS.md","halo_sft_smoke.py",*qualifications)]
     other.append(out/"dataset"/"reproduction-repositories.json")
     inventory=out/"reproduction"/"files.json"
     paths=sorted(p for p in [*runtime,*provenance,*other] if p.is_file() and p!=inventory and "__pycache__" not in p.parts)

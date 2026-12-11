@@ -43,7 +43,7 @@ def write_json(path, data):
     temporary.replace(path)
 
 
-def monitor(api, output, receipt):
+def monitor(api, output, receipt, marker="CG01_RECORD "):
     last = None
     while True:
         job = api.inspect_job(job_id=receipt["job_id"])
@@ -64,7 +64,6 @@ def monitor(api, output, receipt):
 
     log = "\n".join(api.fetch_job_logs(job_id=job.id, follow=False)) + "\n"
     (output / "probe.log").write_text(log, encoding="utf8")
-    marker = "CG01_RECORD "
     records = [line.partition(marker)[2] for line in log.splitlines() if marker in line]
     for line in reversed(records):
         try:
@@ -72,7 +71,8 @@ def monitor(api, output, receipt):
         except json.JSONDecodeError:
             continue
         write_json(output / "result.json", data)
-        receipt["profiles"] = {name: entry["state"] for name, entry in data["profiles"].items()}
+        if "profiles" in data:
+            receipt["profiles"] = {name: entry["state"] for name, entry in data["profiles"].items()}
         break
     if job.started_at and job.finished_at:
         seconds = (job.finished_at - job.started_at).total_seconds()
