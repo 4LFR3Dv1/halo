@@ -1,0 +1,26 @@
+[
+  {
+    "arm": "integrated",
+    "id": "6b1b441c7e960a4a6335820f",
+    "input": "b885f72d92298636bef77c36fb04682c23987b4e",
+    "windows": 512
+  },
+  {
+    "arm": "parametric",
+    "id": "6b1b441c7e960a4a63358215",
+    "input": "b885f72d92298636bef77c36fb04682c23987b4e",
+    "windows": 512
+  },
+  {
+    "arm": "hereditary",
+    "id": "6b1b441d1d2c2e31c0b3792e",
+    "input": "b885f72d92298636bef77c36fb04682c23987b4e",
+    "windows": 512
+  },
+  {
+    "arm": "deep",
+    "id": "6b1b441d7e960a4a6335821c",
+    "input": "b885f72d92298636bef77c36fb04682c23987b4e",
+    "windows": 512
+  }
+]

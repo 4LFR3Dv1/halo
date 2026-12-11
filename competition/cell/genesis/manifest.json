@@ -1,0 +1,133 @@
+{
+  "name": "Cell Genesis",
+  "format": 1,
+  "qwen": {
+    "repo": "Qwen/Qwen4-35B-A3B",
+    "revision": "c93e56b88723044caa5fb44d752795e41f7a0cc8"
+  },
+  "substrate": {
+    "D": {
+      "revision": "5e72053e0f6d5dd7e83aa149b9de86b6ed956cb6",
+      "prefix": "gen1-results/f065dbe347bc636a1fbac57591937c3233389c60/",
+      "sha256": "976792fff7cd9b43b3a9e24332c3cdf72380b2320691f5d70c3d6ee7a12eb998"
+    },
+    "bootstrap": {
+      "job": "6b1b37897e960a4a633541d6",
+      "input": "b8f5fa9df7e6ac5b3326b50aa5f403743fe408ea",
+      "result_revision": "d72791735e5027edad62c5317774402ea96aeae4",
+      "dataset": "4lFREDv3/cell-structural-probe-dev01",
+      "prefix": "growth-results/b8f5fa9df7e6ac5b3326b50aa5f403743fe408ea/",
+      "seconds": 224,
+      "result_sha256": "3620e4ef15cc4e5b2e82b7a337fab7b9897ec53a5c43e8e86a30b276d5380a6d",
+      "sha256": "e9070e336a38d16e9927424ac85c4fe9c2104626b9104cf66504d82b29661192",
+      "families": {
+        "3": {
+          "parent": 103,
+          "threshold": -3.71875,
+          "calibration_tokens": 1106,
+          "parent_admissions": 949
+        },
+        "8": {
+          "parent": 81,
+          "threshold": -4.0625,
+          "calibration_tokens": 1106,
+          "parent_admissions": 608
+        },
+        "13": {
+          "parent": 37,
+          "threshold": -4.28125,
+          "calibration_tokens": 1106,
+          "parent_admissions": 496
+        },
+        "18": {
+          "parent": 175,
+          "threshold": -3.9375,
+          "calibration_tokens": 1106,
+          "parent_admissions": 484
+        },
+        "23": {
+          "parent": 38,
+          "threshold": -3.984375,
+          "calibration_tokens": 1106,
+          "parent_admissions": 510
+        },
+        "27": {
+          "parent": 74,
+          "threshold": -3.390625,
+          "calibration_tokens": 1106,
+          "parent_admissions": 968
+        },
+        "32": {
+          "parent": 180,
+          "threshold": -3.96875,
+          "calibration_tokens": 1106,
+          "parent_admissions": 487
+        },
+        "37": {
+          "parent": 46,
+          "threshold": -4.5,
+          "calibration_tokens": 1106,
+          "parent_admissions": 440
+        }
+      }
+    },
+    "experts": {
+      "revision": "20f8064eabd82bb86feb5221cdc6b814d701eb4f",
+      "prefix": "scale-results/012393a928137d9f4621b9586a8e48d11f76b712/experts/",
+      "weights_sha": "400c4c85cdd351a54b4c7ae0b79b17fb9ca693c0cd9953daefbcec9726464064",
+      "router_sha": "3122449e87bb4801945305b433df76f6d1dff82d14609cc26ec0965453e78cab"
+    },
+    "decoder": {
+      "revision": "20f8064eabd82bb86feb5221cdc6b814d701eb4f",
+      "prefix": "scale-results/012393a928137d9f4621b9586a8e48d11f76b712/depth/",
+      "weights_sha": "733cfe2e7c1a189a39ca12336de1e4f3577ca37264c9f2b978094d6817a2670e"
+    }
+  },
+  "profiles": {
+    "hereditary": {
+      "added_parameters": 25500680,
+      "retained_ids": [
+        "transfer/0/2",
+        "transfer/1/1",
+        "transfer/1/2",
+        "transfer/2/1",
+        "transfer/2/2",
+        "transfer/3/0"
+      ]
+    },
+    "integrated": {
+      "added_parameters": 871524105,
+      "retained_ids": [
+        "transfer/0/2",
+        "transfer/1/2",
+        "transfer/2/1",
+        "transfer/2/2",
+        "transfer/3/0"
+      ]
+    }
+  },
+  "recommended_profile": "hereditary",
+  "baseline_ids": [
+    "transfer/0/2",
+    "transfer/1/1",
+    "transfer/1/2",
+    "transfer/2/1",
+    "transfer/2/2",
+    "transfer/3/0"
+  ],
+  "integration_receipt": {
+    "nll": 0.9301843662833562,
+    "artifact": "899e71c69f85eba2cc1e680611cc91b9aa05035a0611530bc6eca225b91eac83",
+    "job": "6b1b441c7e960a4a6335820f",
+    "revision": "d5962b7550ac3eed3c995c795c41b10f7d0741f2",
+    "prefix": "genesis-results/b885f72d92298636bef77c36fb04682c23987b4e/integrated/",
+    "seconds": 230,
+    "passed": [
+      "transfer/0/2",
+      "transfer/1/2",
+      "transfer/2/1",
+      "transfer/2/2",
+      "transfer/3/0"
+    ]
+  }
+}

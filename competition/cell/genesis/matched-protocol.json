@@ -1,0 +1,89 @@
+{
+  "ancestor": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+  "cell": {
+    "weights": "5a138cf1defd1531d68d062e781ae2e9b411cf6c6d7f67e5d15e0da9b474017e",
+    "router": "3122449e87bb4801945305b433df76f6d1dff82d14609cc26ec0965453e78cab",
+    "revision": "0c26ed6306a4f41a51106244ee8401d99ac9ade0",
+    "prefix": "genesis-results/66db7be1b28e6cdc65a95732b2a0158954788ad2/hereditary/",
+    "job": "6b1b48507e960a4a633597a4"
+  },
+  "job_shards": [
+    {
+      "arm": "ancestor",
+      "id": "6b1b48a51d2c2e31c0b3908e",
+      "input": "72d67eb7d700b2d2e518086dff61ee571d0379ff",
+      "windows": 512,
+      "shard": 0,
+      "shards": 4
+    },
+    {
+      "arm": "ancestor",
+      "id": "6b1b48a57e960a4a63359911",
+      "input": "72d67eb7d700b2d2e518086dff61ee571d0379ff",
+      "windows": 512,
+      "shard": 1,
+      "shards": 4
+    },
+    {
+      "arm": "ancestor",
+      "id": "6b1b48a57e960a4a63359915",
+      "input": "72d67eb7d700b2d2e518086dff61ee571d0379ff",
+      "windows": 512,
+      "shard": 2,
+      "shards": 4
+    },
+    {
+      "arm": "ancestor",
+      "id": "6b1b48a61d2c2e31c0b39096",
+      "input": "72d67eb7d700b2d2e518086dff61ee571d0379ff",
+      "windows": 512,
+      "shard": 3,
+      "shards": 4
+    },
+    {
+      "arm": "hereditary",
+      "id": "6b1b490a7e960a4a63359aaa",
+      "input": "9b704d6b50d2ebdbf51643d108aa297c079f33a4",
+      "windows": 512,
+      "shard": 0,
+      "shards": 4
+    },
+    {
+      "arm": "hereditary",
+      "id": "6b1b490a7e960a4a63359aae",
+      "input": "9b704d6b50d2ebdbf51643d108aa297c079f33a4",
+      "windows": 512,
+      "shard": 1,
+      "shards": 4
+    },
+    {
+      "arm": "hereditary",
+      "id": "6b1b490a7e960a4a63359ab0",
+      "input": "9b704d6b50d2ebdbf51643d108aa297c079f33a4",
+      "windows": 512,
+      "shard": 2,
+      "shards": 4
+    },
+    {
+      "arm": "hereditary",
+      "id": "6b1b490b1d2c2e31c0b39220",
+      "input": "9b704d6b50d2ebdbf51643d108aa297c079f33a4",
+      "windows": 512,
+      "shard": 3,
+      "shards": 4
+    }
+  ],
+  "prompt_sha256": {
+    "self": "d629cfdf9e234a194f2d4f1a3942b6bcac63a023a1a7527411a089ea45a33d91",
+    "extended": "ec79c9dc25a24c73d5e6cfbc13875cfb747feeab6f552ccffb02a10befddeb44"
+  },
+  "parameters": {
+    "effort": "xhigh",
+    "temperature": 0.7,
+    "top_p": 1,
+    "top_k": 0,
+    "attempts_per_prompt": 4,
+    "cap": 32768,
+    "retry_cap": 65536
+  }
+}

@@ -1,0 +1,686 @@
+{
+  "0779f22eebbbaeb4e6b4b37a477c27e4ce933cdc": {
+    "repo": "simple-statistics/simple-statistics",
+    "qualified": true,
+    "attempts": {
+      "qwen": [
+        {
+          "variant": "qwen-0-free",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            6,
+            6,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.00019332
+        },
+        {
+          "variant": "qwen-1-free",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            6,
+            6,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.00150876
+        },
+        {
+          "variant": "qwen-2-free",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            6,
+            6,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.00044532
+        },
+        {
+          "variant": "qwen-3-free",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            6,
+            6,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.00060732
+        }
+      ],
+      "deepseek": [
+        {
+          "variant": "deepseek-0-free",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            6,
+            6,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.00656115
+        },
+        {
+          "variant": "deepseek-1-free",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            6,
+            6,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.00218565
+        },
+        {
+          "variant": "deepseek-2-free",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            6,
+            6,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.00144375
+        },
+        {
+          "variant": "deepseek-3-free",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            6,
+            6,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.00029655
+        }
+      ]
+    }
+  },
+  "2ed0e965e8ce954b752a9100e123cfb17d03b2cf": {
+    "repo": "simple-statistics/simple-statistics",
+    "qualified": true,
+    "attempts": {
+      "qwen": [
+        {
+          "variant": "qwen-0-free",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            4,
+            4,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.00039456
+        },
+        {
+          "variant": "qwen-1-free",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            4,
+            4,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.00047088
+        },
+        {
+          "variant": "qwen-2-free",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            4,
+            4,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.0004572
+        },
+        {
+          "variant": "qwen-3-free",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            4,
+            4,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.00083016
+        }
+      ],
+      "deepseek": [
+        {
+          "variant": "deepseek-0-free",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            4,
+            4,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.00139065
+        },
+        {
+          "variant": "deepseek-1-free",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            4,
+            4,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.000646428
+        },
+        {
+          "variant": "deepseek-2-free",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            4,
+            4,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.000517428
+        },
+        {
+          "variant": "deepseek-3-free",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            4,
+            4,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.001112028
+        }
+      ]
+    }
+  },
+  "3efbc0b6fa1b0db94431c6a890c48a23c3ba12b6": {
+    "repo": "simple-statistics/simple-statistics",
+    "qualified": true,
+    "attempts": {
+      "qwen": [
+        {
+          "variant": "qwen-0-free",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            9,
+            9,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.00129468
+        },
+        {
+          "variant": "qwen-1-free",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            9,
+            9,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.00141492
+        },
+        {
+          "variant": "qwen-2-free",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            9,
+            9,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.00083532
+        },
+        {
+          "variant": "qwen-3-free",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            9,
+            9,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.00049908
+        }
+      ],
+      "deepseek": [
+        {
+          "variant": "deepseek-0-free",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            9,
+            9,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.00041325
+        },
+        {
+          "variant": "deepseek-1-free",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            9,
+            9,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.000428328
+        },
+        {
+          "variant": "deepseek-2-free",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            9,
+            9,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.001005528
+        },
+        {
+          "variant": "deepseek-3-free",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            9,
+            9,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.000350328
+        }
+      ]
+    }
+  },
+  "894958aaedf234fca0b56cee903cff4c28c80477": {
+    "repo": "simple-statistics/simple-statistics",
+    "qualified": true,
+    "attempts": {
+      "qwen": [
+        {
+          "variant": "qwen-0-free",
+          "finished": true,
+          "reward": 0.9,
+          "tests": [
+            10,
+            9,
+            1,
+            1
+          ],
+          "tokens": null,
+          "cost": 0.00732084
+        },
+        {
+          "variant": "qwen-1-free",
+          "finished": true,
+          "reward": 0.7,
+          "tests": [
+            10,
+            7,
+            3,
+            3
+          ],
+          "tokens": null,
+          "cost": 0.0158082
+        },
+        {
+          "variant": "qwen-2-free",
+          "finished": true,
+          "reward": 0.7,
+          "tests": [
+            10,
+            7,
+            3,
+            2
+          ],
+          "tokens": null,
+          "cost": 0.01542588
+        },
+        {
+          "variant": "qwen-3-free",
+          "finished": true,
+          "reward": 0.7,
+          "tests": [
+            10,
+            7,
+            3,
+            2
+          ],
+          "tokens": null,
+          "cost": 0.01142556
+        }
+      ],
+      "deepseek": [
+        {
+          "variant": "deepseek-0-free",
+          "finished": false,
+          "reward": 0.0,
+          "tests": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.059199186
+        },
+        {
+          "variant": "deepseek-1-free",
+          "finished": true,
+          "reward": 0.7,
+          "tests": [
+            10,
+            7,
+            3,
+            2
+          ],
+          "tokens": null,
+          "cost": 0.037674186
+        },
+        {
+          "variant": "deepseek-2-free",
+          "finished": true,
+          "reward": 0.7,
+          "tests": [
+            10,
+            7,
+            3,
+            2
+          ],
+          "tokens": null,
+          "cost": 0.044173986
+        },
+        {
+          "variant": "deepseek-3-free",
+          "finished": true,
+          "reward": 0.6,
+          "tests": [
+            10,
+            6,
+            4,
+            3
+          ],
+          "tokens": null,
+          "cost": 0.043980186000000004
+        }
+      ]
+    }
+  },
+  "a48dc2675b3bd7d2a8b8c44856ef41bdd2196eb6": {
+    "repo": "simple-statistics/simple-statistics",
+    "qualified": true,
+    "attempts": {
+      "qwen": [
+        {
+          "variant": "qwen-0-free",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            8,
+            8,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.00111432
+        },
+        {
+          "variant": "qwen-1-free",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            8,
+            8,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.00046488
+        },
+        {
+          "variant": "qwen-2-free",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            8,
+            8,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.00188904
+        },
+        {
+          "variant": "qwen-3-free",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            8,
+            8,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.0002568
+        }
+      ],
+      "deepseek": [
+        {
+          "variant": "deepseek-0-free",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            8,
+            8,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.000354
+        },
+        {
+          "variant": "deepseek-1-free",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            8,
+            8,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.000160506
+        },
+        {
+          "variant": "deepseek-2-free",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            8,
+            8,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.000453306
+        },
+        {
+          "variant": "deepseek-3-free",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            8,
+            8,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.000414906
+        }
+      ]
+    }
+  },
+  "d9193da2ec5b5262466a75fcbf0f2e77e6d56300": {
+    "repo": "simple-statistics/simple-statistics",
+    "qualified": true,
+    "attempts": {
+      "qwen": [
+        {
+          "variant": "qwen-0-free",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            9,
+            9,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.00026844
+        },
+        {
+          "variant": "qwen-1-free",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            9,
+            9,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.00146292
+        },
+        {
+          "variant": "qwen-2-free",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            9,
+            9,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.00068244
+        },
+        {
+          "variant": "qwen-3-free",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            9,
+            9,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.00075948
+        }
+      ],
+      "deepseek": [
+        {
+          "variant": "deepseek-0-free",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            9,
+            9,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.0009801
+        },
+        {
+          "variant": "deepseek-1-free",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            9,
+            9,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.00103698
+        },
+        {
+          "variant": "deepseek-2-free",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            9,
+            9,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.00248178
+        },
+        {
+          "variant": "deepseek-3-free",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            9,
+            9,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.00448698
+        }
+      ]
+    }
+  }
+}

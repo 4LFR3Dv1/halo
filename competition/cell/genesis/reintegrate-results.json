@@ -1,0 +1,51 @@
+{
+  "integrated": {
+    "nll": 0.9282309956470272,
+    "artifact": "cb199eac195b24b618f0fab08d97c84cdf0782075c7453bb23940ccd7dd41cb5",
+    "job": "6b1b45c81d2c2e31c0b381b6",
+    "revision": "a370d042226715f81f2c78daebd01eda3496d0e5",
+    "prefix": "genesis-results/4d657a94e620d2a0b97e091038bb6c9a31c46f1d/integrated/",
+    "seconds": 213,
+    "passed": [
+      "transfer/0/0",
+      "transfer/0/2",
+      "transfer/1/1",
+      "transfer/1/2",
+      "transfer/2/1",
+      "transfer/2/2",
+      "transfer/3/2"
+    ]
+  },
+  "integrated-hereditary": {
+    "nll": 0.9569310259103077,
+    "artifact": "cb199eac195b24b618f0fab08d97c84cdf0782075c7453bb23940ccd7dd41cb5",
+    "job": "6b1b45c81d2c2e31c0b381b6",
+    "revision": "a370d042226715f81f2c78daebd01eda3496d0e5",
+    "prefix": "genesis-results/4d657a94e620d2a0b97e091038bb6c9a31c46f1d/integrated/",
+    "seconds": 213,
+    "passed": [
+      "transfer/0/2",
+      "transfer/1/1",
+      "transfer/1/2",
+      "transfer/2/1",
+      "transfer/2/2",
+      "transfer/3/2"
+    ]
+  },
+  "D": {
+    "nll": 0.9730981861976034,
+    "artifact": "cb199eac195b24b618f0fab08d97c84cdf0782075c7453bb23940ccd7dd41cb5",
+    "job": "6b1b45c81d2c2e31c0b381b6",
+    "revision": "a370d042226715f81f2c78daebd01eda3496d0e5",
+    "prefix": "genesis-results/4d657a94e620d2a0b97e091038bb6c9a31c46f1d/integrated/",
+    "seconds": 213,
+    "passed": [
+      "transfer/0/2",
+      "transfer/1/1",
+      "transfer/1/2",
+      "transfer/2/1",
+      "transfer/2/2",
+      "transfer/3/0"
+    ]
+  }
+}

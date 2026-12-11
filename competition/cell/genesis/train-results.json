@@ -1,0 +1,1153 @@
+{
+  "04fa9ef9ee976644d952ff6bc0d53b2ac66573ec": {
+    "repo": "ramda/ramda",
+    "qualified": true,
+    "attempts": {
+      "qwen": [
+        {
+          "variant": "qwen-0-free",
+          "finished": true,
+          "reward": 0.95,
+          "tests": [
+            20,
+            19,
+            1,
+            1
+          ],
+          "tokens": null,
+          "cost": 0.00237852
+        },
+        {
+          "variant": "qwen-1-free",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            20,
+            20,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.00069732
+        }
+      ],
+      "qwen-privileged": [
+        {
+          "variant": "qwen-0-priv",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            20,
+            20,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.00103704
+        }
+      ]
+    }
+  },
+  "058646e022e8f1cd6afdee1d5b5395aa39990583": {
+    "repo": "ramda/ramda",
+    "qualified": true,
+    "attempts": {
+      "qwen": [
+        {
+          "variant": "qwen-0-free",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            8,
+            8,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.00211236
+        },
+        {
+          "variant": "qwen-1-free",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            8,
+            8,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.00275316
+        }
+      ],
+      "qwen-privileged": [
+        {
+          "variant": "qwen-0-priv",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            8,
+            8,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.00019428
+        }
+      ]
+    }
+  },
+  "165d2ae662e6ce31cb4a56e22bbc8ee06eb32bcf": {
+    "repo": "ramda/ramda",
+    "qualified": true,
+    "attempts": {
+      "qwen": [
+        {
+          "variant": "qwen-0-free",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            8,
+            8,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.0008292
+        },
+        {
+          "variant": "qwen-1-free",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            8,
+            8,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.00056928
+        }
+      ],
+      "qwen-privileged": [
+        {
+          "variant": "qwen-0-priv",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            8,
+            8,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.00041172
+        }
+      ]
+    }
+  },
+  "1bd60c53d18c04e93f51d6cff0070d8320a8a790": {
+    "repo": "ramda/ramda",
+    "qualified": true,
+    "attempts": {
+      "qwen": [
+        {
+          "variant": "qwen-0-free",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            5,
+            5,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.00040104
+        },
+        {
+          "variant": "qwen-1-free",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            5,
+            5,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.00056592
+        }
+      ],
+      "qwen-privileged": [
+        {
+          "variant": "qwen-0-priv",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            5,
+            5,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.0001242
+        }
+      ]
+    }
+  },
+  "241f81126cefe87147120b09ab4090c0ca89b244": {
+    "repo": "ramda/ramda",
+    "qualified": true,
+    "attempts": {
+      "qwen": [
+        {
+          "variant": "qwen-0-free",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            5,
+            5,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.00729048
+        },
+        {
+          "variant": "qwen-1-free",
+          "finished": true,
+          "reward": 0.8,
+          "tests": [
+            5,
+            4,
+            1,
+            1
+          ],
+          "tokens": null,
+          "cost": 0.011604
+        }
+      ],
+      "qwen-privileged": [
+        {
+          "variant": "qwen-0-priv",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            5,
+            5,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.00140436
+        }
+      ]
+    }
+  },
+  "37c568af5952a0bc7f9c9305be267a3a143af37e": {
+    "repo": "ramda/ramda",
+    "qualified": true,
+    "attempts": {
+      "qwen": [
+        {
+          "variant": "qwen-0-free",
+          "finished": true,
+          "reward": 0.8333333333333334,
+          "tests": [
+            12,
+            10,
+            2,
+            2
+          ],
+          "tokens": null,
+          "cost": 0.00561744
+        },
+        {
+          "variant": "qwen-1-free",
+          "finished": true,
+          "reward": 0.8333333333333334,
+          "tests": [
+            12,
+            10,
+            2,
+            2
+          ],
+          "tokens": null,
+          "cost": 0.0043956
+        }
+      ],
+      "qwen-privileged": [
+        {
+          "variant": "qwen-0-priv",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            12,
+            12,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.00026064
+        }
+      ]
+    }
+  },
+  "4e5fffe221e163591a6db2991461a500538a2bfd": {
+    "repo": "ramda/ramda",
+    "qualified": true,
+    "attempts": {
+      "qwen": [
+        {
+          "variant": "qwen-0-free",
+          "finished": true,
+          "reward": 0.5454545454545454,
+          "tests": [
+            11,
+            6,
+            5,
+            3
+          ],
+          "tokens": null,
+          "cost": 0.01057428
+        },
+        {
+          "variant": "qwen-1-free",
+          "finished": true,
+          "reward": 0.0,
+          "tests": null,
+          "tokens": null,
+          "cost": 0.00745884
+        }
+      ],
+      "qwen-privileged": [
+        {
+          "variant": "qwen-0-priv",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            11,
+            11,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.00053316
+        }
+      ]
+    }
+  },
+  "56072b23532058d99d2f85108ef7fb8387a98c8e": {
+    "repo": "ramda/ramda",
+    "qualified": false,
+    "attempts": {
+      "qwen": [
+        {
+          "variant": "qwen-0-free",
+          "finished": true,
+          "reward": 0.0,
+          "tests": null,
+          "tokens": null,
+          "cost": 0.0062406
+        },
+        {
+          "variant": "qwen-1-free",
+          "finished": true,
+          "reward": 0.0,
+          "tests": null,
+          "tokens": null,
+          "cost": 0.01406412
+        }
+      ],
+      "qwen-privileged": [
+        {
+          "variant": "qwen-0-priv",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            6,
+            6,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.00023772
+        }
+      ]
+    }
+  },
+  "6e8b68ff35ad995c9576f88fc574d8715b21590a": {
+    "repo": "ramda/ramda",
+    "qualified": true,
+    "attempts": {
+      "qwen": [
+        {
+          "variant": "qwen-0-free",
+          "finished": true,
+          "reward": 0.8947368421052632,
+          "tests": [
+            19,
+            17,
+            2,
+            2
+          ],
+          "tokens": null,
+          "cost": 0.0010722
+        },
+        {
+          "variant": "qwen-1-free",
+          "finished": true,
+          "reward": 0.8947368421052632,
+          "tests": [
+            19,
+            17,
+            2,
+            2
+          ],
+          "tokens": null,
+          "cost": 0.00322788
+        }
+      ],
+      "qwen-privileged": [
+        {
+          "variant": "qwen-0-priv",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            19,
+            19,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.00027288
+        }
+      ]
+    }
+  },
+  "84af16091e8c19518f189a8cf087d1318ff57d60": {
+    "repo": "ramda/ramda",
+    "qualified": true,
+    "attempts": {
+      "qwen": [
+        {
+          "variant": "qwen-0-free",
+          "finished": true,
+          "reward": 0.6333333333333333,
+          "tests": [
+            30,
+            19,
+            11,
+            1
+          ],
+          "tokens": null,
+          "cost": 0.0011988
+        },
+        {
+          "variant": "qwen-1-free",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            30,
+            30,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.00264096
+        }
+      ],
+      "qwen-privileged": [
+        {
+          "variant": "qwen-0-priv",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            30,
+            30,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.00037512
+        }
+      ]
+    }
+  },
+  "84e04c1e61a46d7d60918add29ff864d9d6447ca": {
+    "repo": "ramda/ramda",
+    "qualified": true,
+    "attempts": {
+      "qwen": [
+        {
+          "variant": "qwen-0-free",
+          "finished": true,
+          "reward": 0.0,
+          "tests": [
+            2,
+            0,
+            2,
+            1
+          ],
+          "tokens": null,
+          "cost": 0.00408672
+        },
+        {
+          "variant": "qwen-1-free",
+          "finished": true,
+          "reward": 0.0,
+          "tests": [
+            2,
+            0,
+            2,
+            1
+          ],
+          "tokens": null,
+          "cost": 0.00732096
+        }
+      ],
+      "qwen-privileged": [
+        {
+          "variant": "qwen-0-priv",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            2,
+            2,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.00045264
+        }
+      ]
+    }
+  },
+  "8b612438c2f6791632afe75fc67770c379d36580": {
+    "repo": "ramda/ramda",
+    "qualified": true,
+    "attempts": {
+      "qwen": [
+        {
+          "variant": "qwen-0-free",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            4,
+            4,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.0048474
+        },
+        {
+          "variant": "qwen-1-free",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            4,
+            4,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.0014562
+        }
+      ],
+      "qwen-privileged": [
+        {
+          "variant": "qwen-0-priv",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            4,
+            4,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.00030084
+        }
+      ]
+    }
+  },
+  "a09581f9b196352b58e89b5ec29e29ae932605c7": {
+    "repo": "ramda/ramda",
+    "qualified": true,
+    "attempts": {
+      "qwen": [
+        {
+          "variant": "qwen-0-free",
+          "finished": true,
+          "reward": 0.8333333333333334,
+          "tests": [
+            6,
+            5,
+            1,
+            1
+          ],
+          "tokens": null,
+          "cost": 0.0048558
+        },
+        {
+          "variant": "qwen-1-free",
+          "finished": true,
+          "reward": 0.8333333333333334,
+          "tests": [
+            6,
+            5,
+            1,
+            1
+          ],
+          "tokens": null,
+          "cost": 0.00321564
+        }
+      ],
+      "qwen-privileged": [
+        {
+          "variant": "qwen-0-priv",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            6,
+            6,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.00014688
+        }
+      ]
+    }
+  },
+  "ab928b3a9a3229b76bde2cd2f20f413cd50c3f78": {
+    "repo": "ramda/ramda",
+    "qualified": true,
+    "attempts": {
+      "qwen": [
+        {
+          "variant": "qwen-0-free",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            6,
+            6,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.00243612
+        },
+        {
+          "variant": "qwen-1-free",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            6,
+            6,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.00128268
+        }
+      ],
+      "qwen-privileged": [
+        {
+          "variant": "qwen-0-priv",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            6,
+            6,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.00018876
+        }
+      ]
+    }
+  },
+  "b38449a714b81af28ffcdea4aa674ef5bb3d4929": {
+    "repo": "ramda/ramda",
+    "qualified": true,
+    "attempts": {
+      "qwen": [
+        {
+          "variant": "qwen-0-free",
+          "finished": true,
+          "reward": 0.8666666666666667,
+          "tests": [
+            15,
+            13,
+            2,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.00087804
+        },
+        {
+          "variant": "qwen-1-free",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            15,
+            15,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.00044964
+        }
+      ],
+      "qwen-privileged": [
+        {
+          "variant": "qwen-0-priv",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            15,
+            15,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.00014352
+        }
+      ]
+    }
+  },
+  "bcb320e60b5d91c958a6b02feb0bd8658d744298": {
+    "repo": "ramda/ramda",
+    "qualified": false,
+    "attempts": {
+      "qwen": [
+        {
+          "variant": "qwen-0-free",
+          "finished": true,
+          "reward": 0.9411764705882353,
+          "tests": [
+            34,
+            32,
+            2,
+            2
+          ],
+          "tokens": null,
+          "cost": 0.00608736
+        },
+        {
+          "variant": "qwen-1-free",
+          "finished": true,
+          "reward": 0.9411764705882353,
+          "tests": [
+            34,
+            32,
+            2,
+            1
+          ],
+          "tokens": null,
+          "cost": 0.00809256
+        }
+      ],
+      "qwen-privileged": [
+        {
+          "variant": "qwen-0-priv",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            34,
+            34,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.00218556
+        }
+      ]
+    }
+  },
+  "bf705db27e419a4d1a0cc33e814b3655470b1ca3": {
+    "repo": "ramda/ramda",
+    "qualified": true,
+    "attempts": {
+      "qwen": [
+        {
+          "variant": "qwen-0-free",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            8,
+            8,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.007902
+        },
+        {
+          "variant": "qwen-1-free",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            8,
+            8,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.00604512
+        }
+      ],
+      "qwen-privileged": [
+        {
+          "variant": "qwen-0-priv",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            8,
+            8,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.00034416
+        }
+      ]
+    }
+  },
+  "c6443a9943045b368fff0b51e2ee8f12ffc801ec": {
+    "repo": "ramda/ramda",
+    "qualified": true,
+    "attempts": {
+      "qwen": [
+        {
+          "variant": "qwen-0-free",
+          "finished": true,
+          "reward": 0.0,
+          "tests": null,
+          "tokens": null,
+          "cost": 0.00762912
+        },
+        {
+          "variant": "qwen-1-free",
+          "finished": true,
+          "reward": 0.0,
+          "tests": null,
+          "tokens": null,
+          "cost": 0.00550944
+        }
+      ],
+      "qwen-privileged": [
+        {
+          "variant": "qwen-0-priv",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            22,
+            22,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.00178068
+        }
+      ]
+    }
+  },
+  "cb73de992692342790c91b798757c188d2122b62": {
+    "repo": "ramda/ramda",
+    "qualified": false,
+    "attempts": {
+      "qwen": [
+        {
+          "variant": "qwen-0-free",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            15,
+            15,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.00209556
+        },
+        {
+          "variant": "qwen-1-free",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            15,
+            15,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.00043812
+        }
+      ],
+      "qwen-privileged": [
+        {
+          "variant": "qwen-0-priv",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            15,
+            15,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.00053484
+        }
+      ]
+    }
+  },
+  "dec329da9cfc683523e8804e99121d48e5c73570": {
+    "repo": "ramda/ramda",
+    "qualified": false,
+    "attempts": {
+      "qwen": [
+        {
+          "variant": "qwen-0-free",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            16,
+            16,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.0032586
+        },
+        {
+          "variant": "qwen-1-free",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            16,
+            16,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.00637836
+        }
+      ],
+      "qwen-privileged": [
+        {
+          "variant": "qwen-0-priv",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            16,
+            16,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.00016752
+        }
+      ]
+    }
+  },
+  "e31ee01d6f2ccd0570919c6b0fbb4c5296f63bc0": {
+    "repo": "ramda/ramda",
+    "qualified": false,
+    "attempts": {
+      "qwen": [
+        {
+          "variant": "qwen-0-free",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            32,
+            32,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.0022974
+        },
+        {
+          "variant": "qwen-1-free",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            32,
+            32,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.000897
+        }
+      ],
+      "qwen-privileged": [
+        {
+          "variant": "qwen-0-priv",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            32,
+            32,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.00040656
+        }
+      ]
+    }
+  },
+  "e575baa5e3cb47a42648258298d976d526e61b1b": {
+    "repo": "ramda/ramda",
+    "qualified": true,
+    "attempts": {
+      "qwen": [
+        {
+          "variant": "qwen-0-free",
+          "finished": true,
+          "reward": 0.9523809523809523,
+          "tests": [
+            21,
+            20,
+            1,
+            1
+          ],
+          "tokens": null,
+          "cost": 0.00073608
+        },
+        {
+          "variant": "qwen-1-free",
+          "finished": true,
+          "reward": 0.9523809523809523,
+          "tests": [
+            21,
+            20,
+            1,
+            1
+          ],
+          "tokens": null,
+          "cost": 0.00090456
+        }
+      ],
+      "qwen-privileged": [
+        {
+          "variant": "qwen-0-priv",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            21,
+            21,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.00016716
+        }
+      ]
+    }
+  },
+  "f3023ea9fc16b2665be890e73d80746cdf2f4112": {
+    "repo": "ramda/ramda",
+    "qualified": true,
+    "attempts": {
+      "qwen": [
+        {
+          "variant": "qwen-0-free",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            10,
+            10,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.00277716
+        },
+        {
+          "variant": "qwen-1-free",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            10,
+            10,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.00079788
+        }
+      ],
+      "qwen-privileged": [
+        {
+          "variant": "qwen-0-priv",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            10,
+            10,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.00013428
+        }
+      ]
+    }
+  },
+  "f6fd6051cba6b91d9bfb304beaab8074fc5a3a8d": {
+    "repo": "ramda/ramda",
+    "qualified": true,
+    "attempts": {
+      "qwen": [
+        {
+          "variant": "qwen-0-free",
+          "finished": true,
+          "reward": 0.9473684210526315,
+          "tests": [
+            38,
+            36,
+            2,
+            2
+          ],
+          "tokens": null,
+          "cost": 0.00379536
+        },
+        {
+          "variant": "qwen-1-free",
+          "finished": true,
+          "reward": 0.9473684210526315,
+          "tests": [
+            38,
+            36,
+            2,
+            2
+          ],
+          "tokens": null,
+          "cost": 0.00479976
+        }
+      ],
+      "qwen-privileged": [
+        {
+          "variant": "qwen-0-priv",
+          "finished": true,
+          "reward": 1.0,
+          "tests": [
+            38,
+            38,
+            0,
+            0
+          ],
+          "tokens": null,
+          "cost": 0.00135696
+        }
+      ]
+    }
+  }
+}

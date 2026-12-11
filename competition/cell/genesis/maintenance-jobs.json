@@ -1,0 +1,20 @@
+[
+  {
+    "arm": "parametric",
+    "id": "6b1b467f7e960a4a63358e65",
+    "input": "62e12c399fb1cfb4b879930901ab16a742f479d4",
+    "windows": 512
+  },
+  {
+    "arm": "hereditary",
+    "id": "6b1b467f7e960a4a63358e68",
+    "input": "62e12c399fb1cfb4b879930901ab16a742f479d4",
+    "windows": 512
+  },
+  {
+    "arm": "deep",
+    "id": "6b1b46801d2c2e31c0b385d3",
+    "input": "62e12c399fb1cfb4b879930901ab16a742f479d4",
+    "windows": 512
+  }
+]
