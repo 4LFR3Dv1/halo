@@ -51,7 +51,7 @@ def release_paths(release):
     return manifest, data_file
 
 
-def prepare(release, work, recipe):
+def prepare(release, work, recipe, *, template=None):
     import yaml
 
     work = work.resolve()
@@ -61,6 +61,8 @@ def prepare(release, work, recipe):
             config["expert_parallel_size"]) != (MODEL, REVISION, STEPS, STEPS, RANKS):
         raise ValueError("The recipe differs from the E01 experiment design.")
     config.update(dataset=[str(dataset.resolve())], output_dir=str(work / "checkpoints"))
+    if template is not None:
+        config["chat_template"] = str(template.resolve(strict=True))
     work.mkdir(parents=True, exist_ok=True)
     target = work / "train.yaml"
     raw = yaml.safe_dump(config, sort_keys=False).encode()

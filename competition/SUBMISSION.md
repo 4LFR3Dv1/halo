@@ -12,7 +12,7 @@ On each of three deterministic paired inference repetitions, GPT-OSS-20B scored 
 
 ## Reproduction
 
-Use the Halo Hopper 1.3.0 image and the benchmark command in the manifest. It checks the template, test lock and exact merged checkpoint. A verified local checkpoint can be supplied with `--checkpoint`. The Hub artifact lock records the original BF16 checkpoint and the staged dataset. [Artifact lock](sne-moderator/submission-artifacts.json)
+Use Halo Hopper 1.3.0 and the evaluation command in the manifest. It uses one H200 and checks the template, test lock and exact merged checkpoint. The training command uses eight H200s and writes the checkpoint to `/tmp/sne-moderator-e01-train/checkpoints`. Add `--prepare-only` to validate the training inputs in CPU. Both commands run from the repository root. [Artifact lock](sne-moderator/submission-artifacts.json)
 
 ## Platforms used
 

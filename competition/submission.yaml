@@ -53,8 +53,7 @@ optimization:
 finetune:
   checkpoint: 4lFREDv3/sne-moderator-sm-e01
   recipe: competition/sne-moderator/halo/20b-lora-e01.yaml
-  command: python -m moderator.e01_experiment train --work WORK --runtime HALO --approval
-    APPROVAL --destination DESTINATION
+  command: python competition/sne-moderator/reproduce.py --train --out /tmp/sne-moderator-e01-train
   dataset: 4lFREDv3/sne-moderator-e01-halo-data
   dataset_code: competition/sne-moderator/moderator/e01_sources.py
   generated_with:
@@ -78,7 +77,8 @@ builds_on:
 writeup: https://huggingface.co/spaces/4lFREDv3/cell-research-ledger
 artifacts:
 - competition/sne-moderator/evaluation-summary.json
-agents: []
+agents:
+- {name: Codex, model: GPT-6}
 notes: Prepared with verified private checkpoints and datasets. Official evaluation
   uses the merged BF16 snapshot pinned in submission-artifacts.json. The public evaluator
   requires public access to the immutable artifacts.
