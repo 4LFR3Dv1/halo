@@ -82,6 +82,7 @@
     failure: 'Falha',
     artifact: 'Artefato',
     generation: 'Inferência',
+    evaluation: 'Avaliação',
   };
   function study(id) {
     return state.studies.find((s) => s.id === id);
@@ -194,6 +195,22 @@
         .join('') || '<div class="empty">Sem eventos nesta seleção.</div>'
     );
   }
+  function repairEvaluations(events) {
+    const evaluations = events.filter((e) => e.type === 'evaluation');
+    if (!evaluations.length) return '';
+    return `<section class="panel"><h2>Resultados dos reparos</h2>${table(
+      ['Avaliação', 'Qwen4 ancestral', 'Cell 35B halo-sft'],
+      evaluations.map(({ data }) => {
+        const { pairs, passed } = data.scores;
+        return `<tr><td>${link(data.source, data.title)}</td><td>${esc(passed['Qwen4-Ancestral'])}/${pairs.length}</td><td>${esc(passed['Cell-Genesis-35B-Hereditary'])}/${pairs.length}</td></tr>`;
+      }),
+    )}${evaluations.map(({ data }) => `<details><summary>${esc(data.title)} por reparo e semente</summary>${table(
+      ['Reparo', 'Semente', 'Qwen4 ancestral', 'Cell 35B halo-sft'],
+      data.scores.pairs.map(({ task, seed, base, cell }) =>
+        `<tr><td><code>${esc(data.tasks[task] || task)}</code></td><td>${esc(seed)}</td><td>${base ? 'Passou' : 'Falhou'}</td><td>${cell ? 'Passou' : 'Falhou'}</td></tr>`,
+      ),
+    )}</details>`).join('')}</section>`;
+  }
   function runs() {
     const ids = [...extraRuns().reverse(), ...state.studies.toReversed().map((s) => s.id)];
     if (!arg || !ids.includes(arg))
@@ -221,6 +238,7 @@
  ${s ? `<p class="footnote">Revisão de entrada · <code>${esc(s.dataRev)}</code></p>` : ''}</div>
  ${s ? `<div class="panel"><h2>Artefatos</h2><details><summary>${s.files.length} arquivos com SHA-256</summary>${s.files.map((f) => `<div class="gap">${link(f.file)}<div class="meta dataword">${f.sha}</div></div>`).join('')}</details></div>` : ''}
 ${arg==='cell-maint-dev01' ? '<div class="panel"><h2>Patch e trajetória por tentativa</h2><a href="/maintenance">Inspecionar as 48 tentativas →</a> · <a href="/maintenance?compare=page-prefetch">Comparar modelos na mesma tarefa →</a></div>' : ''}
+ ${repairEvaluations(es)}
  <div class="panel"><div class="cardhead"><h2>Eventos do job</h2>${badge(es.length + ' registros')}</div>${eventList(es)}</div>`
     );
   }

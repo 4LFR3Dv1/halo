@@ -53,6 +53,14 @@ def parse(line):
         if kind in {"checkpoint", "progress", "training", "artifact", "phase", "failure"}:
             keys = ("title", "progress", "total", "step", "loss", "epoch", "parent", "id", "source", "arm")
             return kind, {k:raw[k] for k in keys if isinstance(raw.get(k), (str,int,float))}
+    if line.startswith("HALO_LOW_ATTEMPT "):
+        result = json.loads(line.removeprefix("HALO_LOW_ATTEMPT "))
+        return "generation", dict(title=f"Geração Low · {result['finish']}", arm=result["model"],
+                                  id=result["task"], seed=result["root_seed"], cap=result["cap"],
+                                  generated_tokens=result["tokens"], truncated=result["finish"] == "length")
+    if line.startswith("HALO_LOW_LOAD "):
+        _, model, profile, pending = line.split()
+        return "phase", dict(title=f"Carregando {model} ({profile}) · {pending} respostas previstas")
     if "'loss':" in line and "{" in line:
         metric = ast.literal_eval(line[line.index("{"):])
         return "training", dict(title="Atualização do treino", loss=float(metric["loss"]), epoch=float(metric["epoch"]))

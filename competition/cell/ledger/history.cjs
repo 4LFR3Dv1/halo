@@ -245,6 +245,26 @@ function importHistory() {
     s.files = files;
     s.results = results;
   }
+  const lowRun = { id: 'cell-halo-low-extraction' };
+  const originalFile = 'genesis/release/halo-low-results.json';
+  const replayFile = 'genesis/release/halo-low-span-results.json';
+  const freezeFile = 'genesis/release/halo-low-span-reserve-plan.json';
+  const original = json(originalFile);
+  const replay = json(replayFile);
+  [originalFile, replayFile, freezeFile].forEach((file) => artifacts.add(file));
+  event(lowRun, 'registered', original.generation.runs[0].started, { title: 'Halo Low · extração dos reparos' });
+  for (const [key, title, source, time, scores] of [
+    ['original', 'Placar original', originalFile, replay.original_judge_completed, original.scores],
+    ['replay', 'Reavaliação retrospectiva', replayFile, replay.completed, replay.scores],
+  ]) {
+    const { pairs, passed } = scores;
+    event(lowRun, 'evaluation', time, { title, source, scores: { pairs, passed }, tasks: replay.tasks }, key);
+  }
+  event(lowRun, 'finished', replay.completed, { title: '36 respostas reavaliadas na Daytona' });
+  event(lowRun, 'decision', replay.completed, {
+    title: 'Preservar o placar original e confirmar o efeito do extrator congelado em 11 reparos reservados.',
+    source: freezeFile,
+  });
   return {
     studies,
     checkpoints,

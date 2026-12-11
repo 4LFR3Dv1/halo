@@ -1,0 +1,1704 @@
+{
+  "stage": "retrospective",
+  "original_result": "halo-low-results.json",
+  "original_commit": "33a12eb52f38703bc16863d8d7cb51560d94eace",
+  "original_judge_completed": "2026-12-11T11:38:49.610735+00:00",
+  "input_revision": "fbc77eed0eaf2927672d794b9350119a53350372",
+  "input": "The stored source field produced by the original code-block parser",
+  "extractor_commit": "300ae52c",
+  "extractor_sha256": "c7f56c3c777e8d5d5962debdda6c200a17900f0dc565582d4f2d5d8a8bb71e0c",
+  "completed": "2026-12-11T12:04:20.075281+00:00",
+  "grader_receipt": [
+    {
+      "sandbox": "5426d5c1-b7c0-48e7-8c6e-46166d79c19f",
+      "backend": "daytona",
+      "keys": 24,
+      "completed": "2026-12-11T12:04:12.531710+00:00",
+      "stdout_sha256": "5fd02363e056a2361c03801d4efca3ed35bf4fa0e018d5402a17fe8a0f6f0d81"
+    },
+    {
+      "sandbox": "4d274c26-9123-4d70-8b20-3fd823ac5032",
+      "backend": "daytona",
+      "keys": 24,
+      "completed": "2026-12-11T12:04:20.075281+00:00",
+      "stdout_sha256": "9e16ec1c41bdc5cbc814df3901b324eb16390365785998eb6f9bc365e97ff69d"
+    }
+  ],
+  "gpu_generations": 0,
+  "tasks": {
+    "0779f22eebbbaeb4e6b4b37a477c27e4ce933cdc": "src/sample_rank_correlation.js",
+    "2ed0e965e8ce954b752a9100e123cfb17d03b2cf": "src/quantile_rank_sorted.js",
+    "3efbc0b6fa1b0db94431c6a890c48a23c3ba12b6": "src/extent_sorted.js",
+    "894958aaedf234fca0b56cee903cff4c28c80477": "src/chi_squared_goodness_of_fit.js",
+    "a48dc2675b3bd7d2a8b8c44856ef41bdd2196eb6": "src/perceptron.js",
+    "d9193da2ec5b5262466a75fcbf0f2e77e6d56300": "src/silhouette.js"
+  },
+  "scores": {
+    "backend": "daytona",
+    "scored": 36,
+    "by_seed": {
+      "11": {
+        "Qwen4-Ancestral": 4,
+        "Cell-Genesis-35B-Hereditary": 5
+      },
+      "29": {
+        "Qwen4-Ancestral": 5,
+        "Cell-Genesis-35B-Hereditary": 5
+      },
+      "47": {
+        "Qwen4-Ancestral": 5,
+        "Cell-Genesis-35B-Hereditary": 5
+      }
+    },
+    "pairs": [
+      {
+        "task": "894958aaedf234fca0b56cee903cff4c28c80477",
+        "seed": 11,
+        "base": false,
+        "cell": false
+      },
+      {
+        "task": "894958aaedf234fca0b56cee903cff4c28c80477",
+        "seed": 29,
+        "base": false,
+        "cell": false
+      },
+      {
+        "task": "894958aaedf234fca0b56cee903cff4c28c80477",
+        "seed": 47,
+        "base": false,
+        "cell": false
+      },
+      {
+        "task": "a48dc2675b3bd7d2a8b8c44856ef41bdd2196eb6",
+        "seed": 11,
+        "base": true,
+        "cell": true
+      },
+      {
+        "task": "a48dc2675b3bd7d2a8b8c44856ef41bdd2196eb6",
+        "seed": 29,
+        "base": true,
+        "cell": true
+      },
+      {
+        "task": "a48dc2675b3bd7d2a8b8c44856ef41bdd2196eb6",
+        "seed": 47,
+        "base": true,
+        "cell": true
+      },
+      {
+        "task": "2ed0e965e8ce954b752a9100e123cfb17d03b2cf",
+        "seed": 11,
+        "base": true,
+        "cell": true
+      },
+      {
+        "task": "2ed0e965e8ce954b752a9100e123cfb17d03b2cf",
+        "seed": 29,
+        "base": true,
+        "cell": true
+      },
+      {
+        "task": "2ed0e965e8ce954b752a9100e123cfb17d03b2cf",
+        "seed": 47,
+        "base": true,
+        "cell": true
+      },
+      {
+        "task": "0779f22eebbbaeb4e6b4b37a477c27e4ce933cdc",
+        "seed": 11,
+        "base": true,
+        "cell": true
+      },
+      {
+        "task": "0779f22eebbbaeb4e6b4b37a477c27e4ce933cdc",
+        "seed": 29,
+        "base": true,
+        "cell": true
+      },
+      {
+        "task": "0779f22eebbbaeb4e6b4b37a477c27e4ce933cdc",
+        "seed": 47,
+        "base": true,
+        "cell": true
+      },
+      {
+        "task": "3efbc0b6fa1b0db94431c6a890c48a23c3ba12b6",
+        "seed": 11,
+        "base": true,
+        "cell": true
+      },
+      {
+        "task": "3efbc0b6fa1b0db94431c6a890c48a23c3ba12b6",
+        "seed": 29,
+        "base": true,
+        "cell": true
+      },
+      {
+        "task": "3efbc0b6fa1b0db94431c6a890c48a23c3ba12b6",
+        "seed": 47,
+        "base": true,
+        "cell": true
+      },
+      {
+        "task": "d9193da2ec5b5262466a75fcbf0f2e77e6d56300",
+        "seed": 11,
+        "base": false,
+        "cell": true
+      },
+      {
+        "task": "d9193da2ec5b5262466a75fcbf0f2e77e6d56300",
+        "seed": 29,
+        "base": true,
+        "cell": true
+      },
+      {
+        "task": "d9193da2ec5b5262466a75fcbf0f2e77e6d56300",
+        "seed": 47,
+        "base": true,
+        "cell": true
+      }
+    ],
+    "passed": {
+      "Qwen4-Ancestral": 14,
+      "Cell-Genesis-35B-Hereditary": 15
+    },
+    "finishes": {
+      "Qwen4-Ancestral": {
+        "stop": 17,
+        "length": 1
+      },
+      "Cell-Genesis-35B-Hereditary": {
+        "stop": 15,
+        "length": 3
+      }
+    },
+    "checks": {
+      "Cell-Genesis-35B-Hereditary/11": {
+        "n_pass": 5,
+        "attempts": 6,
+        "scores": [
+          {
+            "id": "0779f22eebbbaeb4e6b4b37a477c27e4ce933cdc",
+            "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed11",
+            "passed": true,
+            "tests": [
+              6,
+              6,
+              0,
+              0,
+              [
+                [
+                  "does not depend on the order the pairs are listed in",
+                  true
+                ],
+                [
+                  "gives tied values the average of the ranks they span",
+                  true
+                ],
+                [
+                  "is zero when ties leave no monotonic association",
+                  true
+                ],
+                [
+                  "is not a number when an input has no rank variance",
+                  true
+                ],
+                [
+                  "is unchanged by reordering a larger tied dataset",
+                  true
+                ],
+                [
+                  "still reports perfect correlation for a monotonic tie-free input",
+                  true
+                ]
+              ]
+            ]
+          },
+          {
+            "id": "2ed0e965e8ce954b752a9100e123cfb17d03b2cf",
+            "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed11",
+            "passed": true,
+            "tests": [
+              4,
+              4,
+              0,
+              0,
+              [
+                [
+                  "can get proper quantile ranks",
+                  true
+                ],
+                [
+                  "throws on empty input instead of returning NaN",
+                  true
+                ],
+                [
+                  "can get proper quantile ranks",
+                  true
+                ],
+                [
+                  "throws on empty input instead of returning NaN",
+                  true
+                ]
+              ]
+            ]
+          },
+          {
+            "id": "3efbc0b6fa1b0db94431c6a890c48a23c3ba12b6",
+            "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed11",
+            "passed": true,
+            "tests": [
+              9,
+              9,
+              0,
+              0,
+              [
+                [
+                  "can get the minimum of one number",
+                  true
+                ],
+                [
+                  "can get the minimum of three numbers",
+                  true
+                ],
+                [
+                  "returns NaN when any value is NaN, wherever it appears",
+                  true
+                ],
+                [
+                  "can get the maximum of three numbers",
+                  true
+                ],
+                [
+                  "returns NaN when any value is NaN, wherever it appears",
+                  true
+                ],
+                [
+                  "can get the extent of one number",
+                  true
+                ],
+                [
+                  "can get the extent of three numbers",
+                  true
+                ],
+                [
+                  "returns NaN bounds when any value is NaN, wherever it appears",
+                  true
+                ],
+                [
+                  "sorted",
+                  true
+                ]
+              ]
+            ]
+          },
+          {
+            "id": "894958aaedf234fca0b56cee903cff4c28c80477",
+            "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed11",
+            "passed": false,
+            "tests": [
+              1,
+              0,
+              1,
+              0,
+              [
+                [
+                  "/tmp/grade/repo/test/chi_squared_goodness_of_fit.test.js",
+                  false
+                ]
+              ]
+            ]
+          },
+          {
+            "id": "a48dc2675b3bd7d2a8b8c44856ef41bdd2196eb6",
+            "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed11",
+            "passed": true,
+            "tests": [
+              8,
+              8,
+              0,
+              0,
+              [
+                [
+                  "initializes to zeros if label is zero",
+                  true
+                ],
+                [
+                  "initializes to values if label is one",
+                  true
+                ],
+                [
+                  "train does not modify the caller's feature array",
+                  true
+                ],
+                [
+                  "train does not keep a reference to the caller's array",
+                  true
+                ],
+                [
+                  "base case of zero prediction features",
+                  true
+                ],
+                [
+                  "train with invalid label",
+                  true
+                ],
+                [
+                  "learns to separate one from two",
+                  true
+                ],
+                [
+                  "learns a diagonal boundary",
+                  true
+                ]
+              ]
+            ]
+          },
+          {
+            "id": "d9193da2ec5b5262466a75fcbf0f2e77e6d56300",
+            "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed11",
+            "passed": true,
+            "tests": [
+              9,
+              9,
+              0,
+              0,
+              [
+                [
+                  "Requires equal-sized arrays",
+                  true
+                ],
+                [
+                  "Single cluster of one point has metric 0",
+                  true
+                ],
+                [
+                  "Single cluster of two points has metric 1.0",
+                  true
+                ],
+                [
+                  "Two clusters with one point each has metric 0.0",
+                  true
+                ],
+                [
+                  "Coincident points in different clusters have silhouette 0",
+                  true
+                ],
+                [
+                  "Coincident clusters leave separated clusters unchanged",
+                  true
+                ],
+                [
+                  "Zero distance to another cluster can have silhouette -1",
+                  true
+                ],
+                [
+                  "Two clusters with two points each has metric 0.6",
+                  true
+                ],
+                [
+                  "A singleton cluster has silhouette value 0, not NaN",
+                  true
+                ]
+              ]
+            ]
+          }
+        ],
+        "model": "Cell-Genesis-35B-Hereditary",
+        "profile": "halo-sft",
+        "checkpoint": "2138510db831f14b06823a46745802062b0c23037666f64f299e2d8f8998d6a1",
+        "root_seed": 11,
+        "policy_sha256": "51f5966f3ce4ed5eaa0cda1aa7e0a4dcb94349a15ef826e7f1bd9c223d4e17a5",
+        "panel": "primary"
+      },
+      "Cell-Genesis-35B-Hereditary/29": {
+        "n_pass": 5,
+        "attempts": 6,
+        "scores": [
+          {
+            "id": "0779f22eebbbaeb4e6b4b37a477c27e4ce933cdc",
+            "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed29",
+            "passed": true,
+            "tests": [
+              6,
+              6,
+              0,
+              0,
+              [
+                [
+                  "does not depend on the order the pairs are listed in",
+                  true
+                ],
+                [
+                  "gives tied values the average of the ranks they span",
+                  true
+                ],
+                [
+                  "is zero when ties leave no monotonic association",
+                  true
+                ],
+                [
+                  "is not a number when an input has no rank variance",
+                  true
+                ],
+                [
+                  "is unchanged by reordering a larger tied dataset",
+                  true
+                ],
+                [
+                  "still reports perfect correlation for a monotonic tie-free input",
+                  true
+                ]
+              ]
+            ]
+          },
+          {
+            "id": "2ed0e965e8ce954b752a9100e123cfb17d03b2cf",
+            "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed29",
+            "passed": true,
+            "tests": [
+              4,
+              4,
+              0,
+              0,
+              [
+                [
+                  "can get proper quantile ranks",
+                  true
+                ],
+                [
+                  "throws on empty input instead of returning NaN",
+                  true
+                ],
+                [
+                  "can get proper quantile ranks",
+                  true
+                ],
+                [
+                  "throws on empty input instead of returning NaN",
+                  true
+                ]
+              ]
+            ]
+          },
+          {
+            "id": "3efbc0b6fa1b0db94431c6a890c48a23c3ba12b6",
+            "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed29",
+            "passed": true,
+            "tests": [
+              9,
+              9,
+              0,
+              0,
+              [
+                [
+                  "can get the minimum of one number",
+                  true
+                ],
+                [
+                  "can get the minimum of three numbers",
+                  true
+                ],
+                [
+                  "returns NaN when any value is NaN, wherever it appears",
+                  true
+                ],
+                [
+                  "can get the maximum of three numbers",
+                  true
+                ],
+                [
+                  "returns NaN when any value is NaN, wherever it appears",
+                  true
+                ],
+                [
+                  "can get the extent of one number",
+                  true
+                ],
+                [
+                  "can get the extent of three numbers",
+                  true
+                ],
+                [
+                  "returns NaN bounds when any value is NaN, wherever it appears",
+                  true
+                ],
+                [
+                  "sorted",
+                  true
+                ]
+              ]
+            ]
+          },
+          {
+            "id": "894958aaedf234fca0b56cee903cff4c28c80477",
+            "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed29",
+            "passed": false,
+            "tests": [
+              1,
+              0,
+              1,
+              0,
+              [
+                [
+                  "/tmp/grade/repo/test/chi_squared_goodness_of_fit.test.js",
+                  false
+                ]
+              ]
+            ]
+          },
+          {
+            "id": "a48dc2675b3bd7d2a8b8c44856ef41bdd2196eb6",
+            "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed29",
+            "passed": true,
+            "tests": [
+              8,
+              8,
+              0,
+              0,
+              [
+                [
+                  "initializes to zeros if label is zero",
+                  true
+                ],
+                [
+                  "initializes to values if label is one",
+                  true
+                ],
+                [
+                  "train does not modify the caller's feature array",
+                  true
+                ],
+                [
+                  "train does not keep a reference to the caller's array",
+                  true
+                ],
+                [
+                  "base case of zero prediction features",
+                  true
+                ],
+                [
+                  "train with invalid label",
+                  true
+                ],
+                [
+                  "learns to separate one from two",
+                  true
+                ],
+                [
+                  "learns a diagonal boundary",
+                  true
+                ]
+              ]
+            ]
+          },
+          {
+            "id": "d9193da2ec5b5262466a75fcbf0f2e77e6d56300",
+            "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed29",
+            "passed": true,
+            "tests": [
+              9,
+              9,
+              0,
+              0,
+              [
+                [
+                  "Requires equal-sized arrays",
+                  true
+                ],
+                [
+                  "Single cluster of one point has metric 0",
+                  true
+                ],
+                [
+                  "Single cluster of two points has metric 1.0",
+                  true
+                ],
+                [
+                  "Two clusters with one point each has metric 0.0",
+                  true
+                ],
+                [
+                  "Coincident points in different clusters have silhouette 0",
+                  true
+                ],
+                [
+                  "Coincident clusters leave separated clusters unchanged",
+                  true
+                ],
+                [
+                  "Zero distance to another cluster can have silhouette -1",
+                  true
+                ],
+                [
+                  "Two clusters with two points each has metric 0.6",
+                  true
+                ],
+                [
+                  "A singleton cluster has silhouette value 0, not NaN",
+                  true
+                ]
+              ]
+            ]
+          }
+        ],
+        "model": "Cell-Genesis-35B-Hereditary",
+        "profile": "halo-sft",
+        "checkpoint": "2138510db831f14b06823a46745802062b0c23037666f64f299e2d8f8998d6a1",
+        "root_seed": 29,
+        "policy_sha256": "51f5966f3ce4ed5eaa0cda1aa7e0a4dcb94349a15ef826e7f1bd9c223d4e17a5",
+        "panel": "primary"
+      },
+      "Cell-Genesis-35B-Hereditary/47": {
+        "n_pass": 5,
+        "attempts": 6,
+        "scores": [
+          {
+            "id": "0779f22eebbbaeb4e6b4b37a477c27e4ce933cdc",
+            "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed47",
+            "passed": true,
+            "tests": [
+              6,
+              6,
+              0,
+              0,
+              [
+                [
+                  "does not depend on the order the pairs are listed in",
+                  true
+                ],
+                [
+                  "gives tied values the average of the ranks they span",
+                  true
+                ],
+                [
+                  "is zero when ties leave no monotonic association",
+                  true
+                ],
+                [
+                  "is not a number when an input has no rank variance",
+                  true
+                ],
+                [
+                  "is unchanged by reordering a larger tied dataset",
+                  true
+                ],
+                [
+                  "still reports perfect correlation for a monotonic tie-free input",
+                  true
+                ]
+              ]
+            ]
+          },
+          {
+            "id": "2ed0e965e8ce954b752a9100e123cfb17d03b2cf",
+            "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed47",
+            "passed": true,
+            "tests": [
+              4,
+              4,
+              0,
+              0,
+              [
+                [
+                  "can get proper quantile ranks",
+                  true
+                ],
+                [
+                  "throws on empty input instead of returning NaN",
+                  true
+                ],
+                [
+                  "can get proper quantile ranks",
+                  true
+                ],
+                [
+                  "throws on empty input instead of returning NaN",
+                  true
+                ]
+              ]
+            ]
+          },
+          {
+            "id": "3efbc0b6fa1b0db94431c6a890c48a23c3ba12b6",
+            "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed47",
+            "passed": true,
+            "tests": [
+              9,
+              9,
+              0,
+              0,
+              [
+                [
+                  "can get the minimum of one number",
+                  true
+                ],
+                [
+                  "can get the minimum of three numbers",
+                  true
+                ],
+                [
+                  "returns NaN when any value is NaN, wherever it appears",
+                  true
+                ],
+                [
+                  "can get the maximum of three numbers",
+                  true
+                ],
+                [
+                  "returns NaN when any value is NaN, wherever it appears",
+                  true
+                ],
+                [
+                  "can get the extent of one number",
+                  true
+                ],
+                [
+                  "can get the extent of three numbers",
+                  true
+                ],
+                [
+                  "returns NaN bounds when any value is NaN, wherever it appears",
+                  true
+                ],
+                [
+                  "sorted",
+                  true
+                ]
+              ]
+            ]
+          },
+          {
+            "id": "894958aaedf234fca0b56cee903cff4c28c80477",
+            "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed47",
+            "passed": false,
+            "tests": [
+              1,
+              0,
+              1,
+              0,
+              [
+                [
+                  "/tmp/grade/repo/test/chi_squared_goodness_of_fit.test.js",
+                  false
+                ]
+              ]
+            ]
+          },
+          {
+            "id": "a48dc2675b3bd7d2a8b8c44856ef41bdd2196eb6",
+            "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed47",
+            "passed": true,
+            "tests": [
+              8,
+              8,
+              0,
+              0,
+              [
+                [
+                  "initializes to zeros if label is zero",
+                  true
+                ],
+                [
+                  "initializes to values if label is one",
+                  true
+                ],
+                [
+                  "train does not modify the caller's feature array",
+                  true
+                ],
+                [
+                  "train does not keep a reference to the caller's array",
+                  true
+                ],
+                [
+                  "base case of zero prediction features",
+                  true
+                ],
+                [
+                  "train with invalid label",
+                  true
+                ],
+                [
+                  "learns to separate one from two",
+                  true
+                ],
+                [
+                  "learns a diagonal boundary",
+                  true
+                ]
+              ]
+            ]
+          },
+          {
+            "id": "d9193da2ec5b5262466a75fcbf0f2e77e6d56300",
+            "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed47",
+            "passed": true,
+            "tests": [
+              9,
+              9,
+              0,
+              0,
+              [
+                [
+                  "Requires equal-sized arrays",
+                  true
+                ],
+                [
+                  "Single cluster of one point has metric 0",
+                  true
+                ],
+                [
+                  "Single cluster of two points has metric 1.0",
+                  true
+                ],
+                [
+                  "Two clusters with one point each has metric 0.0",
+                  true
+                ],
+                [
+                  "Coincident points in different clusters have silhouette 0",
+                  true
+                ],
+                [
+                  "Coincident clusters leave separated clusters unchanged",
+                  true
+                ],
+                [
+                  "Zero distance to another cluster can have silhouette -1",
+                  true
+                ],
+                [
+                  "Two clusters with two points each has metric 0.6",
+                  true
+                ],
+                [
+                  "A singleton cluster has silhouette value 0, not NaN",
+                  true
+                ]
+              ]
+            ]
+          }
+        ],
+        "model": "Cell-Genesis-35B-Hereditary",
+        "profile": "halo-sft",
+        "checkpoint": "2138510db831f14b06823a46745802062b0c23037666f64f299e2d8f8998d6a1",
+        "root_seed": 47,
+        "policy_sha256": "51f5966f3ce4ed5eaa0cda1aa7e0a4dcb94349a15ef826e7f1bd9c223d4e17a5",
+        "panel": "primary"
+      },
+      "Qwen4-Ancestral/11": {
+        "n_pass": 4,
+        "attempts": 6,
+        "scores": [
+          {
+            "id": "0779f22eebbbaeb4e6b4b37a477c27e4ce933cdc",
+            "variant": "Qwen4-Ancestral-base-seed11",
+            "passed": true,
+            "tests": [
+              6,
+              6,
+              0,
+              0,
+              [
+                [
+                  "does not depend on the order the pairs are listed in",
+                  true
+                ],
+                [
+                  "gives tied values the average of the ranks they span",
+                  true
+                ],
+                [
+                  "is zero when ties leave no monotonic association",
+                  true
+                ],
+                [
+                  "is not a number when an input has no rank variance",
+                  true
+                ],
+                [
+                  "is unchanged by reordering a larger tied dataset",
+                  true
+                ],
+                [
+                  "still reports perfect correlation for a monotonic tie-free input",
+                  true
+                ]
+              ]
+            ]
+          },
+          {
+            "id": "2ed0e965e8ce954b752a9100e123cfb17d03b2cf",
+            "variant": "Qwen4-Ancestral-base-seed11",
+            "passed": true,
+            "tests": [
+              4,
+              4,
+              0,
+              0,
+              [
+                [
+                  "can get proper quantile ranks",
+                  true
+                ],
+                [
+                  "throws on empty input instead of returning NaN",
+                  true
+                ],
+                [
+                  "can get proper quantile ranks",
+                  true
+                ],
+                [
+                  "throws on empty input instead of returning NaN",
+                  true
+                ]
+              ]
+            ]
+          },
+          {
+            "id": "3efbc0b6fa1b0db94431c6a890c48a23c3ba12b6",
+            "variant": "Qwen4-Ancestral-base-seed11",
+            "passed": true,
+            "tests": [
+              9,
+              9,
+              0,
+              0,
+              [
+                [
+                  "can get the minimum of one number",
+                  true
+                ],
+                [
+                  "can get the minimum of three numbers",
+                  true
+                ],
+                [
+                  "returns NaN when any value is NaN, wherever it appears",
+                  true
+                ],
+                [
+                  "can get the maximum of three numbers",
+                  true
+                ],
+                [
+                  "returns NaN when any value is NaN, wherever it appears",
+                  true
+                ],
+                [
+                  "can get the extent of one number",
+                  true
+                ],
+                [
+                  "can get the extent of three numbers",
+                  true
+                ],
+                [
+                  "returns NaN bounds when any value is NaN, wherever it appears",
+                  true
+                ],
+                [
+                  "sorted",
+                  true
+                ]
+              ]
+            ]
+          },
+          {
+            "id": "894958aaedf234fca0b56cee903cff4c28c80477",
+            "variant": "Qwen4-Ancestral-base-seed11",
+            "passed": false,
+            "tests": [
+              10,
+              7,
+              3,
+              2,
+              [
+                [
+                  "can reject the null hypothesis with level of confidence specified at 0.05",
+                  true
+                ],
+                [
+                  "can accept the null hypothesis with level of confidence specified at 0.10",
+                  true
+                ],
+                [
+                  "can tolerate gaps in distribution",
+                  true
+                ],
+                [
+                  "counts observations that fall outside the hypothesized distribution",
+                  false
+                ],
+                [
+                  "keeps every observation when collapsing classes",
+                  true
+                ],
+                [
+                  "throws when the data leaves no degrees of freedom",
+                  true
+                ],
+                [
+                  "throws for degrees of freedom the table does not cover",
+                  false
+                ],
+                [
+                  "throws for a significance level the table does not cover",
+                  true
+                ],
+                [
+                  "throws when the distribution cannot be built for the mean",
+                  false
+                ],
+                [
+                  "gives a verdict that is monotone in the significance level",
+                  true
+                ]
+              ]
+            ]
+          },
+          {
+            "id": "a48dc2675b3bd7d2a8b8c44856ef41bdd2196eb6",
+            "variant": "Qwen4-Ancestral-base-seed11",
+            "passed": true,
+            "tests": [
+              8,
+              8,
+              0,
+              0,
+              [
+                [
+                  "initializes to zeros if label is zero",
+                  true
+                ],
+                [
+                  "initializes to values if label is one",
+                  true
+                ],
+                [
+                  "train does not modify the caller's feature array",
+                  true
+                ],
+                [
+                  "train does not keep a reference to the caller's array",
+                  true
+                ],
+                [
+                  "base case of zero prediction features",
+                  true
+                ],
+                [
+                  "train with invalid label",
+                  true
+                ],
+                [
+                  "learns to separate one from two",
+                  true
+                ],
+                [
+                  "learns a diagonal boundary",
+                  true
+                ]
+              ]
+            ]
+          },
+          {
+            "id": "d9193da2ec5b5262466a75fcbf0f2e77e6d56300",
+            "variant": "Qwen4-Ancestral-base-seed11",
+            "passed": false,
+            "tests": [
+              9,
+              7,
+              2,
+              2,
+              [
+                [
+                  "Requires equal-sized arrays",
+                  true
+                ],
+                [
+                  "Single cluster of one point has metric 0",
+                  true
+                ],
+                [
+                  "Single cluster of two points has metric 1.0",
+                  true
+                ],
+                [
+                  "Two clusters with one point each has metric 0.0",
+                  true
+                ],
+                [
+                  "Coincident points in different clusters have silhouette 0",
+                  true
+                ],
+                [
+                  "Coincident clusters leave separated clusters unchanged",
+                  false
+                ],
+                [
+                  "Zero distance to another cluster can have silhouette -1",
+                  false
+                ],
+                [
+                  "Two clusters with two points each has metric 0.6",
+                  true
+                ],
+                [
+                  "A singleton cluster has silhouette value 0, not NaN",
+                  true
+                ]
+              ]
+            ]
+          }
+        ],
+        "model": "Qwen4-Ancestral",
+        "profile": "base",
+        "checkpoint": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+        "root_seed": 11,
+        "policy_sha256": "51f5966f3ce4ed5eaa0cda1aa7e0a4dcb94349a15ef826e7f1bd9c223d4e17a5",
+        "panel": "primary"
+      },
+      "Qwen4-Ancestral/29": {
+        "n_pass": 5,
+        "attempts": 6,
+        "scores": [
+          {
+            "id": "0779f22eebbbaeb4e6b4b37a477c27e4ce933cdc",
+            "variant": "Qwen4-Ancestral-base-seed29",
+            "passed": true,
+            "tests": [
+              6,
+              6,
+              0,
+              0,
+              [
+                [
+                  "does not depend on the order the pairs are listed in",
+                  true
+                ],
+                [
+                  "gives tied values the average of the ranks they span",
+                  true
+                ],
+                [
+                  "is zero when ties leave no monotonic association",
+                  true
+                ],
+                [
+                  "is not a number when an input has no rank variance",
+                  true
+                ],
+                [
+                  "is unchanged by reordering a larger tied dataset",
+                  true
+                ],
+                [
+                  "still reports perfect correlation for a monotonic tie-free input",
+                  true
+                ]
+              ]
+            ]
+          },
+          {
+            "id": "2ed0e965e8ce954b752a9100e123cfb17d03b2cf",
+            "variant": "Qwen4-Ancestral-base-seed29",
+            "passed": true,
+            "tests": [
+              4,
+              4,
+              0,
+              0,
+              [
+                [
+                  "can get proper quantile ranks",
+                  true
+                ],
+                [
+                  "throws on empty input instead of returning NaN",
+                  true
+                ],
+                [
+                  "can get proper quantile ranks",
+                  true
+                ],
+                [
+                  "throws on empty input instead of returning NaN",
+                  true
+                ]
+              ]
+            ]
+          },
+          {
+            "id": "3efbc0b6fa1b0db94431c6a890c48a23c3ba12b6",
+            "variant": "Qwen4-Ancestral-base-seed29",
+            "passed": true,
+            "tests": [
+              9,
+              9,
+              0,
+              0,
+              [
+                [
+                  "can get the minimum of one number",
+                  true
+                ],
+                [
+                  "can get the minimum of three numbers",
+                  true
+                ],
+                [
+                  "returns NaN when any value is NaN, wherever it appears",
+                  true
+                ],
+                [
+                  "can get the maximum of three numbers",
+                  true
+                ],
+                [
+                  "returns NaN when any value is NaN, wherever it appears",
+                  true
+                ],
+                [
+                  "can get the extent of one number",
+                  true
+                ],
+                [
+                  "can get the extent of three numbers",
+                  true
+                ],
+                [
+                  "returns NaN bounds when any value is NaN, wherever it appears",
+                  true
+                ],
+                [
+                  "sorted",
+                  true
+                ]
+              ]
+            ]
+          },
+          {
+            "id": "894958aaedf234fca0b56cee903cff4c28c80477",
+            "variant": "Qwen4-Ancestral-base-seed29",
+            "passed": false,
+            "tests": [
+              1,
+              0,
+              1,
+              0,
+              [
+                [
+                  "/tmp/grade/repo/test/chi_squared_goodness_of_fit.test.js",
+                  false
+                ]
+              ]
+            ]
+          },
+          {
+            "id": "a48dc2675b3bd7d2a8b8c44856ef41bdd2196eb6",
+            "variant": "Qwen4-Ancestral-base-seed29",
+            "passed": true,
+            "tests": [
+              8,
+              8,
+              0,
+              0,
+              [
+                [
+                  "initializes to zeros if label is zero",
+                  true
+                ],
+                [
+                  "initializes to values if label is one",
+                  true
+                ],
+                [
+                  "train does not modify the caller's feature array",
+                  true
+                ],
+                [
+                  "train does not keep a reference to the caller's array",
+                  true
+                ],
+                [
+                  "base case of zero prediction features",
+                  true
+                ],
+                [
+                  "train with invalid label",
+                  true
+                ],
+                [
+                  "learns to separate one from two",
+                  true
+                ],
+                [
+                  "learns a diagonal boundary",
+                  true
+                ]
+              ]
+            ]
+          },
+          {
+            "id": "d9193da2ec5b5262466a75fcbf0f2e77e6d56300",
+            "variant": "Qwen4-Ancestral-base-seed29",
+            "passed": true,
+            "tests": [
+              9,
+              9,
+              0,
+              0,
+              [
+                [
+                  "Requires equal-sized arrays",
+                  true
+                ],
+                [
+                  "Single cluster of one point has metric 0",
+                  true
+                ],
+                [
+                  "Single cluster of two points has metric 1.0",
+                  true
+                ],
+                [
+                  "Two clusters with one point each has metric 0.0",
+                  true
+                ],
+                [
+                  "Coincident points in different clusters have silhouette 0",
+                  true
+                ],
+                [
+                  "Coincident clusters leave separated clusters unchanged",
+                  true
+                ],
+                [
+                  "Zero distance to another cluster can have silhouette -1",
+                  true
+                ],
+                [
+                  "Two clusters with two points each has metric 0.6",
+                  true
+                ],
+                [
+                  "A singleton cluster has silhouette value 0, not NaN",
+                  true
+                ]
+              ]
+            ]
+          }
+        ],
+        "model": "Qwen4-Ancestral",
+        "profile": "base",
+        "checkpoint": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+        "root_seed": 29,
+        "policy_sha256": "51f5966f3ce4ed5eaa0cda1aa7e0a4dcb94349a15ef826e7f1bd9c223d4e17a5",
+        "panel": "primary"
+      },
+      "Qwen4-Ancestral/47": {
+        "n_pass": 5,
+        "attempts": 6,
+        "scores": [
+          {
+            "id": "0779f22eebbbaeb4e6b4b37a477c27e4ce933cdc",
+            "variant": "Qwen4-Ancestral-base-seed47",
+            "passed": true,
+            "tests": [
+              6,
+              6,
+              0,
+              0,
+              [
+                [
+                  "does not depend on the order the pairs are listed in",
+                  true
+                ],
+                [
+                  "gives tied values the average of the ranks they span",
+                  true
+                ],
+                [
+                  "is zero when ties leave no monotonic association",
+                  true
+                ],
+                [
+                  "is not a number when an input has no rank variance",
+                  true
+                ],
+                [
+                  "is unchanged by reordering a larger tied dataset",
+                  true
+                ],
+                [
+                  "still reports perfect correlation for a monotonic tie-free input",
+                  true
+                ]
+              ]
+            ]
+          },
+          {
+            "id": "2ed0e965e8ce954b752a9100e123cfb17d03b2cf",
+            "variant": "Qwen4-Ancestral-base-seed47",
+            "passed": true,
+            "tests": [
+              4,
+              4,
+              0,
+              0,
+              [
+                [
+                  "can get proper quantile ranks",
+                  true
+                ],
+                [
+                  "throws on empty input instead of returning NaN",
+                  true
+                ],
+                [
+                  "can get proper quantile ranks",
+                  true
+                ],
+                [
+                  "throws on empty input instead of returning NaN",
+                  true
+                ]
+              ]
+            ]
+          },
+          {
+            "id": "3efbc0b6fa1b0db94431c6a890c48a23c3ba12b6",
+            "variant": "Qwen4-Ancestral-base-seed47",
+            "passed": true,
+            "tests": [
+              9,
+              9,
+              0,
+              0,
+              [
+                [
+                  "can get the minimum of one number",
+                  true
+                ],
+                [
+                  "can get the minimum of three numbers",
+                  true
+                ],
+                [
+                  "returns NaN when any value is NaN, wherever it appears",
+                  true
+                ],
+                [
+                  "can get the maximum of three numbers",
+                  true
+                ],
+                [
+                  "returns NaN when any value is NaN, wherever it appears",
+                  true
+                ],
+                [
+                  "can get the extent of one number",
+                  true
+                ],
+                [
+                  "can get the extent of three numbers",
+                  true
+                ],
+                [
+                  "returns NaN bounds when any value is NaN, wherever it appears",
+                  true
+                ],
+                [
+                  "sorted",
+                  true
+                ]
+              ]
+            ]
+          },
+          {
+            "id": "894958aaedf234fca0b56cee903cff4c28c80477",
+            "variant": "Qwen4-Ancestral-base-seed47",
+            "passed": false,
+            "tests": [
+              10,
+              9,
+              1,
+              1,
+              [
+                [
+                  "can reject the null hypothesis with level of confidence specified at 0.05",
+                  true
+                ],
+                [
+                  "can accept the null hypothesis with level of confidence specified at 0.10",
+                  true
+                ],
+                [
+                  "can tolerate gaps in distribution",
+                  true
+                ],
+                [
+                  "counts observations that fall outside the hypothesized distribution",
+                  true
+                ],
+                [
+                  "keeps every observation when collapsing classes",
+                  true
+                ],
+                [
+                  "throws when the data leaves no degrees of freedom",
+                  true
+                ],
+                [
+                  "throws for degrees of freedom the table does not cover",
+                  true
+                ],
+                [
+                  "throws for a significance level the table does not cover",
+                  true
+                ],
+                [
+                  "throws when the distribution cannot be built for the mean",
+                  false
+                ],
+                [
+                  "gives a verdict that is monotone in the significance level",
+                  true
+                ]
+              ]
+            ]
+          },
+          {
+            "id": "a48dc2675b3bd7d2a8b8c44856ef41bdd2196eb6",
+            "variant": "Qwen4-Ancestral-base-seed47",
+            "passed": true,
+            "tests": [
+              8,
+              8,
+              0,
+              0,
+              [
+                [
+                  "initializes to zeros if label is zero",
+                  true
+                ],
+                [
+                  "initializes to values if label is one",
+                  true
+                ],
+                [
+                  "train does not modify the caller's feature array",
+                  true
+                ],
+                [
+                  "train does not keep a reference to the caller's array",
+                  true
+                ],
+                [
+                  "base case of zero prediction features",
+                  true
+                ],
+                [
+                  "train with invalid label",
+                  true
+                ],
+                [
+                  "learns to separate one from two",
+                  true
+                ],
+                [
+                  "learns a diagonal boundary",
+                  true
+                ]
+              ]
+            ]
+          },
+          {
+            "id": "d9193da2ec5b5262466a75fcbf0f2e77e6d56300",
+            "variant": "Qwen4-Ancestral-base-seed47",
+            "passed": true,
+            "tests": [
+              9,
+              9,
+              0,
+              0,
+              [
+                [
+                  "Requires equal-sized arrays",
+                  true
+                ],
+                [
+                  "Single cluster of one point has metric 0",
+                  true
+                ],
+                [
+                  "Single cluster of two points has metric 1.0",
+                  true
+                ],
+                [
+                  "Two clusters with one point each has metric 0.0",
+                  true
+                ],
+                [
+                  "Coincident points in different clusters have silhouette 0",
+                  true
+                ],
+                [
+                  "Coincident clusters leave separated clusters unchanged",
+                  true
+                ],
+                [
+                  "Zero distance to another cluster can have silhouette -1",
+                  true
+                ],
+                [
+                  "Two clusters with two points each has metric 0.6",
+                  true
+                ],
+                [
+                  "A singleton cluster has silhouette value 0, not NaN",
+                  true
+                ]
+              ]
+            ]
+          }
+        ],
+        "model": "Qwen4-Ancestral",
+        "profile": "base",
+        "checkpoint": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+        "root_seed": 47,
+        "policy_sha256": "51f5966f3ce4ed5eaa0cda1aa7e0a4dcb94349a15ef826e7f1bd9c223d4e17a5",
+        "panel": "primary"
+      }
+    },
+    "panel": "primary",
+    "extractor_sha256": "c7f56c3c777e8d5d5962debdda6c200a17900f0dc565582d4f2d5d8a8bb71e0c",
+    "changes": [
+      {
+        "id": "2ed0e965e8ce954b752a9100e123cfb17d03b2cf",
+        "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed11",
+        "before_sha256": "1822fbbd2050744b99688a6f9f48d1a45995e8325aeb87482abe80cdbbd0819e",
+        "after_sha256": "734afd40679a51ef15a9d12efa3c750da652ecdb7d253d73ec305c00c1fcb9a0"
+      },
+      {
+        "id": "2ed0e965e8ce954b752a9100e123cfb17d03b2cf",
+        "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed47",
+        "before_sha256": "15c439c956c74869462989683a6e6219c8fab8eb8dcc0296d4cd5d482b70669b",
+        "after_sha256": "8fd9add079b092ba8450324b5d11af74fbc385c45329c3dbb99c16a8fca14a98"
+      }
+    ]
+  },
+  "extraction_receipt": {
+    "sandbox": "159d99c6-9393-4a88-8299-614df9adab34",
+    "answers": 36,
+    "backend": "daytona-cpu",
+    "changed": 2,
+    "extractor_sha256": "c7f56c3c777e8d5d5962debdda6c200a17900f0dc565582d4f2d5d8a8bb71e0c",
+    "completed": "2026-12-11T12:10:23.878956+00:00"
+  }
+}
