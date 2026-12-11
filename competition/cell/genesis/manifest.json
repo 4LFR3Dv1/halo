@@ -119,7 +119,7 @@
     "nll": 0.9301843662833562,
     "artifact": "899e71c69f85eba2cc1e680611cc91b9aa05035a0611530bc6eca225b91eac83",
     "job": "6b1b441c7e960a4a6335820f",
-    "revision": "d5962b7550ac3eed3c995c795c41b10f7d0741f2",
+    "revision": "286a42ea2019e902644036cea001c5f6f8e2bb8c",
     "prefix": "genesis-results/b885f72d92298636bef77c36fb04682c23987b4e/integrated/",
     "seconds": 230,
     "passed": [
@@ -129,5 +129,47 @@
       "transfer/2/2",
       "transfer/3/0"
     ]
+  },
+  "first_training_cycle": {
+    "auxiliary": {
+      "parametric": {
+        "weights": "57d08bc8d5ea993755c1f5bb4ae66581bcb707cda8f861eb7b406824ae968179",
+        "router": null,
+        "revision": "286a42ea2019e902644036cea001c5f6f8e2bb8c",
+        "prefix": "genesis-results/b885f72d92298636bef77c36fb04682c23987b4e/parametric/"
+      },
+      "hereditary": {
+        "weights": "e9627b8f4cdd29aee8b38de07793114aac1434c79f893d3f3a151d2842cd1d40",
+        "router": "3122449e87bb4801945305b433df76f6d1dff82d14609cc26ec0965453e78cab",
+        "revision": "286a42ea2019e902644036cea001c5f6f8e2bb8c",
+        "prefix": "genesis-results/b885f72d92298636bef77c36fb04682c23987b4e/hereditary/"
+      },
+      "deep": {
+        "weights": "8527b70a40a82badff600330aa946dc21dedf65ec1f0b494a6bee47dfe06c610",
+        "router": null,
+        "revision": "286a42ea2019e902644036cea001c5f6f8e2bb8c",
+        "prefix": "genesis-results/b885f72d92298636bef77c36fb04682c23987b4e/deep/"
+      }
+    },
+    "maintenance": {
+      "hereditary": {
+        "weights": "5a138cf1defd1531d68d062e781ae2e9b411cf6c6d7f67e5d15e0da9b474017e",
+        "router": "3122449e87bb4801945305b433df76f6d1dff82d14609cc26ec0965453e78cab",
+        "revision": "0a04563ecc832a801f312df27caf46590e47850f",
+        "prefix": "genesis-results/66db7be1b28e6cdc65a95732b2a0158954788ad2/hereditary/"
+      },
+      "parametric": {
+        "weights": "c361306cfa3e6079213eb02a430b08f3e293cb45d6ca1f517a6e734380fc39cb",
+        "router": null,
+        "revision": "0a04563ecc832a801f312df27caf46590e47850f",
+        "prefix": "genesis-results/5953fad9921184cac80bdf1dfbeeb5d700a5a4ee/parametric/"
+      },
+      "deep": {
+        "weights": "790b3c902e4414dc5e7199c919c5a439122db8fa8b39fb13e783e4f602670f00",
+        "router": null,
+        "revision": "0a04563ecc832a801f312df27caf46590e47850f",
+        "prefix": "genesis-results/5953fad9921184cac80bdf1dfbeeb5d700a5a4ee/deep/"
+      }
+    }
   }
 }

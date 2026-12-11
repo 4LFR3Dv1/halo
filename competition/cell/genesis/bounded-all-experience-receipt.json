@@ -1,0 +1,15 @@
+{
+  "sha256": "858d05fdf0837dff71d3c81e4a25f8b313b10db4d67d1b4434f84676935c65e0",
+  "arms": {
+    "ancestor": {
+      "groups": 19,
+      "usable_mixed": 8,
+      "complete": 75
+    },
+    "hereditary": {
+      "groups": 19,
+      "usable_mixed": 7,
+      "complete": 74
+    }
+  }
+}

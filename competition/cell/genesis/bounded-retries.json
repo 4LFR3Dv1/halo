@@ -1,0 +1,47 @@
+[
+  {
+    "arm": "ancestor",
+    "id": "6b1b4b4b7e960a4a6335a53b",
+    "input": "52d4df10c2df434920166fe985c20ab29d53657e",
+    "windows": 512,
+    "shard": 2,
+    "shards": 4,
+    "error": "Job image specification error: Back-off pulling image \"public.ecr.aws/whitecircle/halo:hopper-1.3.1\": ErrImagePull: failed to pull and unpack image \"public.ecr.aws/whitecircle/halo:hopper-1.3.1\": failed to copy: httpReadSeeker: failed open: unexpected status from GET request to https://public.ecr.aws/v2/whitecircle/halo/manifests/sha256:3defddf3fa00265119fd36cb1914f045ac9ea94c78027fb5acd050e0c30eb112: 429 Too Many Requests\ntoomanyrequests: Data limit exceeded"
+  },
+  {
+    "arm": "ancestor",
+    "id": "6b1b4b4b1d2c2e31c0b39c56",
+    "input": "52d4df10c2df434920166fe985c20ab29d53657e",
+    "windows": 512,
+    "shard": 3,
+    "shards": 4,
+    "error": "Job image specification error: Back-off pulling image \"public.ecr.aws/whitecircle/halo:hopper-1.3.1\": ErrImagePull: failed to pull and unpack image \"public.ecr.aws/whitecircle/halo:hopper-1.3.1\": failed to copy: httpReadSeeker: failed open: unexpected status from GET request to https://public.ecr.aws/v2/whitecircle/halo/manifests/sha256:3defddf3fa00265119fd36cb1914f045ac9ea94c78027fb5acd050e0c30eb112: 429 Too Many Requests\ntoomanyrequests: Data limit exceeded"
+  },
+  {
+    "arm": "hereditary",
+    "id": "6b1b4b4c7e960a4a6335a53d",
+    "input": "52d4df10c2df434920166fe985c20ab29d53657e",
+    "windows": 512,
+    "shard": 0,
+    "shards": 4,
+    "error": "Job image specification error: Back-off pulling image \"public.ecr.aws/whitecircle/halo:hopper-1.3.1\": ErrImagePull: failed to pull and unpack image \"public.ecr.aws/whitecircle/halo:hopper-1.3.1\": failed to copy: httpReadSeeker: failed open: unexpected status from GET request to https://public.ecr.aws/v2/whitecircle/halo/manifests/sha256:3defddf3fa00265119fd36cb1914f045ac9ea94c78027fb5acd050e0c30eb112: 429 Too Many Requests\ntoomanyrequests: Data limit exceeded"
+  },
+  {
+    "arm": "hereditary",
+    "id": "6b1b4b4c7e960a4a6335a541",
+    "input": "52d4df10c2df434920166fe985c20ab29d53657e",
+    "windows": 512,
+    "shard": 1,
+    "shards": 4,
+    "error": "Job image specification error: Back-off pulling image \"public.ecr.aws/whitecircle/halo:hopper-1.3.1\": ErrImagePull: failed to pull and unpack image \"public.ecr.aws/whitecircle/halo:hopper-1.3.1\": failed to copy: httpReadSeeker: failed open: unexpected status from GET request to https://public.ecr.aws/v2/whitecircle/halo/manifests/sha256:3defddf3fa00265119fd36cb1914f045ac9ea94c78027fb5acd050e0c30eb112: 429 Too Many Requests\ntoomanyrequests: Data limit exceeded"
+  },
+  {
+    "arm": "hereditary",
+    "id": "6b1b4b4d1d2c2e31c0b39c60",
+    "input": "52d4df10c2df434920166fe985c20ab29d53657e",
+    "windows": 512,
+    "shard": 3,
+    "shards": 4,
+    "error": "Job image specification error: Back-off pulling image \"public.ecr.aws/whitecircle/halo:hopper-1.3.1\": ErrImagePull: failed to pull and unpack image \"public.ecr.aws/whitecircle/halo:hopper-1.3.1\": failed to copy: httpReadSeeker: failed open: unexpected status from GET request to https://public.ecr.aws/v2/whitecircle/halo/manifests/sha256:3defddf3fa00265119fd36cb1914f045ac9ea94c78027fb5acd050e0c30eb112: 429 Too Many Requests\ntoomanyrequests: Data limit exceeded"
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "hereditary": {
+    "weights": "5a138cf1defd1531d68d062e781ae2e9b411cf6c6d7f67e5d15e0da9b474017e",
+    "router": "3122449e87bb4801945305b433df76f6d1dff82d14609cc26ec0965453e78cab",
+    "revision": "0a04563ecc832a801f312df27caf46590e47850f",
+    "prefix": "genesis-results/66db7be1b28e6cdc65a95732b2a0158954788ad2/hereditary/"
+  },
+  "parametric": {
+    "weights": "c361306cfa3e6079213eb02a430b08f3e293cb45d6ca1f517a6e734380fc39cb",
+    "router": null,
+    "revision": "0a04563ecc832a801f312df27caf46590e47850f",
+    "prefix": "genesis-results/5953fad9921184cac80bdf1dfbeeb5d700a5a4ee/parametric/"
+  },
+  "deep": {
+    "weights": "790b3c902e4414dc5e7199c919c5a439122db8fa8b39fb13e783e4f602670f00",
+    "router": null,
+    "revision": "0a04563ecc832a801f312df27caf46590e47850f",
+    "prefix": "genesis-results/5953fad9921184cac80bdf1dfbeeb5d700a5a4ee/deep/"
+  }
+}

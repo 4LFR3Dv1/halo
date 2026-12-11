@@ -1,0 +1,356 @@
+[
+  {
+    "group": "integra\u00e7\u00e3o e treino auxiliar",
+    "id": "6b1b441c7e960a4a6335820f",
+    "status": "COMPLETED",
+    "seconds": 230
+  },
+  {
+    "group": "integra\u00e7\u00e3o e treino auxiliar",
+    "id": "6b1b441c7e960a4a63358215",
+    "status": "COMPLETED",
+    "seconds": 317
+  },
+  {
+    "group": "integra\u00e7\u00e3o e treino auxiliar",
+    "id": "6b1b441d1d2c2e31c0b3792e",
+    "status": "COMPLETED",
+    "seconds": 337
+  },
+  {
+    "group": "integra\u00e7\u00e3o e treino auxiliar",
+    "id": "6b1b441d7e960a4a6335821c",
+    "status": "COMPLETED",
+    "seconds": 257
+  },
+  {
+    "group": "integra\u00e7\u00e3o e treino auxiliar",
+    "id": "6b1b45c81d2c2e31c0b381b6",
+    "status": "COMPLETED",
+    "seconds": 213
+  },
+  {
+    "group": "treino de manuten\u00e7\u00e3o e avalia\u00e7\u00e3o ampla",
+    "id": "6b1b467f7e960a4a63358e65",
+    "status": "CANCELED",
+    "seconds": 2967
+  },
+  {
+    "group": "treino de manuten\u00e7\u00e3o e avalia\u00e7\u00e3o ampla",
+    "id": "6b1b467f7e960a4a63358e68",
+    "status": "CANCELED",
+    "seconds": 2967
+  },
+  {
+    "group": "treino de manuten\u00e7\u00e3o e avalia\u00e7\u00e3o ampla",
+    "id": "6b1b46801d2c2e31c0b385d3",
+    "status": "CANCELED",
+    "seconds": 2965
+  },
+  {
+    "group": "treino de manuten\u00e7\u00e3o e avalia\u00e7\u00e3o ampla",
+    "id": "6b1b48507e960a4a633597a4",
+    "status": "COMPLETED",
+    "seconds": 160
+  },
+  {
+    "group": "treino de manuten\u00e7\u00e3o e avalia\u00e7\u00e3o ampla",
+    "id": "6b1b4e2d7e960a4a6335b60e",
+    "status": "COMPLETED",
+    "seconds": 216
+  },
+  {
+    "group": "treino de manuten\u00e7\u00e3o e avalia\u00e7\u00e3o ampla",
+    "id": "6b1b4e2e1d2c2e31c0b3ad29",
+    "status": "COMPLETED",
+    "seconds": 176
+  },
+  {
+    "group": "coleta nativa de or\u00e7amento amplo",
+    "id": "6b1b47251d2c2e31c0b38983",
+    "status": "CANCELED",
+    "seconds": 0
+  },
+  {
+    "group": "coleta nativa de or\u00e7amento amplo",
+    "id": "6b1b48a51d2c2e31c0b3908e",
+    "status": "CANCELED",
+    "seconds": 2417
+  },
+  {
+    "group": "coleta nativa de or\u00e7amento amplo",
+    "id": "6b1b48a57e960a4a63359911",
+    "status": "CANCELED",
+    "seconds": 2410
+  },
+  {
+    "group": "coleta nativa de or\u00e7amento amplo",
+    "id": "6b1b48a57e960a4a63359915",
+    "status": "CANCELED",
+    "seconds": 2417
+  },
+  {
+    "group": "coleta nativa de or\u00e7amento amplo",
+    "id": "6b1b48a61d2c2e31c0b39096",
+    "status": "CANCELED",
+    "seconds": 2423
+  },
+  {
+    "group": "coleta nativa de or\u00e7amento amplo",
+    "id": "6b1b490a7e960a4a63359aaa",
+    "status": "CANCELED",
+    "seconds": 2315
+  },
+  {
+    "group": "coleta nativa de or\u00e7amento amplo",
+    "id": "6b1b490a7e960a4a63359aae",
+    "status": "CANCELED",
+    "seconds": 2321
+  },
+  {
+    "group": "coleta nativa de or\u00e7amento amplo",
+    "id": "6b1b490a7e960a4a63359ab0",
+    "status": "CANCELED",
+    "seconds": 2321
+  },
+  {
+    "group": "coleta nativa de or\u00e7amento amplo",
+    "id": "6b1b490b1d2c2e31c0b39220",
+    "status": "CANCELED",
+    "seconds": 2321
+  },
+  {
+    "group": "coleta operacional",
+    "id": "6b1b4b4a1d2c2e31c0b39c4c",
+    "status": "COMPLETED",
+    "seconds": 321
+  },
+  {
+    "group": "coleta operacional",
+    "id": "6b1b4b4b1d2c2e31c0b39c50",
+    "status": "COMPLETED",
+    "seconds": 395
+  },
+  {
+    "group": "coleta operacional",
+    "id": "6b1b4c387e960a4a6335a9a5",
+    "status": "COMPLETED",
+    "seconds": 407
+  },
+  {
+    "group": "coleta operacional",
+    "id": "6b1b4c391d2c2e31c0b3a0b8",
+    "status": "COMPLETED",
+    "seconds": 484
+  },
+  {
+    "group": "coleta operacional",
+    "id": "6b1b4c391d2c2e31c0b3a0bb",
+    "status": "COMPLETED",
+    "seconds": 284
+  },
+  {
+    "group": "coleta operacional",
+    "id": "6b1b4c3a7e960a4a6335a9ac",
+    "status": "COMPLETED",
+    "seconds": 397
+  },
+  {
+    "group": "coleta operacional",
+    "id": "6b1b4b4c7e960a4a6335a548",
+    "status": "COMPLETED",
+    "seconds": 372
+  },
+  {
+    "group": "coleta operacional",
+    "id": "6b1b4c3b7e960a4a6335a9bc",
+    "status": "COMPLETED",
+    "seconds": 482
+  },
+  {
+    "group": "coleta operacional",
+    "id": "6b1b4b4b7e960a4a6335a53b",
+    "status": "ERROR",
+    "seconds": 0
+  },
+  {
+    "group": "coleta operacional",
+    "id": "6b1b4b4b1d2c2e31c0b39c56",
+    "status": "ERROR",
+    "seconds": 0
+  },
+  {
+    "group": "coleta operacional",
+    "id": "6b1b4b4c7e960a4a6335a53d",
+    "status": "ERROR",
+    "seconds": 0
+  },
+  {
+    "group": "coleta operacional",
+    "id": "6b1b4b4c7e960a4a6335a541",
+    "status": "ERROR",
+    "seconds": 0
+  },
+  {
+    "group": "coleta operacional",
+    "id": "6b1b4b4d1d2c2e31c0b39c60",
+    "status": "ERROR",
+    "seconds": 0
+  },
+  {
+    "group": "coleta operacional",
+    "id": "6b1b4da71d2c2e31c0b3a95c",
+    "status": "COMPLETED",
+    "seconds": 821
+  },
+  {
+    "group": "coleta operacional",
+    "id": "6b1b4da87e960a4a6335b262",
+    "status": "COMPLETED",
+    "seconds": 990
+  },
+  {
+    "group": "coleta operacional",
+    "id": "6b1b4da81d2c2e31c0b3a95e",
+    "status": "COMPLETED",
+    "seconds": 783
+  },
+  {
+    "group": "coleta operacional",
+    "id": "6b1b4da87e960a4a6335b26f",
+    "status": "COMPLETED",
+    "seconds": 828
+  },
+  {
+    "group": "coleta operacional",
+    "id": "6b1b4da97e960a4a6335b274",
+    "status": "COMPLETED",
+    "seconds": 706
+  },
+  {
+    "group": "coleta operacional",
+    "id": "6b1b4da91d2c2e31c0b3a964",
+    "status": "COMPLETED",
+    "seconds": 754
+  },
+  {
+    "group": "coleta operacional",
+    "id": "6b1b4da91d2c2e31c0b3a968",
+    "status": "COMPLETED",
+    "seconds": 946
+  },
+  {
+    "group": "coleta operacional",
+    "id": "6b1b4daa7e960a4a6335b281",
+    "status": "COMPLETED",
+    "seconds": 742
+  },
+  {
+    "group": "coleta operacional",
+    "id": "6b1b4daa1d2c2e31c0b3a972",
+    "status": "COMPLETED",
+    "seconds": 781
+  },
+  {
+    "group": "coleta operacional",
+    "id": "6b1b4daa1d2c2e31c0b3a974",
+    "status": "COMPLETED",
+    "seconds": 816
+  },
+  {
+    "group": "execu\u00e7\u00e3o das su\u00edtes",
+    "id": "6b1b519b7e960a4a6335cf1b",
+    "status": "COMPLETED",
+    "seconds": 267
+  },
+  {
+    "group": "execu\u00e7\u00e3o das su\u00edtes",
+    "id": "6b1b519b1d2c2e31c0b3c632",
+    "status": "COMPLETED",
+    "seconds": 296
+  },
+  {
+    "group": "execu\u00e7\u00e3o das su\u00edtes",
+    "id": "6b1b519c1d2c2e31c0b3c636",
+    "status": "COMPLETED",
+    "seconds": 227
+  },
+  {
+    "group": "execu\u00e7\u00e3o das su\u00edtes",
+    "id": "6b1b519c7e960a4a6335cf1d",
+    "status": "COMPLETED",
+    "seconds": 60
+  },
+  {
+    "group": "execu\u00e7\u00e3o das su\u00edtes",
+    "id": "6b1b4e501d2c2e31c0b3ae24",
+    "status": "COMPLETED",
+    "seconds": 193
+  },
+  {
+    "group": "execu\u00e7\u00e3o das su\u00edtes",
+    "id": "6b1b46647e960a4a63358dd1",
+    "status": "COMPLETED",
+    "seconds": 14
+  },
+  {
+    "group": "execu\u00e7\u00e3o das su\u00edtes",
+    "id": "6b1b46651d2c2e31c0b3853c",
+    "status": "COMPLETED",
+    "seconds": 11
+  },
+  {
+    "group": "execu\u00e7\u00e3o das su\u00edtes",
+    "id": "6b1b46657e960a4a63358dd4",
+    "status": "COMPLETED",
+    "seconds": 11
+  },
+  {
+    "group": "execu\u00e7\u00e3o das su\u00edtes",
+    "id": "6b1b46657e960a4a63358dd6",
+    "status": "COMPLETED",
+    "seconds": 12
+  },
+  {
+    "group": "execu\u00e7\u00e3o das su\u00edtes",
+    "id": "6b1b46f07e960a4a633590f8",
+    "status": "COMPLETED",
+    "seconds": 49
+  },
+  {
+    "group": "execu\u00e7\u00e3o das su\u00edtes",
+    "id": "6b1b47fc1d2c2e31c0b38d83",
+    "status": "COMPLETED",
+    "seconds": 36
+  },
+  {
+    "group": "execu\u00e7\u00e3o das su\u00edtes",
+    "id": "6b1b46317e960a4a63358ca5",
+    "status": "COMPLETED",
+    "seconds": 26
+  },
+  {
+    "group": "execu\u00e7\u00e3o das su\u00edtes",
+    "id": "6b1b456b7e960a4a63358839",
+    "status": "COMPLETED",
+    "seconds": 236
+  },
+  {
+    "group": "execu\u00e7\u00e3o das su\u00edtes",
+    "id": "6b1b456b7e960a4a63358840",
+    "status": "COMPLETED",
+    "seconds": 259
+  },
+  {
+    "group": "execu\u00e7\u00e3o das su\u00edtes",
+    "id": "6b1b456c7e960a4a63358845",
+    "status": "COMPLETED",
+    "seconds": 230
+  },
+  {
+    "group": "execu\u00e7\u00e3o das su\u00edtes",
+    "id": "6b1b456c7e960a4a63358847",
+    "status": "COMPLETED",
+    "seconds": 229
+  }
+]

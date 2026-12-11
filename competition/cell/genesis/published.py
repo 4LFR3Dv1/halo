@@ -8,7 +8,7 @@ REPO="4lFREDv3/cell-structural-probe-dev01"
 
 
 def main():
-    j=json.loads((HERE/"publish-jobs.json").read_text())[-1]
+    j=next(r for r in reversed(json.loads((HERE/"publish-jobs.json").read_text())) if r["arm"]=="hereditary")
     api=HfApi()
     status=api.inspect_job(job_id=j["id"])
     if status.status.stage!="COMPLETED":

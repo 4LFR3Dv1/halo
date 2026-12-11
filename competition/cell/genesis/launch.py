@@ -46,10 +46,11 @@ def submit(lab,arms,windows=512,phase="auxiliary"):
                 shutil.copy(lab/"genesis"/file,tmp)
         if phase in ("maintenance","publish","reintegrate"):
             shutil.copy(HERE/"auxiliary-checkpoints.json",tmp)
-        if phase in ("rollouts","rollouts-sharded"):
+        if phase in ("rollouts","rollouts-sharded","bounded","bounded-extension"):
             for f in ("maintenance_train.py","rollouts.py"):
                 shutil.copy(HERE/f,tmp)
-            for f in ("self-prompts.json","extended-prompts.json"):
+            prompts=(phase+"-prompts.json",) if phase.startswith("bounded") else ("self-prompts.json","extended-prompts.json")
+            for f in prompts:
                 shutil.copy(lab/"genesis"/f,tmp)
             if "hereditary" in arms:
                 source=HERE/"maintenance-checkpoints.json"
@@ -57,10 +58,21 @@ def submit(lab,arms,windows=512,phase="auxiliary"):
                     source=HERE/"published-checkpoint.json"
                 desc=json.loads(source.read_text())["hereditary"]
                 (Path(tmp)/"descendant.json").write_text(json.dumps(desc))
+        if phase=="entropy":
+            for f in ("entropy.py","maintenance_train.py"):
+                shutil.copy(HERE/f,tmp)
+            shutil.copy(lab/"genesis"/"entropy-contexts.json",tmp)
+            aux=json.loads((HERE/"auxiliary-checkpoints.json").read_text())["hereditary"]
+            post=json.loads((HERE/"published-checkpoint.json").read_text())["hereditary"]
+            psd=json.loads((HERE/"published-training.json").read_text())["psd_checkpoint"]
+            packs={}
+            for stage,checkpoint,stem in (("pre-PSD",aux,"auxiliary"),("post-PSD",post|psd,"psd"),("post-GRPO",post,"maintenance")):
+                packs[stage]=checkpoint|dict(file=stem+".safetensors",router_file=stem+"-router.safetensors")
+            (Path(tmp)/"entropy-components.json").write_text(json.dumps(packs))
         inp=api.upload_folder(repo_id=REPO,repo_type="dataset",folder_path=tmp,path_in_repo="genesis-input").oid
     dest=HERE/("jobs.json" if phase=="auxiliary" else phase+"-jobs.json")
     history=json.loads(dest.read_text()) if dest.exists() else []
-    count=4 if phase=="rollouts-sharded" else 1
+    count={"rollouts-sharded":4,"bounded":4,"bounded-extension":5}.get(phase,1)
     for arm,shard in ((arm,k) for arm in arms for k in range(count)):
         env=dict(CELL_DATA=REPO,CELL_INPUT=inp,CELL_HALO=HALO,CELL_ARM=arm,CELL_OUTPUT="/cell/out",CELL_WINDOWS=str(windows))
         env["CELL_PHASE"]=phase
@@ -106,31 +118,60 @@ def remote():
                           allow_patterns=[aux["prefix"]+n for n in ("auxiliary.safetensors","auxiliary-router.safetensors")])
         (HERE/"auxiliary-checkpoint.json").write_text(json.dumps(aux))
         entry="maintenance_train.py"
-    if os.environ.get("CELL_PHASE") in ("rollouts","rollouts-sharded"):
+    if os.environ.get("CELL_PHASE") in ("rollouts","rollouts-sharded","bounded","bounded-extension"):
         if arm=="hereditary":
             ck=read("descendant.json")
             snapshot_download(REPO,repo_type="dataset",revision=ck["revision"],local_dir="/cell/next",
                               allow_patterns=[ck["prefix"]+n for n in ("maintenance.safetensors","maintenance-router.safetensors")])
         entry="rollouts.py"
+    if os.environ.get("CELL_PHASE")=="entropy":
+        for ck in read("entropy-components.json").values():
+            snapshot_download(REPO,repo_type="dataset",revision=ck["revision"],local_dir="/cell/entropy",
+                              allow_patterns=[ck["prefix"]+n for n in (ck["file"],ck["router_file"])])
+        entry="entropy.py"
     try:
-        subprocess.run([sys.executable,"-u",str(HERE/entry)],cwd="/workspace",check=True,
+        subprocess.run([sys.executable,"-u",str(HERE/entry)]+(["remote"] if entry=="entropy.py" else []),
+                       cwd="/workspace",check=True,
                        env=dict(os.environ,CELL_MODEL=path,HF_HUB_OFFLINE="1"))
     finally:
         if any(Path(os.environ["CELL_OUTPUT"]).iterdir()):
             tag=arm
-            if os.environ.get("CELL_PHASE")=="rollouts-sharded":
+            if int(os.environ.get("CELL_SHARD_COUNT","1"))>1:
                 tag+="-"+os.environ["CELL_SHARD"]
             HfApi().upload_folder(repo_id=REPO,repo_type="dataset",folder_path=os.environ["CELL_OUTPUT"],
                                   path_in_repo="genesis-results/"+os.environ["CELL_INPUT"]+"/"+tag)
 
 
+def retry_bounded(phase):
+    api=HfApi()
+    file=HERE/(phase+"-jobs.json")
+    rows=json.loads(file.read_text())
+    failures=HERE/(phase+"-retries.json")
+    old=json.loads(failures.read_text()) if failures.exists() else []
+    for i,row in enumerate(rows):
+        info=api.inspect_job(job_id=row["id"])
+        if info.status.stage!="ERROR" or "429" not in (info.status.message or ""):
+            continue
+        env={n:info.environment[n] for n in ("CELL_DATA","CELL_INPUT","CELL_HALO","CELL_ARM","CELL_OUTPUT",
+                                             "CELL_WINDOWS","CELL_PHASE","CELL_SHARD","CELL_SHARD_COUNT")}
+        job=api.run_job(image=IMAGE,command=["bash","-lc",BOOT],env=env,secrets={"HF_TOKEN":get_token()},flavor="h200",
+                        timeout="30m",scheduling_timeout="45m",attempts=1,name="cell-genesis-bounded-retry")
+        old.append(dict(**row,error=info.status.message))
+        rows[i]=dict(row,id=job.id)
+        failures.write_text(json.dumps(old,indent=2)+"\n")
+        file.write_text(json.dumps(rows,indent=2)+"\n")
+        print(row["arm"],row["shard"],job.id,flush=True)
+
+
 if __name__=="__main__":
-    if sys.argv[1]=="remote":
+    if sys.argv[1]=="retry-bounded":
+        retry_bounded(sys.argv[2] if len(sys.argv)>2 else "bounded")
+    elif sys.argv[1]=="remote":
         remote()
     elif "--maintenance" in sys.argv[2:]:
         submit(Path(sys.argv[1]),["parametric","hereditary","deep"],phase="maintenance")
     elif "--publish" in sys.argv[2:]:
-        submit(Path(sys.argv[1]),["hereditary"],phase="publish")
+        submit(Path(sys.argv[1]),sys.argv[3:] or ["hereditary"],phase="publish")
     elif "--reintegrate" in sys.argv[2:]:
         submit(Path(sys.argv[1]),["integrated"],phase="reintegrate")
     elif "--rollouts" in sys.argv[2:]:
@@ -138,5 +179,11 @@ if __name__=="__main__":
         submit(Path(sys.argv[1]),[arm],phase="rollouts")
     elif "--sharded" in sys.argv[2:]:
         submit(Path(sys.argv[1]),[sys.argv[3]],phase="rollouts-sharded")
+    elif "--bounded" in sys.argv[2:]:
+        submit(Path(sys.argv[1]),["ancestor","hereditary"],phase="bounded")
+    elif "--bounded-extension" in sys.argv[2:]:
+        submit(Path(sys.argv[1]),["ancestor","hereditary"],phase="bounded-extension")
+    elif "--entropy" in sys.argv[2:]:
+        submit(Path(sys.argv[1]),["hereditary"],phase="entropy")
     else:
         submit(Path(sys.argv[1]),sys.argv[2:] or ["integrated","parametric","hereditary","deep"])

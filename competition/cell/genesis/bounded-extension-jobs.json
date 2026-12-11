@@ -1,0 +1,82 @@
+[
+  {
+    "arm": "ancestor",
+    "id": "6b1b4da71d2c2e31c0b3a95c",
+    "input": "049f6f79313e97895ad563b301d5a565b9ff3967",
+    "windows": 512,
+    "shard": 0,
+    "shards": 5
+  },
+  {
+    "arm": "ancestor",
+    "id": "6b1b4da87e960a4a6335b262",
+    "input": "049f6f79313e97895ad563b301d5a565b9ff3967",
+    "windows": 512,
+    "shard": 1,
+    "shards": 5
+  },
+  {
+    "arm": "ancestor",
+    "id": "6b1b4da81d2c2e31c0b3a95e",
+    "input": "049f6f79313e97895ad563b301d5a565b9ff3967",
+    "windows": 512,
+    "shard": 2,
+    "shards": 5
+  },
+  {
+    "arm": "ancestor",
+    "id": "6b1b4da87e960a4a6335b26f",
+    "input": "049f6f79313e97895ad563b301d5a565b9ff3967",
+    "windows": 512,
+    "shard": 3,
+    "shards": 5
+  },
+  {
+    "arm": "ancestor",
+    "id": "6b1b4da97e960a4a6335b274",
+    "input": "049f6f79313e97895ad563b301d5a565b9ff3967",
+    "windows": 512,
+    "shard": 4,
+    "shards": 5
+  },
+  {
+    "arm": "hereditary",
+    "id": "6b1b4da91d2c2e31c0b3a964",
+    "input": "049f6f79313e97895ad563b301d5a565b9ff3967",
+    "windows": 512,
+    "shard": 0,
+    "shards": 5
+  },
+  {
+    "arm": "hereditary",
+    "id": "6b1b4da91d2c2e31c0b3a968",
+    "input": "049f6f79313e97895ad563b301d5a565b9ff3967",
+    "windows": 512,
+    "shard": 1,
+    "shards": 5
+  },
+  {
+    "arm": "hereditary",
+    "id": "6b1b4daa7e960a4a6335b281",
+    "input": "049f6f79313e97895ad563b301d5a565b9ff3967",
+    "windows": 512,
+    "shard": 2,
+    "shards": 5
+  },
+  {
+    "arm": "hereditary",
+    "id": "6b1b4daa1d2c2e31c0b3a972",
+    "input": "049f6f79313e97895ad563b301d5a565b9ff3967",
+    "windows": 512,
+    "shard": 3,
+    "shards": 5
+  },
+  {
+    "arm": "hereditary",
+    "id": "6b1b4daa1d2c2e31c0b3a974",
+    "input": "049f6f79313e97895ad563b301d5a565b9ff3967",
+    "windows": 512,
+    "shard": 4,
+    "shards": 5
+  }
+]

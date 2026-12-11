@@ -6,6 +6,7 @@ import random
 
 import torch
 from torch.nn import functional as F
+from transformers import LogitsProcessorList
 from network import Network,checked
 from runner import Update,persist,readout,save
 from train import read
@@ -35,21 +36,31 @@ def sample(net,rows,name):
     out=[]
     for row in rows:
         pre=chat(tok,row["prompt"],"xhigh")
-        for retry,cap in enumerate((32768,65536)):
+        bounded=name=="bounded"
+        caps=(3072,) if bounded else (32768,65536)
+        for retry,cap in enumerate(caps):
             torch.manual_seed(10673+int(row["id"][:6],16)+retry)
             batch=torch.tensor([pre]*4,device="cuda")
             if retry:
                 batch=batch[pending]
+            def close_reasoning(ids,scores):
+                if ids.shape[-1]==len(pre)+2048:
+                    open_reasoning=~(ids[:,len(pre):]==close).any(dim=-1)
+                    scores[open_reasoning]=-torch.inf
+                    scores[open_reasoning,close]=0
+                return scores
+            processors=LogitsProcessorList([close_reasoning]) if bounded else None
             generated=net.model.generate(input_ids=batch,attention_mask=torch.ones_like(batch),do_sample=True,
                                          temperature=.7,top_p=1.,top_k=0,max_new_tokens=cap,use_cache=True,
-                                         pad_token_id=tok.eos_token_id,eos_token_id=tok.eos_token_id)
+                                         pad_token_id=tok.eos_token_id,eos_token_id=tok.eos_token_id,
+                                         logits_processor=processors)
             pending=[]
             for j,x in enumerate(generated[:,len(pre):].tolist()):
                 rep=j if retry==0 else indices[j]
                 finished=tok.eos_token_id in x
                 body=x[:x.index(tok.eos_token_id)] if finished else x
                 i=body.index(close) if close in body else None
-                if not finished and retry==0:
+                if not finished and retry==0 and not bounded:
                     pending.append(j)
                     continue
                 out.append(dict(id=row["id"],variant=f"{net.arm}-{name}-{rep}",rep=rep,
@@ -135,10 +146,10 @@ def fit(net):
     result["checkpoint"]=save(net,"maintenance")
     persist("maintenance.json",result)
     print("GRPO updates",len(result["grpo"]),"tokens",sum(r["tokens"] for r in result["grpo"]),flush=True)
-    if os.environ.get("CELL_PHASE")=="publish":
-        return
     result["readout"]=readout(net)
     persist("maintenance.json",result)
+    if os.environ.get("CELL_PHASE")=="publish":
+        return
     sample(net,read("panel.json"),"maintenance")
 
 

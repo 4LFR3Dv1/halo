@@ -49,6 +49,8 @@
   "ffn_parameters_per_child": 3145728,
   "conditional_router_parameters_per_child": 2049,
   "estimated_total": 39998493177,
+  "bf16_parameter_bytes": 79996986354,
+  "fp32_master_gradient_adam_bytes_if_all_new_weights_train": 66031505152,
   "new_blocks_gate_at_initialization": 0,
   "new_children_initial_admission": "parent_only",
   "packing": "logical parameter count; physical storage and active FLOPs depend on the runtime"

@@ -39,14 +39,17 @@ def main(lab,phase):
                 summary[mode]=dict(nll=r["nll"],artifact=digest,job=job.id,revision=revision,prefix=prefix,
                                    seconds=job.durations.running_secs)
         else:
-            data,digest=get(phase+".json")
+            stem="maintenance" if phase=="publish" else phase
+            data,digest=get(stem+".json")
             ck=data["checkpoint"]
-            names={phase+".safetensors":ck["weights"]}
+            names={stem+".safetensors":ck["weights"]}
             if ck["router"]:
-                names[phase+"-router.safetensors"]=ck["router"]
+                names[stem+"-router.safetensors"]=ck["router"]
             paths=api.get_paths_info(repo,[prefix+n for n in names],repo_type="dataset",revision=revision)
             assert {p.path:p.lfs.sha256 for p in paths}=={prefix+n:v for n,v in names.items()}
             models[arm]=dict(**ck,revision=revision,prefix=prefix)
+            if "readout" not in data and phase=="publish":
+                continue
             readout=data["after"] if phase=="auxiliary" else data["readout"]
             attempts[arm]={"edits":readout["edits"]}
             summary[arm]=dict(nll=readout["nll"],artifact=digest,job=job.id,revision=revision,prefix=prefix,

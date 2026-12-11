@@ -1,0 +1,32 @@
+{
+  "receipt": [
+    {
+      "sandbox": "d45cc42c-57d8-4526-a56f-84aef841095e",
+      "backend": "daytona",
+      "keys": 3,
+      "completed": "2026-12-11T01:38:54.346119+00:00",
+      "stdout_sha256": "5885f7bcec40ceaeea5d5af3b385930ae887e9340cf9cb0ec5f6ff14d68008ff"
+    }
+  ],
+  "cpu_outcomes": {
+    "a48dc2675b3bd7d2a8b8c44856ef41bdd2196eb6_reference": [
+      8,
+      8,
+      0,
+      0
+    ],
+    "a48dc2675b3bd7d2a8b8c44856ef41bdd2196eb6_previous": [
+      8,
+      6,
+      2,
+      2
+    ],
+    "a48dc2675b3bd7d2a8b8c44856ef41bdd2196eb6_qwen-0-free": [
+      8,
+      8,
+      0,
+      0
+    ]
+  },
+  "status": "parity with archived Hugging Face evaluation"
+}

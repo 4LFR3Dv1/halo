@@ -34,6 +34,9 @@ def main():
            profiles={"hereditary":{"added_parameters":hereditary_added,"retained_ids":data["integrated-hereditary"]["passed"]},
                      "integrated":{"added_parameters":hereditary_added+decoder_added,"retained_ids":integration["passed"]}},
            recommended_profile=selection,baseline_ids=data["D"]["passed"],integration_receipt=integration)
+    published=HERE/"publish-checkpoints.json"
+    if published.exists():
+        m["first_training_cycle"]={"auxiliary":read(HERE/"auxiliary-checkpoints.json"),"maintenance":read(published)}
     path=HERE/"manifest.json"
     path.write_text(json.dumps(m,indent=2)+"\n")
     api=HfApi()

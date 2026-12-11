@@ -1,0 +1,1262 @@
+{
+  "summary": {
+    "ancestor": {
+      "approved": 28,
+      "attempts": 76,
+      "any_success": 10,
+      "best_reward": 0.826264824741279,
+      "mixed_2": 6,
+      "mixed_4": 11,
+      "mixed_executable_4": 8,
+      "multiple_test_patterns": 8,
+      "mean_distinct_test_patterns": 1.368421052631579,
+      "first_failures": 12,
+      "recovery_after_first_failure": 3,
+      "first_executable_failures": 9,
+      "alternative_after_first_failure": 6,
+      "incomplete": 1,
+      "full_suite_execution": 61
+    },
+    "hereditary": {
+      "approved": 32,
+      "attempts": 76,
+      "any_success": 12,
+      "best_reward": 0.8400606780108165,
+      "mixed_2": 6,
+      "mixed_4": 9,
+      "mixed_executable_4": 7,
+      "multiple_test_patterns": 7,
+      "mean_distinct_test_patterns": 1.368421052631579,
+      "first_failures": 11,
+      "recovery_after_first_failure": 4,
+      "first_executable_failures": 8,
+      "alternative_after_first_failure": 4,
+      "incomplete": 2,
+      "full_suite_execution": 62
+    }
+  },
+  "paired": {
+    "04fa9ef9ee976644d952ff6bc0d53b2ac66573ec": {
+      "approval_delta": -1,
+      "best_delta": 0.0
+    },
+    "058646e022e8f1cd6afdee1d5b5395aa39990583": {
+      "approval_delta": 1,
+      "best_delta": 0.0
+    },
+    "165d2ae662e6ce31cb4a56e22bbc8ee06eb32bcf": {
+      "approval_delta": 0,
+      "best_delta": 0.0
+    },
+    "1bd60c53d18c04e93f51d6cff0070d8320a8a790": {
+      "approval_delta": 0,
+      "best_delta": 0.0
+    },
+    "241f81126cefe87147120b09ab4090c0ca89b244": {
+      "approval_delta": 0,
+      "best_delta": 0.0
+    },
+    "37c568af5952a0bc7f9c9305be267a3a143af37e": {
+      "approval_delta": 0,
+      "best_delta": -0.08333333333333326
+    },
+    "4e5fffe221e163591a6db2991461a500538a2bfd": {
+      "approval_delta": 0,
+      "best_delta": -0.45454545454545453
+    },
+    "6e8b68ff35ad995c9576f88fc574d8715b21590a": {
+      "approval_delta": 0,
+      "best_delta": 0.0
+    },
+    "84af16091e8c19518f189a8cf087d1318ff57d60": {
+      "approval_delta": -1,
+      "best_delta": 0.0
+    },
+    "84e04c1e61a46d7d60918add29ff864d9d6447ca": {
+      "approval_delta": 0,
+      "best_delta": 0.0
+    },
+    "8b612438c2f6791632afe75fc67770c379d36580": {
+      "approval_delta": 0,
+      "best_delta": 0.0
+    },
+    "a09581f9b196352b58e89b5ec29e29ae932605c7": {
+      "approval_delta": 0,
+      "best_delta": -0.5
+    },
+    "ab928b3a9a3229b76bde2cd2f20f413cd50c3f78": {
+      "approval_delta": 1,
+      "best_delta": 0.0
+    },
+    "b38449a714b81af28ffcdea4aa674ef5bb3d4929": {
+      "approval_delta": 0,
+      "best_delta": 0.0
+    },
+    "bf705db27e419a4d1a0cc33e814b3655470b1ca3": {
+      "approval_delta": 0,
+      "best_delta": 0.0
+    },
+    "c6443a9943045b368fff0b51e2ee8f12ffc801ec": {
+      "approval_delta": 1,
+      "best_delta": 1.0
+    },
+    "e575baa5e3cb47a42648258298d976d526e61b1b": {
+      "approval_delta": 0,
+      "best_delta": 0.0
+    },
+    "f3023ea9fc16b2665be890e73d80746cdf2f4112": {
+      "approval_delta": 3,
+      "best_delta": 0.30000000000000004
+    },
+    "f6fd6051cba6b91d9bfb304beaab8074fc5a3a8d": {
+      "approval_delta": 0,
+      "best_delta": 0.0
+    }
+  },
+  "by_task": {
+    "ancestor": {
+      "04fa9ef9ee976644d952ff6bc0d53b2ac66573ec": [
+        {
+          "rep": 0,
+          "reward": 1.0,
+          "outcome": "d176dacc3f42cfb1fa19925ffc367ebd26c96a6d70cd2feea8daf6c388248b77",
+          "stopped": true,
+          "tokens": 2119
+        },
+        {
+          "rep": 1,
+          "reward": 1.0,
+          "outcome": "d176dacc3f42cfb1fa19925ffc367ebd26c96a6d70cd2feea8daf6c388248b77",
+          "stopped": true,
+          "tokens": 2097
+        },
+        {
+          "rep": 2,
+          "reward": 1.0,
+          "outcome": "d176dacc3f42cfb1fa19925ffc367ebd26c96a6d70cd2feea8daf6c388248b77",
+          "stopped": true,
+          "tokens": 2164
+        },
+        {
+          "rep": 3,
+          "reward": 1.0,
+          "outcome": "d176dacc3f42cfb1fa19925ffc367ebd26c96a6d70cd2feea8daf6c388248b77",
+          "stopped": true,
+          "tokens": 2097
+        }
+      ],
+      "058646e022e8f1cd6afdee1d5b5395aa39990583": [
+        {
+          "rep": 0,
+          "reward": 1.0,
+          "outcome": "af43e1ef9f894501002c196bfe52567526cfb481f8a3e43b9c20934d8130c120",
+          "stopped": true,
+          "tokens": 2182
+        },
+        {
+          "rep": 1,
+          "reward": 1.0,
+          "outcome": "af43e1ef9f894501002c196bfe52567526cfb481f8a3e43b9c20934d8130c120",
+          "stopped": true,
+          "tokens": 2171
+        },
+        {
+          "rep": 2,
+          "reward": 1.0,
+          "outcome": "af43e1ef9f894501002c196bfe52567526cfb481f8a3e43b9c20934d8130c120",
+          "stopped": true,
+          "tokens": 669
+        },
+        {
+          "rep": 3,
+          "reward": 0.0,
+          "outcome": null,
+          "stopped": true,
+          "tokens": 2588
+        }
+      ],
+      "165d2ae662e6ce31cb4a56e22bbc8ee06eb32bcf": [
+        {
+          "rep": 0,
+          "reward": 1.0,
+          "outcome": "b18b7b4e319d092a149d772a788df682c9cade2c9177068a5a43d7c06c54b13e",
+          "stopped": true,
+          "tokens": 1553
+        },
+        {
+          "rep": 1,
+          "reward": 1.0,
+          "outcome": "b18b7b4e319d092a149d772a788df682c9cade2c9177068a5a43d7c06c54b13e",
+          "stopped": true,
+          "tokens": 710
+        },
+        {
+          "rep": 2,
+          "reward": 1.0,
+          "outcome": "b18b7b4e319d092a149d772a788df682c9cade2c9177068a5a43d7c06c54b13e",
+          "stopped": true,
+          "tokens": 378
+        },
+        {
+          "rep": 3,
+          "reward": 1.0,
+          "outcome": "b18b7b4e319d092a149d772a788df682c9cade2c9177068a5a43d7c06c54b13e",
+          "stopped": true,
+          "tokens": 2009
+        }
+      ],
+      "1bd60c53d18c04e93f51d6cff0070d8320a8a790": [
+        {
+          "rep": 0,
+          "reward": 1.0,
+          "outcome": "01e84af09ca45625232ef1557e76f802bfcc366a4d47c84c1f4dabf85692b5ac",
+          "stopped": true,
+          "tokens": 2227
+        },
+        {
+          "rep": 1,
+          "reward": 1.0,
+          "outcome": "01e84af09ca45625232ef1557e76f802bfcc366a4d47c84c1f4dabf85692b5ac",
+          "stopped": true,
+          "tokens": 396
+        },
+        {
+          "rep": 2,
+          "reward": 1.0,
+          "outcome": "01e84af09ca45625232ef1557e76f802bfcc366a4d47c84c1f4dabf85692b5ac",
+          "stopped": true,
+          "tokens": 486
+        },
+        {
+          "rep": 3,
+          "reward": 1.0,
+          "outcome": "01e84af09ca45625232ef1557e76f802bfcc366a4d47c84c1f4dabf85692b5ac",
+          "stopped": true,
+          "tokens": 799
+        }
+      ],
+      "241f81126cefe87147120b09ab4090c0ca89b244": [
+        {
+          "rep": 0,
+          "reward": 0.8,
+          "outcome": "b1d76e50ebf9309dcb884f4d4bdc2f28e05448413a699df2db91c2584441a7e6",
+          "stopped": true,
+          "tokens": 2068
+        },
+        {
+          "rep": 1,
+          "reward": 0.8,
+          "outcome": "b1d76e50ebf9309dcb884f4d4bdc2f28e05448413a699df2db91c2584441a7e6",
+          "stopped": true,
+          "tokens": 2178
+        },
+        {
+          "rep": 2,
+          "reward": 1.0,
+          "outcome": "0a6176c60a566483cd8f31af557e60b0a6c8d05130cca0413da90370cfa85d91",
+          "stopped": true,
+          "tokens": 2072
+        },
+        {
+          "rep": 3,
+          "reward": 0.8,
+          "outcome": "b1d76e50ebf9309dcb884f4d4bdc2f28e05448413a699df2db91c2584441a7e6",
+          "stopped": true,
+          "tokens": 2073
+        }
+      ],
+      "37c568af5952a0bc7f9c9305be267a3a143af37e": [
+        {
+          "rep": 0,
+          "reward": 0.9166666666666666,
+          "outcome": "d029b645597b07c8a4df0541ce08ac637472c6a650d1086e3e3f54b36f379f32",
+          "stopped": true,
+          "tokens": 878
+        },
+        {
+          "rep": 1,
+          "reward": 0.9166666666666666,
+          "outcome": "d029b645597b07c8a4df0541ce08ac637472c6a650d1086e3e3f54b36f379f32",
+          "stopped": true,
+          "tokens": 2122
+        },
+        {
+          "rep": 2,
+          "reward": 0.8333333333333334,
+          "outcome": "b8b3df4c5cd68bcb4ac96fa03607d129e246879d268c185cffd5a8c0169d0eba",
+          "stopped": true,
+          "tokens": 2233
+        },
+        {
+          "rep": 3,
+          "reward": 0.8333333333333334,
+          "outcome": "b8b3df4c5cd68bcb4ac96fa03607d129e246879d268c185cffd5a8c0169d0eba",
+          "stopped": true,
+          "tokens": 2113
+        }
+      ],
+      "4e5fffe221e163591a6db2991461a500538a2bfd": [
+        {
+          "rep": 0,
+          "reward": 0.45454545454545453,
+          "outcome": "655904fe58c13ef70df7996d1a44d5f6ff14858225c9868407dbc980c2b57342",
+          "stopped": true,
+          "tokens": 2582
+        },
+        {
+          "rep": 1,
+          "reward": 0.0,
+          "outcome": null,
+          "stopped": true,
+          "tokens": 2890
+        },
+        {
+          "rep": 2,
+          "reward": 0.0,
+          "outcome": null,
+          "stopped": true,
+          "tokens": 2737
+        },
+        {
+          "rep": 3,
+          "reward": 0.0,
+          "outcome": null,
+          "stopped": false,
+          "tokens": 3072
+        }
+      ],
+      "6e8b68ff35ad995c9576f88fc574d8715b21590a": [
+        {
+          "rep": 0,
+          "reward": 0.8947368421052632,
+          "outcome": "3a0424f9a06fdfdf8d88c556c997400ebe50d5f0afae184b043c4900a00506e8",
+          "stopped": true,
+          "tokens": 2154
+        },
+        {
+          "rep": 1,
+          "reward": 0.8947368421052632,
+          "outcome": "3a0424f9a06fdfdf8d88c556c997400ebe50d5f0afae184b043c4900a00506e8",
+          "stopped": true,
+          "tokens": 2157
+        },
+        {
+          "rep": 2,
+          "reward": 0.8947368421052632,
+          "outcome": "3a0424f9a06fdfdf8d88c556c997400ebe50d5f0afae184b043c4900a00506e8",
+          "stopped": true,
+          "tokens": 2157
+        },
+        {
+          "rep": 3,
+          "reward": 0.21052631578947367,
+          "outcome": "dccf74b23e980d66fac24e86902563c06e948ed5bd04bc05812140fcccf20a42",
+          "stopped": true,
+          "tokens": 2162
+        }
+      ],
+      "84af16091e8c19518f189a8cf087d1318ff57d60": [
+        {
+          "rep": 0,
+          "reward": 0.0,
+          "outcome": null,
+          "stopped": true,
+          "tokens": 2197
+        },
+        {
+          "rep": 1,
+          "reward": 1.0,
+          "outcome": "e5acb08928b9c9c6e48d361fe4d2c4d467e98d7cfa87a01d37f5487491499f6e",
+          "stopped": true,
+          "tokens": 2174
+        },
+        {
+          "rep": 2,
+          "reward": 0.0,
+          "outcome": null,
+          "stopped": true,
+          "tokens": 2187
+        },
+        {
+          "rep": 3,
+          "reward": 1.0,
+          "outcome": "e5acb08928b9c9c6e48d361fe4d2c4d467e98d7cfa87a01d37f5487491499f6e",
+          "stopped": true,
+          "tokens": 2174
+        }
+      ],
+      "84e04c1e61a46d7d60918add29ff864d9d6447ca": [
+        {
+          "rep": 0,
+          "reward": 0.0,
+          "outcome": null,
+          "stopped": true,
+          "tokens": 2573
+        },
+        {
+          "rep": 1,
+          "reward": 0.0,
+          "outcome": null,
+          "stopped": true,
+          "tokens": 2183
+        },
+        {
+          "rep": 2,
+          "reward": 0.0,
+          "outcome": null,
+          "stopped": true,
+          "tokens": 1470
+        },
+        {
+          "rep": 3,
+          "reward": 0.0,
+          "outcome": "92cbd3c8081ecae09b26256a4e2a833b42536cc801c00a6fb73aea74dde9485a",
+          "stopped": true,
+          "tokens": 2411
+        }
+      ],
+      "8b612438c2f6791632afe75fc67770c379d36580": [
+        {
+          "rep": 0,
+          "reward": 1.0,
+          "outcome": "7b2e09524e13b6abeb40f7595f58a6186728437bf4c4492b93c52bea7e72a162",
+          "stopped": true,
+          "tokens": 2126
+        },
+        {
+          "rep": 1,
+          "reward": 0.75,
+          "outcome": "b6b2bdd75bce688d0c0c3f4a725864bec65680568869c17104158866cfa79bf2",
+          "stopped": true,
+          "tokens": 1715
+        },
+        {
+          "rep": 2,
+          "reward": 0.75,
+          "outcome": "b6b2bdd75bce688d0c0c3f4a725864bec65680568869c17104158866cfa79bf2",
+          "stopped": true,
+          "tokens": 2212
+        },
+        {
+          "rep": 3,
+          "reward": 0.75,
+          "outcome": "b6b2bdd75bce688d0c0c3f4a725864bec65680568869c17104158866cfa79bf2",
+          "stopped": true,
+          "tokens": 2111
+        }
+      ],
+      "a09581f9b196352b58e89b5ec29e29ae932605c7": [
+        {
+          "rep": 0,
+          "reward": 0.3333333333333333,
+          "outcome": "f92e4633613797c60ac8d07434d900c57d34556fef80bd5b9b02125ae6a5a1a8",
+          "stopped": true,
+          "tokens": 2171
+        },
+        {
+          "rep": 1,
+          "reward": 0.0,
+          "outcome": null,
+          "stopped": true,
+          "tokens": 2173
+        },
+        {
+          "rep": 2,
+          "reward": 0.3333333333333333,
+          "outcome": "f92e4633613797c60ac8d07434d900c57d34556fef80bd5b9b02125ae6a5a1a8",
+          "stopped": true,
+          "tokens": 2080
+        },
+        {
+          "rep": 3,
+          "reward": 0.8333333333333334,
+          "outcome": "e6af2e5984b0eadd8d5fe4f19f0e277c1060c5cce681a93ace07e9adb8ea8f2b",
+          "stopped": true,
+          "tokens": 2078
+        }
+      ],
+      "ab928b3a9a3229b76bde2cd2f20f413cd50c3f78": [
+        {
+          "rep": 0,
+          "reward": 1.0,
+          "outcome": "7dfac70b964e31408abcfe81e9e8593736b5d6be37202d4a5d8c0c4c4559640c",
+          "stopped": true,
+          "tokens": 2200
+        },
+        {
+          "rep": 1,
+          "reward": 0.3333333333333333,
+          "outcome": "1e3172a2b727ca763a4689fc61492733122179a23104ec6b637930e36c73c978",
+          "stopped": true,
+          "tokens": 2106
+        },
+        {
+          "rep": 2,
+          "reward": 1.0,
+          "outcome": "7dfac70b964e31408abcfe81e9e8593736b5d6be37202d4a5d8c0c4c4559640c",
+          "stopped": true,
+          "tokens": 2123
+        },
+        {
+          "rep": 3,
+          "reward": 1.0,
+          "outcome": "7dfac70b964e31408abcfe81e9e8593736b5d6be37202d4a5d8c0c4c4559640c",
+          "stopped": true,
+          "tokens": 2103
+        }
+      ],
+      "b38449a714b81af28ffcdea4aa674ef5bb3d4929": [
+        {
+          "rep": 0,
+          "reward": 1.0,
+          "outcome": "d0ecbb83fcb706de1892e15112ffcef6b217623be439d23c171200fb9bb836e4",
+          "stopped": true,
+          "tokens": 2079
+        },
+        {
+          "rep": 1,
+          "reward": 1.0,
+          "outcome": "d0ecbb83fcb706de1892e15112ffcef6b217623be439d23c171200fb9bb836e4",
+          "stopped": true,
+          "tokens": 2079
+        },
+        {
+          "rep": 2,
+          "reward": 1.0,
+          "outcome": "d0ecbb83fcb706de1892e15112ffcef6b217623be439d23c171200fb9bb836e4",
+          "stopped": true,
+          "tokens": 2078
+        },
+        {
+          "rep": 3,
+          "reward": 1.0,
+          "outcome": "d0ecbb83fcb706de1892e15112ffcef6b217623be439d23c171200fb9bb836e4",
+          "stopped": true,
+          "tokens": 2079
+        }
+      ],
+      "bf705db27e419a4d1a0cc33e814b3655470b1ca3": [
+        {
+          "rep": 0,
+          "reward": 0.875,
+          "outcome": "69da7773fec44714fb7f3662e8bac42b33f28ac8cf02875efff0c069f933c338",
+          "stopped": true,
+          "tokens": 2102
+        },
+        {
+          "rep": 1,
+          "reward": 1.0,
+          "outcome": "bdc9b83f05b96d28240b58b5f9b5c141e5e0a494b767866ba689fcd2603f9bdb",
+          "stopped": true,
+          "tokens": 2086
+        },
+        {
+          "rep": 2,
+          "reward": 0.0,
+          "outcome": null,
+          "stopped": true,
+          "tokens": 2191
+        },
+        {
+          "rep": 3,
+          "reward": 1.0,
+          "outcome": "bdc9b83f05b96d28240b58b5f9b5c141e5e0a494b767866ba689fcd2603f9bdb",
+          "stopped": true,
+          "tokens": 2100
+        }
+      ],
+      "c6443a9943045b368fff0b51e2ee8f12ffc801ec": [
+        {
+          "rep": 0,
+          "reward": 0.0,
+          "outcome": null,
+          "stopped": true,
+          "tokens": 2570
+        },
+        {
+          "rep": 1,
+          "reward": 0.0,
+          "outcome": null,
+          "stopped": true,
+          "tokens": 2563
+        },
+        {
+          "rep": 2,
+          "reward": 0.0,
+          "outcome": null,
+          "stopped": true,
+          "tokens": 2817
+        },
+        {
+          "rep": 3,
+          "reward": 0.0,
+          "outcome": null,
+          "stopped": true,
+          "tokens": 2558
+        }
+      ],
+      "e575baa5e3cb47a42648258298d976d526e61b1b": [
+        {
+          "rep": 0,
+          "reward": 0.9523809523809523,
+          "outcome": "58b464fba8c2396135d52def47a444bc47977943f7e2511418a61afe7da8c9b6",
+          "stopped": true,
+          "tokens": 1291
+        },
+        {
+          "rep": 1,
+          "reward": 0.9523809523809523,
+          "outcome": "58b464fba8c2396135d52def47a444bc47977943f7e2511418a61afe7da8c9b6",
+          "stopped": true,
+          "tokens": 608
+        },
+        {
+          "rep": 2,
+          "reward": 0.9523809523809523,
+          "outcome": "58b464fba8c2396135d52def47a444bc47977943f7e2511418a61afe7da8c9b6",
+          "stopped": true,
+          "tokens": 2077
+        },
+        {
+          "rep": 3,
+          "reward": 0.9523809523809523,
+          "outcome": "58b464fba8c2396135d52def47a444bc47977943f7e2511418a61afe7da8c9b6",
+          "stopped": true,
+          "tokens": 484
+        }
+      ],
+      "f3023ea9fc16b2665be890e73d80746cdf2f4112": [
+        {
+          "rep": 0,
+          "reward": 0.7,
+          "outcome": "343f57c23f5f660525aa7bcbbcd98ba6fa626a25e5bacc3468848d3ac84798f4",
+          "stopped": true,
+          "tokens": 2134
+        },
+        {
+          "rep": 1,
+          "reward": 0.7,
+          "outcome": "343f57c23f5f660525aa7bcbbcd98ba6fa626a25e5bacc3468848d3ac84798f4",
+          "stopped": true,
+          "tokens": 2124
+        },
+        {
+          "rep": 2,
+          "reward": 0.7,
+          "outcome": "343f57c23f5f660525aa7bcbbcd98ba6fa626a25e5bacc3468848d3ac84798f4",
+          "stopped": true,
+          "tokens": 2116
+        },
+        {
+          "rep": 3,
+          "reward": 0.2,
+          "outcome": "43401ef8298725a8c328d2cbbaae3c85ab8d64bfe122f4c0c3a6275f635541fc",
+          "stopped": true,
+          "tokens": 2143
+        }
+      ],
+      "f6fd6051cba6b91d9bfb304beaab8074fc5a3a8d": [
+        {
+          "rep": 0,
+          "reward": 0.9473684210526315,
+          "outcome": "3d51b5e977e3bff4410d96ab97efac110dbf2283da340ab0d721c75b4ba16189",
+          "stopped": true,
+          "tokens": 2142
+        },
+        {
+          "rep": 1,
+          "reward": 0.9473684210526315,
+          "outcome": "3d51b5e977e3bff4410d96ab97efac110dbf2283da340ab0d721c75b4ba16189",
+          "stopped": true,
+          "tokens": 2105
+        },
+        {
+          "rep": 2,
+          "reward": 0.9473684210526315,
+          "outcome": "3d51b5e977e3bff4410d96ab97efac110dbf2283da340ab0d721c75b4ba16189",
+          "stopped": true,
+          "tokens": 2144
+        },
+        {
+          "rep": 3,
+          "reward": 0.9473684210526315,
+          "outcome": "3d51b5e977e3bff4410d96ab97efac110dbf2283da340ab0d721c75b4ba16189",
+          "stopped": true,
+          "tokens": 2105
+        }
+      ]
+    },
+    "hereditary": {
+      "04fa9ef9ee976644d952ff6bc0d53b2ac66573ec": [
+        {
+          "rep": 0,
+          "reward": 0.95,
+          "outcome": "ecdc6c8ee98758a1353caf97f3cf83883849652d78693180f871fdf2f3ad8ad0",
+          "stopped": true,
+          "tokens": 463
+        },
+        {
+          "rep": 1,
+          "reward": 1.0,
+          "outcome": "d176dacc3f42cfb1fa19925ffc367ebd26c96a6d70cd2feea8daf6c388248b77",
+          "stopped": true,
+          "tokens": 2097
+        },
+        {
+          "rep": 2,
+          "reward": 1.0,
+          "outcome": "d176dacc3f42cfb1fa19925ffc367ebd26c96a6d70cd2feea8daf6c388248b77",
+          "stopped": true,
+          "tokens": 936
+        },
+        {
+          "rep": 3,
+          "reward": 1.0,
+          "outcome": "d176dacc3f42cfb1fa19925ffc367ebd26c96a6d70cd2feea8daf6c388248b77",
+          "stopped": true,
+          "tokens": 1891
+        }
+      ],
+      "058646e022e8f1cd6afdee1d5b5395aa39990583": [
+        {
+          "rep": 0,
+          "reward": 1.0,
+          "outcome": "af43e1ef9f894501002c196bfe52567526cfb481f8a3e43b9c20934d8130c120",
+          "stopped": true,
+          "tokens": 2074
+        },
+        {
+          "rep": 1,
+          "reward": 1.0,
+          "outcome": "af43e1ef9f894501002c196bfe52567526cfb481f8a3e43b9c20934d8130c120",
+          "stopped": true,
+          "tokens": 2171
+        },
+        {
+          "rep": 2,
+          "reward": 1.0,
+          "outcome": "af43e1ef9f894501002c196bfe52567526cfb481f8a3e43b9c20934d8130c120",
+          "stopped": true,
+          "tokens": 2183
+        },
+        {
+          "rep": 3,
+          "reward": 1.0,
+          "outcome": "af43e1ef9f894501002c196bfe52567526cfb481f8a3e43b9c20934d8130c120",
+          "stopped": true,
+          "tokens": 2075
+        }
+      ],
+      "165d2ae662e6ce31cb4a56e22bbc8ee06eb32bcf": [
+        {
+          "rep": 0,
+          "reward": 1.0,
+          "outcome": "b18b7b4e319d092a149d772a788df682c9cade2c9177068a5a43d7c06c54b13e",
+          "stopped": true,
+          "tokens": 624
+        },
+        {
+          "rep": 1,
+          "reward": 1.0,
+          "outcome": "b18b7b4e319d092a149d772a788df682c9cade2c9177068a5a43d7c06c54b13e",
+          "stopped": true,
+          "tokens": 1066
+        },
+        {
+          "rep": 2,
+          "reward": 1.0,
+          "outcome": "b18b7b4e319d092a149d772a788df682c9cade2c9177068a5a43d7c06c54b13e",
+          "stopped": true,
+          "tokens": 1064
+        },
+        {
+          "rep": 3,
+          "reward": 1.0,
+          "outcome": "b18b7b4e319d092a149d772a788df682c9cade2c9177068a5a43d7c06c54b13e",
+          "stopped": true,
+          "tokens": 311
+        }
+      ],
+      "1bd60c53d18c04e93f51d6cff0070d8320a8a790": [
+        {
+          "rep": 0,
+          "reward": 1.0,
+          "outcome": "01e84af09ca45625232ef1557e76f802bfcc366a4d47c84c1f4dabf85692b5ac",
+          "stopped": true,
+          "tokens": 951
+        },
+        {
+          "rep": 1,
+          "reward": 1.0,
+          "outcome": "01e84af09ca45625232ef1557e76f802bfcc366a4d47c84c1f4dabf85692b5ac",
+          "stopped": true,
+          "tokens": 437
+        },
+        {
+          "rep": 2,
+          "reward": 1.0,
+          "outcome": "01e84af09ca45625232ef1557e76f802bfcc366a4d47c84c1f4dabf85692b5ac",
+          "stopped": true,
+          "tokens": 815
+        },
+        {
+          "rep": 3,
+          "reward": 1.0,
+          "outcome": "01e84af09ca45625232ef1557e76f802bfcc366a4d47c84c1f4dabf85692b5ac",
+          "stopped": true,
+          "tokens": 631
+        }
+      ],
+      "241f81126cefe87147120b09ab4090c0ca89b244": [
+        {
+          "rep": 0,
+          "reward": 1.0,
+          "outcome": "0a6176c60a566483cd8f31af557e60b0a6c8d05130cca0413da90370cfa85d91",
+          "stopped": true,
+          "tokens": 2073
+        },
+        {
+          "rep": 1,
+          "reward": 0.8,
+          "outcome": "b1d76e50ebf9309dcb884f4d4bdc2f28e05448413a699df2db91c2584441a7e6",
+          "stopped": true,
+          "tokens": 2164
+        },
+        {
+          "rep": 2,
+          "reward": 0.0,
+          "outcome": null,
+          "stopped": true,
+          "tokens": 2178
+        },
+        {
+          "rep": 3,
+          "reward": 0.8,
+          "outcome": "b1d76e50ebf9309dcb884f4d4bdc2f28e05448413a699df2db91c2584441a7e6",
+          "stopped": true,
+          "tokens": 2073
+        }
+      ],
+      "37c568af5952a0bc7f9c9305be267a3a143af37e": [
+        {
+          "rep": 0,
+          "reward": 0.8333333333333334,
+          "outcome": "b8b3df4c5cd68bcb4ac96fa03607d129e246879d268c185cffd5a8c0169d0eba",
+          "stopped": true,
+          "tokens": 2081
+        },
+        {
+          "rep": 1,
+          "reward": 0.8333333333333334,
+          "outcome": "b8b3df4c5cd68bcb4ac96fa03607d129e246879d268c185cffd5a8c0169d0eba",
+          "stopped": true,
+          "tokens": 2175
+        },
+        {
+          "rep": 2,
+          "reward": 0.8333333333333334,
+          "outcome": "b8b3df4c5cd68bcb4ac96fa03607d129e246879d268c185cffd5a8c0169d0eba",
+          "stopped": true,
+          "tokens": 2214
+        },
+        {
+          "rep": 3,
+          "reward": 0.8333333333333334,
+          "outcome": "b8b3df4c5cd68bcb4ac96fa03607d129e246879d268c185cffd5a8c0169d0eba",
+          "stopped": true,
+          "tokens": 2121
+        }
+      ],
+      "4e5fffe221e163591a6db2991461a500538a2bfd": [
+        {
+          "rep": 0,
+          "reward": 0.0,
+          "outcome": null,
+          "stopped": false,
+          "tokens": 3072
+        },
+        {
+          "rep": 1,
+          "reward": 0.0,
+          "outcome": null,
+          "stopped": false,
+          "tokens": 3072
+        },
+        {
+          "rep": 2,
+          "reward": 0.0,
+          "outcome": "eef10ac805808f431dd06e6c069f529190819104e52ae1179acbb2375f180cfa",
+          "stopped": true,
+          "tokens": 2627
+        },
+        {
+          "rep": 3,
+          "reward": 0.0,
+          "outcome": null,
+          "stopped": true,
+          "tokens": 2790
+        }
+      ],
+      "6e8b68ff35ad995c9576f88fc574d8715b21590a": [
+        {
+          "rep": 0,
+          "reward": 0.8947368421052632,
+          "outcome": "3a0424f9a06fdfdf8d88c556c997400ebe50d5f0afae184b043c4900a00506e8",
+          "stopped": true,
+          "tokens": 2152
+        },
+        {
+          "rep": 1,
+          "reward": 0.42105263157894735,
+          "outcome": "61f40f577b21d088f665ab1dabefc5597b3a94085938207f8f5023570d8c0a98",
+          "stopped": true,
+          "tokens": 2161
+        },
+        {
+          "rep": 2,
+          "reward": 0.8947368421052632,
+          "outcome": "3a0424f9a06fdfdf8d88c556c997400ebe50d5f0afae184b043c4900a00506e8",
+          "stopped": true,
+          "tokens": 2159
+        },
+        {
+          "rep": 3,
+          "reward": 0.8947368421052632,
+          "outcome": "3a0424f9a06fdfdf8d88c556c997400ebe50d5f0afae184b043c4900a00506e8",
+          "stopped": true,
+          "tokens": 2187
+        }
+      ],
+      "84af16091e8c19518f189a8cf087d1318ff57d60": [
+        {
+          "rep": 0,
+          "reward": 0.9666666666666667,
+          "outcome": "e86b0cf46faf409527d456cb1945b8d43bae1fda1775d955d20f5cadbff3533d",
+          "stopped": true,
+          "tokens": 2157
+        },
+        {
+          "rep": 1,
+          "reward": 0.9666666666666667,
+          "outcome": "e86b0cf46faf409527d456cb1945b8d43bae1fda1775d955d20f5cadbff3533d",
+          "stopped": true,
+          "tokens": 2161
+        },
+        {
+          "rep": 2,
+          "reward": 0.0,
+          "outcome": null,
+          "stopped": true,
+          "tokens": 2167
+        },
+        {
+          "rep": 3,
+          "reward": 1.0,
+          "outcome": "e5acb08928b9c9c6e48d361fe4d2c4d467e98d7cfa87a01d37f5487491499f6e",
+          "stopped": true,
+          "tokens": 2144
+        }
+      ],
+      "84e04c1e61a46d7d60918add29ff864d9d6447ca": [
+        {
+          "rep": 0,
+          "reward": 0.0,
+          "outcome": null,
+          "stopped": true,
+          "tokens": 2339
+        },
+        {
+          "rep": 1,
+          "reward": 0.0,
+          "outcome": null,
+          "stopped": true,
+          "tokens": 2537
+        },
+        {
+          "rep": 2,
+          "reward": 0.0,
+          "outcome": null,
+          "stopped": true,
+          "tokens": 2640
+        },
+        {
+          "rep": 3,
+          "reward": 0.0,
+          "outcome": "92cbd3c8081ecae09b26256a4e2a833b42536cc801c00a6fb73aea74dde9485a",
+          "stopped": true,
+          "tokens": 2336
+        }
+      ],
+      "8b612438c2f6791632afe75fc67770c379d36580": [
+        {
+          "rep": 0,
+          "reward": 1.0,
+          "outcome": "7b2e09524e13b6abeb40f7595f58a6186728437bf4c4492b93c52bea7e72a162",
+          "stopped": true,
+          "tokens": 2083
+        },
+        {
+          "rep": 1,
+          "reward": 0.75,
+          "outcome": "b6b2bdd75bce688d0c0c3f4a725864bec65680568869c17104158866cfa79bf2",
+          "stopped": true,
+          "tokens": 2111
+        },
+        {
+          "rep": 2,
+          "reward": 0.75,
+          "outcome": "b6b2bdd75bce688d0c0c3f4a725864bec65680568869c17104158866cfa79bf2",
+          "stopped": true,
+          "tokens": 2111
+        },
+        {
+          "rep": 3,
+          "reward": 0.75,
+          "outcome": "b6b2bdd75bce688d0c0c3f4a725864bec65680568869c17104158866cfa79bf2",
+          "stopped": true,
+          "tokens": 2275
+        }
+      ],
+      "a09581f9b196352b58e89b5ec29e29ae932605c7": [
+        {
+          "rep": 0,
+          "reward": 0.3333333333333333,
+          "outcome": "f92e4633613797c60ac8d07434d900c57d34556fef80bd5b9b02125ae6a5a1a8",
+          "stopped": true,
+          "tokens": 2080
+        },
+        {
+          "rep": 1,
+          "reward": 0.3333333333333333,
+          "outcome": "f92e4633613797c60ac8d07434d900c57d34556fef80bd5b9b02125ae6a5a1a8",
+          "stopped": true,
+          "tokens": 2075
+        },
+        {
+          "rep": 2,
+          "reward": 0.0,
+          "outcome": null,
+          "stopped": true,
+          "tokens": 2079
+        },
+        {
+          "rep": 3,
+          "reward": 0.0,
+          "outcome": null,
+          "stopped": true,
+          "tokens": 2153
+        }
+      ],
+      "ab928b3a9a3229b76bde2cd2f20f413cd50c3f78": [
+        {
+          "rep": 0,
+          "reward": 1.0,
+          "outcome": "7dfac70b964e31408abcfe81e9e8593736b5d6be37202d4a5d8c0c4c4559640c",
+          "stopped": true,
+          "tokens": 2144
+        },
+        {
+          "rep": 1,
+          "reward": 1.0,
+          "outcome": "7dfac70b964e31408abcfe81e9e8593736b5d6be37202d4a5d8c0c4c4559640c",
+          "stopped": true,
+          "tokens": 2106
+        },
+        {
+          "rep": 2,
+          "reward": 1.0,
+          "outcome": "7dfac70b964e31408abcfe81e9e8593736b5d6be37202d4a5d8c0c4c4559640c",
+          "stopped": true,
+          "tokens": 2106
+        },
+        {
+          "rep": 3,
+          "reward": 1.0,
+          "outcome": "7dfac70b964e31408abcfe81e9e8593736b5d6be37202d4a5d8c0c4c4559640c",
+          "stopped": true,
+          "tokens": 2219
+        }
+      ],
+      "b38449a714b81af28ffcdea4aa674ef5bb3d4929": [
+        {
+          "rep": 0,
+          "reward": 1.0,
+          "outcome": "d0ecbb83fcb706de1892e15112ffcef6b217623be439d23c171200fb9bb836e4",
+          "stopped": true,
+          "tokens": 2078
+        },
+        {
+          "rep": 1,
+          "reward": 1.0,
+          "outcome": "d0ecbb83fcb706de1892e15112ffcef6b217623be439d23c171200fb9bb836e4",
+          "stopped": true,
+          "tokens": 2080
+        },
+        {
+          "rep": 2,
+          "reward": 1.0,
+          "outcome": "d0ecbb83fcb706de1892e15112ffcef6b217623be439d23c171200fb9bb836e4",
+          "stopped": true,
+          "tokens": 2081
+        },
+        {
+          "rep": 3,
+          "reward": 1.0,
+          "outcome": "d0ecbb83fcb706de1892e15112ffcef6b217623be439d23c171200fb9bb836e4",
+          "stopped": true,
+          "tokens": 1381
+        }
+      ],
+      "bf705db27e419a4d1a0cc33e814b3655470b1ca3": [
+        {
+          "rep": 0,
+          "reward": 0.875,
+          "outcome": "69da7773fec44714fb7f3662e8bac42b33f28ac8cf02875efff0c069f933c338",
+          "stopped": true,
+          "tokens": 2114
+        },
+        {
+          "rep": 1,
+          "reward": 1.0,
+          "outcome": "bdc9b83f05b96d28240b58b5f9b5c141e5e0a494b767866ba689fcd2603f9bdb",
+          "stopped": true,
+          "tokens": 2086
+        },
+        {
+          "rep": 2,
+          "reward": 0.0,
+          "outcome": null,
+          "stopped": true,
+          "tokens": 2087
+        },
+        {
+          "rep": 3,
+          "reward": 1.0,
+          "outcome": "bdc9b83f05b96d28240b58b5f9b5c141e5e0a494b767866ba689fcd2603f9bdb",
+          "stopped": true,
+          "tokens": 2086
+        }
+      ],
+      "c6443a9943045b368fff0b51e2ee8f12ffc801ec": [
+        {
+          "rep": 0,
+          "reward": 0.0,
+          "outcome": null,
+          "stopped": true,
+          "tokens": 2570
+        },
+        {
+          "rep": 1,
+          "reward": 0.0,
+          "outcome": null,
+          "stopped": true,
+          "tokens": 2633
+        },
+        {
+          "rep": 2,
+          "reward": 0.0,
+          "outcome": null,
+          "stopped": true,
+          "tokens": 2622
+        },
+        {
+          "rep": 3,
+          "reward": 1.0,
+          "outcome": "3f4ac8ac7459a534ccf1eb3b6f87d80fb2d43d909415af43d6954281c76409b2",
+          "stopped": true,
+          "tokens": 2130
+        }
+      ],
+      "e575baa5e3cb47a42648258298d976d526e61b1b": [
+        {
+          "rep": 0,
+          "reward": 0.9523809523809523,
+          "outcome": "58b464fba8c2396135d52def47a444bc47977943f7e2511418a61afe7da8c9b6",
+          "stopped": true,
+          "tokens": 2077
+        },
+        {
+          "rep": 1,
+          "reward": 0.9523809523809523,
+          "outcome": "58b464fba8c2396135d52def47a444bc47977943f7e2511418a61afe7da8c9b6",
+          "stopped": true,
+          "tokens": 1598
+        },
+        {
+          "rep": 2,
+          "reward": 0.9523809523809523,
+          "outcome": "58b464fba8c2396135d52def47a444bc47977943f7e2511418a61afe7da8c9b6",
+          "stopped": true,
+          "tokens": 1613
+        },
+        {
+          "rep": 3,
+          "reward": 0.9523809523809523,
+          "outcome": "58b464fba8c2396135d52def47a444bc47977943f7e2511418a61afe7da8c9b6",
+          "stopped": true,
+          "tokens": 802
+        }
+      ],
+      "f3023ea9fc16b2665be890e73d80746cdf2f4112": [
+        {
+          "rep": 0,
+          "reward": 1.0,
+          "outcome": "c00b30d12a9f1811f2c328eb59440ea650fba7081aa4c521603ab3270093216f",
+          "stopped": true,
+          "tokens": 2104
+        },
+        {
+          "rep": 1,
+          "reward": 0.8,
+          "outcome": "1618b680e8d95cd6a040a8bcb734fedb00fc27d3d79b2d08c23ee9137f07c937",
+          "stopped": true,
+          "tokens": 2130
+        },
+        {
+          "rep": 2,
+          "reward": 1.0,
+          "outcome": "c00b30d12a9f1811f2c328eb59440ea650fba7081aa4c521603ab3270093216f",
+          "stopped": true,
+          "tokens": 2094
+        },
+        {
+          "rep": 3,
+          "reward": 1.0,
+          "outcome": "c00b30d12a9f1811f2c328eb59440ea650fba7081aa4c521603ab3270093216f",
+          "stopped": true,
+          "tokens": 2124
+        }
+      ],
+      "f6fd6051cba6b91d9bfb304beaab8074fc5a3a8d": [
+        {
+          "rep": 0,
+          "reward": 0.9473684210526315,
+          "outcome": "3d51b5e977e3bff4410d96ab97efac110dbf2283da340ab0d721c75b4ba16189",
+          "stopped": true,
+          "tokens": 2189
+        },
+        {
+          "rep": 1,
+          "reward": 0.9473684210526315,
+          "outcome": "3d51b5e977e3bff4410d96ab97efac110dbf2283da340ab0d721c75b4ba16189",
+          "stopped": true,
+          "tokens": 2151
+        },
+        {
+          "rep": 2,
+          "reward": 0.9473684210526315,
+          "outcome": "3d51b5e977e3bff4410d96ab97efac110dbf2283da340ab0d721c75b4ba16189",
+          "stopped": true,
+          "tokens": 2106
+        },
+        {
+          "rep": 3,
+          "reward": 0.9473684210526315,
+          "outcome": "3d51b5e977e3bff4410d96ab97efac110dbf2283da340ab0d721c75b4ba16189",
+          "stopped": true,
+          "tokens": 2162
+        }
+      ]
+    }
+  }
+}

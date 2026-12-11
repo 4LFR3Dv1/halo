@@ -5,7 +5,6 @@ import json
 from pathlib import Path
 import shlex
 import sys
-from huggingface_hub import HfApi
 
 HERE=Path(__file__).resolve().parent
 SETUP=r"""set -eu
@@ -42,7 +41,7 @@ prev=''
 """
 
 
-def submit(lab,stage,attempt_file=None):
+def submit(lab,stage,attempt_file=None,backend="daytona"):
     root=lab/"genesis"
     rows=json.loads((root/f"{stage}.json").read_text(encoding="utf8"))
     seal=json.loads((HERE/"seal.json").read_text())
@@ -54,10 +53,10 @@ def submit(lab,stage,attempt_file=None):
         rows=[r for r in rows if r["id"] in subset]
     name=Path(attempt_file).stem if attempt_file else stage
     pins=json.loads((HERE.parent/"specialization"/"pool-receipt.json").read_text())["revisions"]
-    api=HfApi()
-    jobs=[]
-    for i in range(0,len(rows),6):
-        group=rows[i:i+6]
+    shards=[]
+    batch=3 if backend=="daytona" else 6
+    for i in range(0,len(rows),batch):
+        group=rows[i:i+batch]
         repo=group[0]["repo"]
         payload={}
         script=SETUP
@@ -94,15 +93,38 @@ timeout 35 {cmd} > /tmp/report.json 2>/tmp/report.err || true
 node -e 'const f=require("fs").readFileSync("/tmp/report.json","utf8");let x=null;try{{const j=JSON.parse(f);const s=j.stats||j;const fails=j.failures||[];const outcomes=j.outcomes||[...(j.passes||[]).map(t=>[t.fullTitle,true]),...fails.map(t=>[t.fullTitle,false])];x=[s.tests,s.passes??s.passed,s.failures,Number.isInteger(j.assertions)?j.assertions:fails.filter(e=>/Assertion|expected|not equal/i.test(e.err?.stack||"")).length,outcomes];}}catch{{}};console.log("CELL_SCORE",process.argv[1],JSON.stringify(x));' {key}
 """
         serialized=base64.b64encode(gzip.compress(json.dumps(payload).encode())).decode()
-        job=api.run_job(image="node:22-bookworm",command=["bash","-lc",script],flavor="cpu-basic",
-                        env=dict(CELL_REPO=repo,CELL_PIN=pins[repo],CELL_CASES=serialized),
+        env=dict(CELL_REPO=repo,CELL_PIN=pins[repo],CELL_CASES=serialized)
+        shards.append((script,env,list(payload)))
+    if backend=="daytona":
+        from daytona_judge import run
+        result=run(root,name,shards,parse_scores)
+        print("Daytona",name,len(result),flush=True)
+        return
+    from huggingface_hub import HfApi
+    api=HfApi()
+    jobs=[]
+    for script,env,keys in shards:
+        job=api.run_job(image="node:22-bookworm",command=["bash","-lc",script],flavor="cpu-basic",env=env,
                         timeout="30m",scheduling_timeout="45m",attempts=1,name="cell-genesis-judge")
-        jobs.append(dict(id=job.id,keys=list(payload)))
+        jobs.append(dict(id=job.id,keys=keys))
         print(job.id,flush=True)
     (HERE/f"judge-{name}.json").write_text(json.dumps(jobs,indent=2)+"\n")
 
 
+def parse_scores(lines,keys):
+    found={}
+    for line in lines:
+        if line.startswith("CELL_SCORE "):
+            _,key,data=line.split(" ",2)
+            if key in found:
+                raise ValueError(f"Duplicate judge output: {key}")
+            found[key]=json.loads(data)
+    assert set(found)==set(keys)
+    return found
+
+
 def collect(lab,name):
+    from huggingface_hub import HfApi
     jobs=json.loads((HERE/f"judge-{name}.json").read_text())
     api=HfApi()
     scores={}
@@ -110,13 +132,7 @@ def collect(lab,name):
         job=api.inspect_job(job_id=j["id"])
         if job.status.stage!="COMPLETED":
             raise RuntimeError(f"{job.id}: {job.status.stage}")
-        found={}
-        for line in api.fetch_job_logs(job_id=job.id,follow=False):
-            if line.startswith("CELL_SCORE "):
-                _,key,data=line.split(" ",2)
-                found[key]=json.loads(data)
-        assert set(found)==set(j["keys"])
-        scores.update(found)
+        scores.update(parse_scores(api.fetch_job_logs(job_id=job.id,follow=False),j["keys"]))
     (lab/"genesis"/f"{name}-scores.json").write_text(json.dumps(scores,indent=2)+"\n")
     print(name,len(scores))
 
@@ -126,4 +142,5 @@ if __name__=="__main__":
     if sys.argv[2]=="collect":
         collect(lab,sys.argv[3])
     else:
-        submit(lab,*sys.argv[2:])
+        args=[arg for arg in sys.argv[2:] if arg!="--hf"]
+        submit(lab,*args,backend="hf" if "--hf" in sys.argv[2:] else "daytona")

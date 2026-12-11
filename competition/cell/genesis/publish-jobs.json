@@ -4,5 +4,17 @@
     "id": "6b1b48507e960a4a633597a4",
     "input": "66db7be1b28e6cdc65a95732b2a0158954788ad2",
     "windows": 512
+  },
+  {
+    "arm": "parametric",
+    "id": "6b1b4e2d7e960a4a6335b60e",
+    "input": "5953fad9921184cac80bdf1dfbeeb5d700a5a4ee",
+    "windows": 512
+  },
+  {
+    "arm": "deep",
+    "id": "6b1b4e2e1d2c2e31c0b3ad29",
+    "input": "5953fad9921184cac80bdf1dfbeeb5d700a5a4ee",
+    "windows": 512
   }
 ]

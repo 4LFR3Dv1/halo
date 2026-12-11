@@ -20,8 +20,12 @@ def run():
     with net.active():
         k=int(os.environ.get("CELL_SHARD",0))
         n=int(os.environ.get("CELL_SHARD_COUNT",1))
-        sample(net,read("self-prompts.json")[k::n],"self")
-        sample(net,read("extended-prompts.json")[k::n],"extended")
+        phase=os.environ.get("CELL_PHASE")
+        if phase in ("bounded","bounded-extension"):
+            sample(net,read(phase+"-prompts.json")[k::n],"bounded")
+        else:
+            sample(net,read("self-prompts.json")[k::n],"self")
+            sample(net,read("extended-prompts.json")[k::n],"extended")
 
 
 if __name__=="__main__":

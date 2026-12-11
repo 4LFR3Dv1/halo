@@ -1,0 +1,11 @@
+{
+  "ids": [
+    "1bd60c53d18c04e93f51d6cff0070d8320a8a790",
+    "37c568af5952a0bc7f9c9305be267a3a143af37e",
+    "a09581f9b196352b58e89b5ec29e29ae932605c7",
+    "4e5fffe221e163591a6db2991461a500538a2bfd"
+  ],
+  "sha256": "f3a500d4f19254c10a1736e4f5207a03fab0eda48669977b820f2bda61af2a6b",
+  "reasoning_cap": 2048,
+  "total_cap": 3072
+}
