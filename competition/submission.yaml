@@ -8,8 +8,8 @@ description: Halo SFT on GPT-OSS-20B using 64 adjudicated examples improved grou
   judgments on frozen GIBench v1.
 base_commit: d18283633f241412d888c2d9a3c3858698be38bd
 run:
-  command: python competition/sne-moderator/reproduce.py --repo 4lFREDv3/sne-moderator-sm-e01
-    --revision b030d55c13e733d8ef12a0a315d8cd472e8fbc3f --path e01/f76fb5f3574d37595196
+  command: python competition/sne-moderator/reproduce.py --repo 4lFREDv3/sne-moderator-e01-halo
+    --revision 631f54a1c486d3b7727db7c04e3b59a02aa872d7 --path checkpoint
     --out /tmp/sne-moderator-e01
   config: competition/sne-moderator/halo/20b-lora-e01.yaml
   gpus: 1
@@ -51,7 +51,7 @@ optimization:
   dataset_reason: ''
   post: ''
 finetune:
-  checkpoint: 4lFREDv3/sne-moderator-sm-e01
+  checkpoint: 4lFREDv3/sne-moderator-e01-halo
   recipe: competition/sne-moderator/halo/20b-lora-e01.yaml
   command: python competition/sne-moderator/reproduce.py --train --out /tmp/sne-moderator-e01-train
   dataset: 4lFREDv3/sne-moderator-e01-halo-data
@@ -59,8 +59,8 @@ finetune:
   generated_with:
   - 'Baseten: GPT-OSS 120B'
   - 'Baseten: Nemotron 3 Ultra'
-  eval_command: python competition/sne-moderator/reproduce.py --repo 4lFREDv3/sne-moderator-sm-e01
-    --revision b030d55c13e733d8ef12a0a315d8cd472e8fbc3f --path e01/f76fb5f3574d37595196
+  eval_command: python competition/sne-moderator/reproduce.py --repo 4lFREDv3/sne-moderator-e01-halo
+    --revision 631f54a1c486d3b7727db7c04e3b59a02aa872d7 --path checkpoint
     --out /tmp/sne-moderator-e01
   eval_data: competition/sne-moderator/data/gibench-v1-eval.jsonl
   post: ''
@@ -79,9 +79,8 @@ artifacts:
 - competition/sne-moderator/evaluation-summary.json
 agents:
 - {name: Codex, model: GPT-6}
-notes: Prepared with verified private checkpoints and datasets. Official evaluation
-  uses the merged BF16 snapshot pinned in submission-artifacts.json. The public evaluator
-  requires public access to the immutable artifacts.
+notes: Official evaluation uses the independently verified BF16 snapshot pinned in
+  submission-artifacts.json. The model and dataset revisions are anonymously accessible.
 limitations: Eight cases in four pairs from two held-out repositories. Three deterministic
   inference repetitions reused the same panel.
 extra:
