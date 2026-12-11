@@ -49,7 +49,7 @@ finetune:
   eval_command: python competition/cell/genesis/release/reproduce_genesis.py run --out
     /tmp/cell-genesis
   eval_data: 4lFREDv3/cell-genesis-halo-data
-  post: ''
+  post: https://x.com/byrenanmelo/status/2131489503286091807
 partner:
   used: ''
   url: ''
