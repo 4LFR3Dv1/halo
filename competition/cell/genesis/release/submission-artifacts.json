@@ -6,5 +6,9 @@
   "data": {
     "repo": "4lFREDv3/cell-genesis-halo-data",
     "revision": "2225ee612c28bb3b20e4dbb8060351de126e97f6"
+  },
+  "training": {
+    "archive_sha256": "4d1cc23f9ceee1b709ddd03d6c6ccb93d6f6d65a18d42cbc1dc7a0e731653e4b",
+    "steps": 19
   }
 }

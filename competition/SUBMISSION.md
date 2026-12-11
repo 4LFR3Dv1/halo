@@ -11,7 +11,7 @@ The evaluated official checkpoint is Cell Hereditary halo-grpo. On the independe
 
 ## Reproduction
 
-Use Halo Hopper 1.3.1 for model restoration and inference. The executable repair checker uses Node 22 with tape 4.17.0 already available. The manifest command loads the checkpoint pinned in the artifact lock and evaluates both arms. CPU evidence replay uses the same grader and archived responses. The architectural and behavioral scope of the results appears in the [Research Ledger](https://huggingface.co/spaces/4lFREDv3/cell-research-ledger).
+Use Halo Hopper 1.3.1 for restoration, training and inference. The manifest training command restores `post-psd` and uses the pinned Ramda archive to rerun the 19-step Offline GRPO schedule on one H200. It writes the delta and verification record to `/tmp/cell-genesis-train`. The evaluation command uses the archived, pinned checkpoint and scores both arms. Its repair checker requires Node 22 or newer and tape 4.17.0. The `judge-preflight` action checks these dependencies before model downloads. The historical GPU evaluation used Daytona for CPU scoring. [Research Ledger](https://huggingface.co/spaces/4lFREDv3/cell-research-ledger)
 
 ## Acknowledgment
 

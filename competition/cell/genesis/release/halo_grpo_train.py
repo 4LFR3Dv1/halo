@@ -55,7 +55,7 @@ def forecast(seconds_per_token, future_workloads):
     return 1.3 * max(seconds_per_token) * sum(future_workloads)
 
 
-def train(root, archive, plan, deadline_monotonic, *, finalize_reserve_seconds=FINALIZATION_SECONDS):
+def train(root, archive, plan, deadline_monotonic, *, output=None, finalize_reserve_seconds=FINALIZATION_SECONDS):
     from datasets import Dataset
     from safetensors.torch import load_file, save_file
     import torch
@@ -69,6 +69,7 @@ def train(root, archive, plan, deadline_monotonic, *, finalize_reserve_seconds=F
 
     if build_training_plan(archive) != plan:
         raise ValueError("Training data or group schedule differs from the sealed plan")
+    output = root if output is None else output
     rows, _ = archive_rows(archive)
     set_seed(SEED)
     parent = checkpoint(root, MODEL, PROFILE)[1]
@@ -131,7 +132,7 @@ def train(root, archive, plan, deadline_monotonic, *, finalize_reserve_seconds=F
                 raise TrainingBudgetExhausted("No frozen schedule fits the remaining training time")
 
     config = OfflineGRPOConfig(
-        output_dir=str(root / "halo-grpo"), max_steps=plan["full_groups"], per_device_train_batch_size=1,
+        output_dir=str(output / "halo-grpo"), max_steps=plan["full_groups"], per_device_train_batch_size=1,
         gradient_accumulation_steps=4, gradient_checkpointing=False, learning_rate=LR, weight_decay=0.,
         max_grad_norm=1., optim="adamw_torch", lr_scheduler_type="constant", seed=SEED, bf16=True,
         loss_type="grpo", policy_gradient_formulation="reinforce", advantage_method="z_norm", min_log_prob=None,
@@ -172,7 +173,7 @@ def train(root, archive, plan, deadline_monotonic, *, finalize_reserve_seconds=F
         raise RuntimeError("The update violated the trainable/frozen weight boundary")
     probe_ids = expected[0][0][:32]
     reference = probe_logits(node, probe_ids)
-    target = root / "halo-grpo-delta.safetensors"
+    target = output / "halo-grpo-delta.safetensors"
     save_file({"hereditary." + k: v.detach().cpu().contiguous() for k, v in node.families.state_dict().items()},
               str(target))
     del trainer, budget

@@ -8,12 +8,13 @@ import shutil
 import subprocess
 import sys
 from tempfile import TemporaryDirectory
+from time import monotonic
 
 from huggingface_hub import snapshot_download
 from bundle import read_json,sha256,tensors
 from evaluate import native_generate,write
 from halo_grpo_panel import JUDGE,grade
-from policy import HALO_LOW_GENERATION,HALO_LOW_SEEDS,NATIVE_BASE,checkpoint,digest
+from policy import HALO_LOW_GENERATION,HALO_LOW_SEEDS,NATIVE_BASE,checkpoint
 
 CELL="Cell-Genesis-35B-Hereditary"
 PROFILE="halo-grpo"
@@ -25,18 +26,35 @@ def load_assets(repo,revision,kind,paths,output):
                                   allow_patterns=paths,local_dir=output))
 
 
+def judge_modules():
+    node=shutil.which("node")
+    if node is None:
+        raise RuntimeError("The frozen repair evaluator requires Node.js 22 with tape 4.17.0; node is missing")
+    probe=subprocess.run([node,"--permission","-p","process.versions.node"], check=False, capture_output=True, text=True)
+    if probe.returncode or int(probe.stdout.split(".")[0])<22:
+        raise RuntimeError("The frozen repair evaluator needs Node.js 22 or newer with --permission support")
+    probe=subprocess.run([node,"-p","require.resolve('tape/package.json')"], check=False, capture_output=True, text=True)
+    if probe.returncode:
+        raise RuntimeError("The frozen repair evaluator requires tape 4.17.0 in Node's module search path")
+    package=Path(probe.stdout.strip()).resolve()
+    if read_json(package)["version"]!="4.17.0":
+        raise RuntimeError("The frozen repair evaluator requires tape 4.17.0")
+    return package.parent.parent
+
+
 def run_local_judge(panel, matrix):
     if sha256(panel/"fixtures.zip")!=read_json(panel/"panel.json")["fixture_sha256"]:
         raise ValueError("The frozen judge fixture changed")
-    paths=subprocess.check_output(["node","-p","require.resolve('tape')"],text=True).strip()
-    modules=Path(paths).resolve().parent.parent
+    modules=judge_modules()
     with TemporaryDirectory(prefix="cell-judge-") as directory:
         root=Path(directory)
         shutil.copyfile(panel/"fixtures.zip",root/"fixtures.zip")
         write(root/"matrix.json",matrix)
         (root/"judge.py").write_text(JUDGE.replace('pathlib.Path("/tmp/cell-panel")','pathlib.Path(__file__).parent')
             .replace('"--allow-fs-read=" + str(root),','"--allow-fs-read=" + str(root), "--allow-fs-read=" + os.environ["CELL_TAPE_MODULES"],')
-            .replace('str(root/"node_modules")','os.environ["CELL_TAPE_MODULES"]'),encoding="utf8")
+            .replace('str(root/"node_modules")','os.environ["CELL_TAPE_MODULES"]')
+            .replace('env={"PATH":os.environ["PATH"],','env={**{k: os.environ[k] for k in ("SYSTEMROOT", "WINDIR") if k in os.environ}, "PATH":os.environ["PATH"],'),
+            encoding="utf8")
         env={**os.environ,"CELL_TAPE_MODULES":str(modules)}
         outcome=subprocess.check_output([sys.executable,str(root/"judge.py")],env=env,text=True)
     scores={}
@@ -57,6 +75,33 @@ def verify(model):
             raise ValueError(f"Artifact digest differs for {path.name}")
         tensors(path)
     return checkpoint(model,CELL,PROFILE)[1]
+
+
+def train_local(args, lock):
+    from halo_grpo_train import build_training_plan, train
+
+    archive=args.ramda or load_assets(lock["data"]["repo"],lock["data"]["revision"],"dataset",
+                                      ["training/ramda.zip"],args.out/"dataset")/"training/ramda.zip"
+    if sha256(archive)!=lock["training"]["archive_sha256"]:
+        raise ValueError("The frozen Ramda training archive changed")
+    plan=build_training_plan(archive)
+    if plan["full_groups"]!=lock["training"]["steps"]:
+        raise ValueError("The frozen GRPO schedule changed")
+    args.out.mkdir(parents=True,exist_ok=True)
+    write(args.out/"training-plan.json",plan)
+    if args.prepare_only:
+        return
+
+    model=args.model or load_assets(lock["model"]["repo"],lock["model"]["revision"],"model",
+        ["lineage.json",f"models/{CELL}/manifest.json","weights/D.safetensors","weights/experts-psd.safetensors",
+         "weights/bootstrap.safetensors","weights/router.safetensors"],args.out/"model")
+    base=read_json(model/"lineage.json")["base"]
+    snapshot_download(base["repo"],revision=base["revision"],token=False,
+                      allow_patterns=["*.json","tokenizer-compat/*","*.safetensors"])
+    _, _, measured=train(model,archive,plan,monotonic()+3600,output=args.out)
+    if measured["steps"]!=lock["training"]["steps"] or measured["route"]!="full":
+        raise RuntimeError("Reproduction did not complete the measured 19-step schedule")
+    write(args.out/"training-result.json",measured)
 
 
 def run(model, panel, output):
@@ -84,13 +129,29 @@ def run(model, panel, output):
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)
-    p.add_argument("action",choices=("run","verify","replay"))
+    p.add_argument("action",choices=("run","verify","replay","train","judge-preflight"))
     p.add_argument("--model",type=Path)
     p.add_argument("--panel",type=Path)
     p.add_argument("--archive",type=Path)
-    p.add_argument("--out",type=Path,required=True)
+    p.add_argument("--out",type=Path)
+    p.add_argument("--ramda",type=Path)
+    p.add_argument("--prepare-only",action="store_true")
     args=p.parse_args()
+    if args.action=="judge-preflight":
+        judge_modules()
+        print("Frozen repair evaluator dependencies available")
+        return
+    if args.out is None:
+        p.error("--out is required")
+    if args.prepare_only and args.action!="train":
+        p.error("--prepare-only is only supported for train")
+    os.environ["HF_HUB_DISABLE_IMPLICIT_TOKEN"]="1"
     lock=read_json(HERE/"submission-artifacts.json")
+    if args.action=="train":
+        train_local(args,lock)
+        return
+    if args.action in {"run","replay"}:
+        judge_modules()
     if args.action=="replay":
         if args.archive is None:
             p.error("Provide the archived responses")

@@ -40,8 +40,7 @@ optimization:
 finetune:
   checkpoint: 4lFREDv3/cell-genesis-halo
   recipe: competition/cell/genesis/release/halo_grpo_train.py
-  command: python competition/cell/genesis/release/halo_grpo_final.py launch BUNDLE
-    RAMDA PANEL PLAN OUT
+  command: python competition/cell/genesis/release/reproduce_genesis.py train --out /tmp/cell-genesis-train
   dataset: 4lFREDv3/cell-genesis-halo-data
   dataset_code: competition/cell/genesis/release/offline_ramda.py
   generated_with:
@@ -65,7 +64,8 @@ builds_on:
 writeup: https://huggingface.co/spaces/4lFREDv3/cell-research-ledger
 artifacts:
 - competition/cell/genesis/release/halo-grpo-independent-scores.json
-agents: []
+agents:
+- {name: Codex, model: GPT-6}
 notes: The 35B halo-grpo profile is the evaluated competition checkpoint. Genesis
   36B is the architectural research branch. The archived matched xHigh result belongs
   to the custom post-grpo ancestor branch.
