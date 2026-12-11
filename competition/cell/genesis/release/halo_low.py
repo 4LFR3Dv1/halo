@@ -17,6 +17,7 @@ from uuid import uuid4
 from bundle import read_json
 from evaluate import count_scores, extract, native_generate, panel, validate_attempts, write
 from policy import HALO_LOW_GENERATION, HALO_LOW_SEEDS, NATIVE_BASE, checkpoint, digest
+from span_extract import extract_span
 
 
 HERE = Path(__file__).resolve().parent
@@ -26,8 +27,13 @@ TIMEOUT_MINUTES = 220
 MARKER = "HALO_LOW_ATTEMPT "
 
 
-def make_plan(root, prefix):
-    _, rows = panel(root)
+def extractor_sha256():
+    # Text mode gives the same digest in Windows and Linux checkouts.
+    return sha256((HERE / "span_extract.py").read_text(encoding="utf8").encode()).hexdigest()
+
+
+def make_plan(root, prefix, reserve=False):
+    _, rows = panel(root, reserve)
     training = read_json(root / "halo-repair-sft-results.json")
     models = {}
     for model, profile in ((NATIVE_BASE, "base"), (CANDIDATE, PROFILE)):
@@ -35,11 +41,27 @@ def make_plan(root, prefix):
         models[model] = dict(profile=profile, checkpoint=identity)
     if models[CANDIDATE]["checkpoint"] != training["candidate"]["fingerprint"]:
         raise ValueError("The candidate does not match the verified Halo training receipt")
-    return dict(
+    plan = dict(
         prefix=prefix, repo=training["measurement"]["private_repo"], models=models,
         seeds=list(HALO_LOW_SEEDS), policy=HALO_LOW_GENERATION, policy_sha256=digest(HALO_LOW_GENERATION),
         tasks=[{key: row[key] for key in ("id", "prompt")} for row in rows],
+        panel="reserve" if reserve else "primary",
+        extractor_sha256=extractor_sha256() if reserve else None,
     )
+    if reserve:
+        dataset = root / "dataset"
+        plan["judge_data_sha256"] = {
+            name: sha256((dataset / name).read_bytes()).hexdigest()
+            for name in ("evaluation/simple_statistics_candidates.json", "reproduction-repositories.json",
+                         "provenance/genesis_seal.json")
+        }
+    return plan
+
+
+def plan_receipt(plan):
+    receipt = {k: v for k, v in plan.items() if k not in ("prefix", "tasks")}
+    receipt["tasks"] = [dict(id=r["id"], prompt_sha256=sha256(r["prompt"].encode()).hexdigest()) for r in plan["tasks"]]
+    return receipt
 
 
 def gpu_worker(root):
@@ -50,6 +72,8 @@ def gpu_worker(root):
     plan = read_json(root / "halo-low-plan.json")
     if plan["policy"] != HALO_LOW_GENERATION or plan["seeds"] != list(HALO_LOW_SEEDS):
         raise ValueError("The Low run does not match the frozen generation plan")
+    if plan["panel"] == "reserve" and plan["extractor_sha256"] != extractor_sha256():
+        raise ValueError("The worker does not match the frozen extractor")
     api = HfApi(token=os.environ.pop("CELL_LOW_TOKEN"))
     if not api.dataset_info(plan["repo"]).private:
         raise RuntimeError("Low trajectories require the private project dataset")
@@ -77,9 +101,11 @@ def gpu_worker(root):
                 id=row["id"], variant=f"{name}-{profile}-seed{root_seed}", stopped=stopped,
                 rep=0, source=extract(raw) if stopped else "", reasoning=thinking, receipt=[info],
                 model=name, profile=profile, checkpoint=identity["checkpoint"], root_seed=root_seed,
-                panel="primary", policy_sha256=plan["policy_sha256"],
+                panel=plan["panel"], policy_sha256=plan["policy_sha256"],
                 prompt_sha256=sha256(row["prompt"].encode()).hexdigest(),
             )
+            if plan["panel"] == "reserve":
+                record["raw_response"] = raw
             payload = json.dumps(record, ensure_ascii=True, sort_keys=True).encode()
             commit = api.upload_file(
                 path_or_fileobj=payload, path_in_repo=path, repo_id=plan["repo"], repo_type="dataset",
@@ -93,38 +119,45 @@ def gpu_worker(root):
         torch.cuda.empty_cache()
 
 
-def run_job(root, out, api, token, minutes=TIMEOUT_MINUTES):
+def run_job(root, out, api, token, minutes=TIMEOUT_MINUTES, *, freeze=None):
     from qualify_h100 import IMAGE, SCRIPT, archive
     from qualify_h200_hf import ENTRYPOINT, FLAVOR, PRICE, TERMINAL
 
     record_file = out / "hf-receipt.json"
+    reserve = freeze is not None
+    prefix = f"halo-low{'-reserve' if reserve else ''}/{uuid4().hex[:10]}"
+    plan = make_plan(root, prefix, reserve)
+    planned = plan_receipt(plan)
+    if reserve and read_json(freeze) != planned:
+        raise ValueError("Reserve launch does not match the frozen evaluation plan")
     if record_file.is_file():
         record = read_json(record_file)
         if not record["runs"] or record["runs"][-1].get("status") not in TERMINAL:
             raise RuntimeError("Collect the previous job before resuming the run")
-        if record.get("downloaded") == 36:
+        if any(record.get(k, "primary" if k == "panel" else None) != v for k, v in planned.items()):
+            raise ValueError("Cannot resume with a different evaluation plan")
+        expected = len(plan["tasks"]) * len(plan["models"]) * len(plan["seeds"])
+        if record.get("downloaded") == expected:
             raise RuntimeError("All planned attempts are already recorded")
         spent = sum(r.get("runtime_seconds", 0) for r in record["runs"])
         if spent + minutes * 60 > TIMEOUT_MINUTES * 60:
             raise ValueError("The resume exceeds the cumulative GPU time budget")
-        prefix = record["prefix"]
+        plan["prefix"] = record["prefix"]
     else:
         out.mkdir(parents=True, exist_ok=False)
-        prefix = f"halo-low/{uuid4().hex[:10]}"
-        record = dict(prefix=prefix, runs=[])
-    plan = make_plan(root, prefix)
+        record = dict(prefix=plan["prefix"], runs=[])
     if not api.dataset_info(plan["repo"]).private:
         raise ValueError("The report dataset must stay private")
     shell, _, _ = SCRIPT.rpartition("unset HF_TOKEN")
     shell += 'export CELL_LOW_TOKEN="$HF_TOKEN"\nunset HF_TOKEN\nexec python -u runtime/halo_low.py worker\n'
     files = {
         "runtime/halo_low.py": (HERE / "halo_low.py").read_bytes(),
+        "runtime/span_extract.py": (HERE / "span_extract.py").read_bytes(),
         "halo-low-plan.json": json.dumps(plan),
     }
     packed = archive(root, extra_files=files, run_script=shell)
     encoded = b64encode(packed).decode("ascii")
-    record.update({k: v for k, v in plan.items() if k != "tasks"})
-    record["tasks"] = [dict(id=r["id"], prompt_sha256=sha256(r["prompt"].encode()).hexdigest()) for r in plan["tasks"]]
+    record.update(planned)
     run = dict(timeout_minutes=minutes, started=datetime.now(timezone.utc).isoformat(),
                hourly_usd=PRICE, archive_sha256=sha256(packed).hexdigest())
     record["runs"].append(run)
@@ -184,9 +217,12 @@ def collect(out, api, token):
 
 
 def validated_groups(root, out):
-    config, rows = panel(root)
     receipt = read_json(out / "hf-receipt.json")
-    plan = make_plan(root, receipt["prefix"])
+    reserve = receipt.get("panel") == "reserve"
+    config, rows = panel(root, reserve)
+    plan = make_plan(root, receipt["prefix"], reserve)
+    if any(receipt.get(k, "primary" if k == "panel" else None) != v for k, v in plan_receipt(plan).items()):
+        raise ValueError("Collected generations differ from the frozen plan")
     groups = defaultdict(list)
     for file in (out / "private" / receipt["prefix"]).glob("*/*/*.json"):
         row = read_json(file)
@@ -196,7 +232,7 @@ def validated_groups(root, out):
         raise ValueError(f"Missing model/seed pairs: {sorted(expected - set(groups))}")
     identities = {}
     for key, attempts in groups.items():
-        meta = validate_attempts(root, config, rows, attempts, False, generation=HALO_LOW_GENERATION)
+        meta = validate_attempts(root, config, rows, attempts, reserve, generation=HALO_LOW_GENERATION)
         target = plan["models"][key[0]]
         if meta["checkpoint"] != target["checkpoint"] or meta["profile"] != target["profile"]:
             raise ValueError(f"Unexpected evaluation checkpoint for {key}")
@@ -204,13 +240,31 @@ def validated_groups(root, out):
     return rows, groups, identities
 
 
-def grade(root, out, backend):
-    rows, groups, ids = validated_groups(root, out)
-    attempts = [a for values in groups.values() for a in values]
+def grade(root, generations, out, backend, *, span_extraction=None):
+    rows, groups, ids = validated_groups(root, generations)
+    receipt = read_json(generations / "hf-receipt.json")
+    reserve = receipt.get("panel") == "reserve"
+    if span_extraction is None:
+        span_extraction = reserve
+    if (span_extraction or reserve) and out.resolve() == generations.resolve():
+        raise ValueError("Write scores to a separate directory to preserve the original evaluation")
+    attempts = sorted((a for values in groups.values() for a in values),
+                      key=lambda a: (a["model"], a["root_seed"], a["id"]))
     work = out / "genesis"
-    work.mkdir(exist_ok=True)
+    work.mkdir(parents=True, exist_ok=True)
     # Test environments receive only the candidate code and outcome flags.
     payload = [{k: a[k] for k in ("id", "variant", "source", "stopped")} for a in attempts]
+    extraction = []
+    if span_extraction:
+        prompts = {row["id"]: row["prompt"] for row in rows}
+        for candidate in payload:
+            source = candidate["source"]
+            candidate["source"] = extract_span(prompts[candidate["id"]], source)
+            extraction.append(dict(id=candidate["id"], variant=candidate["variant"],
+                                   before_sha256=sha256(source.encode()).hexdigest(),
+                                   after_sha256=sha256(candidate["source"].encode()).hexdigest()))
+        write(work / "extraction.json", dict(extractor_sha256=extractor_sha256(),
+                                             panel="reserve" if reserve else "primary", attempts=extraction))
     write(work / "halo-low-proposals.json", payload)
     sys.path.append(str(HERE.parent))
     if backend == "daytona":
@@ -239,26 +293,41 @@ def grade(root, out, backend):
                   for name in passed},
         checks={f"{name}/{seed}": r for (name, seed), r in seed_scores.items()},
     )
+    if span_extraction:
+        result.update(panel="reserve" if reserve else "primary", extractor_sha256=extractor_sha256(),
+                      changes=[item for item in extraction if item["before_sha256"] != item["after_sha256"]])
+    elif reserve:
+        result.update(panel="reserve", extractor_sha256=None)
     write(out / "scores.json", result)
     print(json.dumps({k: result[k] for k in ("scored", "passed", "by_seed", "finishes")}), flush=True)
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("action", choices=["worker", "launch", "collect", "grade"])
+    parser.add_argument("action", choices=["worker", "launch", "collect", "grade", "freeze"])
     parser.add_argument("bundle", type=Path, nargs="?", default=Path("/tmp/cell-cg01"))
     parser.add_argument("output", type=Path, nargs="?")
     parser.add_argument("--minutes", type=int, choices=range(1, TIMEOUT_MINUTES + 1),
                         default=TIMEOUT_MINUTES, metavar=f"1-{TIMEOUT_MINUTES}")
     parser.add_argument("--backend", choices=["daytona", "docker"], default="daytona")
+    parser.add_argument("--freeze", type=Path, help="Frozen reserve receipt for launch or resume")
+    parser.add_argument("--span-extraction", action=argparse.BooleanOptionalAction,
+                        help="Select context extraction or the original parser for scoring")
+    parser.add_argument("--scores-out", type=Path, help="Separate output directory for scores using span extraction")
     args = parser.parse_args()
     if args.action == "worker":
         gpu_worker(args.bundle)
         return
     if not args.output:
         parser.error("specify the local output directory")
+    if args.action == "freeze":
+        if args.output.exists():
+            parser.error("freeze receipt already exists")
+        write(args.output, plan_receipt(make_plan(args.bundle, "", reserve=True)))
+        return
     if args.action == "grade":
-        grade(args.bundle, args.output, args.backend)
+        grade(args.bundle, args.output, args.scores_out or args.output, args.backend,
+              span_extraction=args.span_extraction)
         return
 
     from huggingface_hub import HfApi, get_token
@@ -267,7 +336,7 @@ def main():
         raise RuntimeError("Hugging Face authentication is required")
     api = HfApi(token=token)
     if args.action == "launch":
-        run_job(args.bundle, args.output, api, token, args.minutes)
+        run_job(args.bundle, args.output, api, token, args.minutes, freeze=args.freeze)
     collect(args.output, api, token)
 
 

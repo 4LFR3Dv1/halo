@@ -1,0 +1,87 @@
+{
+  "repo": "4lFREDv3/cell-structural-probe-dev01",
+  "models": {
+    "Qwen4-Ancestral": {
+      "profile": "base",
+      "checkpoint": "c93e56b88723044caa5fb44d752795e41f7a0cc8"
+    },
+    "Cell-Genesis-35B-Hereditary": {
+      "profile": "halo-sft",
+      "checkpoint": "2138510db831f14b06823a46745802062b0c23037666f64f299e2d8f8998d6a1"
+    }
+  },
+  "seeds": [
+    11,
+    29,
+    47
+  ],
+  "policy": {
+    "format": 1,
+    "temperature": 0.7,
+    "top_p": 1.0,
+    "top_k": 0,
+    "budgets": [
+      3072
+    ],
+    "attempts_per_task": 1,
+    "retry": "none",
+    "native": {
+      "effort": "low",
+      "seed_rule": "root_seed + first 6 hex digits of task id"
+    }
+  },
+  "policy_sha256": "51f5966f3ce4ed5eaa0cda1aa7e0a4dcb94349a15ef826e7f1bd9c223d4e17a5",
+  "panel": "reserve",
+  "extractor_sha256": "c7f56c3c777e8d5d5962debdda6c200a17900f0dc565582d4f2d5d8a8bb71e0c",
+  "judge_data_sha256": {
+    "evaluation/simple_statistics_candidates.json": "3ebd9dccee0e9bb1cf6fe9554d24742d30525baa17d04f241ee7223947fe7f14",
+    "reproduction-repositories.json": "47d5ce26bf2770a5805294cb3d30eeaf5b2716d50a7d8b053a5f4b1debc40e23",
+    "provenance/genesis_seal.json": "ede5b2b769cb606e747f520d3fb622c05def2e55b9abffeb91b62b993f6e80dc"
+  },
+  "tasks": [
+    {
+      "id": "13530b2557022647f8164d01ed9c9deeb14dbf1f",
+      "prompt_sha256": "bf520b6dc302a605225624023916fbd3f7a1e8d289ecb096fe6636c527a04b6a"
+    },
+    {
+      "id": "20c4b1246754e4e9b22568a85ff12428195bc1ac",
+      "prompt_sha256": "1b77167383165e004fade5685e6d4eecebe54252aca28a392d71856d2ac1e4b7"
+    },
+    {
+      "id": "361180e44f52604802a5ca655db7fc07ec29188a",
+      "prompt_sha256": "d6e221005823a54951a1dcb1b9c3891390edb6920e7a5f58e96cee7e262ae7fa"
+    },
+    {
+      "id": "43e343916c3829e0f56d3e67c6f79fe9e9a5cec7",
+      "prompt_sha256": "d59849bfbc1887aebff744f5e5e41da29bb43f7227d51456a597fd53625e6745"
+    },
+    {
+      "id": "48b4edd39f924622c6b4274afa7bf8661c3233ff",
+      "prompt_sha256": "872cc5772cd1bcc31887b2576dbdba0400d202c4ae29203bc08e47dbd2a03587"
+    },
+    {
+      "id": "5b73a3c65243d6658511dc64ae25ed73774d349e",
+      "prompt_sha256": "091d3b4c91704d9fd3d5b74779f6f5103824328ebbc4ea7c35ed855a4abdf254"
+    },
+    {
+      "id": "a7b0357b8da0f4f4061e9600d2864698fdf660c6",
+      "prompt_sha256": "1cf02e2f8dbba86cb2f4f7e076e3739f0637f34e0b1884fa64cbbcdd4b973d8b"
+    },
+    {
+      "id": "e8518facddde8f5a41eabd7fc92fffbb62aeb1f0",
+      "prompt_sha256": "f748952b55693f8c7a4ae833a7ff5b4710b60bfb6a6e3b3441c5679a9d6f765a"
+    },
+    {
+      "id": "ec2cfc744b1ae33117eeaf24abc30dad73f69581",
+      "prompt_sha256": "25c7a0efc3fe6e4587a9db9779eb788eb61f02bd8da5da0bf55d1b409e0f871c"
+    },
+    {
+      "id": "f364089afeb65774b72f0a7c303f6407d0f90d4d",
+      "prompt_sha256": "d0eebc2f8f65b8baabac0a0c55800369f4bc90fceafb1126afd8a798806cb5ba"
+    },
+    {
+      "id": "f52890d1649f45a7e7614803eac29b0e85985af3",
+      "prompt_sha256": "7a760f3246043699f1cae59c112d4510e3920ab1a74bcd22b80b6dcc82cc5d5c"
+    }
+  ]
+}
