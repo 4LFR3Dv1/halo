@@ -1,0 +1,132 @@
+{
+  "provider": {
+    "repo": "4lFREDv3/cell-structural-probe-dev01",
+    "prefix": "halo-grpo-probe/4d1cc23f9cee",
+    "input_file": "halo-grpo-probe/4d1cc23f9cee/ramda.zip",
+    "input_revision": "110ee6b147f6ad690c8d951bc66f7b71d878d14a",
+    "input_sha256": "4d1cc23f9ceee1b709ddd03d6c6ccb93d6f6d65a18d42cbc1dc7a0e731653e4b",
+    "hardware": "h200",
+    "price_usd_per_hour": 5.0,
+    "timeout_minutes": 11,
+    "attempts": 1,
+    "maximum_gpu_usd": 0.9166666666666666,
+    "job_id": "6b1c04f27e960a4a6339b2de",
+    "url": "https://huggingface.co/jobs/4lFREDv3/6b1c04f27e960a4a6339b2de",
+    "stage": "COMPLETED",
+    "provider_started_at": "2026-12-11T14:13:11.860000+00:00",
+    "provider_finished_at": "2026-12-11T14:22:59.129000+00:00",
+    "provider_message": null,
+    "provider_runtime_seconds": 587.269,
+    "runtime_cost_estimate_usd": 0.8157
+  },
+  "official_halo_revision": "f46dfdbb0bd1217101ed308fd449485d0602d01e",
+  "data": {
+    "groups": {
+      "constant": 17,
+      "informative": 19,
+      "incomplete": 2
+    },
+    "source_groups": 38,
+    "source_attempts": 152,
+    "rows": 36,
+    "completions": 144,
+    "training_repo": "ramda/ramda",
+    "dataset_sha256": "b8ea50f94646e46c5be051d29b4a02876db0cd1fde19f109eba013cff67108b4",
+    "selection": "smallest total archived token count among complete, mixed groups with four complete suites",
+    "probe": {
+      "task": "04fa9ef9ee976644d952ff6bc0d53b2ac66573ec",
+      "arm": "hereditary",
+      "row": 1,
+      "generated_tokens": 5387,
+      "rewards": [
+        0.95,
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  },
+  "measurement": {
+    "parent_profile": "post-psd",
+    "parent_checkpoint": "00122bf23b8049e88e91e5cbcf717be8c3f7f249a2e6f7f0d53f52b8387216f8",
+    "group": {
+      "task": "04fa9ef9ee976644d952ff6bc0d53b2ac66573ec",
+      "arm": "hereditary",
+      "row": 1,
+      "generated_tokens": 5387,
+      "rewards": [
+        0.95,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "trainer": "OfflineGRPOTrainer",
+    "seed": 37,
+    "learning_rate": 1e-05,
+    "global_step": 1,
+    "loss": -0.07256124168634415,
+    "update_seconds": 78.00988601602148,
+    "trainable_parameters": 25165824,
+    "trainable_tensors": 16,
+    "changed": [
+      "3.up",
+      "3.down",
+      "8.up",
+      "8.down",
+      "13.up",
+      "13.down",
+      "18.up",
+      "18.down",
+      "23.up",
+      "23.down",
+      "27.up",
+      "27.down",
+      "32.up",
+      "32.down",
+      "37.up",
+      "37.down"
+    ],
+    "frozen_tensors": 1003,
+    "changed_frozen_tensors": 0,
+    "delta_sha256": "469cf567bab5ea6ca6d7bd3dc4302670fd85d7ad9cd439ee70b319cd92f91881",
+    "completion_lengths": [
+      464,
+      2098,
+      937,
+      1892
+    ],
+    "advantages": [
+      -1.4940239043824723,
+      0.4980079681274878,
+      0.4980079681274878,
+      0.4980079681274878
+    ],
+    "peak_mib": 90447.75634765625,
+    "reload_logits_exact": true,
+    "input_sha256": "4d1cc23f9ceee1b709ddd03d6c6ccb93d6f6d65a18d42cbc1dc7a0e731653e4b",
+    "input_revision": "110ee6b147f6ad690c8d951bc66f7b71d878d14a",
+    "control_seconds": 2.7800173780415207,
+    "control_grad_norm": 0.09032847732305527,
+    "control_delta_sha256": "6f430e521c6e6e8290d0138ac366730f3c502b8b3ed64dbe0d7b1880557543ce",
+    "control_changed_frozen_tensors": 0,
+    "control_advantages": [
+      -1.732052206993103,
+      0.577349841594696,
+      0.577349841594696,
+      0.577349841594696
+    ],
+    "revision": "1888abdab8a4f0eb5dddbd69eed52a8333ee69ae",
+    "path": "halo-grpo-probe/4d1cc23f9cee/",
+    "repo": "4lFREDv3/cell-structural-probe-dev01"
+  },
+  "private_readback": {
+    "private_download_hashes_verified": true,
+    "official_changed_tensors": 16,
+    "control_changed_tensors": 16,
+    "official_update_l2": 0.04913102566119587,
+    "control_update_l2": 0.04923591604231034,
+    "update_cosine": 0.804861453220737
+  },
+  "evaluation_scope": "One integration update with four previously scored proposals. Task success and retention after training were not evaluated."
+}
