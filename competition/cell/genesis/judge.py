@@ -41,10 +41,10 @@ prev=''
 """
 
 
-def submit(lab,stage,attempt_file=None,backend="daytona"):
+def submit(lab,stage,attempt_file=None,backend="daytona",*,seal_path=None,pins_path=None):
     root=lab/"genesis"
     rows=json.loads((root/f"{stage}.json").read_text(encoding="utf8"))
-    seal=json.loads((HERE/"seal.json").read_text())
+    seal=json.loads(Path(seal_path or HERE/"seal.json").read_text())
     import hashlib
     assert hashlib.sha256((root/f"{stage}.json").read_bytes()).hexdigest()==seal[stage]["sha256"]
     attempts=[] if attempt_file=="controls" else json.loads((root/(attempt_file or f"{stage}-attempts.json")).read_text(encoding="utf8"))
@@ -52,7 +52,7 @@ def submit(lab,stage,attempt_file=None,backend="daytona"):
         subset={a["id"] for a in attempts}
         rows=[r for r in rows if r["id"] in subset]
     name=Path(attempt_file).stem if attempt_file else stage
-    pins=json.loads((HERE.parent/"specialization"/"pool-receipt.json").read_text())["revisions"]
+    pins=json.loads(Path(pins_path or HERE.parent/"specialization"/"pool-receipt.json").read_text())["revisions"]
     shards=[]
     batch=3 if backend=="daytona" else 6
     for i in range(0,len(rows),batch):

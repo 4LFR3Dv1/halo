@@ -30,7 +30,7 @@ def submit(lab,arms,windows=512,phase="auxiliary"):
     with tempfile.TemporaryDirectory() as tmp:
         for folder,names in ((HERE,["launch.py","network.py","runner.py","seal.json"]),
                              (ROOT/"specialization",["families.py","restore.py","train.py","counterfactual.py"]),
-                             (ROOT/"upcycling",["measurements.json","growth_loader.py","live.py"]),
+                             (ROOT/"upcycling",["measurements.json","growth_loader.py","live.py","depth.py"]),
                              (ROOT/"contrasts",["receipt.json","pilot.py"]),
                              (ROOT/"structural",["interface.py","run_probe.py"]),
                              (lab,["scaling-code.json","scaling-source-tokens.jsonl"]),

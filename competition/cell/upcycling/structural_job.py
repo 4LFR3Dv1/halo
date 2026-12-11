@@ -19,7 +19,7 @@ HALO="f46dfdbb0bd1217101ed308fd449485d0602d01e"
 def submit(lab,restore=False):
     api=HfApi();assert api.dataset_info(DATA).private
     with tempfile.TemporaryDirectory() as tmp:
-        for folder,names in [(HERE,["live.py","growth_loader.py","structural_job.py","METHOD.md"]),
+        for folder,names in [(HERE,["live.py","growth_loader.py","depth.py","structural_job.py","METHOD.md"]),
                              (HERE.parent/"contrasts",["pilot.py","receipt.json"]),
                              (HERE.parent/"structural",["run_probe.py","interface.py"]),
                              (HERE.parent/"evolution",["capture-sources.json"])]:

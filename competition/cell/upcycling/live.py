@@ -1,5 +1,4 @@
 """Measure route inheritance, depth growth and zero-output LoRA expansion in the live descendant."""
-import copy
 import hashlib
 import json
 import os
@@ -21,21 +20,7 @@ def read(name):return json.loads((HERE/name).read_text())
 
 
 from growth_loader import install_expert_delta
-
-
-class Depth(nn.Module):
-    def __init__(self,layer):
-        super().__init__()
-        self.block=copy.deepcopy(layer)
-        assert self.block.self_attn.layer_idx==39
-        self.block.self_attn.layer_idx=40
-        self.alpha=nn.Parameter(torch.zeros((),device="cuda"))
-        self.hits=0
-
-    def forward(self,hidden_states,**kwargs):
-        self.hits+=1
-        transformed=self.block(hidden_states,**kwargs)
-        return hidden_states+self.alpha.to(hidden_states.dtype)*(transformed-hidden_states)
+from depth import Depth
 
 
 @torch.no_grad()

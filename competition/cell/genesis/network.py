@@ -5,7 +5,8 @@ import torch
 from torch import nn
 from safetensors.torch import load_file
 from train import (read,checksum,AutoTokenizer,resolve_build_config,apply_family_patches,auto_load_model,
-                   finalize_loaded_model,fresh,Depth,LowRank)
+                   finalize_loaded_model,fresh,LowRank)
+from depth import append_decoder
 from restore import restore_families
 
 
@@ -60,14 +61,7 @@ class Network:
             self.family=restore_families(self.blocks,m["experts"]["parents"],delta,weights("experts"),router)
             self.parts["hereditary"]=self.family
         if arm in ("deep","integrated"):
-            self.depth=Depth(text.layers[-1])
-            self.depth.load_state_dict(weights("depth"))
-            cs={id(c):c for c in (self.model.config,text.config,getattr(self.model.config,"text_config",None))
-                if c is not None and getattr(c,"num_hidden_layers",None)==40 and hasattr(c,"layer_types")}
-            for c in cs.values():
-                c.num_hidden_layers+=1
-                c.layer_types=list(c.layer_types)+[c.layer_types[-1]]
-            text.layers.append(self.depth)
+            self.depth=append_decoder(self.model,text,weights("depth"))
             self.parts["deep"]=self.depth
         self.parts.requires_grad_(arm!="integrated")
 

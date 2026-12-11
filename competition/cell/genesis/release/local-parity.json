@@ -1,0 +1,15 @@
+{
+  "local_parity": 60,
+  "historical_provider_defaults": {
+    "qwen": {
+      "passed": 20,
+      "attempts": 24
+    },
+    "deepseek": {
+      "passed": 20,
+      "attempts": 24
+    }
+  },
+  "node": "v22.24.0",
+  "kind": "Bundled source replay with provider credentials unset"
+}

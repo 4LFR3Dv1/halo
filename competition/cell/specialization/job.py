@@ -20,7 +20,7 @@ def submit(lab, arms):
     assert api.dataset_info(REPO).private
     with tempfile.TemporaryDirectory() as tmp:
         for folder,names in [(HERE,["job.py","train.py","families.py","counterfactual.py","corpus-receipt.json","METHOD.md"]),
-                             (HERE.parent/"upcycling",["live.py","growth_loader.py","measurements.json"]),
+                             (HERE.parent/"upcycling",["live.py","growth_loader.py","depth.py","measurements.json"]),
                              (HERE.parent/"contrasts",["pilot.py","receipt.json"]),
                              (HERE.parent/"structural",["run_probe.py","interface.py"]),
                              (lab/"generation-one",["pairs.json"]),(lab,["scaling-code.json"])]:
