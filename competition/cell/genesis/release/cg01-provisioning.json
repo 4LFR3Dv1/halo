@@ -1,0 +1,34 @@
+{
+  "stage": "CG-01",
+  "observed_on": "2026-12-11",
+  "profiles_run": 0,
+  "gpu_allocated": false,
+  "providers": [
+    {
+      "provider": "Daytona",
+      "operation": "Create one H100 sandbox from the pinned Halo image",
+      "started": "2026-12-11T02:12:36.382616+00:00",
+      "result": "org_gpu_credits_required",
+      "response": "Failed to create sandbox: Organization doesn't have GPU credits. Add more by visiting the Wallet page"
+    },
+    {
+      "provider": "Modal",
+      "operation": "Register one ephemeral H100 function",
+      "started": "2026-12-11T02:18:06.138340+00:00",
+      "finished": "2026-12-11T02:18:26.619388+00:00",
+      "result": "payment_method_required",
+      "response": "Please add a payment method to use H100 GPU functions."
+    },
+    {
+      "provider": "Baseten",
+      "operation": "Read workspace credit categories",
+      "result": "dedicated_model_hosting_credit_zero"
+    },
+    {
+      "provider": "Hugging Face",
+      "operation": "List existing Inference Endpoints",
+      "result": "endpoint_inventory_unverified",
+      "response": "403 missing permissions: inference.endpoints.read"
+    }
+  ]
+}

@@ -188,6 +188,8 @@ def build(lab,out):
     copy(HERE/"REPRODUCAO.md",out/"REPRODUCAO.md")
     copy(HERE/"FT-HF.md",out/"FT-HF.md")
     copy(HERE/"BENCHMARKS.md",out/"BENCHMARKS.md")
+    for name in ("qualification.json","cg01-provisioning.json"):
+        copy(HERE/name,out/name)
     if (HERE/"local-parity.json").is_file():
         copy(HERE/"local-parity.json",out/"reproduction"/"local-parity.json")
     r=read_json(GEN/"reintegrate-results.json")
@@ -237,7 +239,8 @@ def build(lab,out):
              lineage_sha256=ls,dataset_manifest_sha256=ds,**m))
     provenance=(out/"reproduction").rglob("*")
     runtime=(out/"runtime").rglob("*")
-    other=[out/"REPRODUCAO.md",out/"FT-HF.md",out/"BENCHMARKS.md",out/"dataset"/"reproduction-repositories.json"]
+    other=[out/"REPRODUCAO.md",out/"FT-HF.md",out/"BENCHMARKS.md",out/"qualification.json",
+           out/"cg01-provisioning.json",out/"dataset"/"reproduction-repositories.json"]
     inventory=out/"reproduction"/"files.json"
     paths=sorted(p for p in [*runtime,*provenance,*other] if p.is_file() and p!=inventory and "__pycache__" not in p.parts)
     write(inventory,{p.relative_to(out).as_posix():sha256(p) for p in paths})

@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "stages": [
+    {
+      "stage": "CG-01",
+      "operation": "Single H100 qualification",
+      "goal": "Memory, model load, throughput and compute cost",
+      "state": "awaiting_gpu_access",
+      "evidence": "cg01-provisioning.json"
+    },
+    {
+      "stage": "CG-02",
+      "operation": "simple-statistics",
+      "goal": "Independent evaluation of the descendants on the six frozen repairs"
+    },
+    {
+      "stage": "CG-03",
+      "operation": "LiveCodeBench",
+      "goal": "Public programming benchmark"
+    },
+    {
+      "stage": "CG-04",
+      "operation": "DeepSWE",
+      "goal": "Agentic repository maintenance with a separate verifier",
+      "agent": "mini-swe-agent",
+      "environment": "daytona",
+      "agent_kwargs": {
+        "model_class": "litellm"
+      },
+      "api": "chat-completions"
+    },
+    {
+      "stage": "CG-05",
+      "operation": "Halo three seeds",
+      "goal": "Submit a comparable score for one base and one pinned descendant, under the competition requirements"
+    },
+    {
+      "stage": "CG-06",
+      "operation": "Hugging Face publication",
+      "goal": "Publish the selected models and evidence after participant authorization"
+    }
+  ],
+  "initial_gpu_probe": {
+    "provider": "Daytona",
+    "hardware": "H100",
+    "sandboxes": 1,
+    "ttl_minutes": 18,
+    "image": "public.ecr.aws/whitecircle/halo:hopper-1.3.1",
+    "hourly_gpu_list_price_usd": 4.29,
+    "pricing": "https://www.daytona.io/pricing",
+    "pinned_profiles": [
+      "Cell-Genesis-35B-Hereditary/post-grpo",
+      "Cell-Genesis-36B/integrated-auxiliary"
+    ]
+  }
+}
