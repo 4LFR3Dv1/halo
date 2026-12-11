@@ -19,6 +19,7 @@ CELL=GEN.parent
 DATA_REPO="4lFREDv3/cell-structural-probe-dev01"
 MODEL_NAMES=("Cell-Genesis-35B-Hereditary","Cell-Genesis-36B")
 HALO_REV="f46dfdbb0bd1217101ed308fd449485d0602d01e"
+HALO_SFT_RECEIPT="halo-repair-sft-results.json"
 
 
 def write(path,value):
@@ -31,7 +32,7 @@ def copy(source,dest):
     shutil.copyfile(source,dest)
 
 
-def weights(out):
+def weights(out, halo_sft):
     old=read_json(GEN/"manifest.json")
     s=old["substrate"]
     b=s["bootstrap"]
@@ -53,6 +54,20 @@ def weights(out):
         "experts-maintenance":ref(p["revision"],p["prefix"]+"maintenance.safetensors",p["weights"],25165824,"hereditary."),
         "decoder-auxiliary":ref(a["deep"]["revision"],a["deep"]["prefix"]+"auxiliary.safetensors",a["deep"]["weights"],846023425,"deep.")
     }
+    if halo_sft is not None:
+        parent = digest(dict(base=old["qwen"]["revision"],
+                             weights={name: artifacts[name]["sha256"]
+                                      for name in ("D", "bootstrap", "router", "experts-maintenance")}))
+        if (halo_sft["original_checkpoint"] != parent
+                or halo_sft["trainer"] != "halo.trainers.sft.DistributedSFTTrainer"
+                or halo_sft["private_repo"] != DATA_REPO
+                or halo_sft["global_step"] != halo_sft["training_input"]["examples_count"]
+                or not halo_sft["reloaded_logits_exact"] or halo_sft["changed_frozen_tensors"] != 0):
+            raise ValueError("The Halo SFT receipt does not verify the trained release candidate")
+        artifacts["experts-halo-sft"] = ref(
+            halo_sft["private_revision"], halo_sft["private_path"] + "/experts.safetensors",
+            halo_sft["reloaded_delta_sha256"], artifacts["experts-maintenance"]["values"], "hereditary.",
+        )
     assert len({artifacts["router"]["sha256"],a["hereditary"]["router"],p["router"],q["router"]})==1
     assert HfApi().dataset_info(DATA_REPO).private
     def fetch(entry):
@@ -154,7 +169,9 @@ def dataset(lab,out,qwen):
 
 
 def build(lab,out):
-    old,files=weights(out)
+    receipt_path=HERE/HALO_SFT_RECEIPT
+    halo_sft=read_json(receipt_path)["measurement"] if receipt_path.is_file() else None
+    old,files=weights(out,halo_sft)
     dataset(lab,out,old["qwen"])
     for name,source in {
         "cell_genesis.py": HERE/"cell_genesis.py",
@@ -190,6 +207,13 @@ def build(lab,out):
     copy(HERE/"BENCHMARKS.md",out/"BENCHMARKS.md")
     qualifications=("qualification.json","cg01-provisioning.json","cg01-h200-results.json","cg02-pilot-results.json",
                     "halo-sft-one-update.json")
+    if halo_sft is not None:
+        qualifications+= (HALO_SFT_RECEIPT,)
+        source=hf_hub_download(halo_sft["private_repo"],halo_sft["private_path"]+"/training-input.json",
+                               repo_type="dataset",revision=halo_sft["private_revision"])
+        if sha256(source)!=halo_sft["training_input_sha256"]:
+            raise ValueError("Halo SFT training input digest mismatch")
+        copy(source,out/"reproduction"/"recipe"/"halo-sft-training-input.json")
     copy(HERE/"halo_sft_smoke.py",out/"halo_sft_smoke.py")
     for name in qualifications:
         copy(HERE/name,out/name)
@@ -209,6 +233,8 @@ def build(lab,out):
                                "decoder-auxiliary":"decoder-seed","decoder-seed":"D"},
                  additional_ancestry={"decoder-seed":old["substrate"]["decoder"]},
                  models=list(MODEL_NAMES))
+    if halo_sft is not None:
+        lineage["growth_edges"]["experts-halo-sft"]="experts-maintenance"
     write(out/"lineage.json",lineage)
     ls=sha256(out/"lineage.json")
     ds=sha256(out/"dataset"/"manifest.json")
@@ -236,6 +262,10 @@ def build(lab,out):
                         gained=sorted(set(r["integrated"]["passed"])-set(r["D"]["passed"])),
                         receipt="reproduction/evidence/reintegrate-results.json")})
     }
+    if halo_sft is not None:
+        models[MODEL_NAMES[0]]["profiles"]["halo-sft"]=profile(
+            "experts-halo-sft",receipt=HALO_SFT_RECEIPT,halo_steps=halo_sft["global_step"],
+        )
     for name,m in models.items():
         write(out/"models"/name/"manifest.json",dict(name=name,format="incremental-bf16-architecture",
              nominal_total_parameters=lineage["base"]["nominal_parameters"]+m["added_parameters"],

@@ -36,7 +36,10 @@
     {
       "stage": "CG-05",
       "operation": "Halo three seeds",
-      "goal": "Submit a comparable score for one base and one pinned descendant, under the competition requirements"
+      "goal": "Measure the pinned Halo-trained descendant against the Qwen4 ancestor on all six held-out repairs at three seeds",
+      "state": "training_verified_evaluation_pending",
+      "candidate": "Cell-Genesis-35B-Hereditary/halo-sft",
+      "training_evidence": "halo-repair-sft-results.json"
     },
     {
       "stage": "CG-06",

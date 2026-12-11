@@ -1,4 +1,4 @@
-"""Use the Halo SFT trainer for one update of the Genesis descendants."""
+"""Train the Genesis descendants with Halo SFT and verify the saved delta."""
 
 import gc
 from hashlib import sha256 as hash_bytes
@@ -8,7 +8,7 @@ from pathlib import Path
 from datasets import Dataset
 from safetensors.torch import load_file, save_file
 import torch
-from transformers import default_data_collator, set_seed
+from transformers import TrainerCallback, default_data_collator, set_seed
 from trl import SFTConfig
 
 from halo.distributed.parallelism_config import ParallelismConfig
@@ -71,6 +71,14 @@ def load_policy(root):
     return node
 
 
+class SyncChildren(TrainerCallback):
+    def __init__(self, node):
+        self.node = node
+
+    def on_step_end(self, args, state, control, **kwargs):
+        sync_children(self.node)
+
+
 class HereditarySFTTrainer(DistributedSFTTrainer):
     """Use Halo's update and checkpoint flow with Cell's incremental tensor payload."""
 
@@ -101,6 +109,28 @@ def probe_logits(node, ids):
         return node.model(input_ids=x, use_cache=False, logits_to_keep=1).logits.detach().cpu()
 
 
+def training_rows(node, training):
+    if "ids" in training:
+        ids = training["ids"]
+        return [dict(input_ids=ids, attention_mask=[1] * len(ids), labels=[-100, *ids[1:]])]
+
+    tokenizer = node.tokenizer
+    rows = []
+    for example in training["examples"]:
+        prompt = tokenizer.apply_chat_template(
+            [{"role": "user", "content": example["prompt"]}], tokenize=True, return_dict=True,
+            reasoning_effort="off", add_generation_prompt=True,
+        )["input_ids"]
+        target = tokenizer.encode(example["source"], add_special_tokens=False) + [tokenizer.eos_token_id]
+        ids = prompt + target
+        if len(ids) > 2048:
+            raise ValueError(f"Training example {example['id']} exceeds the frozen context limit")
+        rows.append(dict(input_ids=ids, attention_mask=[1] * len(ids), labels=[-100] * len(prompt) + target))
+    if len(rows) != training["examples_count"]:
+        raise ValueError("The training rows do not match the declared recipe")
+    return rows
+
+
 def run(root, training):
     set_seed(SEED)
     _, ancestor = checkpoint(root, MODEL, PROFILE)
@@ -112,38 +142,41 @@ def run(root, training):
         raise RuntimeError(f"Unexpected trainable weights: {sorted(names)}")
     trainable_parameters = sum(parameter.numel() for parameter in node.families.parameters())
     before_frozen, before_delta, before_packed = frozen_state(node), delta_state(node), child_rows(node)
-    ids = training["ids"]
+    rows = training_rows(node, training)
+    steps = len(rows)
+    probe_ids = rows[0]["input_ids"][:32]
     print("HALO_SMOKE_PHASE", "weights_verified", len(before_frozen), flush=True)
     output = root / "halo-sft-smoke"
     config = SFTConfig(
-        output_dir=str(output), max_steps=1, per_device_train_batch_size=1,
-        gradient_accumulation_steps=1, max_length=len(ids), gradient_checkpointing=False,
+        output_dir=str(output), max_steps=steps, per_device_train_batch_size=1,
+        gradient_accumulation_steps=1, max_length=max(len(r["input_ids"]) for r in rows),
+        gradient_checkpointing=False,
         learning_rate=1e-5, weight_decay=0, optim="adamw_torch", lr_scheduler_type="constant",
         bf16=True, use_liger_kernel=False, remove_unused_columns=False,
-        save_strategy="steps", save_steps=1, save_only_model=True, save_total_limit=1,
+        save_strategy="steps", save_steps=steps, save_only_model=True, save_total_limit=1,
         logging_steps=1, report_to=[], disable_tqdm=True, seed=SEED,
     )
     disable_trl_dataset_prep(config)
-    data = Dataset.from_list([dict(input_ids=ids, attention_mask=[1] * len(ids), labels=[-100, *ids[1:]])])
+    data = Dataset.from_list(rows)
     trainer = HereditarySFTTrainer(
         node, ancestor, args=config, train_dataset=data, processing_class=node.tokenizer,
         data_collator=default_data_collator, parallelism_config=ParallelismConfig(use_grouped_gemm=False),
-        moe_balancing="none",
+        moe_balancing="none", callbacks=[SyncChildren(node)],
     )
     with node.active():
         result = trainer.train()
-    if result.global_step != 1:
-        raise RuntimeError(f"Expected one Halo optimizer step, got {result.global_step}")
+    if result.global_step != steps:
+        raise RuntimeError(f"Expected {steps} Halo optimizer steps, got {result.global_step}")
     after_delta, after_packed = delta_state(node), child_rows(node)
     changed_delta = sorted(k for k in before_delta if before_delta[k] != after_delta[k])
     changed_rows = sorted(k for k in before_packed if before_packed[k] != after_packed[k])
     if not changed_delta or not changed_rows or frozen_state(node) != before_frozen:
         raise RuntimeError("The update did not remain inside the permitted expert tensors")
-    reference_logits = probe_logits(node, ids[:32])
-    target = output / "checkpoint-1"
+    reference_logits = probe_logits(node, probe_ids)
+    target = output / f"checkpoint-{steps}"
     meta = read_json(target / "cell_checkpoint.json")
     state = read_json(target / "trainer_state.json")
-    if state["global_step"] != 1 or meta["parent"] != ancestor:
+    if state["global_step"] != steps or meta["parent"] != ancestor:
         raise RuntimeError("Saved Halo checkpoint does not match the executed step")
     print("HALO_SMOKE_PHASE", "optimizer_step_saved", len(changed_delta), flush=True)
     del trainer, node
@@ -162,13 +195,16 @@ def run(root, training):
     if (delta_state(restored) != after_delta or child_rows(restored) != after_packed
             or frozen_state(restored) != before_frozen):
         raise RuntimeError("Reloaded state differs from the verified training state")
-    restored_logits = probe_logits(restored, ids[:32])
+    restored_logits = probe_logits(restored, probe_ids)
     torch.testing.assert_close(restored_logits, reference_logits, rtol=0, atol=0)
     return target, dict(
         profile=PROFILE, original_checkpoint=ancestor, training_seed=SEED,
         trainer="halo.trainers.sft.DistributedSFTTrainer", optimizer="adamw_torch",
-        global_step=result.global_step, loss=result.training_loss, input_tokens=len(ids),
-        training_input={k: v for k, v in training.items() if k != "ids"},
+        global_step=result.global_step, loss=result.training_loss,
+        input_tokens=sum(len(row["input_ids"]) for row in rows),
+        supervised_tokens=sum(sum(label != -100 for label in row["labels"]) for row in rows),
+        training_input={k: v for k, v in training.items() if k not in ("ids", "examples")},
+        training_input_sha256=sha256(root / "halo-smoke-input.json"),
         trainable_parameters=trainable_parameters, allowed_delta_tensors=len(expected),
         changed_delta_tensors=changed_delta, changed_packed_child_rows=changed_rows,
         frozen_tensors_verified=len(before_frozen), changed_frozen_tensors=0,
@@ -192,6 +228,8 @@ def main():
         CommitOperationAdd(path_in_repo=f'{plan["prefix"]}/{name}', path_or_fileobj=checkpoint_dir / name)
         for name in ("experts.safetensors", "cell_checkpoint.json", "trainer_state.json")
     ]
+    payload.append(CommitOperationAdd(path_in_repo=f'{plan["prefix"]}/training-input.json',
+                                     path_or_fileobj=root / "halo-smoke-input.json"))
     payload.append(CommitOperationAdd(path_in_repo=f'{plan["prefix"]}/receipt.json',
                                      path_or_fileobj=json.dumps(result, indent=2).encode()))
     commit = api.create_commit(repo_id=plan["repo"], repo_type="dataset", operations=payload,

@@ -1,0 +1,103 @@
+{
+  "measurement": {
+    "profile": "post-grpo",
+    "original_checkpoint": "4754cdd4afb9c4bfbe1c26d7a3a875c041b9d25128adbdcbc10b5ee72469a795",
+    "training_seed": 37,
+    "trainer": "halo.trainers.sft.DistributedSFTTrainer",
+    "optimizer": "adamw_torch",
+    "global_step": 21,
+    "loss": 0.9573234071334203,
+    "input_tokens": 12828,
+    "supervised_tokens": 1366,
+    "training_input": {
+      "examples_count": 21,
+      "method": "repair-sft",
+      "source_dataset_sha256": "858d05fdf0837dff71d3c81e4a25f8b313b10db4d67d1b4434f84676935c65e0",
+      "tasks": 12
+    },
+    "training_input_sha256": "eb98d8d82dfe69000f2538c5378cf9919859a700bfa441b8b0165a2bd9807c7f",
+    "trainable_parameters": 25165824,
+    "allowed_delta_tensors": 16,
+    "changed_delta_tensors": [
+      "13.down",
+      "13.up",
+      "18.down",
+      "18.up",
+      "23.down",
+      "23.up",
+      "27.down",
+      "27.up",
+      "3.down",
+      "3.up",
+      "32.down",
+      "32.up",
+      "37.down",
+      "37.up",
+      "8.down",
+      "8.up"
+    ],
+    "changed_packed_child_rows": [
+      "13.down_proj",
+      "13.gate_up_proj",
+      "18.down_proj",
+      "18.gate_up_proj",
+      "23.down_proj",
+      "23.gate_up_proj",
+      "27.down_proj",
+      "27.gate_up_proj",
+      "3.down_proj",
+      "3.gate_up_proj",
+      "32.down_proj",
+      "32.gate_up_proj",
+      "37.down_proj",
+      "37.gate_up_proj",
+      "8.down_proj",
+      "8.gate_up_proj"
+    ],
+    "frozen_tensors_verified": 1003,
+    "changed_frozen_tensors": 0,
+    "reloaded_delta_sha256": "d33b7322f824553115723bcf4cce89fe0ed36f7fc59e6da4510bffb2bd5f6bbb",
+    "reloaded_logits_exact": true,
+    "peak_allocated_mib": 77789.89,
+    "private_repo": "4lFREDv3/cell-structural-probe-dev01",
+    "private_revision": "272f5239164fedd9473e2358570cfe7a62ebb132",
+    "private_path": "halo-repair-sft/a9e2236087"
+  },
+  "provider_receipt": {
+    "stage": "COMPLETED",
+    "compute_timeout": "18m",
+    "price_usd_per_hour": 5.0,
+    "hardware": "h200",
+    "image": "public.ecr.aws/whitecircle/halo:hopper-1.3.1",
+    "attempts": 1,
+    "destination": "halo-repair-sft/a9e2236087",
+    "repo": "4lFREDv3/cell-structural-probe-dev01",
+    "submitted_at": "2026-12-11T10:18:55.278244+00:00",
+    "job_id": "6b1bce1e7e960a4a63385d43",
+    "url": "https://huggingface.co/jobs/4lFREDv3/6b1bce1e7e960a4a63385d43",
+    "provider_started_at": "2026-12-11T10:19:16.235000+00:00",
+    "provider_finished_at": "2026-12-11T10:27:33.123000+00:00",
+    "provider_message": null,
+    "provider_runtime_seconds": 496.888,
+    "runtime_cost_estimate_usd": 0.6901
+  },
+  "verified_private_files": {
+    "experts.safetensors": "d33b7322f824553115723bcf4cce89fe0ed36f7fc59e6da4510bffb2bd5f6bbb",
+    "cell_checkpoint.json": "230e02c454af464c36c0f1e86f58a38bdaf5bc55bb4070cead8e770f1b6d61c1",
+    "trainer_state.json": "af5fdae0f154999311547929c780a406025528ddea30484942274abebc3fd080",
+    "training-input.json": "eb98d8d82dfe69000f2538c5378cf9919859a700bfa441b8b0165a2bd9807c7f",
+    "receipt.json": "44e67babdb05fe0bcbee08bbe1632de3e5d24e37e2c1f3804a9c478e1f46e36a"
+  },
+  "candidate": {
+    "model": "Cell-Genesis-35B-Hereditary",
+    "profile": "halo-sft",
+    "fingerprint": "2138510db831f14b06823a46745802062b0c23037666f64f299e2d8f8998d6a1"
+  },
+  "recipe": {
+    "command": "python competition/cell/genesis/release/halo_sft_job.py <bundle> <output> --verified-repairs",
+    "source_sha256": "95446d193653b3d0f0dbd25cda02b65ab2fca32e55f92c9ce9013df50e16c0bf",
+    "submitted_archive_sha256": "0257589535cded27490bc7206052af2edfe0f0a247ddd8dbfb5f2495f79ad88d",
+    "halo_revision": "f46dfdbb0bd1217101ed308fd449485d0602d01e"
+  },
+  "url": "https://huggingface.co/datasets/4lFREDv3/cell-structural-probe-dev01/tree/272f5239164fedd9473e2358570cfe7a62ebb132/halo-repair-sft/a9e2236087"
+}
