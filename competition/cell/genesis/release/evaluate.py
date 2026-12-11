@@ -93,7 +93,7 @@ def completed_attempt(attempt):
     )
 
 
-def generate(root,model_name,requested_profile,dest,reserve,root_seed):
+def generate(root,model_name,requested_profile,dest,reserve,root_seed,*,repetitions=None):
     config,rows=panel(root,reserve)
     hosted=model_name in HOSTED
     profile=requested_profile or config["cell_profiles"].get(model_name)
@@ -104,6 +104,9 @@ def generate(root,model_name,requested_profile,dest,reserve,root_seed):
     prior=read_json(dest) if dest.exists() else []
     if any(any(r.get(k)!=v for k,v in metadata.items()) for r in prior):
         raise ValueError("Existing proposals use another checkpoint, panel or policy")
+    reps=range(GENERATION["attempts_per_task"]) if repetitions is None else tuple(repetitions)
+    if any(r["rep"] not in reps for r in prior):
+        raise ValueError("Existing proposals use repetitions outside the requested evaluation")
     if len({(r["id"],r["rep"]) for r in prior})!=len(prior):
         raise ValueError("Duplicate generations")
     output=[r for r in prior if completed_attempt(r)]
@@ -112,7 +115,7 @@ def generate(root,model_name,requested_profile,dest,reserve,root_seed):
         from cell_genesis import load
         model=load(root,model_name,profile)
     for r in rows:
-        for rep in range(GENERATION["attempts_per_task"]):
+        for rep in reps:
             if (r["id"],rep) in done:
                 continue
             receipt=[]
@@ -194,10 +197,10 @@ def count_scores(rows,attempts,scores,metadata):
     return dict(n_pass=sum(r["passed"] for r in grades),attempts=len(grades),scores=grades,**metadata)
 
 
-def evaluate(root,proposals,reserve,backend,node,compatible_node,container):
+def evaluate(root,proposals,reserve,backend,node,compatible_node,container,*,repetitions=None):
     config,rows=panel(root,reserve)
     attempts=read_json(proposals)
-    identity=validate_attempts(root,config,rows,attempts,reserve)
+    identity=validate_attempts(root,config,rows,attempts,reserve,repetitions=repetitions)
     prep=root/"scratch"/(proposals.stem+"-"+hashlib.file_digest(proposals.open("rb"),"sha256").hexdigest()[:10])
     if backend=="local":
         from local_judge import grade
@@ -265,6 +268,8 @@ def main():
     a.add_argument("--model")
     a.add_argument("--profile")
     a.add_argument("--seed",type=int,default=DEFAULT_SEED)
+    a.add_argument("--one-per-task",action="store_true",
+                   help="Evaluate one sample on every frozen task for this seed")
     a.add_argument("--backend",choices=["local","daytona"],default="local")
     a.add_argument("--node",default="node")
     a.add_argument("--allow-compatible-node",action="store_true")
@@ -282,12 +287,14 @@ def main():
     else:
         if not p.proposals:
             a.error("set --proposals")
+        repetitions=(0,) if p.one_per_task else None
         if p.action in ("generate","run"):
             if not p.model:
                 a.error("set --model")
-            generate(p.bundle,p.model,p.profile,p.proposals,p.reserve,p.seed)
+            generate(p.bundle,p.model,p.profile,p.proposals,p.reserve,p.seed,repetitions=repetitions)
         if p.action in ("judge","run"):
-            evaluate(p.bundle,p.proposals,p.reserve,p.backend,p.node,p.allow_compatible_node,p.container)
+            evaluate(p.bundle,p.proposals,p.reserve,p.backend,p.node,p.allow_compatible_node,p.container,
+                     repetitions=repetitions)
 
 
 if __name__=="__main__":
