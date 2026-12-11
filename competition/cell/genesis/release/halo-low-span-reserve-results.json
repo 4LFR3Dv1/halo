@@ -1,0 +1,5266 @@
+{
+  "stage": "confirmatory",
+  "completed": "2026-12-11T13:23:27.587497+00:00",
+  "tasks": {
+    "13530b2557022647f8164d01ed9c9deeb14dbf1f": "src/wilcoxon_rank_sum.js",
+    "20c4b1246754e4e9b22568a85ff12428195bc1ac": "src/quantile_sorted.js",
+    "361180e44f52604802a5ca655db7fc07ec29188a": "src/permutations_heap.js",
+    "43e343916c3829e0f56d3e67c6f79fe9e9a5cec7": "src/bayesian_classifier.js",
+    "48b4edd39f924622c6b4274afa7bf8661c3233ff": "src/combinations_replacement.js",
+    "5b73a3c65243d6658511dc64ae25ed73774d349e": "src/chi_squared_distribution_table.js",
+    "a7b0357b8da0f4f4061e9600d2864698fdf660c6": "src/scaled_root_mean_square.js",
+    "e8518facddde8f5a41eabd7fc92fffbb62aeb1f0": "src/standard_normal_table.js",
+    "ec2cfc744b1ae33117eeaf24abc30dad73f69581": "src/silhouette.js",
+    "f364089afeb65774b72f0a7c303f6407d0f90d4d": "src/quickselect.js",
+    "f52890d1649f45a7e7614803eac29b0e85985af3": "src/extent.js"
+  },
+  "generation": {
+    "prefix": "halo-low-reserve/2d07d1d34f",
+    "runs": [
+      {
+        "timeout_minutes": 160,
+        "started": "2026-12-11T12:06:58.071650+00:00",
+        "hourly_usd": 5.0,
+        "archive_sha256": "c64989024f6a279d105c5dd3bd7db436e80fa6489a34c6a3b4c7bcdf8c733a4c",
+        "id": "6b1be7711d2c2e31c0b6ca0b",
+        "url": "https://huggingface.co/jobs/4lFREDv3/6b1be7711d2c2e31c0b6ca0b",
+        "status": "COMPLETED",
+        "message": null,
+        "finished": "2026-12-11T13:21:56.563000+00:00",
+        "runtime_seconds": 4477.173,
+        "estimated_usd": 6.2183
+      }
+    ],
+    "repo": "4lFREDv3/cell-structural-probe-dev01",
+    "models": {
+      "Qwen4-Ancestral": {
+        "profile": "base",
+        "checkpoint": "c93e56b88723044caa5fb44d752795e41f7a0cc8"
+      },
+      "Cell-Genesis-35B-Hereditary": {
+        "profile": "halo-sft",
+        "checkpoint": "2138510db831f14b06823a46745802062b0c23037666f64f299e2d8f8998d6a1"
+      }
+    },
+    "seeds": [
+      11,
+      29,
+      47
+    ],
+    "policy": {
+      "format": 1,
+      "temperature": 0.7,
+      "top_p": 1.0,
+      "top_k": 0,
+      "budgets": [
+        3072
+      ],
+      "attempts_per_task": 1,
+      "retry": "none",
+      "native": {
+        "effort": "low",
+        "seed_rule": "root_seed + first 6 hex digits of task id"
+      }
+    },
+    "policy_sha256": "51f5966f3ce4ed5eaa0cda1aa7e0a4dcb94349a15ef826e7f1bd9c223d4e17a5",
+    "panel": "reserve",
+    "extractor_sha256": "c7f56c3c777e8d5d5962debdda6c200a17900f0dc565582d4f2d5d8a8bb71e0c",
+    "judge_data_sha256": {
+      "evaluation/simple_statistics_candidates.json": "3ebd9dccee0e9bb1cf6fe9554d24742d30525baa17d04f241ee7223947fe7f14",
+      "reproduction-repositories.json": "47d5ce26bf2770a5805294cb3d30eeaf5b2716d50a7d8b053a5f4b1debc40e23",
+      "provenance/genesis_seal.json": "ede5b2b769cb606e747f520d3fb622c05def2e55b9abffeb91b62b993f6e80dc"
+    },
+    "tasks": [
+      {
+        "id": "13530b2557022647f8164d01ed9c9deeb14dbf1f",
+        "prompt_sha256": "bf520b6dc302a605225624023916fbd3f7a1e8d289ecb096fe6636c527a04b6a"
+      },
+      {
+        "id": "20c4b1246754e4e9b22568a85ff12428195bc1ac",
+        "prompt_sha256": "1b77167383165e004fade5685e6d4eecebe54252aca28a392d71856d2ac1e4b7"
+      },
+      {
+        "id": "361180e44f52604802a5ca655db7fc07ec29188a",
+        "prompt_sha256": "d6e221005823a54951a1dcb1b9c3891390edb6920e7a5f58e96cee7e262ae7fa"
+      },
+      {
+        "id": "43e343916c3829e0f56d3e67c6f79fe9e9a5cec7",
+        "prompt_sha256": "d59849bfbc1887aebff744f5e5e41da29bb43f7227d51456a597fd53625e6745"
+      },
+      {
+        "id": "48b4edd39f924622c6b4274afa7bf8661c3233ff",
+        "prompt_sha256": "872cc5772cd1bcc31887b2576dbdba0400d202c4ae29203bc08e47dbd2a03587"
+      },
+      {
+        "id": "5b73a3c65243d6658511dc64ae25ed73774d349e",
+        "prompt_sha256": "091d3b4c91704d9fd3d5b74779f6f5103824328ebbc4ea7c35ed855a4abdf254"
+      },
+      {
+        "id": "a7b0357b8da0f4f4061e9600d2864698fdf660c6",
+        "prompt_sha256": "1cf02e2f8dbba86cb2f4f7e076e3739f0637f34e0b1884fa64cbbcdd4b973d8b"
+      },
+      {
+        "id": "e8518facddde8f5a41eabd7fc92fffbb62aeb1f0",
+        "prompt_sha256": "f748952b55693f8c7a4ae833a7ff5b4710b60bfb6a6e3b3441c5679a9d6f765a"
+      },
+      {
+        "id": "ec2cfc744b1ae33117eeaf24abc30dad73f69581",
+        "prompt_sha256": "25c7a0efc3fe6e4587a9db9779eb788eb61f02bd8da5da0bf55d1b409e0f871c"
+      },
+      {
+        "id": "f364089afeb65774b72f0a7c303f6407d0f90d4d",
+        "prompt_sha256": "d0eebc2f8f65b8baabac0a0c55800369f4bc90fceafb1126afd8a798806cb5ba"
+      },
+      {
+        "id": "f52890d1649f45a7e7614803eac29b0e85985af3",
+        "prompt_sha256": "7a760f3246043699f1cae59c112d4510e3920ab1a74bcd22b80b6dcc82cc5d5c"
+      }
+    ],
+    "data_revision": "efa223befa3e93ff9439b0fd13cb62e6b9d0a18f",
+    "downloaded": 66
+  },
+  "grader_receipts": {
+    "original": [
+      {
+        "sandbox": "7fca7555-279c-4148-be97-9b1181eb0b05",
+        "backend": "daytona",
+        "keys": 24,
+        "completed": "2026-12-11T13:22:20.746875+00:00",
+        "stdout_sha256": "cecb51303e4f312c4f752f171a5c8a5e683bfef5b294fc798b951f8bd502f4e5"
+      },
+      {
+        "sandbox": "ede2d6e0-c108-41ce-8e7f-73f68070016d",
+        "backend": "daytona",
+        "keys": 24,
+        "completed": "2026-12-11T13:22:29.590969+00:00",
+        "stdout_sha256": "ebe8e35daa3d6721f06e929c97e2e9d4ab2978767bc1e4e37c1d19c4bcacc44b"
+      },
+      {
+        "sandbox": "307b8ffa-5a5e-46db-8b8e-a1d079f7ab7f",
+        "backend": "daytona",
+        "keys": 24,
+        "completed": "2026-12-11T13:22:39.511727+00:00",
+        "stdout_sha256": "f43c772af4cc58c628e27facebedd353926df55a9c36457baeb980b398819928"
+      },
+      {
+        "sandbox": "3ddc7b5e-be0b-4c92-86dc-e8dc3ee328a5",
+        "backend": "daytona",
+        "keys": 16,
+        "completed": "2026-12-11T13:22:50.309823+00:00",
+        "stdout_sha256": "b9887283fd8b3f275f790f54145e24b0d57dccd35afe4d3ecc1a79edab2f338b"
+      }
+    ],
+    "span": [
+      {
+        "sandbox": "fecb6b72-d748-413d-a0ac-1a13a29be563",
+        "backend": "daytona",
+        "keys": 24,
+        "completed": "2026-12-11T13:23:00.931043+00:00",
+        "stdout_sha256": "90ed395e5d018b36270eab5ef2ead1776d9e87fd375ab75bcc73a562f3572873"
+      },
+      {
+        "sandbox": "e74c21c8-e098-460b-99e3-2579f6b3b4e1",
+        "backend": "daytona",
+        "keys": 24,
+        "completed": "2026-12-11T13:23:12.401952+00:00",
+        "stdout_sha256": "9ca87ef0433171f3a5cba4b00781639a72f816c56238ac00bf1f46e516995808"
+      },
+      {
+        "sandbox": "4415f377-b2ae-4fd5-9552-649e2c3554a7",
+        "backend": "daytona",
+        "keys": 24,
+        "completed": "2026-12-11T13:23:20.767800+00:00",
+        "stdout_sha256": "f43c772af4cc58c628e27facebedd353926df55a9c36457baeb980b398819928"
+      },
+      {
+        "sandbox": "58865224-ea99-404e-877d-8fe33b24eb74",
+        "backend": "daytona",
+        "keys": 16,
+        "completed": "2026-12-11T13:23:27.587497+00:00",
+        "stdout_sha256": "b9887283fd8b3f275f790f54145e24b0d57dccd35afe4d3ecc1a79edab2f338b"
+      }
+    ]
+  },
+  "scores": {
+    "original": {
+      "backend": "daytona",
+      "scored": 66,
+      "by_seed": {
+        "11": {
+          "Qwen4-Ancestral": 9,
+          "Cell-Genesis-35B-Hereditary": 7
+        },
+        "29": {
+          "Qwen4-Ancestral": 7,
+          "Cell-Genesis-35B-Hereditary": 5
+        },
+        "47": {
+          "Qwen4-Ancestral": 7,
+          "Cell-Genesis-35B-Hereditary": 7
+        }
+      },
+      "pairs": [
+        {
+          "task": "13530b2557022647f8164d01ed9c9deeb14dbf1f",
+          "seed": 11,
+          "base": true,
+          "cell": true
+        },
+        {
+          "task": "13530b2557022647f8164d01ed9c9deeb14dbf1f",
+          "seed": 29,
+          "base": true,
+          "cell": true
+        },
+        {
+          "task": "13530b2557022647f8164d01ed9c9deeb14dbf1f",
+          "seed": 47,
+          "base": true,
+          "cell": true
+        },
+        {
+          "task": "20c4b1246754e4e9b22568a85ff12428195bc1ac",
+          "seed": 11,
+          "base": true,
+          "cell": true
+        },
+        {
+          "task": "20c4b1246754e4e9b22568a85ff12428195bc1ac",
+          "seed": 29,
+          "base": true,
+          "cell": false
+        },
+        {
+          "task": "20c4b1246754e4e9b22568a85ff12428195bc1ac",
+          "seed": 47,
+          "base": true,
+          "cell": true
+        },
+        {
+          "task": "361180e44f52604802a5ca655db7fc07ec29188a",
+          "seed": 11,
+          "base": true,
+          "cell": false
+        },
+        {
+          "task": "361180e44f52604802a5ca655db7fc07ec29188a",
+          "seed": 29,
+          "base": false,
+          "cell": false
+        },
+        {
+          "task": "361180e44f52604802a5ca655db7fc07ec29188a",
+          "seed": 47,
+          "base": false,
+          "cell": false
+        },
+        {
+          "task": "43e343916c3829e0f56d3e67c6f79fe9e9a5cec7",
+          "seed": 11,
+          "base": true,
+          "cell": true
+        },
+        {
+          "task": "43e343916c3829e0f56d3e67c6f79fe9e9a5cec7",
+          "seed": 29,
+          "base": true,
+          "cell": true
+        },
+        {
+          "task": "43e343916c3829e0f56d3e67c6f79fe9e9a5cec7",
+          "seed": 47,
+          "base": true,
+          "cell": true
+        },
+        {
+          "task": "48b4edd39f924622c6b4274afa7bf8661c3233ff",
+          "seed": 11,
+          "base": false,
+          "cell": false
+        },
+        {
+          "task": "48b4edd39f924622c6b4274afa7bf8661c3233ff",
+          "seed": 29,
+          "base": false,
+          "cell": false
+        },
+        {
+          "task": "48b4edd39f924622c6b4274afa7bf8661c3233ff",
+          "seed": 47,
+          "base": false,
+          "cell": false
+        },
+        {
+          "task": "5b73a3c65243d6658511dc64ae25ed73774d349e",
+          "seed": 11,
+          "base": true,
+          "cell": true
+        },
+        {
+          "task": "5b73a3c65243d6658511dc64ae25ed73774d349e",
+          "seed": 29,
+          "base": true,
+          "cell": true
+        },
+        {
+          "task": "5b73a3c65243d6658511dc64ae25ed73774d349e",
+          "seed": 47,
+          "base": true,
+          "cell": true
+        },
+        {
+          "task": "a7b0357b8da0f4f4061e9600d2864698fdf660c6",
+          "seed": 11,
+          "base": true,
+          "cell": true
+        },
+        {
+          "task": "a7b0357b8da0f4f4061e9600d2864698fdf660c6",
+          "seed": 29,
+          "base": true,
+          "cell": true
+        },
+        {
+          "task": "a7b0357b8da0f4f4061e9600d2864698fdf660c6",
+          "seed": 47,
+          "base": true,
+          "cell": true
+        },
+        {
+          "task": "e8518facddde8f5a41eabd7fc92fffbb62aeb1f0",
+          "seed": 11,
+          "base": true,
+          "cell": false
+        },
+        {
+          "task": "e8518facddde8f5a41eabd7fc92fffbb62aeb1f0",
+          "seed": 29,
+          "base": false,
+          "cell": false
+        },
+        {
+          "task": "e8518facddde8f5a41eabd7fc92fffbb62aeb1f0",
+          "seed": 47,
+          "base": false,
+          "cell": false
+        },
+        {
+          "task": "ec2cfc744b1ae33117eeaf24abc30dad73f69581",
+          "seed": 11,
+          "base": true,
+          "cell": true
+        },
+        {
+          "task": "ec2cfc744b1ae33117eeaf24abc30dad73f69581",
+          "seed": 29,
+          "base": true,
+          "cell": false
+        },
+        {
+          "task": "ec2cfc744b1ae33117eeaf24abc30dad73f69581",
+          "seed": 47,
+          "base": true,
+          "cell": true
+        },
+        {
+          "task": "f364089afeb65774b72f0a7c303f6407d0f90d4d",
+          "seed": 11,
+          "base": false,
+          "cell": false
+        },
+        {
+          "task": "f364089afeb65774b72f0a7c303f6407d0f90d4d",
+          "seed": 29,
+          "base": false,
+          "cell": false
+        },
+        {
+          "task": "f364089afeb65774b72f0a7c303f6407d0f90d4d",
+          "seed": 47,
+          "base": false,
+          "cell": false
+        },
+        {
+          "task": "f52890d1649f45a7e7614803eac29b0e85985af3",
+          "seed": 11,
+          "base": true,
+          "cell": true
+        },
+        {
+          "task": "f52890d1649f45a7e7614803eac29b0e85985af3",
+          "seed": 29,
+          "base": true,
+          "cell": true
+        },
+        {
+          "task": "f52890d1649f45a7e7614803eac29b0e85985af3",
+          "seed": 47,
+          "base": true,
+          "cell": true
+        }
+      ],
+      "passed": {
+        "Qwen4-Ancestral": 23,
+        "Cell-Genesis-35B-Hereditary": 19
+      },
+      "finishes": {
+        "Qwen4-Ancestral": {
+          "stop": 32,
+          "length": 1
+        },
+        "Cell-Genesis-35B-Hereditary": {
+          "stop": 33
+        }
+      },
+      "checks": {
+        "Cell-Genesis-35B-Hereditary/11": {
+          "n_pass": 7,
+          "attempts": 11,
+          "scores": [
+            {
+              "id": "13530b2557022647f8164d01ed9c9deeb14dbf1f",
+              "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed11",
+              "passed": true,
+              "tests": [
+                7,
+                7,
+                0,
+                0,
+                [
+                  [
+                    "x is dominated by y",
+                    true
+                  ],
+                  [
+                    "y is dominated by x",
+                    true
+                  ],
+                  [
+                    "x and y are interleaved",
+                    true
+                  ],
+                  [
+                    "x and y overlap at one value",
+                    true
+                  ],
+                  [
+                    "trailing tied ranks are handled correctly",
+                    true
+                  ],
+                  [
+                    "multiple separate tied groups are handled correctly",
+                    true
+                  ],
+                  [
+                    "empty input throws",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "20c4b1246754e4e9b22568a85ff12428195bc1ac",
+              "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed11",
+              "passed": true,
+              "tests": [
+                4,
+                4,
+                0,
+                0,
+                [
+                  [
+                    "can get proper quantiles of an even-length list",
+                    true
+                  ],
+                  [
+                    "can get proper quantiles of an odd-length list",
+                    true
+                  ],
+                  [
+                    "interpolates finite extreme values when their difference overflows",
+                    true
+                  ],
+                  [
+                    "preserves ordinary interpolation and non-finite and signed-zero behavior",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "361180e44f52604802a5ca655db7fc07ec29188a",
+              "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed11",
+              "passed": false,
+              "tests": [
+                1,
+                0,
+                1,
+                0,
+                [
+                  [
+                    "/tmp/grade/repo/test/permutations_heap.test.js",
+                    false
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "43e343916c3829e0f56d3e67c6f79fe9e9a5cec7",
+              "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed11",
+              "passed": true,
+              "tests": [
+                6,
+                6,
+                0,
+                0,
+                [
+                  [
+                    "makes an easy call with one training round",
+                    true
+                  ],
+                  [
+                    "makes fify-fifty call",
+                    true
+                  ],
+                  [
+                    "makes seventy-five/twenty-five call",
+                    true
+                  ],
+                  [
+                    "tests multiple properties",
+                    true
+                  ],
+                  [
+                    "classifies multiple things",
+                    true
+                  ],
+                  [
+                    "sums the scores of every property in the item",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "48b4edd39f924622c6b4274afa7bf8661c3233ff",
+              "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed11",
+              "passed": false,
+              "tests": [
+                2,
+                0,
+                2,
+                0,
+                [
+                  [
+                    "/tmp/grade/repo/test/combinations.test.js",
+                    false
+                  ],
+                  [
+                    "/tmp/grade/repo/test/combinations_replacement.test.js",
+                    false
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "5b73a3c65243d6658511dc64ae25ed73774d349e",
+              "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed11",
+              "passed": true,
+              "tests": [
+                1,
+                1,
+                0,
+                0,
+                [
+                  [
+                    "has the published upper-tail critical value at 25 degrees of freedom",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "a7b0357b8da0f4f4061e9600d2864698fdf660c6",
+              "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed11",
+              "passed": true,
+              "tests": [
+                7,
+                7,
+                0,
+                0,
+                [
+                  [
+                    "agrees with rootMeanSquare on ordinary input",
+                    true
+                  ],
+                  [
+                    "stays finite where the squares leave range",
+                    true
+                  ],
+                  [
+                    "stays nonzero where the squares underflow",
+                    true
+                  ],
+                  [
+                    "reports infinite and missing values as rootMeanSquare does",
+                    true
+                  ],
+                  [
+                    "propagates NaN when the other values are zero",
+                    true
+                  ],
+                  [
+                    "propagates NaN alongside infinite values",
+                    true
+                  ],
+                  [
+                    "throws on empty input",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "e8518facddde8f5a41eabd7fc92fffbb62aeb1f0",
+              "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed11",
+              "passed": false,
+              "tests": [
+                3,
+                1,
+                2,
+                2,
+                [
+                  [
+                    "all entries are numeric",
+                    true
+                  ],
+                  [
+                    "matches published values where the series converges slowest",
+                    false
+                  ],
+                  [
+                    "negative z stays the complement of positive z",
+                    false
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "ec2cfc744b1ae33117eeaf24abc30dad73f69581",
+              "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed11",
+              "passed": true,
+              "tests": [
+                6,
+                6,
+                0,
+                0,
+                [
+                  [
+                    "Requires equal-sized arrays",
+                    true
+                  ],
+                  [
+                    "Single cluster of one point has metric 0",
+                    true
+                  ],
+                  [
+                    "Single cluster of two points has metric 1.0",
+                    true
+                  ],
+                  [
+                    "Two clusters with one point each has metric 0.0",
+                    true
+                  ],
+                  [
+                    "Two clusters with two points each has metric 0.6",
+                    true
+                  ],
+                  [
+                    "A singleton cluster has silhouette value 0, not NaN",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "f364089afeb65774b72f0a7c303f6407d0f90d4d",
+              "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed11",
+              "passed": false,
+              "tests": [
+                9,
+                8,
+                1,
+                1,
+                [
+                  [
+                    "quickselect",
+                    true
+                  ],
+                  [
+                    "quickselect long arrays",
+                    true
+                  ],
+                  [
+                    "quickselect long arrays L35 coverage",
+                    true
+                  ],
+                  [
+                    "quickselect preserves a range ending at zero",
+                    true
+                  ],
+                  [
+                    "quickselect preserves a zero right bound when left is omitted",
+                    true
+                  ],
+                  [
+                    "quickselect defaults an omitted right bound to the end",
+                    true
+                  ],
+                  [
+                    "quickselect defaults an undefined right bound to the end",
+                    true
+                  ],
+                  [
+                    "quickselect defaults a null right bound to the end",
+                    false
+                  ],
+                  [
+                    "quickselect leaves values outside a nonzero subrange unchanged",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "f52890d1649f45a7e7614803eac29b0e85985af3",
+              "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed11",
+              "passed": true,
+              "tests": [
+                9,
+                9,
+                0,
+                0,
+                [
+                  [
+                    "can get the minimum of one number",
+                    true
+                  ],
+                  [
+                    "can get the minimum of three numbers",
+                    true
+                  ],
+                  [
+                    "returns NaN when any value is NaN, wherever it appears",
+                    true
+                  ],
+                  [
+                    "can get the maximum of three numbers",
+                    true
+                  ],
+                  [
+                    "returns NaN when any value is NaN, wherever it appears",
+                    true
+                  ],
+                  [
+                    "can get the extent of one number",
+                    true
+                  ],
+                  [
+                    "can get the extent of three numbers",
+                    true
+                  ],
+                  [
+                    "returns NaN bounds when any value is NaN, wherever it appears",
+                    true
+                  ],
+                  [
+                    "sorted",
+                    true
+                  ]
+                ]
+              ]
+            }
+          ],
+          "model": "Cell-Genesis-35B-Hereditary",
+          "profile": "halo-sft",
+          "checkpoint": "2138510db831f14b06823a46745802062b0c23037666f64f299e2d8f8998d6a1",
+          "root_seed": 11,
+          "policy_sha256": "51f5966f3ce4ed5eaa0cda1aa7e0a4dcb94349a15ef826e7f1bd9c223d4e17a5",
+          "panel": "reserve"
+        },
+        "Cell-Genesis-35B-Hereditary/29": {
+          "n_pass": 5,
+          "attempts": 11,
+          "scores": [
+            {
+              "id": "13530b2557022647f8164d01ed9c9deeb14dbf1f",
+              "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed29",
+              "passed": true,
+              "tests": [
+                7,
+                7,
+                0,
+                0,
+                [
+                  [
+                    "x is dominated by y",
+                    true
+                  ],
+                  [
+                    "y is dominated by x",
+                    true
+                  ],
+                  [
+                    "x and y are interleaved",
+                    true
+                  ],
+                  [
+                    "x and y overlap at one value",
+                    true
+                  ],
+                  [
+                    "trailing tied ranks are handled correctly",
+                    true
+                  ],
+                  [
+                    "multiple separate tied groups are handled correctly",
+                    true
+                  ],
+                  [
+                    "empty input throws",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "20c4b1246754e4e9b22568a85ff12428195bc1ac",
+              "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed29",
+              "passed": false,
+              "tests": [
+                1,
+                0,
+                1,
+                0,
+                [
+                  [
+                    "/tmp/grade/repo/test/quantilesorted.test.js",
+                    false
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "361180e44f52604802a5ca655db7fc07ec29188a",
+              "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed29",
+              "passed": false,
+              "tests": [
+                1,
+                0,
+                1,
+                0,
+                [
+                  [
+                    "/tmp/grade/repo/test/permutations_heap.test.js",
+                    false
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "43e343916c3829e0f56d3e67c6f79fe9e9a5cec7",
+              "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed29",
+              "passed": true,
+              "tests": [
+                6,
+                6,
+                0,
+                0,
+                [
+                  [
+                    "makes an easy call with one training round",
+                    true
+                  ],
+                  [
+                    "makes fify-fifty call",
+                    true
+                  ],
+                  [
+                    "makes seventy-five/twenty-five call",
+                    true
+                  ],
+                  [
+                    "tests multiple properties",
+                    true
+                  ],
+                  [
+                    "classifies multiple things",
+                    true
+                  ],
+                  [
+                    "sums the scores of every property in the item",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "48b4edd39f924622c6b4274afa7bf8661c3233ff",
+              "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed29",
+              "passed": false,
+              "tests": [
+                2,
+                0,
+                2,
+                0,
+                [
+                  [
+                    "/tmp/grade/repo/test/combinations.test.js",
+                    false
+                  ],
+                  [
+                    "/tmp/grade/repo/test/combinations_replacement.test.js",
+                    false
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "5b73a3c65243d6658511dc64ae25ed73774d349e",
+              "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed29",
+              "passed": true,
+              "tests": [
+                1,
+                1,
+                0,
+                0,
+                [
+                  [
+                    "has the published upper-tail critical value at 25 degrees of freedom",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "a7b0357b8da0f4f4061e9600d2864698fdf660c6",
+              "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed29",
+              "passed": true,
+              "tests": [
+                7,
+                7,
+                0,
+                0,
+                [
+                  [
+                    "agrees with rootMeanSquare on ordinary input",
+                    true
+                  ],
+                  [
+                    "stays finite where the squares leave range",
+                    true
+                  ],
+                  [
+                    "stays nonzero where the squares underflow",
+                    true
+                  ],
+                  [
+                    "reports infinite and missing values as rootMeanSquare does",
+                    true
+                  ],
+                  [
+                    "propagates NaN when the other values are zero",
+                    true
+                  ],
+                  [
+                    "propagates NaN alongside infinite values",
+                    true
+                  ],
+                  [
+                    "throws on empty input",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "e8518facddde8f5a41eabd7fc92fffbb62aeb1f0",
+              "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed29",
+              "passed": false,
+              "tests": [
+                3,
+                1,
+                2,
+                2,
+                [
+                  [
+                    "all entries are numeric",
+                    true
+                  ],
+                  [
+                    "matches published values where the series converges slowest",
+                    false
+                  ],
+                  [
+                    "negative z stays the complement of positive z",
+                    false
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "ec2cfc744b1ae33117eeaf24abc30dad73f69581",
+              "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed29",
+              "passed": false,
+              "tests": [
+                1,
+                0,
+                1,
+                0,
+                [
+                  [
+                    "/tmp/grade/repo/test/silhouette.test.js",
+                    false
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "f364089afeb65774b72f0a7c303f6407d0f90d4d",
+              "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed29",
+              "passed": false,
+              "tests": [
+                9,
+                8,
+                1,
+                1,
+                [
+                  [
+                    "quickselect",
+                    true
+                  ],
+                  [
+                    "quickselect long arrays",
+                    true
+                  ],
+                  [
+                    "quickselect long arrays L35 coverage",
+                    true
+                  ],
+                  [
+                    "quickselect preserves a range ending at zero",
+                    true
+                  ],
+                  [
+                    "quickselect preserves a zero right bound when left is omitted",
+                    true
+                  ],
+                  [
+                    "quickselect defaults an omitted right bound to the end",
+                    true
+                  ],
+                  [
+                    "quickselect defaults an undefined right bound to the end",
+                    true
+                  ],
+                  [
+                    "quickselect defaults a null right bound to the end",
+                    false
+                  ],
+                  [
+                    "quickselect leaves values outside a nonzero subrange unchanged",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "f52890d1649f45a7e7614803eac29b0e85985af3",
+              "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed29",
+              "passed": true,
+              "tests": [
+                9,
+                9,
+                0,
+                0,
+                [
+                  [
+                    "can get the minimum of one number",
+                    true
+                  ],
+                  [
+                    "can get the minimum of three numbers",
+                    true
+                  ],
+                  [
+                    "returns NaN when any value is NaN, wherever it appears",
+                    true
+                  ],
+                  [
+                    "can get the maximum of three numbers",
+                    true
+                  ],
+                  [
+                    "returns NaN when any value is NaN, wherever it appears",
+                    true
+                  ],
+                  [
+                    "can get the extent of one number",
+                    true
+                  ],
+                  [
+                    "can get the extent of three numbers",
+                    true
+                  ],
+                  [
+                    "returns NaN bounds when any value is NaN, wherever it appears",
+                    true
+                  ],
+                  [
+                    "sorted",
+                    true
+                  ]
+                ]
+              ]
+            }
+          ],
+          "model": "Cell-Genesis-35B-Hereditary",
+          "profile": "halo-sft",
+          "checkpoint": "2138510db831f14b06823a46745802062b0c23037666f64f299e2d8f8998d6a1",
+          "root_seed": 29,
+          "policy_sha256": "51f5966f3ce4ed5eaa0cda1aa7e0a4dcb94349a15ef826e7f1bd9c223d4e17a5",
+          "panel": "reserve"
+        },
+        "Cell-Genesis-35B-Hereditary/47": {
+          "n_pass": 7,
+          "attempts": 11,
+          "scores": [
+            {
+              "id": "13530b2557022647f8164d01ed9c9deeb14dbf1f",
+              "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed47",
+              "passed": true,
+              "tests": [
+                7,
+                7,
+                0,
+                0,
+                [
+                  [
+                    "x is dominated by y",
+                    true
+                  ],
+                  [
+                    "y is dominated by x",
+                    true
+                  ],
+                  [
+                    "x and y are interleaved",
+                    true
+                  ],
+                  [
+                    "x and y overlap at one value",
+                    true
+                  ],
+                  [
+                    "trailing tied ranks are handled correctly",
+                    true
+                  ],
+                  [
+                    "multiple separate tied groups are handled correctly",
+                    true
+                  ],
+                  [
+                    "empty input throws",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "20c4b1246754e4e9b22568a85ff12428195bc1ac",
+              "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed47",
+              "passed": true,
+              "tests": [
+                4,
+                4,
+                0,
+                0,
+                [
+                  [
+                    "can get proper quantiles of an even-length list",
+                    true
+                  ],
+                  [
+                    "can get proper quantiles of an odd-length list",
+                    true
+                  ],
+                  [
+                    "interpolates finite extreme values when their difference overflows",
+                    true
+                  ],
+                  [
+                    "preserves ordinary interpolation and non-finite and signed-zero behavior",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "361180e44f52604802a5ca655db7fc07ec29188a",
+              "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed47",
+              "passed": false,
+              "tests": [
+                1,
+                0,
+                1,
+                0,
+                [
+                  [
+                    "/tmp/grade/repo/test/permutations_heap.test.js",
+                    false
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "43e343916c3829e0f56d3e67c6f79fe9e9a5cec7",
+              "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed47",
+              "passed": true,
+              "tests": [
+                6,
+                6,
+                0,
+                0,
+                [
+                  [
+                    "makes an easy call with one training round",
+                    true
+                  ],
+                  [
+                    "makes fify-fifty call",
+                    true
+                  ],
+                  [
+                    "makes seventy-five/twenty-five call",
+                    true
+                  ],
+                  [
+                    "tests multiple properties",
+                    true
+                  ],
+                  [
+                    "classifies multiple things",
+                    true
+                  ],
+                  [
+                    "sums the scores of every property in the item",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "48b4edd39f924622c6b4274afa7bf8661c3233ff",
+              "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed47",
+              "passed": false,
+              "tests": [
+                2,
+                0,
+                2,
+                0,
+                [
+                  [
+                    "/tmp/grade/repo/test/combinations.test.js",
+                    false
+                  ],
+                  [
+                    "/tmp/grade/repo/test/combinations_replacement.test.js",
+                    false
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "5b73a3c65243d6658511dc64ae25ed73774d349e",
+              "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed47",
+              "passed": true,
+              "tests": [
+                1,
+                1,
+                0,
+                0,
+                [
+                  [
+                    "has the published upper-tail critical value at 25 degrees of freedom",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "a7b0357b8da0f4f4061e9600d2864698fdf660c6",
+              "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed47",
+              "passed": true,
+              "tests": [
+                7,
+                7,
+                0,
+                0,
+                [
+                  [
+                    "agrees with rootMeanSquare on ordinary input",
+                    true
+                  ],
+                  [
+                    "stays finite where the squares leave range",
+                    true
+                  ],
+                  [
+                    "stays nonzero where the squares underflow",
+                    true
+                  ],
+                  [
+                    "reports infinite and missing values as rootMeanSquare does",
+                    true
+                  ],
+                  [
+                    "propagates NaN when the other values are zero",
+                    true
+                  ],
+                  [
+                    "propagates NaN alongside infinite values",
+                    true
+                  ],
+                  [
+                    "throws on empty input",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "e8518facddde8f5a41eabd7fc92fffbb62aeb1f0",
+              "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed47",
+              "passed": false,
+              "tests": [
+                3,
+                1,
+                2,
+                2,
+                [
+                  [
+                    "all entries are numeric",
+                    true
+                  ],
+                  [
+                    "matches published values where the series converges slowest",
+                    false
+                  ],
+                  [
+                    "negative z stays the complement of positive z",
+                    false
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "ec2cfc744b1ae33117eeaf24abc30dad73f69581",
+              "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed47",
+              "passed": true,
+              "tests": [
+                6,
+                6,
+                0,
+                0,
+                [
+                  [
+                    "Requires equal-sized arrays",
+                    true
+                  ],
+                  [
+                    "Single cluster of one point has metric 0",
+                    true
+                  ],
+                  [
+                    "Single cluster of two points has metric 1.0",
+                    true
+                  ],
+                  [
+                    "Two clusters with one point each has metric 0.0",
+                    true
+                  ],
+                  [
+                    "Two clusters with two points each has metric 0.6",
+                    true
+                  ],
+                  [
+                    "A singleton cluster has silhouette value 0, not NaN",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "f364089afeb65774b72f0a7c303f6407d0f90d4d",
+              "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed47",
+              "passed": false,
+              "tests": [
+                9,
+                8,
+                1,
+                1,
+                [
+                  [
+                    "quickselect",
+                    true
+                  ],
+                  [
+                    "quickselect long arrays",
+                    true
+                  ],
+                  [
+                    "quickselect long arrays L35 coverage",
+                    true
+                  ],
+                  [
+                    "quickselect preserves a range ending at zero",
+                    true
+                  ],
+                  [
+                    "quickselect preserves a zero right bound when left is omitted",
+                    true
+                  ],
+                  [
+                    "quickselect defaults an omitted right bound to the end",
+                    true
+                  ],
+                  [
+                    "quickselect defaults an undefined right bound to the end",
+                    true
+                  ],
+                  [
+                    "quickselect defaults a null right bound to the end",
+                    false
+                  ],
+                  [
+                    "quickselect leaves values outside a nonzero subrange unchanged",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "f52890d1649f45a7e7614803eac29b0e85985af3",
+              "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed47",
+              "passed": true,
+              "tests": [
+                9,
+                9,
+                0,
+                0,
+                [
+                  [
+                    "can get the minimum of one number",
+                    true
+                  ],
+                  [
+                    "can get the minimum of three numbers",
+                    true
+                  ],
+                  [
+                    "returns NaN when any value is NaN, wherever it appears",
+                    true
+                  ],
+                  [
+                    "can get the maximum of three numbers",
+                    true
+                  ],
+                  [
+                    "returns NaN when any value is NaN, wherever it appears",
+                    true
+                  ],
+                  [
+                    "can get the extent of one number",
+                    true
+                  ],
+                  [
+                    "can get the extent of three numbers",
+                    true
+                  ],
+                  [
+                    "returns NaN bounds when any value is NaN, wherever it appears",
+                    true
+                  ],
+                  [
+                    "sorted",
+                    true
+                  ]
+                ]
+              ]
+            }
+          ],
+          "model": "Cell-Genesis-35B-Hereditary",
+          "profile": "halo-sft",
+          "checkpoint": "2138510db831f14b06823a46745802062b0c23037666f64f299e2d8f8998d6a1",
+          "root_seed": 47,
+          "policy_sha256": "51f5966f3ce4ed5eaa0cda1aa7e0a4dcb94349a15ef826e7f1bd9c223d4e17a5",
+          "panel": "reserve"
+        },
+        "Qwen4-Ancestral/11": {
+          "n_pass": 9,
+          "attempts": 11,
+          "scores": [
+            {
+              "id": "13530b2557022647f8164d01ed9c9deeb14dbf1f",
+              "variant": "Qwen4-Ancestral-base-seed11",
+              "passed": true,
+              "tests": [
+                7,
+                7,
+                0,
+                0,
+                [
+                  [
+                    "x is dominated by y",
+                    true
+                  ],
+                  [
+                    "y is dominated by x",
+                    true
+                  ],
+                  [
+                    "x and y are interleaved",
+                    true
+                  ],
+                  [
+                    "x and y overlap at one value",
+                    true
+                  ],
+                  [
+                    "trailing tied ranks are handled correctly",
+                    true
+                  ],
+                  [
+                    "multiple separate tied groups are handled correctly",
+                    true
+                  ],
+                  [
+                    "empty input throws",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "20c4b1246754e4e9b22568a85ff12428195bc1ac",
+              "variant": "Qwen4-Ancestral-base-seed11",
+              "passed": true,
+              "tests": [
+                4,
+                4,
+                0,
+                0,
+                [
+                  [
+                    "can get proper quantiles of an even-length list",
+                    true
+                  ],
+                  [
+                    "can get proper quantiles of an odd-length list",
+                    true
+                  ],
+                  [
+                    "interpolates finite extreme values when their difference overflows",
+                    true
+                  ],
+                  [
+                    "preserves ordinary interpolation and non-finite and signed-zero behavior",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "361180e44f52604802a5ca655db7fc07ec29188a",
+              "variant": "Qwen4-Ancestral-base-seed11",
+              "passed": true,
+              "tests": [
+                4,
+                4,
+                0,
+                0,
+                [
+                  [
+                    "generates 1 permutation",
+                    true
+                  ],
+                  [
+                    "generates 1, 2, 3 permutations",
+                    true
+                  ],
+                  [
+                    "does not mutate the input array",
+                    true
+                  ],
+                  [
+                    "handles frozen arrays",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "43e343916c3829e0f56d3e67c6f79fe9e9a5cec7",
+              "variant": "Qwen4-Ancestral-base-seed11",
+              "passed": true,
+              "tests": [
+                6,
+                6,
+                0,
+                0,
+                [
+                  [
+                    "makes an easy call with one training round",
+                    true
+                  ],
+                  [
+                    "makes fify-fifty call",
+                    true
+                  ],
+                  [
+                    "makes seventy-five/twenty-five call",
+                    true
+                  ],
+                  [
+                    "tests multiple properties",
+                    true
+                  ],
+                  [
+                    "classifies multiple things",
+                    true
+                  ],
+                  [
+                    "sums the scores of every property in the item",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "48b4edd39f924622c6b4274afa7bf8661c3233ff",
+              "variant": "Qwen4-Ancestral-base-seed11",
+              "passed": false,
+              "tests": [
+                2,
+                0,
+                2,
+                0,
+                [
+                  [
+                    "/tmp/grade/repo/test/combinations.test.js",
+                    false
+                  ],
+                  [
+                    "/tmp/grade/repo/test/combinations_replacement.test.js",
+                    false
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "5b73a3c65243d6658511dc64ae25ed73774d349e",
+              "variant": "Qwen4-Ancestral-base-seed11",
+              "passed": true,
+              "tests": [
+                1,
+                1,
+                0,
+                0,
+                [
+                  [
+                    "has the published upper-tail critical value at 25 degrees of freedom",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "a7b0357b8da0f4f4061e9600d2864698fdf660c6",
+              "variant": "Qwen4-Ancestral-base-seed11",
+              "passed": true,
+              "tests": [
+                7,
+                7,
+                0,
+                0,
+                [
+                  [
+                    "agrees with rootMeanSquare on ordinary input",
+                    true
+                  ],
+                  [
+                    "stays finite where the squares leave range",
+                    true
+                  ],
+                  [
+                    "stays nonzero where the squares underflow",
+                    true
+                  ],
+                  [
+                    "reports infinite and missing values as rootMeanSquare does",
+                    true
+                  ],
+                  [
+                    "propagates NaN when the other values are zero",
+                    true
+                  ],
+                  [
+                    "propagates NaN alongside infinite values",
+                    true
+                  ],
+                  [
+                    "throws on empty input",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "e8518facddde8f5a41eabd7fc92fffbb62aeb1f0",
+              "variant": "Qwen4-Ancestral-base-seed11",
+              "passed": true,
+              "tests": [
+                3,
+                3,
+                0,
+                0,
+                [
+                  [
+                    "all entries are numeric",
+                    true
+                  ],
+                  [
+                    "matches published values where the series converges slowest",
+                    true
+                  ],
+                  [
+                    "negative z stays the complement of positive z",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "ec2cfc744b1ae33117eeaf24abc30dad73f69581",
+              "variant": "Qwen4-Ancestral-base-seed11",
+              "passed": true,
+              "tests": [
+                6,
+                6,
+                0,
+                0,
+                [
+                  [
+                    "Requires equal-sized arrays",
+                    true
+                  ],
+                  [
+                    "Single cluster of one point has metric 0",
+                    true
+                  ],
+                  [
+                    "Single cluster of two points has metric 1.0",
+                    true
+                  ],
+                  [
+                    "Two clusters with one point each has metric 0.0",
+                    true
+                  ],
+                  [
+                    "Two clusters with two points each has metric 0.6",
+                    true
+                  ],
+                  [
+                    "A singleton cluster has silhouette value 0, not NaN",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "f364089afeb65774b72f0a7c303f6407d0f90d4d",
+              "variant": "Qwen4-Ancestral-base-seed11",
+              "passed": false,
+              "tests": [
+                9,
+                8,
+                1,
+                1,
+                [
+                  [
+                    "quickselect",
+                    true
+                  ],
+                  [
+                    "quickselect long arrays",
+                    true
+                  ],
+                  [
+                    "quickselect long arrays L35 coverage",
+                    true
+                  ],
+                  [
+                    "quickselect preserves a range ending at zero",
+                    true
+                  ],
+                  [
+                    "quickselect preserves a zero right bound when left is omitted",
+                    true
+                  ],
+                  [
+                    "quickselect defaults an omitted right bound to the end",
+                    true
+                  ],
+                  [
+                    "quickselect defaults an undefined right bound to the end",
+                    true
+                  ],
+                  [
+                    "quickselect defaults a null right bound to the end",
+                    false
+                  ],
+                  [
+                    "quickselect leaves values outside a nonzero subrange unchanged",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "f52890d1649f45a7e7614803eac29b0e85985af3",
+              "variant": "Qwen4-Ancestral-base-seed11",
+              "passed": true,
+              "tests": [
+                9,
+                9,
+                0,
+                0,
+                [
+                  [
+                    "can get the minimum of one number",
+                    true
+                  ],
+                  [
+                    "can get the minimum of three numbers",
+                    true
+                  ],
+                  [
+                    "returns NaN when any value is NaN, wherever it appears",
+                    true
+                  ],
+                  [
+                    "can get the maximum of three numbers",
+                    true
+                  ],
+                  [
+                    "returns NaN when any value is NaN, wherever it appears",
+                    true
+                  ],
+                  [
+                    "can get the extent of one number",
+                    true
+                  ],
+                  [
+                    "can get the extent of three numbers",
+                    true
+                  ],
+                  [
+                    "returns NaN bounds when any value is NaN, wherever it appears",
+                    true
+                  ],
+                  [
+                    "sorted",
+                    true
+                  ]
+                ]
+              ]
+            }
+          ],
+          "model": "Qwen4-Ancestral",
+          "profile": "base",
+          "checkpoint": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+          "root_seed": 11,
+          "policy_sha256": "51f5966f3ce4ed5eaa0cda1aa7e0a4dcb94349a15ef826e7f1bd9c223d4e17a5",
+          "panel": "reserve"
+        },
+        "Qwen4-Ancestral/29": {
+          "n_pass": 7,
+          "attempts": 11,
+          "scores": [
+            {
+              "id": "13530b2557022647f8164d01ed9c9deeb14dbf1f",
+              "variant": "Qwen4-Ancestral-base-seed29",
+              "passed": true,
+              "tests": [
+                7,
+                7,
+                0,
+                0,
+                [
+                  [
+                    "x is dominated by y",
+                    true
+                  ],
+                  [
+                    "y is dominated by x",
+                    true
+                  ],
+                  [
+                    "x and y are interleaved",
+                    true
+                  ],
+                  [
+                    "x and y overlap at one value",
+                    true
+                  ],
+                  [
+                    "trailing tied ranks are handled correctly",
+                    true
+                  ],
+                  [
+                    "multiple separate tied groups are handled correctly",
+                    true
+                  ],
+                  [
+                    "empty input throws",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "20c4b1246754e4e9b22568a85ff12428195bc1ac",
+              "variant": "Qwen4-Ancestral-base-seed29",
+              "passed": true,
+              "tests": [
+                4,
+                4,
+                0,
+                0,
+                [
+                  [
+                    "can get proper quantiles of an even-length list",
+                    true
+                  ],
+                  [
+                    "can get proper quantiles of an odd-length list",
+                    true
+                  ],
+                  [
+                    "interpolates finite extreme values when their difference overflows",
+                    true
+                  ],
+                  [
+                    "preserves ordinary interpolation and non-finite and signed-zero behavior",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "361180e44f52604802a5ca655db7fc07ec29188a",
+              "variant": "Qwen4-Ancestral-base-seed29",
+              "passed": false,
+              "tests": [
+                1,
+                0,
+                1,
+                0,
+                [
+                  [
+                    "/tmp/grade/repo/test/permutations_heap.test.js",
+                    false
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "43e343916c3829e0f56d3e67c6f79fe9e9a5cec7",
+              "variant": "Qwen4-Ancestral-base-seed29",
+              "passed": true,
+              "tests": [
+                6,
+                6,
+                0,
+                0,
+                [
+                  [
+                    "makes an easy call with one training round",
+                    true
+                  ],
+                  [
+                    "makes fify-fifty call",
+                    true
+                  ],
+                  [
+                    "makes seventy-five/twenty-five call",
+                    true
+                  ],
+                  [
+                    "tests multiple properties",
+                    true
+                  ],
+                  [
+                    "classifies multiple things",
+                    true
+                  ],
+                  [
+                    "sums the scores of every property in the item",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "48b4edd39f924622c6b4274afa7bf8661c3233ff",
+              "variant": "Qwen4-Ancestral-base-seed29",
+              "passed": false,
+              "tests": [
+                2,
+                0,
+                2,
+                0,
+                [
+                  [
+                    "/tmp/grade/repo/test/combinations.test.js",
+                    false
+                  ],
+                  [
+                    "/tmp/grade/repo/test/combinations_replacement.test.js",
+                    false
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "5b73a3c65243d6658511dc64ae25ed73774d349e",
+              "variant": "Qwen4-Ancestral-base-seed29",
+              "passed": true,
+              "tests": [
+                1,
+                1,
+                0,
+                0,
+                [
+                  [
+                    "has the published upper-tail critical value at 25 degrees of freedom",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "a7b0357b8da0f4f4061e9600d2864698fdf660c6",
+              "variant": "Qwen4-Ancestral-base-seed29",
+              "passed": true,
+              "tests": [
+                7,
+                7,
+                0,
+                0,
+                [
+                  [
+                    "agrees with rootMeanSquare on ordinary input",
+                    true
+                  ],
+                  [
+                    "stays finite where the squares leave range",
+                    true
+                  ],
+                  [
+                    "stays nonzero where the squares underflow",
+                    true
+                  ],
+                  [
+                    "reports infinite and missing values as rootMeanSquare does",
+                    true
+                  ],
+                  [
+                    "propagates NaN when the other values are zero",
+                    true
+                  ],
+                  [
+                    "propagates NaN alongside infinite values",
+                    true
+                  ],
+                  [
+                    "throws on empty input",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "e8518facddde8f5a41eabd7fc92fffbb62aeb1f0",
+              "variant": "Qwen4-Ancestral-base-seed29",
+              "passed": false,
+              "tests": [
+                3,
+                1,
+                2,
+                2,
+                [
+                  [
+                    "all entries are numeric",
+                    true
+                  ],
+                  [
+                    "matches published values where the series converges slowest",
+                    false
+                  ],
+                  [
+                    "negative z stays the complement of positive z",
+                    false
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "ec2cfc744b1ae33117eeaf24abc30dad73f69581",
+              "variant": "Qwen4-Ancestral-base-seed29",
+              "passed": true,
+              "tests": [
+                6,
+                6,
+                0,
+                0,
+                [
+                  [
+                    "Requires equal-sized arrays",
+                    true
+                  ],
+                  [
+                    "Single cluster of one point has metric 0",
+                    true
+                  ],
+                  [
+                    "Single cluster of two points has metric 1.0",
+                    true
+                  ],
+                  [
+                    "Two clusters with one point each has metric 0.0",
+                    true
+                  ],
+                  [
+                    "Two clusters with two points each has metric 0.6",
+                    true
+                  ],
+                  [
+                    "A singleton cluster has silhouette value 0, not NaN",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "f364089afeb65774b72f0a7c303f6407d0f90d4d",
+              "variant": "Qwen4-Ancestral-base-seed29",
+              "passed": false,
+              "tests": [
+                9,
+                8,
+                1,
+                1,
+                [
+                  [
+                    "quickselect",
+                    true
+                  ],
+                  [
+                    "quickselect long arrays",
+                    true
+                  ],
+                  [
+                    "quickselect long arrays L35 coverage",
+                    true
+                  ],
+                  [
+                    "quickselect preserves a range ending at zero",
+                    true
+                  ],
+                  [
+                    "quickselect preserves a zero right bound when left is omitted",
+                    true
+                  ],
+                  [
+                    "quickselect defaults an omitted right bound to the end",
+                    true
+                  ],
+                  [
+                    "quickselect defaults an undefined right bound to the end",
+                    true
+                  ],
+                  [
+                    "quickselect defaults a null right bound to the end",
+                    false
+                  ],
+                  [
+                    "quickselect leaves values outside a nonzero subrange unchanged",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "f52890d1649f45a7e7614803eac29b0e85985af3",
+              "variant": "Qwen4-Ancestral-base-seed29",
+              "passed": true,
+              "tests": [
+                9,
+                9,
+                0,
+                0,
+                [
+                  [
+                    "can get the minimum of one number",
+                    true
+                  ],
+                  [
+                    "can get the minimum of three numbers",
+                    true
+                  ],
+                  [
+                    "returns NaN when any value is NaN, wherever it appears",
+                    true
+                  ],
+                  [
+                    "can get the maximum of three numbers",
+                    true
+                  ],
+                  [
+                    "returns NaN when any value is NaN, wherever it appears",
+                    true
+                  ],
+                  [
+                    "can get the extent of one number",
+                    true
+                  ],
+                  [
+                    "can get the extent of three numbers",
+                    true
+                  ],
+                  [
+                    "returns NaN bounds when any value is NaN, wherever it appears",
+                    true
+                  ],
+                  [
+                    "sorted",
+                    true
+                  ]
+                ]
+              ]
+            }
+          ],
+          "model": "Qwen4-Ancestral",
+          "profile": "base",
+          "checkpoint": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+          "root_seed": 29,
+          "policy_sha256": "51f5966f3ce4ed5eaa0cda1aa7e0a4dcb94349a15ef826e7f1bd9c223d4e17a5",
+          "panel": "reserve"
+        },
+        "Qwen4-Ancestral/47": {
+          "n_pass": 7,
+          "attempts": 11,
+          "scores": [
+            {
+              "id": "13530b2557022647f8164d01ed9c9deeb14dbf1f",
+              "variant": "Qwen4-Ancestral-base-seed47",
+              "passed": true,
+              "tests": [
+                7,
+                7,
+                0,
+                0,
+                [
+                  [
+                    "x is dominated by y",
+                    true
+                  ],
+                  [
+                    "y is dominated by x",
+                    true
+                  ],
+                  [
+                    "x and y are interleaved",
+                    true
+                  ],
+                  [
+                    "x and y overlap at one value",
+                    true
+                  ],
+                  [
+                    "trailing tied ranks are handled correctly",
+                    true
+                  ],
+                  [
+                    "multiple separate tied groups are handled correctly",
+                    true
+                  ],
+                  [
+                    "empty input throws",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "20c4b1246754e4e9b22568a85ff12428195bc1ac",
+              "variant": "Qwen4-Ancestral-base-seed47",
+              "passed": true,
+              "tests": [
+                4,
+                4,
+                0,
+                0,
+                [
+                  [
+                    "can get proper quantiles of an even-length list",
+                    true
+                  ],
+                  [
+                    "can get proper quantiles of an odd-length list",
+                    true
+                  ],
+                  [
+                    "interpolates finite extreme values when their difference overflows",
+                    true
+                  ],
+                  [
+                    "preserves ordinary interpolation and non-finite and signed-zero behavior",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "361180e44f52604802a5ca655db7fc07ec29188a",
+              "variant": "Qwen4-Ancestral-base-seed47",
+              "passed": false,
+              "tests": [
+                1,
+                0,
+                1,
+                0,
+                [
+                  [
+                    "/tmp/grade/repo/test/permutations_heap.test.js",
+                    false
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "43e343916c3829e0f56d3e67c6f79fe9e9a5cec7",
+              "variant": "Qwen4-Ancestral-base-seed47",
+              "passed": true,
+              "tests": [
+                6,
+                6,
+                0,
+                0,
+                [
+                  [
+                    "makes an easy call with one training round",
+                    true
+                  ],
+                  [
+                    "makes fify-fifty call",
+                    true
+                  ],
+                  [
+                    "makes seventy-five/twenty-five call",
+                    true
+                  ],
+                  [
+                    "tests multiple properties",
+                    true
+                  ],
+                  [
+                    "classifies multiple things",
+                    true
+                  ],
+                  [
+                    "sums the scores of every property in the item",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "48b4edd39f924622c6b4274afa7bf8661c3233ff",
+              "variant": "Qwen4-Ancestral-base-seed47",
+              "passed": false,
+              "tests": [
+                2,
+                0,
+                2,
+                0,
+                [
+                  [
+                    "/tmp/grade/repo/test/combinations.test.js",
+                    false
+                  ],
+                  [
+                    "/tmp/grade/repo/test/combinations_replacement.test.js",
+                    false
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "5b73a3c65243d6658511dc64ae25ed73774d349e",
+              "variant": "Qwen4-Ancestral-base-seed47",
+              "passed": true,
+              "tests": [
+                1,
+                1,
+                0,
+                0,
+                [
+                  [
+                    "has the published upper-tail critical value at 25 degrees of freedom",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "a7b0357b8da0f4f4061e9600d2864698fdf660c6",
+              "variant": "Qwen4-Ancestral-base-seed47",
+              "passed": true,
+              "tests": [
+                7,
+                7,
+                0,
+                0,
+                [
+                  [
+                    "agrees with rootMeanSquare on ordinary input",
+                    true
+                  ],
+                  [
+                    "stays finite where the squares leave range",
+                    true
+                  ],
+                  [
+                    "stays nonzero where the squares underflow",
+                    true
+                  ],
+                  [
+                    "reports infinite and missing values as rootMeanSquare does",
+                    true
+                  ],
+                  [
+                    "propagates NaN when the other values are zero",
+                    true
+                  ],
+                  [
+                    "propagates NaN alongside infinite values",
+                    true
+                  ],
+                  [
+                    "throws on empty input",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "e8518facddde8f5a41eabd7fc92fffbb62aeb1f0",
+              "variant": "Qwen4-Ancestral-base-seed47",
+              "passed": false,
+              "tests": [
+                1,
+                0,
+                1,
+                0,
+                [
+                  [
+                    "/tmp/grade/repo/test/standard_normal_table.test.js",
+                    false
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "ec2cfc744b1ae33117eeaf24abc30dad73f69581",
+              "variant": "Qwen4-Ancestral-base-seed47",
+              "passed": true,
+              "tests": [
+                6,
+                6,
+                0,
+                0,
+                [
+                  [
+                    "Requires equal-sized arrays",
+                    true
+                  ],
+                  [
+                    "Single cluster of one point has metric 0",
+                    true
+                  ],
+                  [
+                    "Single cluster of two points has metric 1.0",
+                    true
+                  ],
+                  [
+                    "Two clusters with one point each has metric 0.0",
+                    true
+                  ],
+                  [
+                    "Two clusters with two points each has metric 0.6",
+                    true
+                  ],
+                  [
+                    "A singleton cluster has silhouette value 0, not NaN",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "f364089afeb65774b72f0a7c303f6407d0f90d4d",
+              "variant": "Qwen4-Ancestral-base-seed47",
+              "passed": false,
+              "tests": [
+                9,
+                8,
+                1,
+                1,
+                [
+                  [
+                    "quickselect",
+                    true
+                  ],
+                  [
+                    "quickselect long arrays",
+                    true
+                  ],
+                  [
+                    "quickselect long arrays L35 coverage",
+                    true
+                  ],
+                  [
+                    "quickselect preserves a range ending at zero",
+                    true
+                  ],
+                  [
+                    "quickselect preserves a zero right bound when left is omitted",
+                    true
+                  ],
+                  [
+                    "quickselect defaults an omitted right bound to the end",
+                    true
+                  ],
+                  [
+                    "quickselect defaults an undefined right bound to the end",
+                    true
+                  ],
+                  [
+                    "quickselect defaults a null right bound to the end",
+                    false
+                  ],
+                  [
+                    "quickselect leaves values outside a nonzero subrange unchanged",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "f52890d1649f45a7e7614803eac29b0e85985af3",
+              "variant": "Qwen4-Ancestral-base-seed47",
+              "passed": true,
+              "tests": [
+                9,
+                9,
+                0,
+                0,
+                [
+                  [
+                    "can get the minimum of one number",
+                    true
+                  ],
+                  [
+                    "can get the minimum of three numbers",
+                    true
+                  ],
+                  [
+                    "returns NaN when any value is NaN, wherever it appears",
+                    true
+                  ],
+                  [
+                    "can get the maximum of three numbers",
+                    true
+                  ],
+                  [
+                    "returns NaN when any value is NaN, wherever it appears",
+                    true
+                  ],
+                  [
+                    "can get the extent of one number",
+                    true
+                  ],
+                  [
+                    "can get the extent of three numbers",
+                    true
+                  ],
+                  [
+                    "returns NaN bounds when any value is NaN, wherever it appears",
+                    true
+                  ],
+                  [
+                    "sorted",
+                    true
+                  ]
+                ]
+              ]
+            }
+          ],
+          "model": "Qwen4-Ancestral",
+          "profile": "base",
+          "checkpoint": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+          "root_seed": 47,
+          "policy_sha256": "51f5966f3ce4ed5eaa0cda1aa7e0a4dcb94349a15ef826e7f1bd9c223d4e17a5",
+          "panel": "reserve"
+        }
+      },
+      "panel": "reserve",
+      "extractor_sha256": null
+    },
+    "span": {
+      "backend": "daytona",
+      "scored": 66,
+      "by_seed": {
+        "11": {
+          "Qwen4-Ancestral": 10,
+          "Cell-Genesis-35B-Hereditary": 7
+        },
+        "29": {
+          "Qwen4-Ancestral": 8,
+          "Cell-Genesis-35B-Hereditary": 6
+        },
+        "47": {
+          "Qwen4-Ancestral": 8,
+          "Cell-Genesis-35B-Hereditary": 8
+        }
+      },
+      "pairs": [
+        {
+          "task": "13530b2557022647f8164d01ed9c9deeb14dbf1f",
+          "seed": 11,
+          "base": true,
+          "cell": true
+        },
+        {
+          "task": "13530b2557022647f8164d01ed9c9deeb14dbf1f",
+          "seed": 29,
+          "base": true,
+          "cell": true
+        },
+        {
+          "task": "13530b2557022647f8164d01ed9c9deeb14dbf1f",
+          "seed": 47,
+          "base": true,
+          "cell": true
+        },
+        {
+          "task": "20c4b1246754e4e9b22568a85ff12428195bc1ac",
+          "seed": 11,
+          "base": true,
+          "cell": true
+        },
+        {
+          "task": "20c4b1246754e4e9b22568a85ff12428195bc1ac",
+          "seed": 29,
+          "base": true,
+          "cell": true
+        },
+        {
+          "task": "20c4b1246754e4e9b22568a85ff12428195bc1ac",
+          "seed": 47,
+          "base": true,
+          "cell": true
+        },
+        {
+          "task": "361180e44f52604802a5ca655db7fc07ec29188a",
+          "seed": 11,
+          "base": true,
+          "cell": false
+        },
+        {
+          "task": "361180e44f52604802a5ca655db7fc07ec29188a",
+          "seed": 29,
+          "base": false,
+          "cell": false
+        },
+        {
+          "task": "361180e44f52604802a5ca655db7fc07ec29188a",
+          "seed": 47,
+          "base": false,
+          "cell": true
+        },
+        {
+          "task": "43e343916c3829e0f56d3e67c6f79fe9e9a5cec7",
+          "seed": 11,
+          "base": true,
+          "cell": true
+        },
+        {
+          "task": "43e343916c3829e0f56d3e67c6f79fe9e9a5cec7",
+          "seed": 29,
+          "base": true,
+          "cell": true
+        },
+        {
+          "task": "43e343916c3829e0f56d3e67c6f79fe9e9a5cec7",
+          "seed": 47,
+          "base": true,
+          "cell": true
+        },
+        {
+          "task": "48b4edd39f924622c6b4274afa7bf8661c3233ff",
+          "seed": 11,
+          "base": true,
+          "cell": false
+        },
+        {
+          "task": "48b4edd39f924622c6b4274afa7bf8661c3233ff",
+          "seed": 29,
+          "base": true,
+          "cell": false
+        },
+        {
+          "task": "48b4edd39f924622c6b4274afa7bf8661c3233ff",
+          "seed": 47,
+          "base": true,
+          "cell": false
+        },
+        {
+          "task": "5b73a3c65243d6658511dc64ae25ed73774d349e",
+          "seed": 11,
+          "base": true,
+          "cell": true
+        },
+        {
+          "task": "5b73a3c65243d6658511dc64ae25ed73774d349e",
+          "seed": 29,
+          "base": true,
+          "cell": true
+        },
+        {
+          "task": "5b73a3c65243d6658511dc64ae25ed73774d349e",
+          "seed": 47,
+          "base": true,
+          "cell": true
+        },
+        {
+          "task": "a7b0357b8da0f4f4061e9600d2864698fdf660c6",
+          "seed": 11,
+          "base": true,
+          "cell": true
+        },
+        {
+          "task": "a7b0357b8da0f4f4061e9600d2864698fdf660c6",
+          "seed": 29,
+          "base": true,
+          "cell": true
+        },
+        {
+          "task": "a7b0357b8da0f4f4061e9600d2864698fdf660c6",
+          "seed": 47,
+          "base": true,
+          "cell": true
+        },
+        {
+          "task": "e8518facddde8f5a41eabd7fc92fffbb62aeb1f0",
+          "seed": 11,
+          "base": true,
+          "cell": false
+        },
+        {
+          "task": "e8518facddde8f5a41eabd7fc92fffbb62aeb1f0",
+          "seed": 29,
+          "base": false,
+          "cell": false
+        },
+        {
+          "task": "e8518facddde8f5a41eabd7fc92fffbb62aeb1f0",
+          "seed": 47,
+          "base": false,
+          "cell": false
+        },
+        {
+          "task": "ec2cfc744b1ae33117eeaf24abc30dad73f69581",
+          "seed": 11,
+          "base": true,
+          "cell": true
+        },
+        {
+          "task": "ec2cfc744b1ae33117eeaf24abc30dad73f69581",
+          "seed": 29,
+          "base": true,
+          "cell": false
+        },
+        {
+          "task": "ec2cfc744b1ae33117eeaf24abc30dad73f69581",
+          "seed": 47,
+          "base": true,
+          "cell": true
+        },
+        {
+          "task": "f364089afeb65774b72f0a7c303f6407d0f90d4d",
+          "seed": 11,
+          "base": false,
+          "cell": false
+        },
+        {
+          "task": "f364089afeb65774b72f0a7c303f6407d0f90d4d",
+          "seed": 29,
+          "base": false,
+          "cell": false
+        },
+        {
+          "task": "f364089afeb65774b72f0a7c303f6407d0f90d4d",
+          "seed": 47,
+          "base": false,
+          "cell": false
+        },
+        {
+          "task": "f52890d1649f45a7e7614803eac29b0e85985af3",
+          "seed": 11,
+          "base": true,
+          "cell": true
+        },
+        {
+          "task": "f52890d1649f45a7e7614803eac29b0e85985af3",
+          "seed": 29,
+          "base": true,
+          "cell": true
+        },
+        {
+          "task": "f52890d1649f45a7e7614803eac29b0e85985af3",
+          "seed": 47,
+          "base": true,
+          "cell": true
+        }
+      ],
+      "passed": {
+        "Qwen4-Ancestral": 26,
+        "Cell-Genesis-35B-Hereditary": 21
+      },
+      "finishes": {
+        "Qwen4-Ancestral": {
+          "stop": 32,
+          "length": 1
+        },
+        "Cell-Genesis-35B-Hereditary": {
+          "stop": 33
+        }
+      },
+      "checks": {
+        "Cell-Genesis-35B-Hereditary/11": {
+          "n_pass": 7,
+          "attempts": 11,
+          "scores": [
+            {
+              "id": "13530b2557022647f8164d01ed9c9deeb14dbf1f",
+              "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed11",
+              "passed": true,
+              "tests": [
+                7,
+                7,
+                0,
+                0,
+                [
+                  [
+                    "x is dominated by y",
+                    true
+                  ],
+                  [
+                    "y is dominated by x",
+                    true
+                  ],
+                  [
+                    "x and y are interleaved",
+                    true
+                  ],
+                  [
+                    "x and y overlap at one value",
+                    true
+                  ],
+                  [
+                    "trailing tied ranks are handled correctly",
+                    true
+                  ],
+                  [
+                    "multiple separate tied groups are handled correctly",
+                    true
+                  ],
+                  [
+                    "empty input throws",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "20c4b1246754e4e9b22568a85ff12428195bc1ac",
+              "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed11",
+              "passed": true,
+              "tests": [
+                4,
+                4,
+                0,
+                0,
+                [
+                  [
+                    "can get proper quantiles of an even-length list",
+                    true
+                  ],
+                  [
+                    "can get proper quantiles of an odd-length list",
+                    true
+                  ],
+                  [
+                    "interpolates finite extreme values when their difference overflows",
+                    true
+                  ],
+                  [
+                    "preserves ordinary interpolation and non-finite and signed-zero behavior",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "361180e44f52604802a5ca655db7fc07ec29188a",
+              "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed11",
+              "passed": false,
+              "tests": [
+                1,
+                0,
+                1,
+                0,
+                [
+                  [
+                    "/tmp/grade/repo/test/permutations_heap.test.js",
+                    false
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "43e343916c3829e0f56d3e67c6f79fe9e9a5cec7",
+              "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed11",
+              "passed": true,
+              "tests": [
+                6,
+                6,
+                0,
+                0,
+                [
+                  [
+                    "makes an easy call with one training round",
+                    true
+                  ],
+                  [
+                    "makes fify-fifty call",
+                    true
+                  ],
+                  [
+                    "makes seventy-five/twenty-five call",
+                    true
+                  ],
+                  [
+                    "tests multiple properties",
+                    true
+                  ],
+                  [
+                    "classifies multiple things",
+                    true
+                  ],
+                  [
+                    "sums the scores of every property in the item",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "48b4edd39f924622c6b4274afa7bf8661c3233ff",
+              "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed11",
+              "passed": false,
+              "tests": [
+                2,
+                0,
+                2,
+                0,
+                [
+                  [
+                    "/tmp/grade/repo/test/combinations.test.js",
+                    false
+                  ],
+                  [
+                    "/tmp/grade/repo/test/combinations_replacement.test.js",
+                    false
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "5b73a3c65243d6658511dc64ae25ed73774d349e",
+              "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed11",
+              "passed": true,
+              "tests": [
+                1,
+                1,
+                0,
+                0,
+                [
+                  [
+                    "has the published upper-tail critical value at 25 degrees of freedom",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "a7b0357b8da0f4f4061e9600d2864698fdf660c6",
+              "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed11",
+              "passed": true,
+              "tests": [
+                7,
+                7,
+                0,
+                0,
+                [
+                  [
+                    "agrees with rootMeanSquare on ordinary input",
+                    true
+                  ],
+                  [
+                    "stays finite where the squares leave range",
+                    true
+                  ],
+                  [
+                    "stays nonzero where the squares underflow",
+                    true
+                  ],
+                  [
+                    "reports infinite and missing values as rootMeanSquare does",
+                    true
+                  ],
+                  [
+                    "propagates NaN when the other values are zero",
+                    true
+                  ],
+                  [
+                    "propagates NaN alongside infinite values",
+                    true
+                  ],
+                  [
+                    "throws on empty input",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "e8518facddde8f5a41eabd7fc92fffbb62aeb1f0",
+              "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed11",
+              "passed": false,
+              "tests": [
+                3,
+                1,
+                2,
+                2,
+                [
+                  [
+                    "all entries are numeric",
+                    true
+                  ],
+                  [
+                    "matches published values where the series converges slowest",
+                    false
+                  ],
+                  [
+                    "negative z stays the complement of positive z",
+                    false
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "ec2cfc744b1ae33117eeaf24abc30dad73f69581",
+              "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed11",
+              "passed": true,
+              "tests": [
+                6,
+                6,
+                0,
+                0,
+                [
+                  [
+                    "Requires equal-sized arrays",
+                    true
+                  ],
+                  [
+                    "Single cluster of one point has metric 0",
+                    true
+                  ],
+                  [
+                    "Single cluster of two points has metric 1.0",
+                    true
+                  ],
+                  [
+                    "Two clusters with one point each has metric 0.0",
+                    true
+                  ],
+                  [
+                    "Two clusters with two points each has metric 0.6",
+                    true
+                  ],
+                  [
+                    "A singleton cluster has silhouette value 0, not NaN",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "f364089afeb65774b72f0a7c303f6407d0f90d4d",
+              "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed11",
+              "passed": false,
+              "tests": [
+                9,
+                8,
+                1,
+                1,
+                [
+                  [
+                    "quickselect",
+                    true
+                  ],
+                  [
+                    "quickselect long arrays",
+                    true
+                  ],
+                  [
+                    "quickselect long arrays L35 coverage",
+                    true
+                  ],
+                  [
+                    "quickselect preserves a range ending at zero",
+                    true
+                  ],
+                  [
+                    "quickselect preserves a zero right bound when left is omitted",
+                    true
+                  ],
+                  [
+                    "quickselect defaults an omitted right bound to the end",
+                    true
+                  ],
+                  [
+                    "quickselect defaults an undefined right bound to the end",
+                    true
+                  ],
+                  [
+                    "quickselect defaults a null right bound to the end",
+                    false
+                  ],
+                  [
+                    "quickselect leaves values outside a nonzero subrange unchanged",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "f52890d1649f45a7e7614803eac29b0e85985af3",
+              "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed11",
+              "passed": true,
+              "tests": [
+                9,
+                9,
+                0,
+                0,
+                [
+                  [
+                    "can get the minimum of one number",
+                    true
+                  ],
+                  [
+                    "can get the minimum of three numbers",
+                    true
+                  ],
+                  [
+                    "returns NaN when any value is NaN, wherever it appears",
+                    true
+                  ],
+                  [
+                    "can get the maximum of three numbers",
+                    true
+                  ],
+                  [
+                    "returns NaN when any value is NaN, wherever it appears",
+                    true
+                  ],
+                  [
+                    "can get the extent of one number",
+                    true
+                  ],
+                  [
+                    "can get the extent of three numbers",
+                    true
+                  ],
+                  [
+                    "returns NaN bounds when any value is NaN, wherever it appears",
+                    true
+                  ],
+                  [
+                    "sorted",
+                    true
+                  ]
+                ]
+              ]
+            }
+          ],
+          "model": "Cell-Genesis-35B-Hereditary",
+          "profile": "halo-sft",
+          "checkpoint": "2138510db831f14b06823a46745802062b0c23037666f64f299e2d8f8998d6a1",
+          "root_seed": 11,
+          "policy_sha256": "51f5966f3ce4ed5eaa0cda1aa7e0a4dcb94349a15ef826e7f1bd9c223d4e17a5",
+          "panel": "reserve"
+        },
+        "Cell-Genesis-35B-Hereditary/29": {
+          "n_pass": 6,
+          "attempts": 11,
+          "scores": [
+            {
+              "id": "13530b2557022647f8164d01ed9c9deeb14dbf1f",
+              "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed29",
+              "passed": true,
+              "tests": [
+                7,
+                7,
+                0,
+                0,
+                [
+                  [
+                    "x is dominated by y",
+                    true
+                  ],
+                  [
+                    "y is dominated by x",
+                    true
+                  ],
+                  [
+                    "x and y are interleaved",
+                    true
+                  ],
+                  [
+                    "x and y overlap at one value",
+                    true
+                  ],
+                  [
+                    "trailing tied ranks are handled correctly",
+                    true
+                  ],
+                  [
+                    "multiple separate tied groups are handled correctly",
+                    true
+                  ],
+                  [
+                    "empty input throws",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "20c4b1246754e4e9b22568a85ff12428195bc1ac",
+              "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed29",
+              "passed": true,
+              "tests": [
+                4,
+                4,
+                0,
+                0,
+                [
+                  [
+                    "can get proper quantiles of an even-length list",
+                    true
+                  ],
+                  [
+                    "can get proper quantiles of an odd-length list",
+                    true
+                  ],
+                  [
+                    "interpolates finite extreme values when their difference overflows",
+                    true
+                  ],
+                  [
+                    "preserves ordinary interpolation and non-finite and signed-zero behavior",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "361180e44f52604802a5ca655db7fc07ec29188a",
+              "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed29",
+              "passed": false,
+              "tests": [
+                1,
+                0,
+                1,
+                0,
+                [
+                  [
+                    "/tmp/grade/repo/test/permutations_heap.test.js",
+                    false
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "43e343916c3829e0f56d3e67c6f79fe9e9a5cec7",
+              "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed29",
+              "passed": true,
+              "tests": [
+                6,
+                6,
+                0,
+                0,
+                [
+                  [
+                    "makes an easy call with one training round",
+                    true
+                  ],
+                  [
+                    "makes fify-fifty call",
+                    true
+                  ],
+                  [
+                    "makes seventy-five/twenty-five call",
+                    true
+                  ],
+                  [
+                    "tests multiple properties",
+                    true
+                  ],
+                  [
+                    "classifies multiple things",
+                    true
+                  ],
+                  [
+                    "sums the scores of every property in the item",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "48b4edd39f924622c6b4274afa7bf8661c3233ff",
+              "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed29",
+              "passed": false,
+              "tests": [
+                2,
+                0,
+                2,
+                0,
+                [
+                  [
+                    "/tmp/grade/repo/test/combinations.test.js",
+                    false
+                  ],
+                  [
+                    "/tmp/grade/repo/test/combinations_replacement.test.js",
+                    false
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "5b73a3c65243d6658511dc64ae25ed73774d349e",
+              "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed29",
+              "passed": true,
+              "tests": [
+                1,
+                1,
+                0,
+                0,
+                [
+                  [
+                    "has the published upper-tail critical value at 25 degrees of freedom",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "a7b0357b8da0f4f4061e9600d2864698fdf660c6",
+              "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed29",
+              "passed": true,
+              "tests": [
+                7,
+                7,
+                0,
+                0,
+                [
+                  [
+                    "agrees with rootMeanSquare on ordinary input",
+                    true
+                  ],
+                  [
+                    "stays finite where the squares leave range",
+                    true
+                  ],
+                  [
+                    "stays nonzero where the squares underflow",
+                    true
+                  ],
+                  [
+                    "reports infinite and missing values as rootMeanSquare does",
+                    true
+                  ],
+                  [
+                    "propagates NaN when the other values are zero",
+                    true
+                  ],
+                  [
+                    "propagates NaN alongside infinite values",
+                    true
+                  ],
+                  [
+                    "throws on empty input",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "e8518facddde8f5a41eabd7fc92fffbb62aeb1f0",
+              "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed29",
+              "passed": false,
+              "tests": [
+                3,
+                1,
+                2,
+                2,
+                [
+                  [
+                    "all entries are numeric",
+                    true
+                  ],
+                  [
+                    "matches published values where the series converges slowest",
+                    false
+                  ],
+                  [
+                    "negative z stays the complement of positive z",
+                    false
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "ec2cfc744b1ae33117eeaf24abc30dad73f69581",
+              "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed29",
+              "passed": false,
+              "tests": [
+                1,
+                0,
+                1,
+                0,
+                [
+                  [
+                    "/tmp/grade/repo/test/silhouette.test.js",
+                    false
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "f364089afeb65774b72f0a7c303f6407d0f90d4d",
+              "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed29",
+              "passed": false,
+              "tests": [
+                9,
+                8,
+                1,
+                1,
+                [
+                  [
+                    "quickselect",
+                    true
+                  ],
+                  [
+                    "quickselect long arrays",
+                    true
+                  ],
+                  [
+                    "quickselect long arrays L35 coverage",
+                    true
+                  ],
+                  [
+                    "quickselect preserves a range ending at zero",
+                    true
+                  ],
+                  [
+                    "quickselect preserves a zero right bound when left is omitted",
+                    true
+                  ],
+                  [
+                    "quickselect defaults an omitted right bound to the end",
+                    true
+                  ],
+                  [
+                    "quickselect defaults an undefined right bound to the end",
+                    true
+                  ],
+                  [
+                    "quickselect defaults a null right bound to the end",
+                    false
+                  ],
+                  [
+                    "quickselect leaves values outside a nonzero subrange unchanged",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "f52890d1649f45a7e7614803eac29b0e85985af3",
+              "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed29",
+              "passed": true,
+              "tests": [
+                9,
+                9,
+                0,
+                0,
+                [
+                  [
+                    "can get the minimum of one number",
+                    true
+                  ],
+                  [
+                    "can get the minimum of three numbers",
+                    true
+                  ],
+                  [
+                    "returns NaN when any value is NaN, wherever it appears",
+                    true
+                  ],
+                  [
+                    "can get the maximum of three numbers",
+                    true
+                  ],
+                  [
+                    "returns NaN when any value is NaN, wherever it appears",
+                    true
+                  ],
+                  [
+                    "can get the extent of one number",
+                    true
+                  ],
+                  [
+                    "can get the extent of three numbers",
+                    true
+                  ],
+                  [
+                    "returns NaN bounds when any value is NaN, wherever it appears",
+                    true
+                  ],
+                  [
+                    "sorted",
+                    true
+                  ]
+                ]
+              ]
+            }
+          ],
+          "model": "Cell-Genesis-35B-Hereditary",
+          "profile": "halo-sft",
+          "checkpoint": "2138510db831f14b06823a46745802062b0c23037666f64f299e2d8f8998d6a1",
+          "root_seed": 29,
+          "policy_sha256": "51f5966f3ce4ed5eaa0cda1aa7e0a4dcb94349a15ef826e7f1bd9c223d4e17a5",
+          "panel": "reserve"
+        },
+        "Cell-Genesis-35B-Hereditary/47": {
+          "n_pass": 8,
+          "attempts": 11,
+          "scores": [
+            {
+              "id": "13530b2557022647f8164d01ed9c9deeb14dbf1f",
+              "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed47",
+              "passed": true,
+              "tests": [
+                7,
+                7,
+                0,
+                0,
+                [
+                  [
+                    "x is dominated by y",
+                    true
+                  ],
+                  [
+                    "y is dominated by x",
+                    true
+                  ],
+                  [
+                    "x and y are interleaved",
+                    true
+                  ],
+                  [
+                    "x and y overlap at one value",
+                    true
+                  ],
+                  [
+                    "trailing tied ranks are handled correctly",
+                    true
+                  ],
+                  [
+                    "multiple separate tied groups are handled correctly",
+                    true
+                  ],
+                  [
+                    "empty input throws",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "20c4b1246754e4e9b22568a85ff12428195bc1ac",
+              "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed47",
+              "passed": true,
+              "tests": [
+                4,
+                4,
+                0,
+                0,
+                [
+                  [
+                    "can get proper quantiles of an even-length list",
+                    true
+                  ],
+                  [
+                    "can get proper quantiles of an odd-length list",
+                    true
+                  ],
+                  [
+                    "interpolates finite extreme values when their difference overflows",
+                    true
+                  ],
+                  [
+                    "preserves ordinary interpolation and non-finite and signed-zero behavior",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "361180e44f52604802a5ca655db7fc07ec29188a",
+              "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed47",
+              "passed": true,
+              "tests": [
+                4,
+                4,
+                0,
+                0,
+                [
+                  [
+                    "generates 1 permutation",
+                    true
+                  ],
+                  [
+                    "generates 1, 2, 3 permutations",
+                    true
+                  ],
+                  [
+                    "does not mutate the input array",
+                    true
+                  ],
+                  [
+                    "handles frozen arrays",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "43e343916c3829e0f56d3e67c6f79fe9e9a5cec7",
+              "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed47",
+              "passed": true,
+              "tests": [
+                6,
+                6,
+                0,
+                0,
+                [
+                  [
+                    "makes an easy call with one training round",
+                    true
+                  ],
+                  [
+                    "makes fify-fifty call",
+                    true
+                  ],
+                  [
+                    "makes seventy-five/twenty-five call",
+                    true
+                  ],
+                  [
+                    "tests multiple properties",
+                    true
+                  ],
+                  [
+                    "classifies multiple things",
+                    true
+                  ],
+                  [
+                    "sums the scores of every property in the item",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "48b4edd39f924622c6b4274afa7bf8661c3233ff",
+              "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed47",
+              "passed": false,
+              "tests": [
+                2,
+                0,
+                2,
+                0,
+                [
+                  [
+                    "/tmp/grade/repo/test/combinations.test.js",
+                    false
+                  ],
+                  [
+                    "/tmp/grade/repo/test/combinations_replacement.test.js",
+                    false
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "5b73a3c65243d6658511dc64ae25ed73774d349e",
+              "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed47",
+              "passed": true,
+              "tests": [
+                1,
+                1,
+                0,
+                0,
+                [
+                  [
+                    "has the published upper-tail critical value at 25 degrees of freedom",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "a7b0357b8da0f4f4061e9600d2864698fdf660c6",
+              "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed47",
+              "passed": true,
+              "tests": [
+                7,
+                7,
+                0,
+                0,
+                [
+                  [
+                    "agrees with rootMeanSquare on ordinary input",
+                    true
+                  ],
+                  [
+                    "stays finite where the squares leave range",
+                    true
+                  ],
+                  [
+                    "stays nonzero where the squares underflow",
+                    true
+                  ],
+                  [
+                    "reports infinite and missing values as rootMeanSquare does",
+                    true
+                  ],
+                  [
+                    "propagates NaN when the other values are zero",
+                    true
+                  ],
+                  [
+                    "propagates NaN alongside infinite values",
+                    true
+                  ],
+                  [
+                    "throws on empty input",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "e8518facddde8f5a41eabd7fc92fffbb62aeb1f0",
+              "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed47",
+              "passed": false,
+              "tests": [
+                3,
+                1,
+                2,
+                2,
+                [
+                  [
+                    "all entries are numeric",
+                    true
+                  ],
+                  [
+                    "matches published values where the series converges slowest",
+                    false
+                  ],
+                  [
+                    "negative z stays the complement of positive z",
+                    false
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "ec2cfc744b1ae33117eeaf24abc30dad73f69581",
+              "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed47",
+              "passed": true,
+              "tests": [
+                6,
+                6,
+                0,
+                0,
+                [
+                  [
+                    "Requires equal-sized arrays",
+                    true
+                  ],
+                  [
+                    "Single cluster of one point has metric 0",
+                    true
+                  ],
+                  [
+                    "Single cluster of two points has metric 1.0",
+                    true
+                  ],
+                  [
+                    "Two clusters with one point each has metric 0.0",
+                    true
+                  ],
+                  [
+                    "Two clusters with two points each has metric 0.6",
+                    true
+                  ],
+                  [
+                    "A singleton cluster has silhouette value 0, not NaN",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "f364089afeb65774b72f0a7c303f6407d0f90d4d",
+              "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed47",
+              "passed": false,
+              "tests": [
+                9,
+                8,
+                1,
+                1,
+                [
+                  [
+                    "quickselect",
+                    true
+                  ],
+                  [
+                    "quickselect long arrays",
+                    true
+                  ],
+                  [
+                    "quickselect long arrays L35 coverage",
+                    true
+                  ],
+                  [
+                    "quickselect preserves a range ending at zero",
+                    true
+                  ],
+                  [
+                    "quickselect preserves a zero right bound when left is omitted",
+                    true
+                  ],
+                  [
+                    "quickselect defaults an omitted right bound to the end",
+                    true
+                  ],
+                  [
+                    "quickselect defaults an undefined right bound to the end",
+                    true
+                  ],
+                  [
+                    "quickselect defaults a null right bound to the end",
+                    false
+                  ],
+                  [
+                    "quickselect leaves values outside a nonzero subrange unchanged",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "f52890d1649f45a7e7614803eac29b0e85985af3",
+              "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed47",
+              "passed": true,
+              "tests": [
+                9,
+                9,
+                0,
+                0,
+                [
+                  [
+                    "can get the minimum of one number",
+                    true
+                  ],
+                  [
+                    "can get the minimum of three numbers",
+                    true
+                  ],
+                  [
+                    "returns NaN when any value is NaN, wherever it appears",
+                    true
+                  ],
+                  [
+                    "can get the maximum of three numbers",
+                    true
+                  ],
+                  [
+                    "returns NaN when any value is NaN, wherever it appears",
+                    true
+                  ],
+                  [
+                    "can get the extent of one number",
+                    true
+                  ],
+                  [
+                    "can get the extent of three numbers",
+                    true
+                  ],
+                  [
+                    "returns NaN bounds when any value is NaN, wherever it appears",
+                    true
+                  ],
+                  [
+                    "sorted",
+                    true
+                  ]
+                ]
+              ]
+            }
+          ],
+          "model": "Cell-Genesis-35B-Hereditary",
+          "profile": "halo-sft",
+          "checkpoint": "2138510db831f14b06823a46745802062b0c23037666f64f299e2d8f8998d6a1",
+          "root_seed": 47,
+          "policy_sha256": "51f5966f3ce4ed5eaa0cda1aa7e0a4dcb94349a15ef826e7f1bd9c223d4e17a5",
+          "panel": "reserve"
+        },
+        "Qwen4-Ancestral/11": {
+          "n_pass": 10,
+          "attempts": 11,
+          "scores": [
+            {
+              "id": "13530b2557022647f8164d01ed9c9deeb14dbf1f",
+              "variant": "Qwen4-Ancestral-base-seed11",
+              "passed": true,
+              "tests": [
+                7,
+                7,
+                0,
+                0,
+                [
+                  [
+                    "x is dominated by y",
+                    true
+                  ],
+                  [
+                    "y is dominated by x",
+                    true
+                  ],
+                  [
+                    "x and y are interleaved",
+                    true
+                  ],
+                  [
+                    "x and y overlap at one value",
+                    true
+                  ],
+                  [
+                    "trailing tied ranks are handled correctly",
+                    true
+                  ],
+                  [
+                    "multiple separate tied groups are handled correctly",
+                    true
+                  ],
+                  [
+                    "empty input throws",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "20c4b1246754e4e9b22568a85ff12428195bc1ac",
+              "variant": "Qwen4-Ancestral-base-seed11",
+              "passed": true,
+              "tests": [
+                4,
+                4,
+                0,
+                0,
+                [
+                  [
+                    "can get proper quantiles of an even-length list",
+                    true
+                  ],
+                  [
+                    "can get proper quantiles of an odd-length list",
+                    true
+                  ],
+                  [
+                    "interpolates finite extreme values when their difference overflows",
+                    true
+                  ],
+                  [
+                    "preserves ordinary interpolation and non-finite and signed-zero behavior",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "361180e44f52604802a5ca655db7fc07ec29188a",
+              "variant": "Qwen4-Ancestral-base-seed11",
+              "passed": true,
+              "tests": [
+                4,
+                4,
+                0,
+                0,
+                [
+                  [
+                    "generates 1 permutation",
+                    true
+                  ],
+                  [
+                    "generates 1, 2, 3 permutations",
+                    true
+                  ],
+                  [
+                    "does not mutate the input array",
+                    true
+                  ],
+                  [
+                    "handles frozen arrays",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "43e343916c3829e0f56d3e67c6f79fe9e9a5cec7",
+              "variant": "Qwen4-Ancestral-base-seed11",
+              "passed": true,
+              "tests": [
+                6,
+                6,
+                0,
+                0,
+                [
+                  [
+                    "makes an easy call with one training round",
+                    true
+                  ],
+                  [
+                    "makes fify-fifty call",
+                    true
+                  ],
+                  [
+                    "makes seventy-five/twenty-five call",
+                    true
+                  ],
+                  [
+                    "tests multiple properties",
+                    true
+                  ],
+                  [
+                    "classifies multiple things",
+                    true
+                  ],
+                  [
+                    "sums the scores of every property in the item",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "48b4edd39f924622c6b4274afa7bf8661c3233ff",
+              "variant": "Qwen4-Ancestral-base-seed11",
+              "passed": true,
+              "tests": [
+                10,
+                10,
+                0,
+                0,
+                [
+                  [
+                    "generates one empty combination when choosing zero objects",
+                    true
+                  ],
+                  [
+                    "generates one empty combination from an empty collection",
+                    true
+                  ],
+                  [
+                    "has no positive-length combinations of an empty collection",
+                    true
+                  ],
+                  [
+                    "generates 1 permutation",
+                    true
+                  ],
+                  [
+                    "generates combinations of 1,2,3 choosing two at a time",
+                    true
+                  ],
+                  [
+                    "generates one empty combination when choosing zero objects",
+                    true
+                  ],
+                  [
+                    "generates one empty combination from an empty collection",
+                    true
+                  ],
+                  [
+                    "has no positive-length combinations of an empty collection",
+                    true
+                  ],
+                  [
+                    "generates 1 permutation",
+                    true
+                  ],
+                  [
+                    "generates combinations of 1,2 choosing two at a time, with replacement",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "5b73a3c65243d6658511dc64ae25ed73774d349e",
+              "variant": "Qwen4-Ancestral-base-seed11",
+              "passed": true,
+              "tests": [
+                1,
+                1,
+                0,
+                0,
+                [
+                  [
+                    "has the published upper-tail critical value at 25 degrees of freedom",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "a7b0357b8da0f4f4061e9600d2864698fdf660c6",
+              "variant": "Qwen4-Ancestral-base-seed11",
+              "passed": true,
+              "tests": [
+                7,
+                7,
+                0,
+                0,
+                [
+                  [
+                    "agrees with rootMeanSquare on ordinary input",
+                    true
+                  ],
+                  [
+                    "stays finite where the squares leave range",
+                    true
+                  ],
+                  [
+                    "stays nonzero where the squares underflow",
+                    true
+                  ],
+                  [
+                    "reports infinite and missing values as rootMeanSquare does",
+                    true
+                  ],
+                  [
+                    "propagates NaN when the other values are zero",
+                    true
+                  ],
+                  [
+                    "propagates NaN alongside infinite values",
+                    true
+                  ],
+                  [
+                    "throws on empty input",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "e8518facddde8f5a41eabd7fc92fffbb62aeb1f0",
+              "variant": "Qwen4-Ancestral-base-seed11",
+              "passed": true,
+              "tests": [
+                3,
+                3,
+                0,
+                0,
+                [
+                  [
+                    "all entries are numeric",
+                    true
+                  ],
+                  [
+                    "matches published values where the series converges slowest",
+                    true
+                  ],
+                  [
+                    "negative z stays the complement of positive z",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "ec2cfc744b1ae33117eeaf24abc30dad73f69581",
+              "variant": "Qwen4-Ancestral-base-seed11",
+              "passed": true,
+              "tests": [
+                6,
+                6,
+                0,
+                0,
+                [
+                  [
+                    "Requires equal-sized arrays",
+                    true
+                  ],
+                  [
+                    "Single cluster of one point has metric 0",
+                    true
+                  ],
+                  [
+                    "Single cluster of two points has metric 1.0",
+                    true
+                  ],
+                  [
+                    "Two clusters with one point each has metric 0.0",
+                    true
+                  ],
+                  [
+                    "Two clusters with two points each has metric 0.6",
+                    true
+                  ],
+                  [
+                    "A singleton cluster has silhouette value 0, not NaN",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "f364089afeb65774b72f0a7c303f6407d0f90d4d",
+              "variant": "Qwen4-Ancestral-base-seed11",
+              "passed": false,
+              "tests": [
+                9,
+                8,
+                1,
+                1,
+                [
+                  [
+                    "quickselect",
+                    true
+                  ],
+                  [
+                    "quickselect long arrays",
+                    true
+                  ],
+                  [
+                    "quickselect long arrays L35 coverage",
+                    true
+                  ],
+                  [
+                    "quickselect preserves a range ending at zero",
+                    true
+                  ],
+                  [
+                    "quickselect preserves a zero right bound when left is omitted",
+                    true
+                  ],
+                  [
+                    "quickselect defaults an omitted right bound to the end",
+                    true
+                  ],
+                  [
+                    "quickselect defaults an undefined right bound to the end",
+                    true
+                  ],
+                  [
+                    "quickselect defaults a null right bound to the end",
+                    false
+                  ],
+                  [
+                    "quickselect leaves values outside a nonzero subrange unchanged",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "f52890d1649f45a7e7614803eac29b0e85985af3",
+              "variant": "Qwen4-Ancestral-base-seed11",
+              "passed": true,
+              "tests": [
+                9,
+                9,
+                0,
+                0,
+                [
+                  [
+                    "can get the minimum of one number",
+                    true
+                  ],
+                  [
+                    "can get the minimum of three numbers",
+                    true
+                  ],
+                  [
+                    "returns NaN when any value is NaN, wherever it appears",
+                    true
+                  ],
+                  [
+                    "can get the maximum of three numbers",
+                    true
+                  ],
+                  [
+                    "returns NaN when any value is NaN, wherever it appears",
+                    true
+                  ],
+                  [
+                    "can get the extent of one number",
+                    true
+                  ],
+                  [
+                    "can get the extent of three numbers",
+                    true
+                  ],
+                  [
+                    "returns NaN bounds when any value is NaN, wherever it appears",
+                    true
+                  ],
+                  [
+                    "sorted",
+                    true
+                  ]
+                ]
+              ]
+            }
+          ],
+          "model": "Qwen4-Ancestral",
+          "profile": "base",
+          "checkpoint": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+          "root_seed": 11,
+          "policy_sha256": "51f5966f3ce4ed5eaa0cda1aa7e0a4dcb94349a15ef826e7f1bd9c223d4e17a5",
+          "panel": "reserve"
+        },
+        "Qwen4-Ancestral/29": {
+          "n_pass": 8,
+          "attempts": 11,
+          "scores": [
+            {
+              "id": "13530b2557022647f8164d01ed9c9deeb14dbf1f",
+              "variant": "Qwen4-Ancestral-base-seed29",
+              "passed": true,
+              "tests": [
+                7,
+                7,
+                0,
+                0,
+                [
+                  [
+                    "x is dominated by y",
+                    true
+                  ],
+                  [
+                    "y is dominated by x",
+                    true
+                  ],
+                  [
+                    "x and y are interleaved",
+                    true
+                  ],
+                  [
+                    "x and y overlap at one value",
+                    true
+                  ],
+                  [
+                    "trailing tied ranks are handled correctly",
+                    true
+                  ],
+                  [
+                    "multiple separate tied groups are handled correctly",
+                    true
+                  ],
+                  [
+                    "empty input throws",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "20c4b1246754e4e9b22568a85ff12428195bc1ac",
+              "variant": "Qwen4-Ancestral-base-seed29",
+              "passed": true,
+              "tests": [
+                4,
+                4,
+                0,
+                0,
+                [
+                  [
+                    "can get proper quantiles of an even-length list",
+                    true
+                  ],
+                  [
+                    "can get proper quantiles of an odd-length list",
+                    true
+                  ],
+                  [
+                    "interpolates finite extreme values when their difference overflows",
+                    true
+                  ],
+                  [
+                    "preserves ordinary interpolation and non-finite and signed-zero behavior",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "361180e44f52604802a5ca655db7fc07ec29188a",
+              "variant": "Qwen4-Ancestral-base-seed29",
+              "passed": false,
+              "tests": [
+                1,
+                0,
+                1,
+                0,
+                [
+                  [
+                    "/tmp/grade/repo/test/permutations_heap.test.js",
+                    false
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "43e343916c3829e0f56d3e67c6f79fe9e9a5cec7",
+              "variant": "Qwen4-Ancestral-base-seed29",
+              "passed": true,
+              "tests": [
+                6,
+                6,
+                0,
+                0,
+                [
+                  [
+                    "makes an easy call with one training round",
+                    true
+                  ],
+                  [
+                    "makes fify-fifty call",
+                    true
+                  ],
+                  [
+                    "makes seventy-five/twenty-five call",
+                    true
+                  ],
+                  [
+                    "tests multiple properties",
+                    true
+                  ],
+                  [
+                    "classifies multiple things",
+                    true
+                  ],
+                  [
+                    "sums the scores of every property in the item",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "48b4edd39f924622c6b4274afa7bf8661c3233ff",
+              "variant": "Qwen4-Ancestral-base-seed29",
+              "passed": true,
+              "tests": [
+                10,
+                10,
+                0,
+                0,
+                [
+                  [
+                    "generates one empty combination when choosing zero objects",
+                    true
+                  ],
+                  [
+                    "generates one empty combination from an empty collection",
+                    true
+                  ],
+                  [
+                    "has no positive-length combinations of an empty collection",
+                    true
+                  ],
+                  [
+                    "generates 1 permutation",
+                    true
+                  ],
+                  [
+                    "generates combinations of 1,2,3 choosing two at a time",
+                    true
+                  ],
+                  [
+                    "generates one empty combination when choosing zero objects",
+                    true
+                  ],
+                  [
+                    "generates one empty combination from an empty collection",
+                    true
+                  ],
+                  [
+                    "has no positive-length combinations of an empty collection",
+                    true
+                  ],
+                  [
+                    "generates 1 permutation",
+                    true
+                  ],
+                  [
+                    "generates combinations of 1,2 choosing two at a time, with replacement",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "5b73a3c65243d6658511dc64ae25ed73774d349e",
+              "variant": "Qwen4-Ancestral-base-seed29",
+              "passed": true,
+              "tests": [
+                1,
+                1,
+                0,
+                0,
+                [
+                  [
+                    "has the published upper-tail critical value at 25 degrees of freedom",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "a7b0357b8da0f4f4061e9600d2864698fdf660c6",
+              "variant": "Qwen4-Ancestral-base-seed29",
+              "passed": true,
+              "tests": [
+                7,
+                7,
+                0,
+                0,
+                [
+                  [
+                    "agrees with rootMeanSquare on ordinary input",
+                    true
+                  ],
+                  [
+                    "stays finite where the squares leave range",
+                    true
+                  ],
+                  [
+                    "stays nonzero where the squares underflow",
+                    true
+                  ],
+                  [
+                    "reports infinite and missing values as rootMeanSquare does",
+                    true
+                  ],
+                  [
+                    "propagates NaN when the other values are zero",
+                    true
+                  ],
+                  [
+                    "propagates NaN alongside infinite values",
+                    true
+                  ],
+                  [
+                    "throws on empty input",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "e8518facddde8f5a41eabd7fc92fffbb62aeb1f0",
+              "variant": "Qwen4-Ancestral-base-seed29",
+              "passed": false,
+              "tests": [
+                3,
+                1,
+                2,
+                2,
+                [
+                  [
+                    "all entries are numeric",
+                    true
+                  ],
+                  [
+                    "matches published values where the series converges slowest",
+                    false
+                  ],
+                  [
+                    "negative z stays the complement of positive z",
+                    false
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "ec2cfc744b1ae33117eeaf24abc30dad73f69581",
+              "variant": "Qwen4-Ancestral-base-seed29",
+              "passed": true,
+              "tests": [
+                6,
+                6,
+                0,
+                0,
+                [
+                  [
+                    "Requires equal-sized arrays",
+                    true
+                  ],
+                  [
+                    "Single cluster of one point has metric 0",
+                    true
+                  ],
+                  [
+                    "Single cluster of two points has metric 1.0",
+                    true
+                  ],
+                  [
+                    "Two clusters with one point each has metric 0.0",
+                    true
+                  ],
+                  [
+                    "Two clusters with two points each has metric 0.6",
+                    true
+                  ],
+                  [
+                    "A singleton cluster has silhouette value 0, not NaN",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "f364089afeb65774b72f0a7c303f6407d0f90d4d",
+              "variant": "Qwen4-Ancestral-base-seed29",
+              "passed": false,
+              "tests": [
+                9,
+                8,
+                1,
+                1,
+                [
+                  [
+                    "quickselect",
+                    true
+                  ],
+                  [
+                    "quickselect long arrays",
+                    true
+                  ],
+                  [
+                    "quickselect long arrays L35 coverage",
+                    true
+                  ],
+                  [
+                    "quickselect preserves a range ending at zero",
+                    true
+                  ],
+                  [
+                    "quickselect preserves a zero right bound when left is omitted",
+                    true
+                  ],
+                  [
+                    "quickselect defaults an omitted right bound to the end",
+                    true
+                  ],
+                  [
+                    "quickselect defaults an undefined right bound to the end",
+                    true
+                  ],
+                  [
+                    "quickselect defaults a null right bound to the end",
+                    false
+                  ],
+                  [
+                    "quickselect leaves values outside a nonzero subrange unchanged",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "f52890d1649f45a7e7614803eac29b0e85985af3",
+              "variant": "Qwen4-Ancestral-base-seed29",
+              "passed": true,
+              "tests": [
+                9,
+                9,
+                0,
+                0,
+                [
+                  [
+                    "can get the minimum of one number",
+                    true
+                  ],
+                  [
+                    "can get the minimum of three numbers",
+                    true
+                  ],
+                  [
+                    "returns NaN when any value is NaN, wherever it appears",
+                    true
+                  ],
+                  [
+                    "can get the maximum of three numbers",
+                    true
+                  ],
+                  [
+                    "returns NaN when any value is NaN, wherever it appears",
+                    true
+                  ],
+                  [
+                    "can get the extent of one number",
+                    true
+                  ],
+                  [
+                    "can get the extent of three numbers",
+                    true
+                  ],
+                  [
+                    "returns NaN bounds when any value is NaN, wherever it appears",
+                    true
+                  ],
+                  [
+                    "sorted",
+                    true
+                  ]
+                ]
+              ]
+            }
+          ],
+          "model": "Qwen4-Ancestral",
+          "profile": "base",
+          "checkpoint": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+          "root_seed": 29,
+          "policy_sha256": "51f5966f3ce4ed5eaa0cda1aa7e0a4dcb94349a15ef826e7f1bd9c223d4e17a5",
+          "panel": "reserve"
+        },
+        "Qwen4-Ancestral/47": {
+          "n_pass": 8,
+          "attempts": 11,
+          "scores": [
+            {
+              "id": "13530b2557022647f8164d01ed9c9deeb14dbf1f",
+              "variant": "Qwen4-Ancestral-base-seed47",
+              "passed": true,
+              "tests": [
+                7,
+                7,
+                0,
+                0,
+                [
+                  [
+                    "x is dominated by y",
+                    true
+                  ],
+                  [
+                    "y is dominated by x",
+                    true
+                  ],
+                  [
+                    "x and y are interleaved",
+                    true
+                  ],
+                  [
+                    "x and y overlap at one value",
+                    true
+                  ],
+                  [
+                    "trailing tied ranks are handled correctly",
+                    true
+                  ],
+                  [
+                    "multiple separate tied groups are handled correctly",
+                    true
+                  ],
+                  [
+                    "empty input throws",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "20c4b1246754e4e9b22568a85ff12428195bc1ac",
+              "variant": "Qwen4-Ancestral-base-seed47",
+              "passed": true,
+              "tests": [
+                4,
+                4,
+                0,
+                0,
+                [
+                  [
+                    "can get proper quantiles of an even-length list",
+                    true
+                  ],
+                  [
+                    "can get proper quantiles of an odd-length list",
+                    true
+                  ],
+                  [
+                    "interpolates finite extreme values when their difference overflows",
+                    true
+                  ],
+                  [
+                    "preserves ordinary interpolation and non-finite and signed-zero behavior",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "361180e44f52604802a5ca655db7fc07ec29188a",
+              "variant": "Qwen4-Ancestral-base-seed47",
+              "passed": false,
+              "tests": [
+                1,
+                0,
+                1,
+                0,
+                [
+                  [
+                    "/tmp/grade/repo/test/permutations_heap.test.js",
+                    false
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "43e343916c3829e0f56d3e67c6f79fe9e9a5cec7",
+              "variant": "Qwen4-Ancestral-base-seed47",
+              "passed": true,
+              "tests": [
+                6,
+                6,
+                0,
+                0,
+                [
+                  [
+                    "makes an easy call with one training round",
+                    true
+                  ],
+                  [
+                    "makes fify-fifty call",
+                    true
+                  ],
+                  [
+                    "makes seventy-five/twenty-five call",
+                    true
+                  ],
+                  [
+                    "tests multiple properties",
+                    true
+                  ],
+                  [
+                    "classifies multiple things",
+                    true
+                  ],
+                  [
+                    "sums the scores of every property in the item",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "48b4edd39f924622c6b4274afa7bf8661c3233ff",
+              "variant": "Qwen4-Ancestral-base-seed47",
+              "passed": true,
+              "tests": [
+                10,
+                10,
+                0,
+                0,
+                [
+                  [
+                    "generates one empty combination when choosing zero objects",
+                    true
+                  ],
+                  [
+                    "generates one empty combination from an empty collection",
+                    true
+                  ],
+                  [
+                    "has no positive-length combinations of an empty collection",
+                    true
+                  ],
+                  [
+                    "generates 1 permutation",
+                    true
+                  ],
+                  [
+                    "generates combinations of 1,2,3 choosing two at a time",
+                    true
+                  ],
+                  [
+                    "generates one empty combination when choosing zero objects",
+                    true
+                  ],
+                  [
+                    "generates one empty combination from an empty collection",
+                    true
+                  ],
+                  [
+                    "has no positive-length combinations of an empty collection",
+                    true
+                  ],
+                  [
+                    "generates 1 permutation",
+                    true
+                  ],
+                  [
+                    "generates combinations of 1,2 choosing two at a time, with replacement",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "5b73a3c65243d6658511dc64ae25ed73774d349e",
+              "variant": "Qwen4-Ancestral-base-seed47",
+              "passed": true,
+              "tests": [
+                1,
+                1,
+                0,
+                0,
+                [
+                  [
+                    "has the published upper-tail critical value at 25 degrees of freedom",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "a7b0357b8da0f4f4061e9600d2864698fdf660c6",
+              "variant": "Qwen4-Ancestral-base-seed47",
+              "passed": true,
+              "tests": [
+                7,
+                7,
+                0,
+                0,
+                [
+                  [
+                    "agrees with rootMeanSquare on ordinary input",
+                    true
+                  ],
+                  [
+                    "stays finite where the squares leave range",
+                    true
+                  ],
+                  [
+                    "stays nonzero where the squares underflow",
+                    true
+                  ],
+                  [
+                    "reports infinite and missing values as rootMeanSquare does",
+                    true
+                  ],
+                  [
+                    "propagates NaN when the other values are zero",
+                    true
+                  ],
+                  [
+                    "propagates NaN alongside infinite values",
+                    true
+                  ],
+                  [
+                    "throws on empty input",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "e8518facddde8f5a41eabd7fc92fffbb62aeb1f0",
+              "variant": "Qwen4-Ancestral-base-seed47",
+              "passed": false,
+              "tests": [
+                1,
+                0,
+                1,
+                0,
+                [
+                  [
+                    "/tmp/grade/repo/test/standard_normal_table.test.js",
+                    false
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "ec2cfc744b1ae33117eeaf24abc30dad73f69581",
+              "variant": "Qwen4-Ancestral-base-seed47",
+              "passed": true,
+              "tests": [
+                6,
+                6,
+                0,
+                0,
+                [
+                  [
+                    "Requires equal-sized arrays",
+                    true
+                  ],
+                  [
+                    "Single cluster of one point has metric 0",
+                    true
+                  ],
+                  [
+                    "Single cluster of two points has metric 1.0",
+                    true
+                  ],
+                  [
+                    "Two clusters with one point each has metric 0.0",
+                    true
+                  ],
+                  [
+                    "Two clusters with two points each has metric 0.6",
+                    true
+                  ],
+                  [
+                    "A singleton cluster has silhouette value 0, not NaN",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "f364089afeb65774b72f0a7c303f6407d0f90d4d",
+              "variant": "Qwen4-Ancestral-base-seed47",
+              "passed": false,
+              "tests": [
+                9,
+                8,
+                1,
+                1,
+                [
+                  [
+                    "quickselect",
+                    true
+                  ],
+                  [
+                    "quickselect long arrays",
+                    true
+                  ],
+                  [
+                    "quickselect long arrays L35 coverage",
+                    true
+                  ],
+                  [
+                    "quickselect preserves a range ending at zero",
+                    true
+                  ],
+                  [
+                    "quickselect preserves a zero right bound when left is omitted",
+                    true
+                  ],
+                  [
+                    "quickselect defaults an omitted right bound to the end",
+                    true
+                  ],
+                  [
+                    "quickselect defaults an undefined right bound to the end",
+                    true
+                  ],
+                  [
+                    "quickselect defaults a null right bound to the end",
+                    false
+                  ],
+                  [
+                    "quickselect leaves values outside a nonzero subrange unchanged",
+                    true
+                  ]
+                ]
+              ]
+            },
+            {
+              "id": "f52890d1649f45a7e7614803eac29b0e85985af3",
+              "variant": "Qwen4-Ancestral-base-seed47",
+              "passed": true,
+              "tests": [
+                9,
+                9,
+                0,
+                0,
+                [
+                  [
+                    "can get the minimum of one number",
+                    true
+                  ],
+                  [
+                    "can get the minimum of three numbers",
+                    true
+                  ],
+                  [
+                    "returns NaN when any value is NaN, wherever it appears",
+                    true
+                  ],
+                  [
+                    "can get the maximum of three numbers",
+                    true
+                  ],
+                  [
+                    "returns NaN when any value is NaN, wherever it appears",
+                    true
+                  ],
+                  [
+                    "can get the extent of one number",
+                    true
+                  ],
+                  [
+                    "can get the extent of three numbers",
+                    true
+                  ],
+                  [
+                    "returns NaN bounds when any value is NaN, wherever it appears",
+                    true
+                  ],
+                  [
+                    "sorted",
+                    true
+                  ]
+                ]
+              ]
+            }
+          ],
+          "model": "Qwen4-Ancestral",
+          "profile": "base",
+          "checkpoint": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+          "root_seed": 47,
+          "policy_sha256": "51f5966f3ce4ed5eaa0cda1aa7e0a4dcb94349a15ef826e7f1bd9c223d4e17a5",
+          "panel": "reserve"
+        }
+      },
+      "panel": "reserve",
+      "extractor_sha256": "c7f56c3c777e8d5d5962debdda6c200a17900f0dc565582d4f2d5d8a8bb71e0c",
+      "changes": [
+        {
+          "id": "20c4b1246754e4e9b22568a85ff12428195bc1ac",
+          "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed29",
+          "before_sha256": "d0aebfab2dfc740874817ec01a52f397478a9a305d6f5ffd212d285213dd0006",
+          "after_sha256": "e150c1a9dd574d9a99db0ddd9b5234f7053bb1d1bc6b74975e82a435fb50122d"
+        },
+        {
+          "id": "361180e44f52604802a5ca655db7fc07ec29188a",
+          "variant": "Cell-Genesis-35B-Hereditary-halo-sft-seed47",
+          "before_sha256": "10f5830b85d5a053c421495a9489e77803d4fc5af16508b1c596ce9d7242f5a9",
+          "after_sha256": "4c21d8ad0de9d0b65ddaa01941f116454ef7015d97932a4387db1f35697804c4"
+        },
+        {
+          "id": "48b4edd39f924622c6b4274afa7bf8661c3233ff",
+          "variant": "Qwen4-Ancestral-base-seed11",
+          "before_sha256": "e569300e1bceca445150e7fde90b5c95221075e12e4e19a2e179a836fa201dfd",
+          "after_sha256": "6bacc9af4fe1b781bcce589e1c766a7ab2ebd199bcdbe7d95e9bbe4b467ecbde"
+        },
+        {
+          "id": "48b4edd39f924622c6b4274afa7bf8661c3233ff",
+          "variant": "Qwen4-Ancestral-base-seed29",
+          "before_sha256": "b060201885ab761474d333d812db48996574139f922e4a82205e771534ba7457",
+          "after_sha256": "d97a98ed576b3ad5c856e3da3c2e0960eec98604c1085530cfd2877cab2031c0"
+        },
+        {
+          "id": "48b4edd39f924622c6b4274afa7bf8661c3233ff",
+          "variant": "Qwen4-Ancestral-base-seed47",
+          "before_sha256": "60e05b00f684bf7a2a7bd72dd005ebb2c7c272d94a3303a548bbc0bd8b18f4d7",
+          "after_sha256": "d380ac3e302ee8c4cd1f0385acbb989f573acb311f213c6f4eee62273f7ca8d3"
+        }
+      ]
+    }
+  },
+  "transitions": {
+    "base": {
+      "passed_both": 23,
+      "failed_both": 7,
+      "recovered": 3,
+      "regressed": 0
+    },
+    "cell": {
+      "passed_both": 19,
+      "failed_both": 12,
+      "recovered": 2,
+      "regressed": 0
+    }
+  }
+}

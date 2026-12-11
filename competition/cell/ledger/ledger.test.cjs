@@ -54,6 +54,12 @@ test('Importação, consulta de pares, notas e retomada do ledger', { timeout: 6
   for (const e of lowEvaluations) {
     assert.equal((await fetch(url + '/artifact?path=' + encodeURIComponent(e.data.source))).status, 200);
   }
+  const confirmatory = imported.events.filter((e) => e.type === 'evaluation' && e.id.includes('/reserve/'));
+  assert.deepEqual(confirmatory.map((e) => [
+    e.data.scores.pairs.length,
+    e.data.scores.passed['Qwen4-Ancestral'],
+    e.data.scores.passed['Cell-Genesis-35B-Hereditary'],
+  ]), [[33, 23, 19], [33, 26, 21]]);
   assert.equal(
     imported.events.filter((e) => e.type === 'training').flatMap((e) => e.data.points).length,
     130,

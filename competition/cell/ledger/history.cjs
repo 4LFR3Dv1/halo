@@ -266,6 +266,18 @@ function importHistory() {
     title: 'Preservar o placar original e confirmar o efeito do extrator congelado em 11 reparos reservados.',
     source: freezeFile,
   });
+  if (fs.existsSync(path.join(ROOT, reserveFile))) {
+    const confirmed = json(reserveFile);
+    const job = confirmed.generation.runs.at(-1);
+    const reserve = { id: job.id };
+    event(reserve, 'registered', job.started, { title: 'Halo Low · 11 reparos reservados' });
+    event(reserve, 'finished', job.finished, { title: '66 respostas arquivadas', cost: job.estimated_usd }, 'terminal');
+    for (const [key, title] of [['original', 'Reservados · extração original'], ['span', 'Reservados · extrator congelado']]) {
+      const { pairs, passed } = confirmed.scores[key];
+      event(reserve, 'evaluation', confirmed.completed,
+        { title, source: reserveFile, scores: { pairs, passed }, tasks: confirmed.tasks }, 'reserve/' + key);
+    }
+  }
   return {
     studies,
     checkpoints,
