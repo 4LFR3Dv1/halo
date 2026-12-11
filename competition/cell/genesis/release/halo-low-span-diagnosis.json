@@ -1,0 +1,160 @@
+{
+  "kind": "post-hoc output-boundary diagnosis",
+  "model": "Cell-Genesis-35B-Hereditary/halo-sft",
+  "task": "2ed0e965e8ce954b752a9100e123cfb17d03b2cf",
+  "repository": "simple-statistics/simple-statistics",
+  "file": "src/quantile_rank_sorted.js",
+  "reviewed_primary_task": true,
+  "evaluation_receipt": "halo-low-results.json",
+  "tests": {
+    "reference": [
+      4,
+      4,
+      0,
+      0,
+      [
+        [
+          "can get proper quantile ranks",
+          true
+        ],
+        [
+          "throws on empty input instead of returning NaN",
+          true
+        ],
+        [
+          "can get proper quantile ranks",
+          true
+        ],
+        [
+          "throws on empty input instead of returning NaN",
+          true
+        ]
+      ]
+    ],
+    "previous": [
+      4,
+      2,
+      2,
+      2,
+      [
+        [
+          "can get proper quantile ranks",
+          true
+        ],
+        [
+          "throws on empty input instead of returning NaN",
+          false
+        ],
+        [
+          "can get proper quantile ranks",
+          true
+        ],
+        [
+          "throws on empty input instead of returning NaN",
+          false
+        ]
+      ]
+    ]
+  },
+  "diagnostics": [
+    {
+      "seed": 11,
+      "intervention": "removed the unchanged enclosing function declaration",
+      "original": [
+        2,
+        0,
+        2,
+        0,
+        [
+          [
+            "/tmp/grade/repo/test/quantile_rank.test.js",
+            false
+          ],
+          [
+            "/tmp/grade/repo/test/quantile_rank_sorted.test.js",
+            false
+          ]
+        ]
+      ],
+      "isolated": [
+        4,
+        4,
+        0,
+        0,
+        [
+          [
+            "can get proper quantile ranks",
+            true
+          ],
+          [
+            "throws on empty input instead of returning NaN",
+            true
+          ],
+          [
+            "can get proper quantile ranks",
+            true
+          ],
+          [
+            "throws on empty input instead of returning NaN",
+            true
+          ]
+        ]
+      ]
+    },
+    {
+      "seed": 47,
+      "intervention": "removed the unchanged suffix of the function",
+      "original": [
+        2,
+        0,
+        2,
+        0,
+        [
+          [
+            "/tmp/grade/repo/test/quantile_rank.test.js",
+            false
+          ],
+          [
+            "/tmp/grade/repo/test/quantile_rank_sorted.test.js",
+            false
+          ]
+        ]
+      ],
+      "isolated": [
+        4,
+        4,
+        0,
+        0,
+        [
+          [
+            "can get proper quantile ranks",
+            true
+          ],
+          [
+            "throws on empty input instead of returning NaN",
+            true
+          ],
+          [
+            "can get proper quantile ranks",
+            true
+          ],
+          [
+            "throws on empty input instead of returning NaN",
+            true
+          ]
+        ]
+      ]
+    }
+  ],
+  "raw_variants_sha256": "6fe7f094a99cb9cc76ec2f7c93ea0c6f8bbf7be886b1eebc78636296c7b46f87",
+  "judge_receipt": [
+    {
+      "sandbox": "00011e5b-6a81-4f0a-be94-432e4681c4e1",
+      "backend": "daytona",
+      "keys": 6,
+      "completed": "2026-12-11T11:55:31.020194+00:00",
+      "stdout_sha256": "d0a9e835a369c44a5a1f2d9bc5fc7be04ec0048f1e05ca7256026f4f2b0e6252"
+    }
+  ],
+  "use": "Diagnosis only. Keep the original predictions and score. Exclude the diagnostic task from future training and independent evaluation."
+}
