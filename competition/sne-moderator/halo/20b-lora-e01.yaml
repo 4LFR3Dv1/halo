@@ -1,0 +1,48 @@
+# Resolve relative paths from the Halo checkout.
+# moderator.e01_experiment prepare supplies dataset and output paths.
+model_name_or_path: openai/gpt-oss-20b
+model_revision: 6cee5e81ee83917806bbde320786a8fb61efebee
+model_init_kwargs:
+  output_router_logits: true
+  router_aux_loss_coef: 0.001
+
+chat_template: jinja-templates/gpt-oss/gpt-oss-multiturn.jinja
+conversation_field: messages
+force_chat_template: true
+assistant_message_template: <|start|>assistant<|channel|>final<|message|>
+train_on_completions_only: true
+dataset_num_proc: 2
+
+expert_parallel_size: 8
+ep_scope: node
+use_grouped_gemm: true
+max_concurrent_loading: 2
+
+# Hold attention sinks at their pretrained setting in both experimental arms.
+# Eager supports live sinks on Hopper. Unpacked inputs also work on Blackwell.
+reset_sinks: false
+attn_implementation: eager
+packing: false
+max_length: 2048
+gradient_checkpointing: true
+
+use_peft: true
+lora_r: 64
+lora_alpha: 128
+lora_target_modules: [q_proj, k_proj, v_proj, o_proj, gate_up_proj, down_proj]
+merge_expert_lora_on_save: true
+learning_rate: 0.0001
+
+per_device_train_batch_size: 1
+gradient_accumulation_steps: 1
+max_steps: 8
+logging_steps: 1
+logging_first_step: true
+disable_tqdm: true
+save_strategy: steps
+save_steps: 8
+save_only_model: true
+save_total_limit: 1
+report_to: none
+seed: 205
+eval_strategy: "no"

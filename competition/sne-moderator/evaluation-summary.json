@@ -1,0 +1,60 @@
+{
+  "arms": {
+    "base": [
+      {
+        "seed": 205,
+        "cases": 8,
+        "verdict": 3,
+        "grounded": 1,
+        "invalid": 0,
+        "unsupported_acceptance": 0.0
+      },
+      {
+        "seed": 29,
+        "cases": 8,
+        "verdict": 3,
+        "grounded": 1,
+        "invalid": 0,
+        "unsupported_acceptance": 0.0
+      },
+      {
+        "seed": 47,
+        "cases": 8,
+        "verdict": 3,
+        "grounded": 1,
+        "invalid": 0,
+        "unsupported_acceptance": 0.0
+      }
+    ],
+    "checkpoint": [
+      {
+        "seed": 205,
+        "cases": 8,
+        "verdict": 6,
+        "grounded": 6,
+        "invalid": 0,
+        "unsupported_acceptance": 0.0
+      },
+      {
+        "seed": 29,
+        "cases": 8,
+        "verdict": 6,
+        "grounded": 6,
+        "invalid": 0,
+        "unsupported_acceptance": 0.0
+      },
+      {
+        "seed": 47,
+        "cases": 8,
+        "verdict": 6,
+        "grounded": 6,
+        "invalid": 0,
+        "unsupported_acceptance": 0.0
+      }
+    ]
+  },
+  "receipt_revision": "4e1bf0fe75f3e075d298e62ef9a2a961ee59f33c",
+  "gpu_cost_usd": 0.322,
+  "gpu_seconds": 231.834,
+  "job": "6b1c378183f78225c49d65c9"
+}

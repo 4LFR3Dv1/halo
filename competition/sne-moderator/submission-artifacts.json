@@ -1,0 +1,15 @@
+{
+  "model": {
+    "repo": "4lFREDv3/sne-moderator-sm-e01",
+    "type": "model",
+    "revision": "b030d55c13e733d8ef12a0a315d8cd472e8fbc3f",
+    "path": "e01/f76fb5f3574d37595196",
+    "private": true
+  },
+  "dataset": {
+    "repo": "4lFREDv3/sne-moderator-e01-halo-data",
+    "revision": "1d42602f30ec07930a49888a4713e271abd13c72",
+    "type": "dataset",
+    "private": true
+  }
+}

@@ -1,45 +1,23 @@
-# Submission
+# SNE Moderator E01
 
-<!-- One page at most. This file says in words what submission.yaml says in fields, so keep the two in step:
-update this file in the same commit as the manifest, and state no number here that the manifest does not hold. -->
+- Track ft-gpt-oss
+- Partner tracks Baseten and Firecrawl
+- Final fork branch halo-moderator-e01
 
-## Track
+SNE Moderator evaluates whether a technical claim follows from the evidence available for a pinned revision. We trained LoRA on GPT-OSS-20B with Halo SFT using 64 adjudicated E01 examples, then scored the frozen GIBench v1 panel from Flask and Packaging.
 
-- Track: <!-- for example opt-gemma or ft-gpt-oss -->
-- Model: <!-- its Hub ID, for example openai/gpt-oss-20b: the same value as extra.model in submission.yaml -->
-- Category (optimization tracks): <!-- data-processing | tokenization | sft-step-time | async-rl | weight-sync | other -->
-- Reference row (optimization tracks): <!-- the row ID, the same value as extra.reference_row in submission.yaml -->
-- Best-use tracks: <!-- modal, baseten, nebius, openrouter, firecrawl, lovable, white-circle, or none -->
-- Team lead: <!-- @github-handle -->
-- Branch of the public fork that holds the final code: <!-- for example work -->
+## Results
 
-## What changed and why
+On each of three deterministic paired inference repetitions, GPT-OSS-20B scored 1/8 in grounded judgments and SNE Moderator scored 6/8. Verdict accuracy was 3/8 and 6/8 respectively. Neither arm accepted unsupported claims on the panel. The repetitions measure reproducibility on the same eight cases across four pairs. [Measured results](sne-moderator/evaluation-summary.json)
 
-<!-- Three to six sentences: what you changed, where in Halo, and why it is better. -->
+## Reproduction
 
-## Result
+Use the Halo Hopper 1.3.0 image and the benchmark command in the manifest. It checks the template, test lock and exact merged checkpoint. A verified local checkpoint can be supplied with `--checkpoint`. The Hub artifact lock records the original BF16 checkpoint and the staged dataset. [Artifact lock](sne-moderator/submission-artifacts.json)
 
-<!-- The headline number without and with your change, the unit, and the conditions that fix it: GPU type and
-count, model, sequence length, batch size, seed, repeats. Then one line per measured point, slowdowns included. -->
+## Platforms used
 
-## How to reproduce
-
-```bash
-# the one command from run.command in submission.yaml
-```
-
-<!-- GPUs it needs, the GPU type you measured on, and how many minutes it takes. -->
-
-## What it builds on
-
-<!-- Anyone else's published work you reused, with links, or "nothing". The same entries as builds_on. -->
-
-## Limits
-
-<!-- Where it does not help, what it costs, what you did not test. -->
+Baseten hosted counterfactual generation and blind review in the E01 pipeline. The provider receipts total 28 calls including readiness checks. Firecrawl MCP retrieved public pip cache documentation. Hugging Face Jobs supplied the Halo training and evaluation environments. [Research Ledger](https://huggingface.co/spaces/4lFREDv3/cell-research-ledger)
 
 ## Acknowledgment
 
-<!-- Filled once per participant, after reading the Competition Terms and the README of this branch. -->
-
-- Rules read and accepted by: <!-- @github-handle, YYYY-MM-DD -->
+- Rules read and accepted by: @4LFR3Dv1, 2026-12-10
