@@ -1,21 +1,46 @@
 # Cell Genesis
 
 - Track: ft-hf
-- Final fork branch: halo-cell-genesis
+- Model: Qwen/Qwen4-35B-A3B
+- Best-use tracks: None
+- Team lead: @4LFR3Dv1
+- Final fork branch: [halo-cell-genesis](https://github.com/4LFR3Dv1/halo/tree/halo-cell-genesis)
 
-Cell Genesis investigates whether a neural architecture can add capacity and selectively train its descendants across generations. The 35B family grows eight child experts from Qwen4-35B-A3B. The integrated 36B branch combines those families with an additional decoder. Family routing preserved measured behavior at initialization. Halo SFT and Offline GRPO updated child parameters while preserving the verified inventory of frozen tensors.
+## What changed and why
+
+We tested whether a Qwen4 descendant can learn repairs while its inherited weights stay frozen. We added child experts and used Halo Offline GRPO to update them from the `post-psd` parent. The evaluation compares the 35B `halo-grpo` checkpoint with the Qwen4 ancestor on held-out angus-c/just repairs.
 
 ## Results
 
-The evaluated official checkpoint is Cell Hereditary halo-grpo. On the independent angus-c/just repair panel, it scored 14/18 against 15/18 for the Qwen4 ancestor on paired seeds 11, 29 and 47. The separate custom GRPO branch scored 32/76 against 28/76 in bounded xHigh on Ramda, within the training domain. The Moderator successor tied its immediate parent and the ancestor on a compact judgment panel. The official variants have yet to demonstrate an independent gain. [Paired repair scores](cell/genesis/release/halo-grpo-independent-scores.json) · [Architecture and xHigh evidence](cell/genesis/RESULTS.md)
+Across six repairs per seed, Qwen4 passed **15/18 (83.33%)** and Cell passed **14/18 (77.78%)**. Each attempt had to pass the full executable test suite. Both arms used Low reasoning, up to 3,072 new tokens, one prompt at a time and the same frozen span extractor.
 
-## Reproduction
+| Seed | Qwen4 | Cell |
+| --- | ---: | ---: |
+| 11 | 5/6 | 5/6 |
+| 29 | 5/6 | 4/6 |
+| 47 | 5/6 | 5/6 |
 
-Use Halo Hopper 1.3.1 for restoration, training and inference. The manifest training command restores `post-psd` and uses the pinned Ramda archive to rerun the 19-step Offline GRPO schedule on one H200. It writes the delta and verification record to `/tmp/cell-genesis-train`. The evaluation command uses the archived, pinned checkpoint and scores both arms. Its repair checker requires Node 22 or newer and tape 4.17.0. The `judge-preflight` action checks these dependencies before model downloads. The historical GPU evaluation used Daytona for CPU scoring. [Research Ledger](https://huggingface.co/spaces/4lFREDv3/cell-research-ledger)
+[Paired scores](cell/genesis/release/halo-grpo-independent-scores.json) · [Architecture and separate experiments](cell/genesis/RESULTS.md)
 
-CPU replay of the 36 archived responses with the public, frozen fixtures reproduced the reported scores. The published Halo Dockerfile does not declare Node or tape, and a direct probe of that image on Daytona did not reach the running state. The clean-checkout neural run remains unverified on the judge image.
+## How to reproduce
 
-The manifest estimates 42 minutes for the evaluation command, including neural inference. Halo's general 30-minute rerun budget excludes model retraining and model evaluation. [Halo manifest template, section 2](https://github.com/whitecircle/halo/blob/f46dfdbb0bd1217101ed308fd449485d0602d01e/competition/submission.yaml#L45-L52)
+Run from the root of the final branch in Halo Hopper 1.3.1 with one H200. The estimated 42 minutes include neural inference. [Section 2 of the manifest template](https://github.com/whitecircle/halo/blob/f46dfdbb0bd1217101ed308fd449485d0602d01e/competition/submission.yaml#L45-L52) excludes model training and evaluation from the general 30-minute budget.
+
+```bash
+python competition/cell/genesis/release/reproduce_genesis.py run --out /tmp/cell-genesis
+```
+
+The [artifact lock](cell/genesis/release/submission-artifacts.json) pins the checkpoint and data. The training command in [the manifest](submission.yaml) uses Ramda groups and seed 37. The repair checker requires Node.js 22 or newer with `--permission` and tape 4.17.0. The script's `judge-preflight` action checks both before inference.
+
+## Limits
+
+The official checkpoint showed no independent gain. CPU replay matched every recorded pair. The original scoring ran on Daytona. Availability of Node and tape in the judge image and a full clean-checkout neural rerun remain unverified.
+
+## What it builds on
+
+[Halo](https://github.com/whitecircle/halo/tree/f46dfdbb0bd1217101ed308fd449485d0602d01e) · [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B/tree/c93e56b88723044caa5fb44d752795e41f7a0cc8) · [angus-c/just](https://github.com/angus-c/just) · [Ramda](https://github.com/ramda/ramda)
+
+[Research Ledger](https://huggingface.co/spaces/4lFREDv3/cell-research-ledger) · [Competition post](https://x.com/byrenanmelo/status/2131885335688954296) · [Platform credits](https://x.com/byrenanmelo/status/2131886179398082635)
 
 ## Acknowledgment
 
