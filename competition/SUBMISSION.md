@@ -1,24 +1,50 @@
 # SNE Moderator E01
 
-- Track ft-gpt-oss
-- Partner tracks Baseten and Firecrawl
-- Final fork branch halo-moderator-e01
+- Track: ft-gpt-oss
+- Model: openai/gpt-oss-20b
+- Best-use tracks: Baseten and Firecrawl
+- Team lead: @4LFR3Dv1
+- Final fork branch: [halo-moderator-e01](https://github.com/4LFR3Dv1/halo/tree/halo-moderator-e01)
 
-SNE Moderator evaluates whether a technical claim follows from the evidence available for a pinned revision. We trained LoRA on GPT-OSS-20B with Halo SFT using 64 adjudicated E01 examples, then scored the frozen GIBench v1 panel from Flask and Packaging.
+## What changed and why
+
+We trained a LoRA adapter on GPT-OSS-20B with Halo SFT to test whether it could justify a technical verdict with the exact supporting evidence. The training set contains 64 adjudicated E01 examples. We held out Flask and Packaging for the frozen GIBench v1 evaluation.
 
 ## Results
 
-On each of three deterministic paired inference repetitions, GPT-OSS-20B scored 1/8 in grounded judgments and SNE Moderator scored 6/8. Verdict accuracy was 3/8 and 6/8 respectively. Neither arm accepted unsupported claims on the panel. The repetitions measure reproducibility on the same eight cases across four pairs. [Measured results](sne-moderator/evaluation-summary.json)
+Grounded accuracy rose from **12.5% to 75%**. Each run used greedy decoding, BF16, eager attention, Low reasoning, one case at a time and up to 1,600 new tokens per case.
 
-## Reproduction
+| Seed | Base grounded | E01 grounded | Base verdict | E01 verdict |
+| --- | ---: | ---: | ---: | ---: |
+| 205 | 1/8 | 6/8 | 3/8 | 6/8 |
+| 29 | 1/8 | 6/8 | 3/8 | 6/8 |
+| 47 | 1/8 | 6/8 | 3/8 | 6/8 |
 
-Use Halo Hopper 1.3.0 and the evaluation command in the manifest. It uses one H200 and checks the template, test lock and exact merged checkpoint. The training command uses eight H200s and writes the checkpoint to `/tmp/sne-moderator-e01-train/checkpoints`. Add `--prepare-only` to validate the training inputs in CPU. Both commands run from the repository root. [Artifact lock](sne-moderator/submission-artifacts.json)
+Neither arm produced an invalid response or accepted an unsupported claim. [Measured results](sne-moderator/evaluation-summary.json)
 
-All three paired neural repetitions completed in the pinned historical image. The public snapshot matches those evaluated files by SHA-256. The final clean-checkout command has not been rerun on a fresh H200.
+## How to reproduce
+
+Run from the root of the final branch in Halo Hopper 1.3.0 with one H200. The estimated evaluation time is four minutes. Each invocation reserves a new output directory under `/tmp` to preserve earlier runs.
+
+```bash
+python competition/sne-moderator/reproduce.py --repo 4lFREDv3/sne-moderator-e01-halo --revision 631f54a1c486d3b7727db7c04e3b59a02aa872d7 --path checkpoint --out "$(mktemp -d /tmp/sne-moderator-e01.XXXXXXXX)/results"
+```
+
+The script checks the [pinned checkpoint](sne-moderator/submission-artifacts.json), template, environment and test data. The [training command](submission.yaml) uses eight H200s and seed 205. Add `--prepare-only` to that command to verify inputs on CPU.
 
 ## Platforms used
 
-Baseten hosted counterfactual generation and blind review in the E01 pipeline. The provider receipts total 28 calls including readiness checks. Firecrawl MCP retrieved public pip cache documentation. Hugging Face Jobs supplied the Halo training and evaluation environments. [Research Ledger](https://huggingface.co/spaces/4lFREDv3/cell-research-ledger)
+Baseten handled counterfactual selection and blind review, with 28 requests including readiness checks. Firecrawl MCP retrieved the pip cache documentation for the evidence corpus. Hugging Face Jobs hosted training and evaluation.
+
+## Limits
+
+The three deterministic repetitions use the same eight cases in four pairs. The historical runs completed and checkpoint hashes match. The public checkpoint command still needs an end-to-end run on a fresh H200.
+
+## What it builds on
+
+[Halo](https://github.com/whitecircle/halo/tree/d18283633f241412d888c2d9a3c3858698be38bd) · [GPT-OSS-20B](https://huggingface.co/openai/gpt-oss-20b/tree/6cee5e81ee83917806bbde320786a8fb61efebee)
+
+[Research Ledger](https://huggingface.co/spaces/4lFREDv3/cell-research-ledger) · [Competition post](https://x.com/byrenanmelo/status/2131885435152740494) · [Platform credits](https://x.com/byrenanmelo/status/2131886197492637895)
 
 ## Acknowledgment
 

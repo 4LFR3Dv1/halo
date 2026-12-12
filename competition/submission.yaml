@@ -10,7 +10,7 @@ base_commit: d18283633f241412d888c2d9a3c3858698be38bd
 run:
   command: python competition/sne-moderator/reproduce.py --repo 4lFREDv3/sne-moderator-e01-halo
     --revision 631f54a1c486d3b7727db7c04e3b59a02aa872d7 --path checkpoint
-    --out /tmp/sne-moderator-e01
+    --out "$(mktemp -d /tmp/sne-moderator-e01.XXXXXXXX)/results"
   config: competition/sne-moderator/halo/20b-lora-e01.yaml
   gpus: 1
   hardware: H200
@@ -61,12 +61,13 @@ finetune:
   - 'Baseten: Nemotron 3 Ultra'
   eval_command: python competition/sne-moderator/reproduce.py --repo 4lFREDv3/sne-moderator-e01-halo
     --revision 631f54a1c486d3b7727db7c04e3b59a02aa872d7 --path checkpoint
-    --out /tmp/sne-moderator-e01
+    --out "$(mktemp -d /tmp/sne-moderator-e01.XXXXXXXX)/results"
   eval_data: competition/sne-moderator/data/gibench-v1-eval.jsonl
-  post: https://x.com/byrenanmelo/status/2131489384767615028
+  post: https://x.com/byrenanmelo/status/2131885435152740494
 partner:
-  used: Baseten hosted counterfactual selection and blind review for E01. Firecrawl
-    MCP extracted public pip cache documentation.
+  used: Baseten hosted counterfactual selection and blind review for E01, with 28
+    requests including readiness checks. Firecrawl MCP extracted the public pip
+    cache documentation for the evidence corpus.
   url: https://huggingface.co/spaces/4lFREDv3/cell-research-ledger
   video: ''
 final_review: true
@@ -81,8 +82,10 @@ agents:
 - {name: Codex, model: GPT-6}
 notes: Official evaluation uses the independently verified BF16 snapshot pinned in
   submission-artifacts.json. The model and dataset revisions are anonymously accessible.
+  Codex session logs contain private material. A redacted export requires privacy
+  review before public release, so no agent trajectories are attached.
 limitations: Eight cases in four pairs from two held-out repositories. Three deterministic
   inference repetitions reused the same panel. The final clean-checkout invocation with
   the public checkpoint has not been rerun on a fresh H200.
 extra:
-  model: openai/gpt-oss-20b
+  model: "openai/gpt-oss-20b"
