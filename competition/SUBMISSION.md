@@ -24,6 +24,8 @@ Neither arm produced an invalid response or accepted an unsupported claim. [Meas
 
 ## How to reproduce
 
+[Checkpoint](https://huggingface.co/4lFREDv3/sne-moderator-e01-halo/tree/631f54a1c486d3b7727db7c04e3b59a02aa872d7) · [Training and evaluation data](https://huggingface.co/datasets/4lFREDv3/sne-moderator-e01-halo-data/tree/1d42602f30ec07930a49888a4713e271abd13c72) · [Training recipe](sne-moderator/halo/20b-lora-e01.yaml) · [Data preparation](sne-moderator/moderator/e01_sources.py) · [Evaluation code](sne-moderator/reproduce.py)
+
 Run from the root of the final branch in Halo Hopper 1.3.0 with one H200. The estimated evaluation time is four minutes. Each invocation reserves a new output directory under `/tmp` to preserve earlier runs.
 
 ```bash
