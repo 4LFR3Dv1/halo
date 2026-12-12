@@ -71,7 +71,9 @@ partner:
   url: https://huggingface.co/spaces/4lFREDv3/cell-research-ledger
   video: ''
 final_review: true
-trajectories: []
+trajectories:
+- competition/trajectories/moderator.tar.gz
+- competition/trajectories/shared.tar.gz
 builds_on:
 - https://github.com/whitecircle/halo/tree/d18283633f241412d888c2d9a3c3858698be38bd
 - https://huggingface.co/openai/gpt-oss-20b/tree/6cee5e81ee83917806bbde320786a8fb61efebee
@@ -82,8 +84,9 @@ agents:
 - {name: Codex, model: GPT-6}
 notes: Official evaluation uses the independently verified BF16 snapshot pinned in
   submission-artifacts.json. The model and dataset revisions are anonymously accessible.
-  Codex session logs contain private material. A redacted export requires privacy
-  review before public release, so no agent trajectories are attached.
+  The two Codex archives contain redacted excerpts from project and shared
+  competition sessions. They preserve event order and call/result pairings. Most tool output
+  and private material are omitted.
 limitations: Eight cases in four pairs from two held-out repositories. Three deterministic
   inference repetitions reused the same panel. The final clean-checkout invocation with
   the public checkpoint has not been rerun on a fresh H200.

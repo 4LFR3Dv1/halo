@@ -46,6 +46,10 @@ The three deterministic repetitions use the same eight cases in four pairs. The 
 
 [Research Ledger](https://huggingface.co/spaces/4lFREDv3/cell-research-ledger) · [Competition post](https://x.com/byrenanmelo/status/2131885435152740494) · [Platform credits](https://x.com/byrenanmelo/status/2131886197492637895)
 
+## Agent trajectories
+
+[Project sessions](trajectories/moderator.tar.gz) and [shared competition sessions](trajectories/shared.tar.gz) contain partial Codex logs. Private material and most tool outputs are redacted. The same session can appear in both archives.
+
 ## Acknowledgment
 
 - Rules read and accepted by: @4LFR3Dv1, 2026-12-10
