@@ -42,6 +42,10 @@ The official checkpoint showed no independent gain. CPU replay matched every rec
 
 [Research Ledger](https://huggingface.co/spaces/4lFREDv3/cell-research-ledger) · [Competition post](https://x.com/byrenanmelo/status/2131885335688954296) · [Platform credits](https://x.com/byrenanmelo/status/2131886179398082635)
 
+## Agent trajectories
+
+[Project sessions](trajectories/cell.tar.gz) and [shared competition sessions](trajectories/shared.tar.gz) contain partial Codex logs. Private material and most tool outputs are redacted. The same session can appear in both archives.
+
 ## Acknowledgment
 
 - Rules read and accepted by: @4LFR3Dv1, 2026-12-10
