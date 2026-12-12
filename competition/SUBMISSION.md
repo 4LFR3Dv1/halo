@@ -24,6 +24,8 @@ Across six repairs per seed, Qwen4 passed **15/18 (83.33%)** and Cell passed **1
 
 ## How to reproduce
 
+[Checkpoint](https://huggingface.co/4lFREDv3/cell-genesis-halo/tree/38bdb20d0ca75cde179ce138db8bcb16e7375f50) · [Training and evaluation data](https://huggingface.co/datasets/4lFREDv3/cell-genesis-halo-data/tree/2225ee612c28bb3b20e4dbb8060351de126e97f6) · [Training recipe](cell/genesis/release/halo_grpo_train.py) · [Data preparation](cell/genesis/release/offline_ramda.py) · [Evaluation code](cell/genesis/release/reproduce_genesis.py)
+
 Run from the root of the final branch in Halo Hopper 1.3.1 with one H200. The estimated 42 minutes include neural inference. [Section 2 of the manifest template](https://github.com/whitecircle/halo/blob/f46dfdbb0bd1217101ed308fd449485d0602d01e/competition/submission.yaml#L45-L52) excludes model training and evaluation from the general 30-minute budget.
 
 ```bash
