@@ -68,11 +68,13 @@ agents:
 - {name: Codex, model: GPT-6}
 notes: The 35B halo-grpo profile is the evaluated competition checkpoint. Genesis
   36B is the architectural research branch. The archived matched xHigh result belongs
-  to the custom post-grpo ancestor branch.
+  to the custom post-grpo ancestor branch. The 42-minute estimate covers the evaluation
+  command, including neural inference. Section 2 of the Halo manifest template excludes
+  model retraining and model evaluation from the general 30-minute rerun budget.
 limitations: The official Halo GRPO descendant scored 14/18 against 15/18 on independent
   held-out repairs. Generalization gains and retention after Moderator SFT remain
   unconfirmed. CPU replay reproduced the recorded scores. The no-install judge image
-  has not been verified to provide Node and tape. The estimated 42-minute rerun exceeds
-  the 30-minute budget. A clean-checkout neural rerun on the judge image remains unverified.
+  has not been verified to provide Node and tape. A clean-checkout neural rerun on the
+  judge image remains unverified.
 extra:
   model: Qwen/Qwen4-35B-A3B
